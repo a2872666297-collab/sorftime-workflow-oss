@@ -1,0 +1,693 @@
+{
+  "doc": {
+    "product_id": "Product ID.",
+    "product_name": "Product title.",
+    "photo": "Product main image URL.",
+    "store_name": "Store name.",
+    "shop_type": "Shop type; may return a type label (e.g. \"金星商家\") or a type code (e.g. \"4\").",
+    "seller_id": "Seller ID.",
+    "brand_name": "Brand name; returns an empty string when unavailable.",
+    "monthly_sale_count": "Monthly sales count.",
+    "monthly_sale_amount": "Monthly sales amount, in the site's local currency.",
+    "weekly_sale_count": "Weekly sales count.",
+    "weekly_sale_amount": "Weekly sales amount, in the site's local currency.",
+    "cumulative_sale_count": "Cumulative sales count.",
+    "price": "Product selling price, in the site's local currency.",
+    "author_count": "Number of affiliate creators (US site only).",
+    "video_count": "Number of promo videos (US site only).",
+    "category": "Top-level category of the product, as a JSON object.",
+    "category.Name": "Top-level category name.",
+    "category.NodeId": "Top-level category nodeId.",
+    "sub_category": "Leaf categories of the product, as a JSON array.",
+    "sub_category.Name": "Leaf category name.",
+    "sub_category.NodeId": "Leaf category nodeId.",
+    "star": "Star rating; returns 0 when there are no reviews.",
+    "review_count": "Review count; returns 0 when there are no reviews.",
+    "is_free_shipping": "Whether free shipping is offered.",
+    "shipping_fee": "Shipping fee, in the site's local currency.",
+    "location": "Shipping origin; returns an empty string when unavailable.",
+    "exposure_time": "Product first-exposure date, format: yyyy-MM-dd."
+  },
+  "data": [
+    {
+      "product_id": "1732738686074327162",
+      "product_name": "Handmade Press On Nails, Reusable False Nail Tips",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bc63a65cb4f745b09c1a697c53d86fed~tplv-fhlh96nyum-crop-webp:1290:1278.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=a6e80448&idc=useast5&from=2378011839",
+      "store_name": "WANSE",
+      "shop_type": "0",
+      "seller_id": "7494761955955082362",
+      "brand_name": "",
+      "cumulative_sale_count": 69817,
+      "monthly_sale_count": 45699,
+      "monthly_sale_amount": 53376432,
+      "weekly_sale_count": 1005,
+      "weekly_sale_amount": 0,
+      "price": 1168,
+      "author_count": 0,
+      "video_count": 7,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 3350,
+      "star": 4.7,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "海外",
+      "exposure_time": "2026-10-17"
+    },
+    {
+      "product_id": "1732738538912714757",
+      "product_name": "Handmade Press On Nails, Reusable False Nail Tips",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bf9ce89c82a54b4794d014575fa10248~tplv-fhlh96nyum-crop-webp:1290:1278.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=a6e80448&idc=useast5&from=2378011839",
+      "store_name": "WANSE Jewelry",
+      "shop_type": "0",
+      "seller_id": "7494669463620977669",
+      "brand_name": "",
+      "cumulative_sale_count": 91399,
+      "monthly_sale_count": 23387,
+      "monthly_sale_amount": 30372696.9,
+      "weekly_sale_count": 8308,
+      "weekly_sale_amount": 0,
+      "price": 1298.7,
+      "author_count": 0,
+      "video_count": 11,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 3912,
+      "star": 4.7,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "海外",
+      "exposure_time": "2026-10-21"
+    },
+    {
+      "product_id": "1732271343344914974",
+      "product_name": "Glitter Rhinestone Bedazzling Kit - 42000 Pieces, 42Colors,3mm Round Resin Jelly Sparkly Rhinestones, Nail TechSupplies, DIY Crafts Accessories, Beginners‘ Box,Accessories for Women, Holiday Gift",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/908f22e49ae24dc5a6a5ff48cd0998a9~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "EchoGoods Hub",
+      "shop_type": "0",
+      "seller_id": "7494225069446366750",
+      "brand_name": "",
+      "cumulative_sale_count": 74881,
+      "monthly_sale_count": 21884,
+      "monthly_sale_amount": 398069.96,
+      "weekly_sale_count": 6835,
+      "weekly_sale_amount": 0,
+      "price": 18.19,
+      "author_count": 0,
+      "video_count": 1370,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 6097,
+      "star": 4.8,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2026-02-24"
+    },
+    {
+      "product_id": "1732729869976179357",
+      "product_name": "Impress Holiday No Glue Press-On Nail Collection",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e06a43524f6e449d820a256700501792~tplv-fhlh96nyum-crop-webp:3000:3000.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Impress",
+      "shop_type": "0",
+      "seller_id": "7495107906507213469",
+      "brand_name": "Impress",
+      "cumulative_sale_count": 23010,
+      "monthly_sale_count": 17581,
+      "monthly_sale_amount": 239804.84,
+      "weekly_sale_count": 4965,
+      "weekly_sale_amount": 0,
+      "price": 13.64,
+      "author_count": 0,
+      "video_count": 234,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 1048,
+      "star": 4.8,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2026-10-08"
+    },
+    {
+      "product_id": "1731565731785511569",
+      "product_name": "Beetles Tipex Lite Apex Acrylic Fake Nails, 96/160/256/512PCS Pre-Etched Nail Supplies for Flat & C-Curve Beds, XS-S-M-L-XL 256pcs Long/512pcs Medium Stiletto, Square, Almond & Coffins Tips",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/adb43cf9b1a043769c4056c077fda889~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=d741f1be&idc=useast5&from=2378011839",
+      "store_name": "BeetlesGelPolish",
+      "shop_type": "2",
+      "seller_id": "7495874241237256849",
+      "brand_name": "beetles",
+      "cumulative_sale_count": 86883,
+      "monthly_sale_count": 15075,
+      "monthly_sale_amount": 150599.25,
+      "weekly_sale_count": 5230,
+      "weekly_sale_amount": 0,
+      "price": 9.99,
+      "author_count": 0,
+      "video_count": 824,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 11959,
+      "star": 4.8,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2025-09-30"
+    },
+    {
+      "product_id": "1729556107310371380",
+      "product_name": "New Super Strong 15g Nail Glue for Press-On Nails Tips – Quick-Drying Semi-Solid Adhesive Gel, No UV Light Needed, Long-Lasting Fake Acrylic Nails Kit with 10ml Remover for Easy Application at Home or Salon-Curvlife",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/65ee68cd5ff147d4b7218dac5113bdaf~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=d741f1be&idc=useast5&from=2378011839",
+      "store_name": "Curvlife",
+      "shop_type": "2",
+      "seller_id": "7495539486134995508",
+      "brand_name": "Curvlife",
+      "cumulative_sale_count": 51047,
+      "monthly_sale_count": 13081,
+      "monthly_sale_amount": 169922.19,
+      "weekly_sale_count": 3779,
+      "weekly_sale_amount": 0,
+      "price": 12.99,
+      "author_count": 0,
+      "video_count": 828,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Kits",
+          "node_id": "824336"
+        }
+      ],
+      "review_count": 5914,
+      "star": 4.6,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2024-07-31"
+    },
+    {
+      "product_id": "1729398653540012922",
+      "product_name": "Kiss Brush-On Gel Nail Kit | 48 White & Natural French Tips, Gel Manicure, Salon Gel Nails",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d7550ec30e114b0a8944264c1ce08c15~tplv-fhlh96nyum-crop-webp:3000:3000.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Kiss Beauty",
+      "shop_type": "2",
+      "seller_id": "7495029915994983290",
+      "brand_name": "KISS",
+      "cumulative_sale_count": 20923,
+      "monthly_sale_count": 9306,
+      "monthly_sale_amount": 181373.94,
+      "weekly_sale_count": 746,
+      "weekly_sale_amount": 0,
+      "price": 19.49,
+      "author_count": 0,
+      "video_count": 174,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 2834,
+      "star": 4.4,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2024-12-16"
+    },
+    {
+      "product_id": "1732737561160815261",
+      "product_name": "Impress Magnetic Cat-Eye No Glue Press On Nail Collection",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e983ff9f021c4f4ea3e5cfe345904843~tplv-fhlh96nyum-crop-webp:3000:3000.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Impress",
+      "shop_type": "0",
+      "seller_id": "7495107906507213469",
+      "brand_name": "Impress",
+      "cumulative_sale_count": 31872,
+      "monthly_sale_count": 9002,
+      "monthly_sale_amount": 140341.18,
+      "weekly_sale_count": 1633,
+      "weekly_sale_amount": 0,
+      "price": 15.59,
+      "author_count": 0,
+      "video_count": 220,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 2705,
+      "star": 4.7,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2026-10-14"
+    },
+    {
+      "product_id": "1730978062670860852",
+      "product_name": "Curvlife Autumn Press on Nails Collection|32 PCS Nude Brown French Tip Glue on Nails|Full Cover Reusable Acrylic Stick on Nails with Maple Leaf, Floral, Pumpkin Designs|Fall Glossy False Nails for Women and Girls|Salon Quality Nail Kit|Short Fake Nails",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2adb3fc3d5b34fedbb059159c0183cc8~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Curvlife",
+      "shop_type": "2",
+      "seller_id": "7495539486134995508",
+      "brand_name": "Curvlife",
+      "cumulative_sale_count": 51270,
+      "monthly_sale_count": 7462,
+      "monthly_sale_amount": 126033.18,
+      "weekly_sale_count": 1558,
+      "weekly_sale_amount": 0,
+      "price": 16.89,
+      "author_count": 0,
+      "video_count": 2036,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Beauty & Personal Care",
+          "node_id": "601450"
+        }
+      ],
+      "review_count": 5068,
+      "star": 4.7,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2025-04-12"
+    },
+    {
+      "product_id": "1731458064847966554",
+      "product_name": "Hello Love Press-On Nails: Short Square",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0a8ffc0bb828483b8c1038cd103d18c5~tplv-fhlh96nyum-crop-webp:2048:2048.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Hello Love Press On Nails Shop",
+      "shop_type": "0",
+      "seller_id": "7496259864759142746",
+      "brand_name": "",
+      "cumulative_sale_count": 81125,
+      "monthly_sale_count": 4046,
+      "monthly_sale_amount": 36818.6,
+      "weekly_sale_count": 413,
+      "weekly_sale_amount": 0,
+      "price": 9.1,
+      "author_count": 0,
+      "video_count": 1202,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 6043,
+      "star": 4.8,
+      "is_free_shipping": false,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2025-07-15"
+    },
+    {
+      "product_id": "1731828555588407825",
+      "product_name": "Beetles Tipex 2.0 Tipex Lite Apex Nail Extension Tips  Almond/Coffin/Square/Oval/Stiletto/Squaoval Shape Thick Acrylic Nail Flat Nails Manicure Gel press ons Nail Art DIY Nails Art mothersdaygift Spring Nail Summer Nail Vacation Nail#backtoschool",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/30e39e7aa37d4935bb6effed9933f18f~tplv-fhlh96nyum-crop-webp:1024:1024.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Beetles Nail Boutique",
+      "shop_type": "0",
+      "seller_id": "7495998830785301009",
+      "brand_name": "beetles",
+      "cumulative_sale_count": 16406,
+      "monthly_sale_count": 3809,
+      "monthly_sale_amount": 49478.91,
+      "weekly_sale_count": 1535,
+      "weekly_sale_amount": 0,
+      "price": 12.99,
+      "author_count": 0,
+      "video_count": 151,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 2665,
+      "star": 4.8,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2025-10-30"
+    },
+    {
+      "product_id": "1732305558672216606",
+      "product_name": "72-Color Glitter Rhinestones Bedazzling Kit - 72000pcs 3mm Glitter Jelly-Style Adhesive Rhinestones, 72-Slot Color Sort Storage Box, ABS Nail Supplies for Manicures, Holiday Decorations",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/aae92cbb726f42348cdfc1ce3a085fa8~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "EchoGoods Hub",
+      "shop_type": "0",
+      "seller_id": "7494225069446366750",
+      "brand_name": "",
+      "cumulative_sale_count": 5940,
+      "monthly_sale_count": 3730,
+      "monthly_sale_amount": 67848.7,
+      "weekly_sale_count": 1662,
+      "weekly_sale_amount": 0,
+      "price": 18.19,
+      "author_count": 0,
+      "video_count": 164,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 332,
+      "star": 4.7,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2026-04-11"
+    },
+    {
+      "product_id": "1731481921154814905",
+      "product_name": "NOVO OVO French Tip Nail Tips Press on, Need Builder Gel Top Coat Nail Glue, Soft Gel Fake Nail Extension, Full Cover False Nails for Salon DIY【DOES NOT INCLUDE: LIGHT, GLUE, BUILDER GEL】#backtoschool",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/903e5321ccee4842868eab8c8715e05b~tplv-fhlh96nyum-crop-webp:3000:3000.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "NOVO OVO",
+      "shop_type": "0",
+      "seller_id": "7495768994563591097",
+      "brand_name": "",
+      "cumulative_sale_count": 43138,
+      "monthly_sale_count": 3677,
+      "monthly_sale_amount": 58795.23,
+      "weekly_sale_count": 940,
+      "weekly_sale_amount": 0,
+      "price": 15.99,
+      "author_count": 0,
+      "video_count": 1559,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 4767,
+      "star": 4.7,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "",
+      "exposure_time": "2025-08-26"
+    },
+    {
+      "product_id": "1732168624041005253",
+      "product_name": "GELLAKTIK 60g Pink Hard Builder Gel Kit - Cleanser, Flawless, Lightweight, 10 Forms, Base Polish, Strengthener, Thickener, UV LED Cured, Rhinestone-Ready, Wipe-Clean for Salon DIY Extension Repair",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4013ab301167497fa348db7496f5d9bd~tplv-fhlh96nyum-crop-webp:1500:1500.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=d741f1be&idc=useast5&from=2378011839",
+      "store_name": "Gellaktik",
+      "shop_type": "0",
+      "seller_id": "7494210625265566917",
+      "brand_name": "",
+      "cumulative_sale_count": 14591,
+      "monthly_sale_count": 2640,
+      "monthly_sale_amount": 42213.6,
+      "weekly_sale_count": 164,
+      "weekly_sale_amount": 0,
+      "price": 15.99,
+      "author_count": 0,
+      "video_count": 412,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 2551,
+      "star": 4.8,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2026-01-11"
+    },
+    {
+      "product_id": "1731140553728168622",
+      "product_name": "Glamnetic Short Oval Press On Nail Collection",
+      "photo": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/43eccae3844f42eea127bc97558df68b~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Glamnetic",
+      "shop_type": "2",
+      "seller_id": "7495192764458633902",
+      "brand_name": "Glamnetic",
+      "cumulative_sale_count": 59209,
+      "monthly_sale_count": 2522,
+      "monthly_sale_amount": 37678.68,
+      "weekly_sale_count": 448,
+      "weekly_sale_amount": 0,
+      "price": 14.94,
+      "author_count": 0,
+      "video_count": 1779,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 2761,
+      "star": 4.8,
+      "is_free_shipping": false,
+      "shipping_fee": 0,
+      "location": "本土",
+      "exposure_time": "2025-05-21"
+    },
+    {
+      "product_id": "1732121339108823909",
+      "product_name": "NailHaven| Short Oval Collection| short length 17mm handmade press on  nails| oval shape nails| Acrylic Fake Nails Handmade High Quality 10 Pcs Reusable Nail Art",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/09d6cc8e605a4a82a063c84ea55fe636~tplv-fhlh96nyum-crop-webp:5000:5000.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "NailHaven",
+      "shop_type": "0",
+      "seller_id": "7495696050701372261",
+      "brand_name": "",
+      "cumulative_sale_count": 27656,
+      "monthly_sale_count": 2511,
+      "monthly_sale_amount": 39071.16,
+      "weekly_sale_count": 481,
+      "weekly_sale_amount": 0,
+      "price": 15.56,
+      "author_count": 0,
+      "video_count": 254,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 2504,
+      "star": 4.9,
+      "is_free_shipping": false,
+      "shipping_fee": 4.26,
+      "location": "本土",
+      "exposure_time": "2025-12-28"
+    },
+    {
+      "product_id": "1732121948550041708",
+      "product_name": "【Black Friday】Delicatething Y2K Style Nail Set, DIY Nail Art, Fake Nails, Decorative Nails, Handmade Wearable Nails, Handmade French Design, French Tip Nails, Includes Jelly Glue, Crystal Stick, File, Perfect Gift for Women #GLOBAL PICKS",
+      "photo": "https://p16-oec-general.ttcdn-us.com/tos-alisg-i-aphluv4xwc-sg/926004a6001444af801e0173a05683bf~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=d741f1be&idc=useast5&from=2378011839",
+      "store_name": "Delicate thing",
+      "shop_type": "0",
+      "seller_id": "8647124233814970476",
+      "brand_name": "",
+      "cumulative_sale_count": 9201,
+      "monthly_sale_count": 2354,
+      "monthly_sale_amount": 25988.16,
+      "weekly_sale_count": 768,
+      "weekly_sale_amount": 0,
+      "price": 11.04,
+      "author_count": 0,
+      "video_count": 115,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Kits",
+          "node_id": "824336"
+        }
+      ],
+      "review_count": 1085,
+      "star": 4.7,
+      "is_free_shipping": true,
+      "shipping_fee": 0,
+      "location": "海外",
+      "exposure_time": "2026-01-27"
+    },
+    {
+      "product_id": "1731932473979277998",
+      "product_name": "Glamnetic Snowed In Press-On Nail Collection",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e4271ccd956448b883609177abcf94a~tplv-fhlh96nyum-crop-webp:1080:1000.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Glamnetic",
+      "shop_type": "2",
+      "seller_id": "7495192764458633902",
+      "brand_name": "Glamnetic",
+      "cumulative_sale_count": 22784,
+      "monthly_sale_count": 2071,
+      "monthly_sale_amount": 48440.69,
+      "weekly_sale_count": 228,
+      "weekly_sale_amount": 0,
+      "price": 23.39,
+      "author_count": 0,
+      "video_count": 1399,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 1290,
+      "star": 4.8,
+      "is_free_shipping": false,
+      "shipping_fee": 4.95,
+      "location": "本土",
+      "exposure_time": "2025-10-15"
+    },
+    {
+      "product_id": "1732260907209298606",
+      "product_name": "Glamnetic Super Short Press-On Nail Collection",
+      "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c2c3c185d31d4d28a0e1c2049fa8fc75~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "Glamnetic",
+      "shop_type": "2",
+      "seller_id": "7495192764458633902",
+      "brand_name": "",
+      "cumulative_sale_count": 29231,
+      "monthly_sale_count": 2051,
+      "monthly_sale_amount": 26642.49,
+      "weekly_sale_count": 304,
+      "weekly_sale_amount": 0,
+      "price": 12.99,
+      "author_count": 0,
+      "video_count": 830,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 1340,
+      "star": 4.3,
+      "is_free_shipping": false,
+      "shipping_fee": 4.95,
+      "location": "本土",
+      "exposure_time": "2026-02-05"
+    },
+    {
+      "product_id": "1730169736216613761",
+      "product_name": "BTArtboxnails XCOATTIPS Bare Gel Tips, 5-Shade, Up to 4 Weeks of Wear, 10-Minute Application, Fake Nails- Square, Almond，Coffin，Stiletto Shapes ，Natural Salon Look, 16 Sizes, 160 Pieces",
+      "photo": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/dac3f9ecd5d348fbaf326673ff9b7d2e~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+      "store_name": "BTArtboxnails",
+      "shop_type": "2",
+      "seller_id": "7495317961883487105",
+      "brand_name": "Btartboxnails",
+      "cumulative_sale_count": 17817,
+      "monthly_sale_count": 2001,
+      "monthly_sale_amount": 43981.98,
+      "weekly_sale_count": 355,
+      "weekly_sale_amount": 0,
+      "price": 21.98,
+      "author_count": 0,
+      "video_count": 1025,
+      "category": {
+        "name": "Beauty & Personal Care",
+        "node_id": "601450"
+      },
+      "sub_category": [
+        {
+          "name": "Nail Art Decoration & Accessories",
+          "node_id": "852112"
+        }
+      ],
+      "review_count": 1600,
+      "star": 4.7,
+      "is_free_shipping": false,
+      "shipping_fee": 5.99,
+      "location": "本土",
+      "exposure_time": "2025-04-16"
+    }
+  ]
+}

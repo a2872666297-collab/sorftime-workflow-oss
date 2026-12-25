@@ -1,0 +1,48 @@
+{
+ "doc": {
+  "node_id": "Category NodeId.",
+  "category_name": "Category name.",
+  "monthly_sales_volume": "Estimated total monthly sales volume of Top300 products in the category (units).",
+  "monthly_sales_amount": "Estimated total monthly sales amount of Top300 products, in USD.",
+  "average_ratings_count": "Average review count of Top300 products, 2 decimal places.",
+  "average_star": "Average star rating of Top300 products, 2 decimal places.",
+  "avg_listing_days": "Average listing days of Top300 products; null if platform has no available listing date data.",
+  "average_price": "Average selling price of Top300 products, in USD.",
+  "top_n_sales_volume_share": "Sales volume share group for Top3/Top5/Top10/Top20.",
+  "top_n_sales_volume_share.sample_count": "N value: 3,5,10,20.",
+  "top_n_sales_volume_share.product_sales_volume_share": "Monthly sales volume share of top N products (%).",
+  "top_n_sales_volume_share.seller_sales_volume_share": "Monthly sales volume share of top N sellers (%)."
+ },
+ "data": {
+  "node_id": "601450",
+  "category_name": "Beauty & Personal Care",
+  "monthly_sales_volume": 5934226,
+  "monthly_sales_amount": 480700000,
+  "average_ratings_count": 18913.76,
+  "average_star": 4.47,
+  "avg_listing_days": 535,
+  "average_price": 79.81,
+  "top_n_sales_volume_share": [
+   {
+    "sample_count": 3,
+    "product_sales_volume_share": 3.02,
+    "seller_sales_volume_share": 18.28
+   },
+   {
+    "sample_count": 5,
+    "product_sales_volume_share": 4.72,
+    "seller_sales_volume_share": 23.03
+   },
+   {
+    "sample_count": 10,
+    "product_sales_volume_share": 8.31,
+    "seller_sales_volume_share": 31.61
+   },
+   {
+    "sample_count": 20,
+    "product_sales_volume_share": 14.58,
+    "seller_sales_volume_share": 42.48
+   }
+  ]
+ }
+}

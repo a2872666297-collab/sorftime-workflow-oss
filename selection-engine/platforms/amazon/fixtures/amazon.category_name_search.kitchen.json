@@ -1,0 +1,28 @@
+{
+ "doc": {
+  "node_id": "Sub-category NodeID, used as input for subsequent category-scoped queries.",
+  "category_name": "Sub-category name."
+ },
+ "data": [
+  {
+   "node_id": "9833720011",
+   "category_name": "Food Jars & Canisters"
+  },
+  {
+   "node_id": "681151011",
+   "category_name": "Storage Cabinets"
+  },
+  {
+   "node_id": "16187580011",
+   "category_name": "Pantries"
+  },
+  {
+   "node_id": "3733761",
+   "category_name": "Home Office Cabinets"
+  },
+  {
+   "node_id": "23691554011",
+   "category_name": "Mobile Storage Islands"
+  }
+ ]
+}

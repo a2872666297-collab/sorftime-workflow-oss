@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "platform": "shopee",
+    "platformName": "Shopee SG",
+    "preset": "shopee-blue-ocean",
+    "currency": "SGD",
+    "day": "2026-12-07",
+    "site": "SG",
+    "selfcheck": false
+  },
+  "candidates": [
+    {
+      "id": "SG1001",
+      "title": "Wall-Mounted Mop Holder Rack, Space Saving Broom Organizer",
+      "market": "Home & Living > Storage & Organisation",
+      "price": 12.9,
+      "priceUsd": 9.99,
+      "priceFx": "SGD→USD 按 0.7749（2026-12-01 中间价假设）",
+      "returnRate": null,
+      "trial": { "ready": true, "caution": "广告费按假设扣：上架后要实测" },
+      "decision": { "go": ["按假设广告费算，毛利率比隐含 ACOS 高 3.4 个点"], "stop": [], "check": [], "verdict": "可做" },
+      "econ": {
+        "status": "ok",
+        "error": null,
+        "marginPct": 18.2,
+        "impliedAcosPct": 12,
+        "breakEvenAcosPct": 15.4,
+        "gapPt": 3.4,
+        "adKey": "marginal",
+        "adLabel": "勉强",
+        "adReason": "广告费按假设（每单 = 售价 × 12%）：隐含 ACOS 12% < 盈亏平衡 ACOS 15.4%",
+        "adCostPerOrder": 1.2,
+        "grossProfit": 1.55,
+        "landedCost": 5.4,
+        "costBasis": "same-offer",
+        "missing": ["targetAcosPct"],
+        "caveats": [
+          "退货率按行业基准共识带上沿 11%（家居/厨房（Home & Kitchen）常态 5–8%，行业区间 4–10%；行业口径，不是平台实测）",
+          "重量按你给的假设 0.35kg 算（平台不回重量）：运费和履约费都随这个假设变",
+          "履约费按你给的假设 $1.2/单 算（平台没有核实过的履约费率）",
+          "广告费按你给的假设算：每单 = 售价 × 12%（这个平台不给点击价 / 转化率，上架后要实测）"
+        ]
+      }
+    }
+  ],
+  "trialPlan": null
+}

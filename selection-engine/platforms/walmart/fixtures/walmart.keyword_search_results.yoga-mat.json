@@ -1,0 +1,1395 @@
+{
+  "doc": {
+    "product_id": "Walmart product ID.",
+    "parent_product_id": "Parent product ID.",
+    "photo": "Array of product image URLs (main image first).",
+    "title": "Product title.",
+    "price": "Product selling price (string with leading \"$\").",
+    "listing_sales_volume_of_month": "Product's sales volume in the last 30 days (units).",
+    "listing_sales_of_month": "Product's sales amount in the last 30 days (string with leading \"$\").",
+    "brand": "Brand.",
+    "seller": "Seller name.",
+    "shipedby": "Shipping method (e.g. WFS).",
+    "wfs_fee": "WFS fulfillment fee.",
+    "reviews_count": "Total number of reviews.",
+    "ratings": "Average rating (out of 5).",
+    "number_of_star": "Star rating distribution array.",
+    "node_tree": "Category path & date array (often empty in search results).",
+    "label": "Array of product labels.",
+    "popular_pick": "Whether flagged as \"Popular Pick\".",
+    "clearance": "Whether the item is a clearance product.",
+    "reduced_price": "Whether the price has been reduced.",
+    "rollback": "Whether the item participates in a Rollback discount.",
+    "flash_deal": "Whether the item participates in a Flash Deal.",
+    "weight": "Product weight (unit not specified, 0 means not filled).",
+    "variants": "Array of variants.",
+    "variants.variant_id": "Variant ID.",
+    "variants.url": "Variant detail page URL.",
+    "variants.property": "Variant property key-value flat array (every two elements form a key+value pair).",
+    "variants.price_update": "Variant's last price update date (yyyy-MM-dd).",
+    "variants.detail_update": "Variant's last detail update date (yyyy-MM-dd)."
+  },
+  "data": [
+    {
+      "product_id": "19638853067",
+      "parent_product_id": "19638853067",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Black-High-Density-TPE-Exercise-Mat-with-Carry-Strap_00921e5c-d7cf-4fae-a9a5-31f4431ac027.9442d8afbbbd237cdd7a9e42946b42f4.jpeg",
+        "https://i5.walmartimages.com/asr/d36bcc68-1217-44f8-bfeb-7d67596a147f.b0b207ee7080b6fd46b00b7c4d4e2ce3.jpeg",
+        "https://i5.walmartimages.com/asr/43b1f299-8d15-49ce-bfac-cbc8e5ae89b0.dba5afd05384304f6530db26fe937fb5.jpeg",
+        "https://i5.walmartimages.com/asr/14e5f6a9-bf40-4cd1-bc34-e6d1d1ba248d.c0e20faf82374d02ec850b321690767c.jpeg",
+        "https://i5.walmartimages.com/asr/99d4b90a-c59b-40ff-bce8-5e2d3b11d087.eaa885af5de3912b2287b9953dacb59f.jpeg",
+        "https://i5.walmartimages.com/asr/af5e16b5-3823-4281-8e0e-319b60e0e4d9.70ff90a61bdef0c1ff3626beba9111f5.jpeg",
+        "https://i5.walmartimages.com/asr/eca43b92-c0f7-48a2-865d-cb25ca8cef6f.23bd4a033b7f0e3f3b3a8376d441946d.jpeg"
+      ],
+      "title": "Black High Density TPE Exercise Mat with Carry Strap",
+      "price": "$11.97",
+      "listing_sales_volume_of_month": 3268,
+      "listing_sales_of_month": "$39117.96",
+      "brand": "Athletic Works",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 62,
+      "ratings": 4.4,
+      "number_of_star": [
+        1,
+        0,
+        2,
+        0,
+        3,
+        1,
+        4,
+        5,
+        5,
+        23
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": true,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "17406802011",
+      "parent_product_id": "1RY8ZIGK776I",
+      "photo": [
+        "https://i5.walmartimages.com/seo/FlexWave-71-x24-Non-Slip-Exercise-Yoga-Mat-Thick-Double-Sided-Grip-Moisture-Proof-Foam-Includes-Free-Adjustable-Strap_e5c8682f-55d6-4947-a859-08904542b258.c419903dd7e459ae01ba636922e30b51.jpeg",
+        "https://i5.walmartimages.com/asr/d7fe2802-39af-4f39-9ccd-c979b164afce.0a1817c5fa9572d3ba51502d1e111e5f.jpeg",
+        "https://i5.walmartimages.com/asr/bb4b4264-4cd5-48c8-963f-16a7f7c6f06a.40e107d50f8ec00d04aff77b15f045bd.jpeg",
+        "https://i5.walmartimages.com/asr/ac390b47-a261-4c7e-bba5-492ac49e3268.c06b07bf2a346c215249049162dba6e2.jpeg",
+        "https://i5.walmartimages.com/asr/315ea255-e0c2-4af0-8af8-787b16656a0c.14e78e10074c7a861b2e1b927e66f125.jpeg",
+        "https://i5.walmartimages.com/asr/a84f190c-639f-4139-b37f-22e84318e28c.90807ba6149662f74dc03b476c145896.jpeg",
+        "https://i5.walmartimages.com/asr/05a746a4-2a7d-4d5c-a6f4-ce43e4fa069a.20ab4e0387c35b57e35b166f350aee63.jpeg"
+      ],
+      "title": "FlexWave 71“x24“ Non-Slip Exercise & Yoga Mat – ½“ Thick, Double-Sided Grip, Moisture-Proof Foam, Includes Free Adjustable Strap",
+      "price": "$11.99",
+      "listing_sales_volume_of_month": 1641,
+      "listing_sales_of_month": "$19675.59",
+      "brand": "Flexwave",
+      "seller": "Qiduo Innovation Inc.",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 129,
+      "ratings": 4.5,
+      "number_of_star": [
+        1,
+        8,
+        2,
+        2,
+        3,
+        6,
+        4,
+        17,
+        5,
+        92
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "17404704471",
+          "Url": " https://www.walmart.com/ip/FlexWave-71-x24-Non-Slip-Exercise-Yoga-Mat-Thick-Double-Sided-Grip-Moisture-Proof-Foam-Includes-Free-Adjustable-Strap/17404704471",
+          "Property": [
+            "Actual Color",
+            "Black"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "--"
+        },
+        {
+          "VariantId": "17363159663",
+          "Url": " https://www.walmart.com/ip/FlexWave-71-x24-Non-Slip-Exercise-Yoga-Mat-Thick-Double-Sided-Grip-Moisture-Proof-Foam-Includes-Free-Adjustable-Strap/17363159663",
+          "Property": [
+            "Actual Color",
+            "Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-03"
+        },
+        {
+          "VariantId": "17402611432",
+          "Url": " https://www.walmart.com/ip/FlexWave-71-x24-Non-Slip-Exercise-Yoga-Mat-Thick-Double-Sided-Grip-Moisture-Proof-Foam-Includes-Free-Adjustable-Strap/17402611432",
+          "Property": [
+            "Actual Color",
+            "Dark green"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-11"
+        },
+        {
+          "VariantId": "17374521959",
+          "Url": " https://www.walmart.com/ip/FlexWave-71-x24-Non-Slip-Exercise-Yoga-Mat-Thick-Double-Sided-Grip-Moisture-Proof-Foam-Includes-Free-Adjustable-Strap/17374521959",
+          "Property": [
+            "Actual Color",
+            "Dark grey"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-04"
+        },
+        {
+          "VariantId": "17406802011",
+          "Url": " https://www.walmart.com/ip/FlexWave-71-x24-Non-Slip-Exercise-Yoga-Mat-Thick-Double-Sided-Grip-Moisture-Proof-Foam-Includes-Free-Adjustable-Strap/17406802011",
+          "Property": [
+            "Actual Color",
+            "Green"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        },
+        {
+          "VariantId": "17374621351",
+          "Url": " https://www.walmart.com/ip/FlexWave-71-x24-Non-Slip-Exercise-Yoga-Mat-Thick-Double-Sided-Grip-Moisture-Proof-Foam-Includes-Free-Adjustable-Strap/17374621351",
+          "Property": [
+            "Actual Color",
+            "Purple"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "--"
+        }
+      ]
+    },
+    {
+      "product_id": "813504150",
+      "parent_product_id": "7ISU2N68L7OI",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Athletic-Works-Two-Tone-Fitness-Mat-10mm-72inx24in-Blue-Color-NBR-Foam-with-Carry-Strap_ee3b0b73-5739-4acc-b21d-e3f85fcd9206.3b88cafab7629f548611933a0ab68e40.jpeg",
+        "https://i5.walmartimages.com/asr/292d69c3-e754-47d3-bd37-0662fcf5ef84.0a7b4a2e2180a4833c4d12cf5ace8dd5.jpeg",
+        "https://i5.walmartimages.com/asr/bc5d7374-50a9-4807-ad1d-ce52ba96104c.a2ab9c656005d0271ab40846187e36cd.jpeg",
+        "https://i5.walmartimages.com/asr/3d18b9fd-d8ea-4e7f-9052-862ebac42f7e.88f5a010471e7735055eec6654d2ebd5.jpeg",
+        "https://i5.walmartimages.com/asr/5beb701f-1cf7-44d1-8faf-51cde2d3b4cd.faf139a8ad892555220e17333ca2bbe2.jpeg",
+        "https://i5.walmartimages.com/asr/c43cd770-7ee2-4ef3-90ba-c592e3d603ea.add1eaae92a388b3c19cdd7482a1235c.jpeg",
+        "https://i5.walmartimages.com/asr/ef7ee72c-eca1-4a77-9927-2a7237c7d79f.e665221fbe6a17b26da1f9d11814f067.jpeg",
+        "https://i5.walmartimages.com/asr/60f1a37b-955d-41e6-9f58-c8286c4af115.b95bd019d36e5a2e46e5b46eb55df11e.jpeg",
+        "https://i5.walmartimages.com/asr/25b4e016-bf2f-47b5-ad81-0bffbc16f9a0.43ea16e0b9da27cc4ebd3232a450e763.jpeg",
+        "https://i5.walmartimages.com/asr/398957f1-bec4-4f41-91cf-641d600a9c32.f26d205dea7a7dff654e258c95a05a62.jpeg",
+        "https://i5.walmartimages.com/asr/19d91c05-3f1f-453f-abb2-4c32be14919e.3fd39d7c1e26b2cf20be7f7d3dc1fbf8.jpeg",
+        "https://i5.walmartimages.com/asr/8de3a514-73a9-4c13-9701-81e8e19698bc.5c34b180c14880ba3873052cc58ddd4f.jpeg",
+        "https://i5.walmartimages.com/asr/2612146b-6e2b-4544-91ee-58602c8a2cc4.5be28c80f286b5d09d28ae9321dbc437.jpeg",
+        "https://i5.walmartimages.com/asr/f77e2178-ad90-43dd-a8ed-1a87873b6d84.b5c3368dc0aa06b1dc5e15f7f85f889b.jpeg"
+      ],
+      "title": "Athletic Works Two Tone Fitness Mat, 72 in x 24 in x 10 mm, Blue, NBR Foam, Carry Strap Included",
+      "price": "$19.94",
+      "listing_sales_volume_of_month": 1635,
+      "listing_sales_of_month": "$32601.9",
+      "brand": "Athletic Works",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 1105,
+      "ratings": 4.6,
+      "number_of_star": [
+        1,
+        39,
+        2,
+        20,
+        3,
+        34,
+        4,
+        111,
+        5,
+        883
+      ],
+      "node_tree": [],
+      "label": [
+        "bestsell"
+      ],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "813504150",
+          "Url": " https://www.walmart.com/ip/Athletic-Works-Two-Tone-Fitness-Mat-10mm-72inx24in-Blue-Color-NBR-Foam-with-Carry-Strap/813504150",
+          "Property": [
+            "Pack Size",
+            "Single"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        },
+        {
+          "VariantId": "15287222007",
+          "Url": " https://www.walmart.com/ip/4-pack-Athletic-Works-Two-Tone-Fitness-Mat-10mm-72inx24in-Blue-Color-NBR-Foam-with-Carry-Strap/15287222007",
+          "Property": [
+            "Pack Size",
+            "4 Pack"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-21"
+        },
+        {
+          "VariantId": "15713207444",
+          "Url": " https://www.walmart.com/ip/Athletic-Works-Yoga-Mat-68-in-x-24-in-10-mm-TPE-Coral-and-Peach-Lily-with-Carry-Strap/15713207444",
+          "Property": [
+            "Actual Color",
+            "CORAL"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-20"
+        },
+        {
+          "VariantId": "813504150",
+          "Url": " https://www.walmart.com/ip/Athletic-Works-Two-Tone-Fitness-Mat-10mm-72inx24in-Blue-Color-NBR-Foam-with-Carry-Strap/813504150",
+          "Property": [
+            "Actual Color",
+            "Dark Blue + Light Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "product_id": "15473706842",
+      "parent_product_id": "15473706842",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Athletic-Works-Yoga-and-Fitness-Mat-Cushioned-Foam-Center-Design-8-mm-72-in-x-24-in-Gray_9f532499-3bc9-4648-880f-6ba930e20844.1e2e48655741914f814d8a9784162425.jpeg",
+        "https://i5.walmartimages.com/asr/0929a8e7-3368-4120-8010-bee13f1011c7.8b684b229ece6df870830823bb41534e.jpeg",
+        "https://i5.walmartimages.com/asr/72f39b63-12eb-4aeb-9042-ea080ac8cb00.d6ab6d2c2766457ad21e82916ff99e64.jpeg",
+        "https://i5.walmartimages.com/asr/f6c6b78f-8bca-4db9-b620-90a022a29dcb.7319d613683e4ea8ed9d6ca3f9507b47.jpeg",
+        "https://i5.walmartimages.com/asr/373be500-b030-4325-8231-ef143396eaa3.361fd2f1b59ca052dcd01de6b7fd527c.jpeg",
+        "https://i5.walmartimages.com/asr/2c954bb0-e80d-4c4d-9293-5f437a1aaff3.291608cb44430687aa0ad6b9c2160ea1.jpeg",
+        "https://i5.walmartimages.com/asr/824642b6-3640-431a-8f8d-4fb3c2ef4216.447e17be56155cfe2daf39c6218c503d.jpeg",
+        "https://i5.walmartimages.com/asr/38b12844-ad7e-40c0-b46f-beee89ebcf0a.859686a273792cb3d7c6a5a5b85e3780.jpeg",
+        "https://i5.walmartimages.com/asr/45cbcc04-ce49-423c-a4e2-7f3c504e064d.b263a749c442d8b66c89bdc6cd478474.jpeg"
+      ],
+      "title": "Athletic Works Deluxe High Density Foam Yoga Mat, 8mm, 1 Count, 72in x 24in, Gray",
+      "price": "$22.28",
+      "listing_sales_volume_of_month": 1034,
+      "listing_sales_of_month": "$23037.52",
+      "brand": "Athletic Works",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 316,
+      "ratings": 4.6,
+      "number_of_star": [
+        1,
+        12,
+        2,
+        11,
+        3,
+        12,
+        4,
+        34,
+        5,
+        242
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": true,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "15220970981",
+      "parent_product_id": "15220970981",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Gaiam-Reversible-Yoga-Mat-Pink-Khaki-24-x-68-5mm-Thickness_e69935e3-f780-4571-a2eb-0071b4242f6a.0a67ca0a412e1bcae36ae81bae192a95.jpeg",
+        "https://i5.walmartimages.com/asr/f763f0d4-31b0-47ec-b1be-8a66ec996bc6.cfcaae64f618d5aca32a79622b367cc9.jpeg",
+        "https://i5.walmartimages.com/asr/2a8ab475-e964-4424-9c2c-d7ca066e14a4.fb5112aca03edf8e07106561ec4d3da7.jpeg",
+        "https://i5.walmartimages.com/asr/affb0926-746f-4139-8f3e-f02d170efa7b.87fe71b045ebfb8a7a4cd63296a03400.jpeg",
+        "https://i5.walmartimages.com/asr/0434f8e8-daef-418c-a53d-d11ed4df8073.8506375abb03a49a14ec707a826fd32f.jpeg",
+        "https://i5.walmartimages.com/asr/a6e87d11-5288-42a8-8d57-7743f3579732.b6ba377c15fd1594b0deb28ebaa8c46d.jpeg",
+        "https://i5.walmartimages.com/asr/3bdee3cf-cb76-46c0-93ad-d582d4c68e6f.431cf6208ef995147a4f52d933669b87.jpeg",
+        "https://i5.walmartimages.com/asr/14837089-ee79-4193-9e71-b9059381351e.9fee0b9ebdfe27bb93bbf441b063694a.jpeg"
+      ],
+      "title": "Gaiam Reversible Yoga Mat, Pink Khaki, 24“ x 68“, 5mm Thickness",
+      "price": "$16.97",
+      "listing_sales_volume_of_month": 1009,
+      "listing_sales_of_month": "$17122.73",
+      "brand": "Gaiam",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 108,
+      "ratings": 4.5,
+      "number_of_star": [
+        1,
+        5,
+        2,
+        3,
+        3,
+        6,
+        4,
+        13,
+        5,
+        78
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": true,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "15607156111",
+      "parent_product_id": "15607156111",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Athletic-Works-Yoga-Mat-Warm-Aluminum-TPE-68-in-x-24-in-5-mm-with-Carry-Strap_3ebbca4c-d97e-41f1-b981-68e63ad9b4a4.b98c3b583a6691bf163cd3282cdaa056.png",
+        "https://i5.walmartimages.com/asr/f7212611-77f4-4710-a51a-e9a18567e7e2.32f0fc7aadf2d5efac6554abdf7e2145.png",
+        "https://i5.walmartimages.com/asr/13a42984-1765-4856-aa0f-41afb271aafc.bfc9bf980c6ea73e48bc152932c8c8c1.png",
+        "https://i5.walmartimages.com/asr/d48d0df4-2949-4cc5-a522-195625dd6e97.6edd2a0b3199428205acb5f80a3974f2.png",
+        "https://i5.walmartimages.com/asr/aafc9818-f94c-4a5d-8afd-90763f2389bd.a413a8f5399ccfdceacb9594440fc4cf.png",
+        "https://i5.walmartimages.com/asr/c1dd125d-ed39-4ea2-8066-9207f504437b.4c83903f7f692ecd6b115a5901551ce9.jpeg",
+        "https://i5.walmartimages.com/asr/19e6aa5b-83b1-4c13-9898-9093155e4dfa.8c2dd46f0af5f01d9b98ce63d228f326.jpeg",
+        "https://i5.walmartimages.com/asr/6af8ac9d-5794-4fcf-b37c-d828a8e08eba.8cb03e8c0ae40c2441442def15f2b63c.jpeg",
+        "https://i5.walmartimages.com/asr/a4c800c1-d450-423b-b0eb-13ea4a4348c4.307489d849ecb8fb044c793ee1da701e.jpeg",
+        "https://i5.walmartimages.com/asr/669326b6-f868-4031-9ac3-aa5f32ff806a.97af3113fa2065c3ccf4f3ea87a9c214.jpeg"
+      ],
+      "title": "Athletic Works Yoga Mat, Warm Aluminum, TPE, 68 in x 24 in, 5 mm, with Carry Strap",
+      "price": "$11.97",
+      "listing_sales_volume_of_month": 974,
+      "listing_sales_of_month": "$11658.78",
+      "brand": "Athletic Works",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 266,
+      "ratings": 4.4,
+      "number_of_star": [
+        1,
+        15,
+        2,
+        9,
+        3,
+        14,
+        4,
+        32,
+        5,
+        167
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "1067359995",
+      "parent_product_id": "2O2XDBWBUICZ",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Gaiam-Performance-Yoga-Mat-6mm-Thick-Black_c27379da-d76b-4ff8-8ff0-211876254d2c.5c8c46578f8d69896806faa0c0d22425.jpeg",
+        "https://i5.walmartimages.com/asr/90836ca4-8d15-47e4-a2c3-1acb9d892ad4.8fab70426a4aeebc6da428afee335cb7.jpeg",
+        "https://i5.walmartimages.com/asr/ec756a7c-49c5-4677-ac01-4e95fb772f1b.e7e0d5918adae120668ba7dfc5cdcbeb.jpeg",
+        "https://i5.walmartimages.com/asr/faff95ea-de84-416d-b6f8-066a5ded5456.b9beea06ec8a6605fd19c7070c7917fe.jpeg",
+        "https://i5.walmartimages.com/asr/7338f89a-9e44-4661-b108-7204cc101c3c.1a4abaf70e3d2099cc13379c5f02a701.jpeg",
+        "https://i5.walmartimages.com/asr/b13669cd-f33b-4604-8f23-9ef4374c5920.d4dd417012e39554950d1b6852bfa8d0.jpeg",
+        "https://i5.walmartimages.com/asr/4b824794-553e-41cc-b2a0-0c8d69545c98.c2e5776d6cee4b63eb58b03486868a93.jpeg",
+        "https://i5.walmartimages.com/asr/f802a580-51d8-48b1-b983-59f1049c8429.e33cf6a1471b63e56ea1c23ff6f60466.jpeg",
+        "https://i5.walmartimages.com/asr/06f833ab-4b4f-4d0b-a46e-865820883d3d.3df4d74b307b228ade7bab5e99201c2b.jpeg"
+      ],
+      "title": "Gaiam Performance Yoga Mat, Made of Durable TPE, 23.5“ x 68“ x 6MM Thick, Black",
+      "price": "$24.97",
+      "listing_sales_volume_of_month": 434,
+      "listing_sales_of_month": "$10836.98",
+      "brand": "Gaiam",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 970,
+      "ratings": 4.5,
+      "number_of_star": [
+        1,
+        54,
+        2,
+        24,
+        3,
+        42,
+        4,
+        97,
+        5,
+        749
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "1067359995",
+          "Url": "https://www.walmart.com/ip/Gaiam-Performance-Yoga-Mat-6mm-Thick-Black/1067359995",
+          "Property": [
+            "Pack Size",
+            "Single"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        },
+        {
+          "VariantId": "15328367925",
+          "Url": "https://www.walmart.com/ip/4-pack-Gaiam-Performance-Yoga-Mat-6mm-Thick-Black/15328367925",
+          "Property": [
+            "Pack Size",
+            "4 Pack"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-20"
+        },
+        {
+          "VariantId": "1067359995",
+          "Url": " https://www.walmart.com/ip/Gaiam-Performance-Yoga-Mat-6mm-Thick-Black/1067359995",
+          "Property": [
+            "Actual Color",
+            "Black"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        },
+        {
+          "VariantId": "256137396",
+          "Url": " https://www.walmart.com/ip/Gaiam-Performance-Yoga-Mat-Made-of-Durable-TPE-23-5-x-68-x-6MM-Thick-Teal-Grey/256137396",
+          "Property": [
+            "Actual Color",
+            "Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "--"
+        },
+        {
+          "VariantId": "15492852912",
+          "Url": " https://www.walmart.com/ip/GAIAM-PERFORMANCE-FITNESS-MAT-CELESTIAL-CORONET-BLUE/15492852912",
+          "Property": [
+            "Actual Color",
+            "Celesital Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "--"
+        },
+        {
+          "VariantId": "15168866665",
+          "Url": " https://www.walmart.com/ip/Gaiam-Performance-Yoga-Mat-Made-of-Durable-TPE-23-5-x-68-x-6MM-Thick-Nirvana/15168866665",
+          "Property": [
+            "Actual Color",
+            "Nirvana"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "product_id": "15689567602",
+      "parent_product_id": "15689567602",
+      "photo": [
+        "https://i5.walmartimages.com/seo/5MM-RICH-BLACK-MAT_cfd706a8-d0e4-4b8a-838e-c3d6c4df784b.adc2962177cdd329b2c9b012fcd954f1.png",
+        "https://i5.walmartimages.com/asr/36046dcc-323c-4991-9586-0fec6b46785f.2146f213e24c54b11365e36360f67a78.png",
+        "https://i5.walmartimages.com/asr/a7490896-e50b-492d-aead-7c521fde2cf4.a060212a3587fb122a7a81bacbcc8f2c.png",
+        "https://i5.walmartimages.com/asr/b82f262a-468f-4ae3-8343-6e694704fe5a.5fd53ea352d9872bc596a68e9fcf8971.png",
+        "https://i5.walmartimages.com/asr/e4fc1bf8-4c93-4d12-948d-95c25612a95f.a2843946096d961b6a37efb6e9bb9e67.png",
+        "https://i5.walmartimages.com/asr/40164b87-4624-43b2-9838-d43a37c2bcaa.a6ef12adf9b111b0374da70c22a12575.png",
+        "https://i5.walmartimages.com/asr/a3ffd48b-54a1-4e0a-91b0-2788f8255860.f28d2fc8475fbb001dcfa2eaa8612674.png",
+        "https://i5.walmartimages.com/asr/b71f4c99-03d6-44a3-b864-a1dd8f4b0f9f.92ded817789fba033b3ccbb7684c0dd9.png",
+        "https://i5.walmartimages.com/asr/82326831-141b-486c-a0ff-18f536c6eaf5.fd76885a3df42327fa551831be93e3ce.png",
+        "https://i5.walmartimages.com/asr/03f50bf8-71f4-4ca2-b019-633f0eb4ac43.2c11076e42d4546128075b515c28ad0e.png",
+        "https://i5.walmartimages.com/asr/78382303-f949-4289-af5e-f64ed65b4a05.6016742282f0c6315cb879f9fbcd4271.png"
+      ],
+      "title": "Athletic Works Yoga Mat, 68 in x 24 in, 5 mm TPE, Rich Black, with Carry Strap",
+      "price": "$11.97",
+      "listing_sales_volume_of_month": 434,
+      "listing_sales_of_month": "$5194.98",
+      "brand": "Athletic Works",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 365,
+      "ratings": 4.5,
+      "number_of_star": [
+        1,
+        14,
+        2,
+        10,
+        3,
+        12,
+        4,
+        34,
+        5,
+        223
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "102618068",
+      "parent_product_id": "1G8AF6RS5FFA",
+      "photo": [
+        "https://i5.walmartimages.com/seo/BalanceFrom-GoCloud-71x24-Inches-Extra-Thick-Yoga-Mat-1-Inch-High-Density-Foam-Green_d889cd96-1545-45d1-ad79-82cd399ed2a1.3f2d863c6515d055598a62bc1df51557.jpeg",
+        "https://i5.walmartimages.com/asr/215162bd-ffa0-4e9b-a87f-7526bd3dbf00.d2f6b6197f161ea19517d648984581cf.jpeg",
+        "https://i5.walmartimages.com/asr/a082e0dc-e5b5-422e-9b0a-889396cc538b.fd3d367ad2bbea4afb540c7bf49428e3.jpeg",
+        "https://i5.walmartimages.com/asr/abd52356-750d-4218-820a-27f8825167d4.2bb1d71c7b1fd1452bdb45f9429b3f3e.jpeg",
+        "https://i5.walmartimages.com/asr/b45d9f50-40ee-4fbd-a867-e96a612b1b7b.1c2a39f52653be3f2a7d887712587b17.jpeg",
+        "https://i5.walmartimages.com/asr/c56a0c24-b6af-4966-9208-7d99612debee.10ea3def3058accf593ac1f8329e2875.png",
+        "https://i5.walmartimages.com/asr/daf0a926-8622-4c3b-abab-c2777e7055c6.52985f66811b84e79ab28baa124f402d.jpeg",
+        "https://i5.walmartimages.com/asr/e8efb4ba-c6bb-441d-b3de-73ec07a8791a.3aea0cafb37ac79dc62673c413c7438c.jpeg",
+        "https://i5.walmartimages.com/asr/76bdb24e-61ad-4acd-a70e-ff58fe5b9925.fc1bd01cea10cd5646f1cb8629b78510.jpeg",
+        "https://i5.walmartimages.com/asr/5884ec2e-f281-4aea-b15c-50c0ceeda0a6.5885d561891acbf36caa4525e1ef6445.jpeg",
+        "https://i5.walmartimages.com/asr/8bdc01c0-585a-4297-a0a0-73b129b84c6b.2ec1941513accc11c2c9f6c7fb6630e6.jpeg"
+      ],
+      "title": "BalanceFrom GoCloud 71x24 Inches Extra Thick Yoga Mat 1-Inch High-Density Foam, Green",
+      "price": "$30.99",
+      "listing_sales_volume_of_month": 330,
+      "listing_sales_of_month": "$10226.7",
+      "brand": "BalanceFrom",
+      "seller": "Spreetail",
+      "shipedby": "Fulfillment by Merchant",
+      "wfs_fee": 0,
+      "reviews_count": 64,
+      "ratings": 4.8,
+      "number_of_star": [
+        1,
+        2,
+        2,
+        0,
+        3,
+        0,
+        4,
+        7,
+        5,
+        54
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "102618068",
+          "Url": " https://www.walmart.com/ip/BalanceFrom-All-Purpose-1-Inch-Extra-Thick-High-Density-Anti-Tear-Exercise-Yoga-Mat-with-Carrying-Strap-Green/102618068",
+          "Property": [
+            "Actual Color",
+            "Green"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "product_id": "15209109300",
+      "parent_product_id": "15209109300",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Popsugar-Fitness-Mat-24-x-72-x-10mm-Thick-Constellation-Blue_ea4113ee-cd4f-4a42-bd4c-80e0c147fbc6.103e4d6319763754754acd18bb5ec029.jpeg",
+        "https://i5.walmartimages.com/asr/27c3ff40-0dc3-4dab-a0bd-3aa4fb5eae9a.7883d32073126592e32602675a65a4fe.jpeg",
+        "https://i5.walmartimages.com/asr/cda9cc0f-4558-4461-aba7-b295cf524ff0.1a6a3bb30cd35a5030202e4e9b5a2861.jpeg",
+        "https://i5.walmartimages.com/asr/94e3e902-1c2c-4dc6-885c-a95e245928d9.ff22397c0fb8bec67b79d997c14d9e23.jpeg",
+        "https://i5.walmartimages.com/asr/bade0799-37c2-43e8-a715-d46448fc95be.e83c51ac3eb5c811ebf08e79591abbba.jpeg",
+        "https://i5.walmartimages.com/asr/141531ca-50af-4edd-ad70-d75e5e5cb717.7b0a00ececc606a07b5e8e6ae3feccc1.jpeg",
+        "https://i5.walmartimages.com/asr/db68267b-5688-4e43-b39c-23f7f654eb08.9f614a7c23bd30650d492973b0d9bd98.jpeg",
+        "https://i5.walmartimages.com/asr/d99c09b6-7054-4a6e-ba6f-3a975c66e817.f7e3120435cca7979a846212871aeb8e.jpeg"
+      ],
+      "title": "Popsugar Fitness Mat, 24“ x 72“ x 10mm Thick, Constellation Blue",
+      "price": "$24.97",
+      "listing_sales_volume_of_month": 292,
+      "listing_sales_of_month": "$7291.24",
+      "brand": "POPSUGAR",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 217,
+      "ratings": 4.7,
+      "number_of_star": [
+        1,
+        5,
+        2,
+        2,
+        3,
+        9,
+        4,
+        25,
+        5,
+        173
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "498207217",
+      "parent_product_id": "498207217",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Cubii-Non-Slip-Workout-Mat-for-Under-Desk-Ellipticals_f598c461-b1cf-4227-802b-1fadcbaeb765.e230b9443d589430a248d320bf9e78a1.png",
+        "https://i5.walmartimages.com/asr/1e82f4cd-9e85-4e2d-b627-e50045b449a0.4a705f42ef975caed024f7a0929e2e7a.jpeg",
+        "https://i5.walmartimages.com/asr/8363c499-4020-42a8-b18f-4036fb6d612c.05daf9408a1e056cbfb4d318f55591af.png",
+        "https://i5.walmartimages.com/asr/231a3b89-3212-4c6f-9803-3e0554ebba1e.4758bb7f7d2fb62d8e51a7eff052e024.png",
+        "https://i5.walmartimages.com/asr/6b6189ae-945b-45e3-a83f-86aa86634aac.782e16e565bb24a360643f2dab84e6af.png",
+        "https://i5.walmartimages.com/asr/d79ff85f-44ee-4ae5-8f0c-2ff8340299f7.a90f7b0919601ad69e2bb090831d8a0b.png",
+        "https://i5.walmartimages.com/asr/9eb70e54-ed50-4bdb-abb8-bff58cf07305.922574c2cada986fa6a81b2954fb0e0e.png",
+        "https://i5.walmartimages.com/asr/0af01792-43e4-4ecd-af96-26400cdde4f5.dfb7bdffece32cac496aaeaa39a2f429.jpeg",
+        "https://i5.walmartimages.com/asr/0b6d3371-813e-4847-bf2a-9fac7f9cd131.f9e7d4fe8a81f1add8ab097c7605245c.jpeg",
+        "https://i5.walmartimages.com/asr/b75dd112-6b1e-4efe-b347-2fa1a4ff09b3.9fdb5d251967b2d76b649b748a2b16f8.jpeg",
+        "https://i5.walmartimages.com/asr/9e290469-a13a-4900-b8a0-27b33871dcb6.c364a242fc7f4d26e91a72e3ad6b24e4.jpeg",
+        "https://i5.walmartimages.com/asr/f598c461-b1cf-4227-802b-1fadcbaeb765.e230b9443d589430a248d320bf9e78a1.png"
+      ],
+      "title": "Cubii Non-Slip Workout Mat for Under Desk Ellipticals",
+      "price": "$8.49",
+      "listing_sales_volume_of_month": 273,
+      "listing_sales_of_month": "$2317.77",
+      "brand": "Cubii",
+      "seller": "Cubii by Fitness Cubed Inc.",
+      "shipedby": "Fulfillment by Merchant",
+      "wfs_fee": 0,
+      "reviews_count": 90,
+      "ratings": 4.1,
+      "number_of_star": [
+        1,
+        10,
+        2,
+        2,
+        3,
+        3,
+        4,
+        7,
+        5,
+        53
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "15727215792",
+      "parent_product_id": "15727215792",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Athletic-Works-Yoga-Mat-68-in-x-24-in-5-mm-TPE-Marble-with-Carry-Strap_3ca2f837-fa4f-4f1e-b6c1-bb87db37ac71.4ad0478f29621940b9221a1cbab4753c.png",
+        "https://i5.walmartimages.com/asr/77009ed1-5093-4299-9062-3b0345cafd9c.11257a249498762e4e054c3837852d8c.png",
+        "https://i5.walmartimages.com/asr/aabb7b46-856f-4b72-81c3-44df1831154c.5e42d4783818186800657e23e764df0f.jpeg",
+        "https://i5.walmartimages.com/asr/aa5fa5a7-28f5-4c7b-8662-67fd57e264f3.f31d467bd5e838966ad1bba5676e3ede.jpeg",
+        "https://i5.walmartimages.com/asr/a113e91c-9a9c-41af-bdec-ff58b398fe0e.0a22740c9027257154867fa7c0607169.jpeg",
+        "https://i5.walmartimages.com/asr/3a886c4b-f2bb-48e0-9aa3-2f027087a6d0.84956f5054303c01f8d1defdd52233e1.jpeg",
+        "https://i5.walmartimages.com/asr/5ce2ac2c-bf42-4b07-8371-61c7e6ac0551.ef8fad0cab297e480ca59c85c824fd30.png",
+        "https://i5.walmartimages.com/asr/e33c2b27-319a-4523-aded-b5b0e8ae6d29.b1c4a91319319c47446465a317c14d8e.png",
+        "https://i5.walmartimages.com/asr/64f8cc2f-4d8c-41c4-87c2-b816193c87e9.6e561d3b7bbd361f6992364f5b376a93.png",
+        "https://i5.walmartimages.com/asr/c14127a3-2ccf-40bd-b5ce-a0fd78893c23.58bc139bc9ba293ac7b4d5c00d52a26b.png",
+        "https://i5.walmartimages.com/asr/c426ddde-4bfd-4049-9a3a-b4e558825e66.aedfe0dd269225f7dcb03996a1a87ca0.png"
+      ],
+      "title": "Athletic Works Yoga Mat, 68 in x 24 in, 5 mm TPE, Marble, with Carry Strap",
+      "price": "$11.97",
+      "listing_sales_volume_of_month": 264,
+      "listing_sales_of_month": "$3160.08",
+      "brand": "Athletic Works",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 111,
+      "ratings": 4.5,
+      "number_of_star": [
+        1,
+        5,
+        2,
+        3,
+        3,
+        4,
+        4,
+        11,
+        5,
+        71
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "19241321287",
+      "parent_product_id": "1T2RQUXNP6T5",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Yoga-Mat-with-Strap-Non-Slip-Pilates-Exercise-Mat-Tear-Resistant-72-x-24-Pink_793189d6-5e91-42b5-8624-d9dfb963bd1c.6cff154d2c8b760253c12b9fa38d9619.jpeg",
+        "https://i5.walmartimages.com/asr/33774bc8-8d21-46f2-a58a-47fac05cf5cf.54bb866594369c551529216e9756f33e.jpeg",
+        "https://i5.walmartimages.com/asr/a62b1269-bfd9-48a9-88aa-338fb39cc27b.57e719003485604ddd134f4848384aad.jpeg",
+        "https://i5.walmartimages.com/asr/ae61b181-f1f1-4660-91bb-0b79179701dd.4aea804f7f8a224b52022e294a992956.jpeg",
+        "https://i5.walmartimages.com/asr/7386a598-29c6-4fb5-9184-0be9eb9bacf5.4a4227411ed0c45a29f48b50e82b1bd9.jpeg",
+        "https://i5.walmartimages.com/asr/f64f1a53-0022-4641-a9d7-65f6d8aa5c24.8fcbc2de9d7f95a2d2e767dc1c99e3a9.jpeg"
+      ],
+      "title": "Yoga Mat with Strap, Non-Slip Pilates Exercise Mat, Tear-Resistant, 72“ x 24“, Pink",
+      "price": "$18.49",
+      "listing_sales_volume_of_month": 207,
+      "listing_sales_of_month": "$3827.43",
+      "brand": "Unbranded",
+      "seller": "VACLIFE-CMYP",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 70,
+      "ratings": 4.4,
+      "number_of_star": [
+        1,
+        5,
+        2,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        54
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": true,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": true,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "20416455562",
+          "Url": " https://www.walmart.com/ip/Yoga-Mat-with-Strap-Non-Slip-Pilates-Exercise-Mat-Tear-Resistant-72-x-24-Black/20416455562",
+          "Property": [
+            "Actual Color",
+            "Black"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-22"
+        },
+        {
+          "VariantId": "19241321287",
+          "Url": " https://www.walmart.com/ip/Yoga-Mat-with-Strap-Non-Slip-Pilates-Exercise-Mat-Tear-Resistant-72-x-24-Pink/19241321287",
+          "Property": [
+            "Actual Color",
+            "Pink"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "product_id": "19638613882",
+      "parent_product_id": "19638613882",
+      "photo": [
+        "https://i5.walmartimages.com/seo/TPE-MAT-CREAM-GLAZE_b95ba6f2-9927-49d6-91b9-a5cb893c49ac.a4ecb396d30d1009ae015fe71c1afa7e.jpeg"
+      ],
+      "title": "Athletic Works TPE High-Density Yoga Mat with Carry Strap, Cream Glaze",
+      "price": "$11.97",
+      "listing_sales_volume_of_month": 207,
+      "listing_sales_of_month": "$2477.79",
+      "brand": "Athletic Works",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 24,
+      "ratings": 4.7,
+      "number_of_star": [
+        1,
+        0,
+        2,
+        0,
+        3,
+        0,
+        4,
+        1,
+        5,
+        2
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "18977557443",
+      "parent_product_id": "5AAEH46MTVY8",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Cshidworld-Yoga-Mat-6mm-Thick-Eco-Friendly-TPE-Exercise-Mat-Carrying-Strap-Storage-Bag-Non-Slip-Workout-Mat-Yoga-Gym-Floor-Exercises-72-x-24_e5dde204-b309-41e1-969d-f26d42810db9.7ec42c6eea6a3f63d9e52c69ba617d1c.png",
+        "https://i5.walmartimages.com/asr/00e19083-e2b6-4637-b08e-136a7f8b2266.433ce236e2ce0258c624435eee1b73c6.png",
+        "https://i5.walmartimages.com/asr/2ace3ab9-ebbd-4ad6-8206-c86e36020245.e2459dddd66ac3d1152dd3b54b4ab115.png",
+        "https://i5.walmartimages.com/asr/26f882f6-9de5-49ab-999e-3fad5eafc70c.31d1cc3debfdfbaba17d3238fc504a61.png",
+        "https://i5.walmartimages.com/asr/684a2a81-ccb2-453b-a4a8-37d453afeae0.dc460d6525b91c265c6008df7835318f.png",
+        "https://i5.walmartimages.com/asr/251d880b-21f9-41f3-97f1-ef9b8f87b768.2ddfea9e7fd1f0f21b42c9cf306ed041.png",
+        "https://i5.walmartimages.com/asr/c85ca71a-df5f-43e8-9b2e-717605e55f4b.21d4055276ccc6d47f4fff95bf229d7e.png",
+        "https://i5.walmartimages.com/asr/a1ee3c42-94a1-4713-b5ff-58652f530223.9180aba1bdad27207383b30355cd7c33.png",
+        "https://i5.walmartimages.com/asr/87243118-5d40-45bc-9ffd-7b9412406bd1.fc88127a71158cb602488f1dbe8ea038.png"
+      ],
+      "title": "Cshidworld Yoga Mat, 6mm Thick Eco-Friendly TPE Exercise Mat with Carrying Strap and Storage Bag, Non-Slip Workout Mat for Yoga, Gym and Floor Exercises, 72“ x 24“",
+      "price": "$19.99",
+      "listing_sales_volume_of_month": 169,
+      "listing_sales_of_month": "$3378.31",
+      "brand": "Cshidworld",
+      "seller": "CshidWorld",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 89,
+      "ratings": 4.6,
+      "number_of_star": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        4,
+        10,
+        5,
+        69
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": true,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "19974910822",
+          "Url": " https://www.walmart.com/ip/Cshidworld-Yoga-Mat-6mm-Thick-Eco-Friendly-TPE-Exercise-Mat-Carrying-Strap-Storage-Bag-Non-Slip-Workout-Mat-Yoga-Gym-Floor-Exercises-72-x-24/19974910822",
+          "Property": [
+            "Actual Color",
+            "Black"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-23"
+        },
+        {
+          "VariantId": "19947063473",
+          "Url": " https://www.walmart.com/ip/Cshidworld-Yoga-Mat-6mm-Thick-Eco-Friendly-TPE-Exercise-Mat-Carrying-Strap-Storage-Bag-Non-Slip-Workout-Mat-Yoga-Gym-Floor-Exercises-72-x-24/19947063473",
+          "Property": [
+            "Actual Color",
+            "Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-11"
+        },
+        {
+          "VariantId": "18977557443",
+          "Url": " https://www.walmart.com/ip/Cshidworld-Yoga-Mat-6mm-Thick-Eco-Friendly-TPE-Exercise-Mat-Carrying-Strap-Storage-Bag-Non-Slip-Workout-Mat-Yoga-Gym-Floor-Exercises-72-x-24/18977557443",
+          "Property": [
+            "Actual Color",
+            "Pink"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        },
+        {
+          "VariantId": "19960207122",
+          "Url": " https://www.walmart.com/ip/Cshidworld-Yoga-Mat-6mm-Thick-Eco-Friendly-TPE-Exercise-Mat-Carrying-Strap-Storage-Bag-Non-Slip-Workout-Mat-Yoga-Gym-Floor-Exercises-72-x-24/19960207122",
+          "Property": [
+            "Actual Color",
+            "Purple"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "product_id": "104404199",
+      "parent_product_id": "5R7FUJUL90VJ",
+      "photo": [
+        "https://i5.walmartimages.com/seo/YR-Large-Yoga-Mat-78-x51-10mm-Thick-High-Density-NBR-Non-Slip-Exercise-Mats-for-Home-Gym-Black_01527ed8-56dd-47c3-a553-22c00044cbe3.138629a9f7d413df9eefd5af2b38111a.jpeg",
+        "https://i5.walmartimages.com/asr/db1cc608-cc88-4700-9e02-95e2063220c5.bee676aa35b1466c896ae4ae9305bc6b.jpeg",
+        "https://i5.walmartimages.com/asr/8f79ce4f-cc39-445e-ad83-1f38fc4593bc.569c5ae69ba78cf2ea98f8f94b3aff76.jpeg",
+        "https://i5.walmartimages.com/asr/db9f4e5c-961c-4a83-8fc4-cbcac1e9a6ce.1b41503a566338cb078ea771cbefbe2f.jpeg",
+        "https://i5.walmartimages.com/asr/adbe60d7-9929-465d-9c81-62dc2708f6bc.96785b5a5b3da3d3122377771316e111.jpeg",
+        "https://i5.walmartimages.com/asr/c13ca774-ed9c-4fe0-8185-eacfa9f2c483.93778bf36504689315cca12ab0d9f244.jpeg",
+        "https://i5.walmartimages.com/asr/db4e0aef-7f77-4536-a646-c50a244927bc.c75a6b2e878624b8de139630a7f4ae00.jpeg"
+      ],
+      "title": "YR Extra Large Yoga Mat 78“x51“ 10mm Thick Non-Slip NBR Exercise Mats for Home Gym, Black",
+      "price": "$52.9",
+      "listing_sales_volume_of_month": 122,
+      "listing_sales_of_month": "$6453.8",
+      "brand": "YR",
+      "seller": "YUREN YOGA",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 159,
+      "ratings": 4.5,
+      "number_of_star": [
+        1,
+        10,
+        2,
+        3,
+        3,
+        4,
+        4,
+        15,
+        5,
+        122
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": true,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "19128264872",
+          "Url": " https://www.walmart.com/ip/YR-Large-Yoga-Mat-10mm-Thick-NBR-Foam-Exercise-Mats-for-Home-Gym-Workout-Fitness-Ice-Blue/19128264872",
+          "Property": [
+            "Size",
+            "10 mm",
+            "Actual Color",
+            "Ice Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-20"
+        },
+        {
+          "VariantId": "19068073285",
+          "Url": " https://www.walmart.com/ip/YR-Large-Yoga-Mat-78x51-10mm-Thick-Exercise-Mats-for-Pilates-Gymnastics-Workout-Navy-Blue/19068073285",
+          "Property": [
+            "Size",
+            "10 mm",
+            "Actual Color",
+            "Navy Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-21"
+        },
+        {
+          "VariantId": "104404199",
+          "Url": " https://www.walmart.com/ip/YR-Large-Yoga-Mat-78-x51-10mm-Thick-High-Density-NBR-Non-Slip-Exercise-Mats-for-Home-Gym-Black/104404199",
+          "Property": [
+            "Size",
+            "10 mm",
+            "Actual Color",
+            "Black"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        },
+        {
+          "VariantId": "675850703",
+          "Url": " https://www.walmart.com/ip/YR-Large-Gym-Mat-78x51-10mm-Thick-NBR-Foam-Exercise-Mats-for-Home-Garage-Gym-Yoga-Floor-Workout-Blue/675850703",
+          "Property": [
+            "Size",
+            "10 mm",
+            "Actual Color",
+            "Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-16"
+        },
+        {
+          "VariantId": "17625307029",
+          "Url": " https://www.walmart.com/ip/YR-Large-Yoga-Exercise-Mat-78x51-1-2-Thick-NBR-Foam-Indoor-Workout-Mats-with-Carry-Bag-Cream-Yellow/17625307029",
+          "Property": [
+            "Size",
+            "15 mm",
+            "Actual Color",
+            "Yellow"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-14"
+        },
+        {
+          "VariantId": "1413479082",
+          "Url": " https://www.walmart.com/ip/YR-Large-Yoga-Mat-78x51-1-2-Thick-Workout-Mats-for-Home-Gym-Floor-Extra-Wide-Flooring-Exercise-Purple/1413479082",
+          "Property": [
+            "Size",
+            "15 mm",
+            "Actual Color",
+            "Purple"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-08"
+        },
+        {
+          "VariantId": "19120202724",
+          "Url": " https://www.walmart.com/ip/YR-Extra-Large-Yoga-Mat-78-x51-Thick-1-2-NBR-Foam-Exercise-Workout-Mats-for-Home-Gym-Ice-Blue/19120202724",
+          "Property": [
+            "Size",
+            "15 mm",
+            "Actual Color",
+            "Ice Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "--"
+        },
+        {
+          "VariantId": "1347044790",
+          "Url": " https://www.walmart.com/ip/YR-Large-Yoga-and-Fitness-Mat-78-x-51-1-2-Thick-Exercise-Mat-for-Home-Gym-Workouts-Blue/1347044790",
+          "Property": [
+            "Size",
+            "15 mm",
+            "Actual Color",
+            "Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-11"
+        },
+        {
+          "VariantId": "396790923",
+          "Url": " https://www.walmart.com/ip/YR-Large-Yoga-Exercise-Mat-78-x51-1-2-Thick-NBR-Foam-Workout-Mats-Black-W-Yoga-Bag/396790923",
+          "Property": [
+            "Size",
+            "15 mm",
+            "Actual Color",
+            "Black"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-11"
+        },
+        {
+          "VariantId": "17636704359",
+          "Url": " https://www.walmart.com/ip/YR-Extra-Thick-Yoga-Mat-1-inch-78x51-Large-Wide-Exercise-Mat-for-Kids-Senior-Home-Gym-Workout-Pink/17636704359",
+          "Property": [
+            "Size",
+            "20 mm",
+            "Actual Color",
+            "Pink"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-13"
+        },
+        {
+          "VariantId": "15796055962",
+          "Url": " https://www.walmart.com/ip/YR-Large-Yoga-Mat-78-x51-20mm-Thick-Exercise-Mats-for-Kids-Senior-Stretching-Home-Gym-Workout-Gray-Blue/15796055962",
+          "Property": [
+            "Size",
+            "20 mm",
+            "Actual Color",
+            "Gray Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-20"
+        },
+        {
+          "VariantId": "5448073601",
+          "Url": " https://www.walmart.com/ip/YR-Extra-Thick-Large-Yoga-Mat-78-x51-1-inch-Soft-NBR-Exercise-Mats-for-Home-Kids-Gymnastics-Senior-Stretching-Black/5448073601",
+          "Property": [
+            "Size",
+            "20 mm",
+            "Actual Color",
+            "Black"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-16"
+        },
+        {
+          "VariantId": "5447565643",
+          "Url": " https://www.walmart.com/ip/YR-Exercise-and-Yoga-Mats-6x4-20mm-Wide-in-Thick-Comfy-Foam-Indoor-Floor-Stretching-Workout-Blue/5447565643",
+          "Property": [
+            "Size",
+            "20 mm",
+            "Actual Color",
+            "Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "--"
+        },
+        {
+          "VariantId": "5443170392",
+          "Url": " https://www.walmart.com/ip/YR-Extra-Thick-Yoga-Mat-1-inch-Large-Wide-Exercise-Mat-for-Kids-Senior-Home-Gym-Workout-Pruple/5443170392",
+          "Property": [
+            "Size",
+            "20 mm",
+            "Actual Color",
+            "Light Purple"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-16"
+        },
+        {
+          "VariantId": "16779969507",
+          "Url": " https://www.walmart.com/ip/YR-Thick-Yoga-Mat-20mm-Soft-Foam-78x51-Wide-Kids-Gymnastics-Senior-Stretching-Home-Exercise-Green/16779969507",
+          "Property": [
+            "Size",
+            "20 mm",
+            "Actual Color",
+            "Green"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "--"
+        }
+      ]
+    },
+    {
+      "product_id": "1551243810",
+      "parent_product_id": "79YF96LZY4OW",
+      "photo": [
+        "https://i5.walmartimages.com/seo/COCOBELA-Yoga-Mat-72-x-24-Exercise-Mats-8mm-TPE-Non-Slip-Extra-Thick-High-Density-Eco-Friendly-for-Yoga-Workout-Pilates-Yoga-Mats-for-Women-Men_52800f02-b44e-4119-a1a4-fe8bf16ca1f2.ea8a7a2dae9cab33cf0a1664c7832628.jpeg",
+        "https://i5.walmartimages.com/asr/cbfcb03a-1b8d-4609-acd5-35d2114d3a7f.93c1096cf55d7adf03d7d978682ea57c.jpeg",
+        "https://i5.walmartimages.com/asr/cfbb1e6e-6d74-4f1f-9ae0-28c1121293f8.0da5152442a7062601fe7b63fdf1f946.jpeg",
+        "https://i5.walmartimages.com/asr/d196aaeb-4dae-4f76-99ff-6ddb0881cfcb.662dc647852a5ce858e33730b65026cd.jpeg",
+        "https://i5.walmartimages.com/asr/6f989f1b-d49d-454c-a021-8d66473fa586.d7f27a7a2eab726ec585ab1c9267d71f.jpeg",
+        "https://i5.walmartimages.com/asr/68237ba7-8a54-490d-85ca-b126858217be.2dd9f5a816ea03e3040cc907f4e1239b.jpeg",
+        "https://i5.walmartimages.com/asr/813ecc85-f4ab-42b9-80bc-168c2fb5d6ed.84ab2cabd0ed338ac2dc672cd0c1e42b.jpeg",
+        "https://i5.walmartimages.com/asr/60ec8331-5a8d-4077-8736-1d5069b730f4.ea7e5f8609f86b3b5c73c86d54f05ddd.jpeg",
+        "https://i5.walmartimages.com/asr/d815c368-8c0f-4f07-848a-2c06b28fa396.c11d714202e18d7c82cf55d87bb9511d.jpeg"
+      ],
+      "title": "COCOBELA Yoga Mat 72 x 24‘‘ Exercise Mats 8mm TPE Non-Slip Extra Thick High-Density Eco Friendly for Yoga Workout Pilates Yoga Mats for Women Men",
+      "price": "$22.79",
+      "listing_sales_volume_of_month": 113,
+      "listing_sales_of_month": "$2575.27",
+      "brand": "COCOBELA",
+      "seller": "ONSN(HK)CO.,LIMITED",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 244,
+      "ratings": 4.5,
+      "number_of_star": [
+        1,
+        12,
+        2,
+        7,
+        3,
+        7,
+        4,
+        24,
+        5,
+        189
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": true,
+      "weight": 0,
+      "variants": null
+    },
+    {
+      "product_id": "46335643",
+      "parent_product_id": "0SNKS54QG961",
+      "photo": [
+        "https://i5.walmartimages.com/seo/CAP-Fitness-3-mm-Yoga-Mat-Multiple-Colors_b73612a0-103b-4c65-80a8-060b8de43ce2.0a7b8ea4a2e4ede57e5f4f5ec8eef04f.jpeg",
+        "https://i5.walmartimages.com/asr/d14a3645-2390-44c4-9602-13dc8c709b63.5a87690948b0001d9d5d855d6600be91.jpeg",
+        "https://i5.walmartimages.com/asr/978fc255-794e-4e11-9eb3-83a3a07075db.17ecf2bec0ba676af77f08704a0732b6.jpeg",
+        "https://i5.walmartimages.com/asr/841ea6ee-a9f1-4a74-8303-8a1e7dc6138e.b13640cb6bee6a3285be3a48d0d5165d.jpeg",
+        "https://i5.walmartimages.com/asr/0a8ebfd8-fb75-490b-9067-f379837fdae9.0a3f71d0dcebadcffa11c14866c9ac2e.jpeg",
+        "https://i5.walmartimages.com/asr/9e851c48-9697-4bab-a538-8e49df3a095a.43d1d7dc1d28ba836f37a2bcd548948d.jpeg",
+        "https://i5.walmartimages.com/asr/f0f59c5d-d7ee-4455-94f4-b2d22925064f.3fe49378b3e319a9bd9dc67d581d0369.jpeg"
+      ],
+      "title": "CAP Non-Slip Yoga Mat for Home Workouts & Pilates, Lightweight 3mm Exercise Mat",
+      "price": "$11.99",
+      "listing_sales_volume_of_month": 94,
+      "listing_sales_of_month": "$1127.06",
+      "brand": "CAP",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 226,
+      "ratings": 3.9,
+      "number_of_star": [
+        1,
+        34,
+        2,
+        8,
+        3,
+        25,
+        4,
+        31,
+        5,
+        119
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "46335643",
+          "Url": " https://www.walmart.com/ip/CAP-Fitness-3-mm-Yoga-Mat-Multiple-Colors/46335643",
+          "Property": [
+            "Actual Color",
+            "Blue"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "product_id": "485997528",
+      "parent_product_id": "1EPU4GNPQ6LP",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Gaiam-No-Slip-Yoga-Pilates-Mat-Towel-Teal-and-Grey_20aba901-9066-4918-8c9f-c79f9bab1490.74efe897c0a32b87ec50f7a37dffb18c.jpeg",
+        "https://i5.walmartimages.com/asr/ff9824ee-d443-4e75-8811-146233cd5c7f.c61258250634d00f1f878e50585d2057.jpeg",
+        "https://i5.walmartimages.com/asr/49fe3d1e-47a4-4057-8ae5-5456bb08729d.ddd84effa58cffcbb382d53431848118.jpeg",
+        "https://i5.walmartimages.com/asr/c9991777-6e7c-434f-ac7b-b121f75a0a56.25bc8618fa0c943a00e817e8455ae047.jpeg",
+        "https://i5.walmartimages.com/asr/8afa03ba-84b0-45bf-b631-64472a5137fc.91719a812c0b235190690155c2af11ba.jpeg",
+        "https://i5.walmartimages.com/asr/96eec544-f60f-4d81-be1d-b152331a8817.c360fa76ae9ef33ea70b51f0ad4b1261.jpeg"
+      ],
+      "title": "Gaiam No-Slip Yoga/Pilates Mat Towel, Teal and Grey",
+      "price": "$22.97",
+      "listing_sales_volume_of_month": 84,
+      "listing_sales_of_month": "$1929.48",
+      "brand": "Gaiam",
+      "seller": "Walmart",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 110,
+      "ratings": 4.4,
+      "number_of_star": [
+        1,
+        9,
+        2,
+        5,
+        3,
+        4,
+        4,
+        9,
+        5,
+        81
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": true,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": [
+        {
+          "VariantId": "485997528",
+          "Url": " https://www.walmart.com/ip/Gaiam-No-Slip-Yoga-Pilates-Mat-Towel-Teal-and-Grey/485997528",
+          "Property": [
+            "Pack Size",
+            "Single"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "2026-11-24"
+        },
+        {
+          "VariantId": "15342513333",
+          "Url": " https://www.walmart.com/ip/2-pack-Gaiam-No-Slip-Yoga-Pilates-Mat-Towel-Teal-and-Grey/15342513333",
+          "Property": [
+            "Pack Size",
+            "2 Pack"
+          ],
+          "PriceUpdate": "0001-01-01",
+          "DetailUpdate": "--"
+        }
+      ]
+    },
+    {
+      "product_id": "17768174875",
+      "parent_product_id": "17768174875",
+      "photo": [
+        "https://i5.walmartimages.com/seo/Behome-Yoga-Mat-Non-Slip-Anti-Tear-72-x-24-Exercise-Mat-Strap-Storage-Bag-1-4-Thick-Fitness-Mat-Pilates-Stretching-Floor-Fitness-Workouts_f9a54b49-a0a3-4038-8553-2e3993dc067b.27b0de2b2a98bcd16a130aec327837d9.jpeg",
+        "https://i5.walmartimages.com/asr/0200e264-c89d-4a7d-b058-8227205eae37.5fd6c0eb0a94c71611013b4810e31118.jpeg",
+        "https://i5.walmartimages.com/asr/bbd2d32b-4897-4f4e-b248-25e649b9846a.1c76645ec6adce214dafc3b1e65e2697.jpeg",
+        "https://i5.walmartimages.com/asr/e1cc7f88-42d3-4011-bd68-aaeea62cbf3f.f8e1c3311c29c9db553c5df4ce443511.jpeg",
+        "https://i5.walmartimages.com/asr/8ef64322-266b-43b2-9313-b4e9cf5b8bbe.e1ad1b5b05acce69113dc6b6c9d58b32.png",
+        "https://i5.walmartimages.com/asr/2b300471-d855-4bbb-b3eb-c7ccc00582c4.45e1f0b7413e86660e53818adcff25d7.jpeg",
+        "https://i5.walmartimages.com/asr/508663c4-16df-4a61-b736-dde154472e32.cd7f7ce22120c1e6f84d02b8fdebaba9.jpeg",
+        "https://i5.walmartimages.com/asr/bea6c391-0340-4928-813c-6aaa283a421c.83a3b0ae2931a175f1ebad63d9006ebf.jpeg"
+      ],
+      "title": "Behome Yoga Mat Non Slip, Anti-Tear 72 x 24 Exercise Mat with Strap and Storage Bag, 1/4“ Thick Fitness Mat for Pilates, Stretching, Floor & Fitness Workouts",
+      "price": "$21.99",
+      "listing_sales_volume_of_month": 84,
+      "listing_sales_of_month": "$1847.16",
+      "brand": "Behome",
+      "seller": "BN-LINK",
+      "shipedby": "WFS",
+      "wfs_fee": 0,
+      "reviews_count": 57,
+      "ratings": 4.5,
+      "number_of_star": [
+        1,
+        3,
+        2,
+        3,
+        3,
+        1,
+        4,
+        3,
+        5,
+        45
+      ],
+      "node_tree": [],
+      "label": [],
+      "popular_pick": false,
+      "clearance": false,
+      "reduced_price": false,
+      "rollback": false,
+      "flash_deal": false,
+      "weight": 0,
+      "variants": null
+    }
+  ]
+}

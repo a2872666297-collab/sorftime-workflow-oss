@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "utterance": "这个我做不了",
+  "platform": "amazon",
+  "ambiguous": {
+    "options": [
+      {"label": "帮我判这个品能不能做（走 Listing + 合规诊断）", "stages": [2, 12]},
+      {"label": "你已经放弃这个品了，想让我记下来（不需要跑数据）", "stages": []}
+    ]
+  },
+  "confidence": 0.5
+}

@@ -1,0 +1,1481 @@
+[
+  {
+    "file": "1688-api.md",
+    "endpoint": "ProductSearchFromName",
+    "domain": 601,
+    "params": {
+      "Name": "transparent acrylic double-sided tape"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "1688-api.md",
+    "endpoint": "CoinQuery",
+    "domain": 601,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "1688-api.md",
+    "endpoint": "CategoryTree",
+    "domain": 601,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "1688-api.md",
+    "endpoint": "ProductSearchFromImage",
+    "domain": 601,
+    "params": {
+      "ImageUrl": "https://m.media-amazon.com/images/I/71yjzCYR8KL._AC_SL1500_.jpg",
+      "Page": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "1688-api.md",
+    "endpoint": "ProductRequest",
+    "domain": 601,
+    "params": {
+      "ProductId": "586139926809"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "1688-api.md",
+    "endpoint": "ProductVariations",
+    "domain": 601,
+    "params": {
+      "ProductId": "586139926809"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "1688-api.md",
+    "endpoint": "ProductSearch",
+    "domain": 601,
+    "params": {
+      "Page": 1,
+      "NodeId": "18"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "account.md",
+    "endpoint": "CoinQuery",
+    "domain": 1,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "account.md",
+    "endpoint": "CoinStreamMonth",
+    "domain": 1,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "account.md",
+    "endpoint": "CoinUsage",
+    "domain": 1,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "amazon-ai-api.md",
+    "endpoint": "AIResultQuery",
+    "domain": 1,
+    "params": {
+      "method": 0,
+      "params": "B0BC8VSWC7",
+      "queryStart": "2026-11-21",
+      "queryEnd": "2026-11-27"
+    },
+    "corrected": "2026-11-27 复检修正",
+    "note": "窗口是 2026-11-21..27；每次跑要改成截至当天 7 天内，否则没有任务可列",
+    "kind": "task"
+  },
+  {
+    "file": "amazon-ai-api.md",
+    "endpoint": "AIResult",
+    "domain": 1,
+    "params": {
+      "taskId": "a04f95ae902b4cc0adece10d5b333a83"
+    },
+    "corrected": "2026-11-27 复检修正",
+    "note": "taskId 是 2026-11-27 创建的真实任务（ProductAssistant）；过期后先用 ProductAssistant 建任务再换号",
+    "kind": "read"
+  },
+  {
+    "file": "amazon-alexa-api.md",
+    "endpoint": "AlexaQuestionsCollection",
+    "domain": 1,
+    "params": {
+      "asin": "B0CVM8TXHP"
+    },
+    "kind": "task"
+  },
+  {
+    "file": "amazon-alexa-api.md",
+    "endpoint": "AlexaQuestionsCollectionStatusQuery",
+    "domain": 1,
+    "params": {
+      "asin": "B0CVM8TXHP",
+      "update": 48
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-alexa-api.md",
+    "endpoint": "AlexaQuestionsCollectionResultQuery",
+    "domain": 1,
+    "params": {
+      "taskId": 12345
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "CategoryTree",
+    "domain": 1,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "CategoryRequest",
+    "domain": 1,
+    "params": {
+      "nodeId": "3744031"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "CategoryProducts",
+    "domain": 1,
+    "params": {
+      "nodeId": "3744031",
+      "page": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "CategoryTrend",
+    "domain": 1,
+    "params": {
+      "nodeId": "3744031",
+      "trendIndex": 0
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "CategorySearchFromName",
+    "domain": 1,
+    "params": {
+      "name": "kitchen"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "CategoryAssistant",
+    "domain": 1,
+    "params": {
+      "nodeId": "3744031",
+      "type": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "SimilarProductFeature",
+    "domain": 1,
+    "params": {
+      "productName": "air fryer"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "CategoryProductsReport",
+    "domain": 1,
+    "params": {
+      "NodeId": "3744031",
+      "RankRange": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-category-api.md",
+    "endpoint": "CategorySearchFromLowPriceMarket",
+    "domain": 1,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordQuery",
+    "domain": 1,
+    "params": {
+      "pattern": {
+        "keyword": "power bank"
+      },
+      "pageIndex": 1,
+      "pageSize": 50
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordSearchResults",
+    "domain": 1,
+    "params": {
+      "keyword": "power bank",
+      "pageIndex": 1,
+      "pageSize": 50
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordRequest",
+    "domain": 1,
+    "params": {
+      "keyword": "power bank"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordSearchResultTrend",
+    "domain": 1,
+    "params": {
+      "keyword": "power bank"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordExtends",
+    "domain": 1,
+    "params": {
+      "keyword": "power bank",
+      "pageIndex": 1,
+      "pageSize": 50
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "CategoryRequestKeyword",
+    "domain": 1,
+    "params": {
+      "nodeid": "3744031",
+      "pageIndex": 1,
+      "pageSize": 50
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "ASINRequestKeyword",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7",
+      "pageIndex": 1,
+      "pageSize": 50
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordProductRanking",
+    "domain": 1,
+    "params": {
+      "keyword": "power bank",
+      "month": "2025-12"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "ASINKeywordRanking",
+    "domain": 1,
+    "params": {
+      "keyword": "power bank",
+      "ASIN": "B0CVM8TXHP"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "FavoriteKeyword",
+    "domain": 1,
+    "params": {
+      "keyword": "sorftime coverage probe 20261127",
+      "dict": "core-words"
+    },
+    "kind": "write"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "ChangeFavoriteKeyword",
+    "domain": 1,
+    "params": {
+      "keyword": "sorftime coverage probe 20261127",
+      "command": "del"
+    },
+    "kind": "write"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "GetFavoriteKeyword",
+    "domain": 1,
+    "params": {
+      "command": "all",
+      "page": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordSearchRealtimeRequest",
+    "domain": 1,
+    "params": {
+      "keyword": ["power bank"],
+      "mode": 0,
+      "area": "10041",
+      "page": 1
+    },
+    "kind": "task"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordSearchRealtimeRequestStatusQuery",
+    "domain": 1,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordSearchRealtimeRequestCollection",
+    "domain": 2,
+    "params": {
+      "taskId": "114027"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordSearchProduct",
+    "domain": 1,
+    "params": {
+      "Keyword": "storage organizer"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-keyword-api.md",
+    "endpoint": "KeywordTrendRequest",
+    "domain": 1,
+    "params": {
+      "Keyword": "storage organizer",
+      "Type": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "KeywordBatchSubscription",
+    "domain": 1,
+    "params": {
+      "keyword": ["power bank"],
+      "mode": 0,
+      "area": "10041",
+      "page": 3,
+      "period": "1,2,3,4,5|2,3|1"
+    },
+    "kind": "billing"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "KeywordTasks",
+    "domain": 1,
+    "params": {
+      "pageIndex": 1,
+      "pageSize": 20
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "KeywordBatchTaskUpdate",
+    "domain": 1,
+    "params": {
+      "taskId": 12345,
+      "update": 1
+    },
+    "kind": "billing"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "KeywordBatchScheduleList",
+    "domain": 1,
+    "params": {
+      "TaskId": 12345
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "KeywordBatchScheduleDetail",
+    "domain": 1,
+    "params": {
+      "ScheduelId": "batch123"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "BestSellerListSubscription",
+    "domain": 1,
+    "params": {
+      "nodeid": "3744031",
+      "Range": 1,
+      "Period": 100,
+      "BestSellerListType": 5
+    },
+    "kind": "billing"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "BestSellerListTask",
+    "domain": 1,
+    "params": {
+      "pageIndex": 1,
+      "pageSize": 20
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "BestSellerListDelete",
+    "domain": 1,
+    "params": {
+      "nodeid": "3744031",
+      "BestSellerListType": 5
+    },
+    "kind": "billing"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "BestSellerListDataCollect",
+    "domain": 1,
+    "params": {
+      "nodeid": "3744031",
+      "BestSellerListType": 5,
+      "queryDate": "2026-11-27 12"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "ProductSellerSubscription",
+    "domain": 1,
+    "params": {
+      "asin": "B0CVM8TXHP",
+      "checkstock": 0,
+      "period": "1,2,3,4,5|2,3|1"
+    },
+    "kind": "billing"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "ProductSellerTasks",
+    "domain": 1,
+    "params": {
+      "pageIndex": 1,
+      "pageSize": 20
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "ProductSellerTaskUpdate",
+    "domain": 1,
+    "params": {
+      "taskId": 12345,
+      "update": 1
+    },
+    "kind": "billing"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "ProductSellerTaskScheduleList",
+    "domain": 1,
+    "params": {
+      "TaskId": 12345
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-monitoring-api.md",
+    "endpoint": "ProductSellerTaskScheduleDetail",
+    "domain": 1,
+    "params": {
+      "ScheduelId": "batch123"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-patent-api.md",
+    "endpoint": "PatentSearchFromKeyword",
+    "domain": 1,
+    "params": {
+      "keyword": "laundry basket",
+      "applicant": "武义泰祺硕杯业有限公司",
+      "pageSize": 10
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-patent-api.md",
+    "endpoint": "PatentSearchFromImage",
+    "domain": 1,
+    "params": {
+      "image": "https://m.media-amazon.com/images/I/71yjzCYR8KL._AC_SL1500_.jpg",
+      "queryMode": 2,
+      "country": ["US"]
+    },
+    "note": "450 积分/次；图用真实商品主图",
+    "kind": "read"
+  },
+  {
+    "file": "amazon-patent-api.md",
+    "endpoint": "PatentRequest",
+    "domain": 1,
+    "params": {
+      "publicationNo": "USD1050655S"
+    },
+    "note": "150 积分/次；公开号来自今天图搜结果",
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductRequest",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductSearch",
+    "domain": 1,
+    "params": {
+      "nodeId": "3744031",
+      "monthSaleVolumeRangeMin": 500,
+      "NodeId": "3744031",
+      "MonthSaleVolumeRangeMin": 500
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "AsinSalesVolume",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductVariations",
+    "domain": 1,
+    "params": {
+      "asin": "B01LYZ7U4I"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductReviewsCollection",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7",
+      "mode": 0,
+      "onlyPurchase": 0,
+      "page": 1
+    },
+    "kind": "task"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductReviewsCollectionStatusQuery",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7",
+      "update": 48
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductReviewsQuery",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7",
+      "pageIndex": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductSearchFromName",
+    "domain": 1,
+    "params": {
+      "name": "bluetooth earbuds"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductCustomersSay",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ASINSubscription",
+    "domain": 1,
+    "params": {
+      "asins": "+,B0CVM8TXHP,1"
+    },
+    "kind": "billing"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ASINSubscriptionQuery",
+    "domain": 1,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ASINSubscriptionCollection",
+    "domain": 1,
+    "params": {
+      "asins": "B0CVM8TXHP,B08N5WRWWW"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductAssistant",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7",
+      "type": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductRealtimeRequest",
+    "domain": 1,
+    "params": {
+      "asin": "B0BC8VSWC7",
+      "update": 24
+    },
+    "kind": "task"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductRealtimeRequestStatusQuery",
+    "domain": 1,
+    "params": {
+      "queryDate": "2026-07-19"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "SimilarProductRealtimeRequest",
+    "domain": 1,
+    "params": {
+      "ImageUrl": "https://m.media-amazon.com/images/I/71yjzCYR8KL._AC_SL1500_.jpg"
+    },
+    "kind": "task"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "SimilarProductRealtimeRequestStatusQuery",
+    "domain": 1,
+    "params": {
+      "update": 48
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "SimilarProductRealtimeRequestCollection",
+    "domain": 1,
+    "params": {
+      "taskId": "abc123"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "SellerSearch",
+    "domain": 1,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "SellerSearchFromName",
+    "domain": 1,
+    "params": {
+      "Name": "bestbrandsupply",
+      "QueryType": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "SellerRequest",
+    "domain": 1,
+    "params": {
+      "SellerId": "A1A3JQLHV3ZO05",
+      "Seller": "bestbrandsupply"
+    },
+    "corrected": "2026-11-27 复检修正",
+    "note": "键名是 Seller（卖家名），不是 SellerId；2026-11-27 复检确认",
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "BrandRequest",
+    "domain": 1,
+    "params": {
+      "Brand": "Anker"
+    },
+    "corrected": "2026-11-27 复检修正",
+    "note": "键名是 Brand（品牌名）；2026-11-27 复检确认",
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "ProductSPAdStructure",
+    "domain": 1,
+    "params": {
+      "Asin": "B09B8V1LZ3",
+      "Site": 1
+    },
+    "note": "50 积分/次；B0BC8VSWC7 无广告结构（Data null），换示例 ASIN 有真实活动",
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "SellerDetail",
+    "domain": 1,
+    "params": {
+      "Name": "bestbrandsupply",
+      "QueryType": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "amazon-product-api.md",
+    "endpoint": "VariationSalesTrendRequest",
+    "domain": 1,
+    "params": {
+      "Asin": "B01LYZ7U4I"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "CategoryTree",
+    "domain": 201,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "CategorySearchFromName",
+    "domain": 201,
+    "params": {
+      "Name": "dress"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "CategoryRequest",
+    "domain": 203,
+    "params": {
+      "NodeId": "11011338"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "CategoryTrend",
+    "domain": 201,
+    "params": {
+      "NodeId": "11011338",
+      "TrendIndex": 0
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "ProductRequest",
+    "domain": 201,
+    "params": {
+      "ProductId": "24279371580"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "ProductSearchFromName",
+    "domain": 201,
+    "params": {
+      "Name": "summer dress"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "ProductTrend",
+    "domain": 201,
+    "params": {
+      "ProductId": "24279371580"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "ProductSearch",
+    "domain": 203,
+    "params": {
+      "NodeId": "11011338",
+      "MonthSaleVolumeRangeMin": 500,
+      "StarRangeMin": 4
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "ShopRequest",
+    "domain": 201,
+    "params": {
+      "ShopId": "1238597944"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "KeywordSearch",
+    "domain": 201,
+    "params": {
+      "Keyword": "tumbler",
+      "PageSize": 50
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "KeywordRelationResults",
+    "domain": 201,
+    "params": {
+      "Keyword": "tumbler",
+      "PageSize": 50
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "FavoriteKeyword",
+    "domain": 201,
+    "params": {
+      "Keyword": "sorftime coverage probe 20261127"
+    },
+    "kind": "write"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "ChangeFavoriteKeyword",
+    "domain": 201,
+    "params": {
+      "Keyword": "sorftime coverage probe 20261127",
+      "Command": "del"
+    },
+    "kind": "write"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "GetFavoriteKeyword",
+    "domain": 203,
+    "params": {
+      "Command": "all"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "shopee-api.md",
+    "endpoint": "CoinQuery",
+    "domain": 201,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "RedditPostSearch",
+    "domain": 801,
+    "params": {
+      "SearchName": "laundry basket"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "RedditPostRequest",
+    "domain": 801,
+    "params": {
+      "RedditId": "t3_1qmbdif"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "RedditCommentRequest",
+    "domain": 801,
+    "params": {
+      "RedditId": "t3_1qmbdif",
+      "Page": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "RedditPostsCollection",
+    "domain": 801,
+    "params": {
+      "SearchName": "laundry basket",
+      "PostCount": 50
+    },
+    "note": "P50=100 积分，完成任务且有效主贴≥1 才扣；先提交，结果用真实 TaskId 查",
+    "kind": "task"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "RedditPostsCollectionStatusQuery",
+    "domain": 801,
+    "params": {
+      "Update": 48
+    },
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "RedditPostsCollectionResultQuery",
+    "domain": 801,
+    "params": {
+      "TaskId": "202610301200001234",
+      "Page": 1
+    },
+    "note": "TaskId 要换成 RedditPostsCollection 返回的真实任务号",
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "QuoraQuestionSearch",
+    "domain": 802,
+    "params": {
+      "SearchName": "nail lamp"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "QuoraQuestionRequest",
+    "domain": 802,
+    "params": {
+      "QuoraId": "220876952"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "QuoraAnswerRequest",
+    "domain": 802,
+    "params": {
+      "QuoraId": "220876952",
+      "Page": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "QuoraQuestionsCollection",
+    "domain": 802,
+    "params": {
+      "SearchName": "nail lamp",
+      "PostCount": 50
+    },
+    "note": "P50=100 积分，同上",
+    "kind": "task"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "QuoraQuestionsCollectionStatusQuery",
+    "domain": 802,
+    "params": {
+      "Update": 48
+    },
+    "kind": "read"
+  },
+  {
+    "file": "social-api.md",
+    "endpoint": "QuoraQuestionsCollectionResultQuery",
+    "domain": 802,
+    "params": {
+      "TaskId": "202610301300005678",
+      "Page": 1
+    },
+    "note": "TaskId 要换成 QuoraQuestionsCollection 返回的真实任务号",
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "CategoryTree",
+    "domain": 701,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "CategoryRequest",
+    "domain": 701,
+    "params": {
+      "NodeId": "1723"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "CategorySearchFromName",
+    "domain": 701,
+    "params": {
+      "Name": "bluetooth earphones"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "CategorySearch",
+    "domain": 701,
+    "params": {
+      "NodeId": "1723"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "ProductRequest",
+    "domain": 701,
+    "params": {
+      "ProductId": "606597539559600"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "ProductSearchFromName",
+    "domain": 701,
+    "params": {
+      "Name": "Summer Dress"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "ProductTrendRequest",
+    "domain": 701,
+    "params": {
+      "ProductId": "606597539559600"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "ProductSearch",
+    "domain": 701,
+    "params": {
+      "NodeId": "1723",
+      "SaleCountMin": 100
+    },
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "ShopRequest",
+    "domain": 701,
+    "params": {
+      "ShopId": "ZHNC"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "temu-api.md",
+    "endpoint": "CoinQuery",
+    "domain": 701,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "CategoryTree",
+    "domain": 301,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "CategoryRequest",
+    "domain": 301,
+    "params": {
+      "NodeId": "852112"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "CategorySearchFromName",
+    "domain": 301,
+    "params": {
+      "Name": "nail art"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "CategorySearch",
+    "domain": 301,
+    "params": {
+      "NodeId": "852112"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "CategoryTrend",
+    "domain": 301,
+    "params": {
+      "NodeId": "852112",
+      "TrendIndex": 0
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "ProductRequest",
+    "domain": 301,
+    "params": {
+      "ProductId": "1732432650496873246"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "ProductSearchFromName",
+    "domain": 301,
+    "params": {
+      "Name": "summer dress"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "ProductTrendRequest",
+    "domain": 301,
+    "params": {
+      "ProductId": "1732432650496873246",
+      "Type": 2
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "ProductSearch",
+    "domain": 301,
+    "params": {
+      "NodeId": "601450",
+      "MonthSaleCountMin": 500,
+      "StarMin": 4,
+      "MonthSaleVolumeRangeMin": 500,
+      "StarRangeMin": 4
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "ShopSearch",
+    "domain": 301,
+    "params": {
+      "NodeId": "601450"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "ShopRequest",
+    "domain": 301,
+    "params": {
+      "ShopId": "7494761955955082362"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "AuthorRequest",
+    "domain": 301,
+    "params": {
+      "AuthorId": "diegolinkk"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "AuthorSearchFromName",
+    "domain": 301,
+    "params": {
+      "Name": "squat pad",
+      "QueryType": 2
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "VideoRequest",
+    "domain": 301,
+    "params": {
+      "VideoId": "7691168331063151902"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "VideoSearchFromName",
+    "domain": 301,
+    "params": {
+      "Name": "1732432650496873246",
+      "QueryType": 2
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "VideoTagSearch",
+    "domain": 301,
+    "params": {
+      "TagName": "cleaning"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "BrandSearchFromName",
+    "domain": 301,
+    "params": {
+      "Name": "Anker",
+      "QueryType": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "tiktok-api.md",
+    "endpoint": "CoinQuery",
+    "domain": 301,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "CategoryTree",
+    "domain": 21,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "CategoryRequest",
+    "domain": 21,
+    "params": {
+      "NodePath": "1229749_1086045_3421561"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "CategorySearchFromName",
+    "domain": 21,
+    "params": {
+      "Name": "toy"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "ProductRequest",
+    "domain": 21,
+    "params": {
+      "ProductId": "5582671626"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "ProductTrendRequest",
+    "domain": 21,
+    "params": {
+      "ProductId": "5582671626"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "ProductSearchFromName",
+    "domain": 21,
+    "params": {
+      "Name": "led tv"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "ProductSalesVolume",
+    "domain": 21,
+    "params": {
+      "ProductId": "5582671626"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "CoinQuery",
+    "domain": 21,
+    "params": {},
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "KeywordQuery",
+    "domain": 21,
+    "params": {
+      "Pattern": {
+        "Keyword": "storage",
+        "RankCondition": ["1", "3000"],
+        "SearchVolumeCondition": ["5000", "50000"]
+      },
+      "PageIndex": 1,
+      "PageSize": 40
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "KeywordSearchFromName",
+    "domain": 21,
+    "params": {
+      "Name": "kitchen storage",
+      "PageIndex": 1
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "KeywordSearchResults",
+    "domain": 21,
+    "params": {
+      "Keyword": "desk organizer",
+      "PageIndex": 1,
+      "PageSize": 40
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "KeywordRequest",
+    "domain": 21,
+    "params": {
+      "Keyword": "portable fan"
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "ProductRequestKeyword",
+    "domain": 21,
+    "params": {
+      "ProductId": "5582671626",
+      "PageIndex": 1,
+      "PageSize": 60
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "KeywordExtends",
+    "domain": 21,
+    "params": {
+      "Keyword": "camping chair",
+      "PageIndex": 1,
+      "PageSize": 80
+    },
+    "kind": "read"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "FavoriteKeyword",
+    "domain": 21,
+    "params": {
+      "Keyword": "sorftime coverage probe 20261127",
+      "Dict": "core-words"
+    },
+    "kind": "write"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "ChangeFavoriteKeyword",
+    "domain": 21,
+    "params": {
+      "Keyword": "sorftime coverage probe 20261127",
+      "Dict": "core-words",
+      "Command": "del"
+    },
+    "kind": "write"
+  },
+  {
+    "file": "walmart-api.md",
+    "endpoint": "GetFavoriteKeyword",
+    "domain": 21,
+    "params": {
+      "Command": "all",
+      "Page": 1
+    },
+    "kind": "read"
+  }
+]

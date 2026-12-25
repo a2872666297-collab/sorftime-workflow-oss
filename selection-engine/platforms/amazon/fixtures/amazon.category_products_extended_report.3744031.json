@@ -1,0 +1,101 @@
+{
+  "doc": {
+    "rank_range": "The reported tier, same code as the request: 1 = 1-100, 2 = 101-200, 3 = 201-400, 4 = 401+, 5 = 1-400, 6 = all.",
+    "product_count": "Number of listings in this tier.",
+    "variation_count": "Total child variations of listings in this tier.",
+    "monthly_sales_volume": "Sum of monthly sales volume of listings in this tier.",
+    "monthly_sales_amount": "Sum of monthly sales amount of listings in this tier (USD).",
+    "avg_price": "Average price (USD) of listings whose price is above 0; listings without a valid price are excluded.",
+    "avg_rating": "Average star rating of listings whose rating is above 0.",
+    "avg_rating_count": "Average review count of listings in this tier; listings with 0 reviews are included.",
+    "new_listings_3m": "Listings on sale for 3 months or less: product_count, monthly_sales_volume, monthly_sales_amount.",
+    "new_listings_6m": "Listings on sale for 6 months or less: product_count, monthly_sales_volume, monthly_sales_amount.",
+    "new_listings_12m": "Listings on sale for 12 months or less: product_count, monthly_sales_volume, monthly_sales_amount.",
+    "old_listings_12m_plus": "Listings on sale for more than 12 months: product_count, monthly_sales_volume, monthly_sales_amount.",
+    "old_listings_24m_plus": "Listings on sale for more than 24 months: product_count, monthly_sales_volume, monthly_sales_amount.",
+    "delivery": "Fulfillment breakdown with fba, fbm and other; each contains product_count, monthly_sales_volume and monthly_sales_amount. AmzFBA is counted as fba; unknown or empty is counted as other.",
+    "amazon_owned": "Listings whose buybox seller is Amazon: product_count, monthly_sales_volume, monthly_sales_amount.",
+    "top_brands": "Top 3 brands by monthly sales volume in this tier; each item contains brand, product_count, monthly_sales_volume and monthly_sales_amount; empty if no brand data.",
+    "top_brands.brand": "Brand name.",
+    "top_brands.product_count": "Number of listings of this brand in this tier.",
+    "top_brands.monthly_sales_volume": "Monthly sales volume of this brand's listings in this tier.",
+    "top_brands.monthly_sales_amount": "Monthly sales amount of this brand's listings in this tier (USD)."
+  },
+  "data": {
+    "rank_range": 1,
+    "product_count": 100,
+    "variation_count": 2006,
+    "monthly_sales_volume": 2678833,
+    "monthly_sales_amount": 61399174.69,
+    "avg_price": 24.75,
+    "avg_rating": 4.54,
+    "avg_rating_count": 1932,
+    "new_listings_3m": {
+      "monthly_sales_volume": 0,
+      "monthly_sales_amount": 0,
+      "product_count": 0
+    },
+    "new_listings_6m": {
+      "monthly_sales_volume": 175560,
+      "monthly_sales_amount": 5565434.25,
+      "product_count": 5
+    },
+    "new_listings_12m": {
+      "monthly_sales_volume": 371862,
+      "monthly_sales_amount": 10812446.13,
+      "product_count": 11
+    },
+    "old_listings_12m_plus": {
+      "monthly_sales_volume": 2306971,
+      "monthly_sales_amount": 50586728.56,
+      "product_count": 89
+    },
+    "old_listings_24m_plus": {
+      "monthly_sales_volume": 1386214,
+      "monthly_sales_amount": 30447419.38,
+      "product_count": 57
+    },
+    "delivery": {
+      "fba": {
+        "monthly_sales_volume": 2412742,
+        "monthly_sales_amount": 49443507.7,
+        "product_count": 88
+      },
+      "fbm": {
+        "monthly_sales_volume": 141867,
+        "monthly_sales_amount": 7975926.72,
+        "product_count": 7
+      },
+      "other": {
+        "monthly_sales_volume": 124224,
+        "monthly_sales_amount": 3979740.27,
+        "product_count": 5
+      }
+    },
+    "amazon_owned": {
+      "monthly_sales_volume": 0,
+      "monthly_sales_amount": 0,
+      "product_count": 0
+    },
+    "top_brands": [
+      {
+        "brand": "Cisily",
+        "product_count": 48,
+        "monthly_sales_volume": 1687258,
+        "monthly_sales_amount": 32807689.09
+      },
+      {
+        "brand": "Vtopmart",
+        "product_count": 31,
+        "monthly_sales_volume": 593097,
+        "monthly_sales_amount": 24995363.07
+      },
+      {
+        "brand": "FINDMAG",
+        "product_count": 13,
+        "monthly_sales_volume": 215670,
+        "monthly_sales_amount": 2254083.3
+      }
+    ]
+  }
+}

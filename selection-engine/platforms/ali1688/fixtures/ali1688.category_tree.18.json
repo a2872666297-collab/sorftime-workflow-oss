@@ -1,0 +1,227 @@
+{
+ "doc": {
+  "category_name": "Category name.",
+  "node_id": "Category NodeID, used as input for subsequent category-scoped product/report/trend/keyword queries.",
+  "children": "Array of child categories; each element contains category_name and node_id.",
+  "children.category_name": "Category name of the child category.",
+  "children.node_id": "NodeID of the child category."
+ },
+ "data": [
+  {
+   "category_name": "山地、野营用品",
+   "node_id": "281904"
+  },
+  {
+   "category_name": "垂钓用品",
+   "node_id": "1044658"
+  },
+  {
+   "category_name": "瑜伽/健身服",
+   "node_id": "127890013"
+  },
+  {
+   "category_name": "健身器材用品",
+   "node_id": "2009"
+  },
+  {
+   "category_name": "瑜伽用品",
+   "node_id": "1044713"
+  },
+  {
+   "category_name": "按摩保健",
+   "node_id": "1608"
+  },
+  {
+   "category_name": "运动护具",
+   "node_id": "2040"
+  },
+  {
+   "category_name": "户外服装",
+   "node_id": "1048070"
+  },
+  {
+   "category_name": "户外鞋",
+   "node_id": "121900002"
+  },
+  {
+   "category_name": "户外眼镜",
+   "node_id": "122648001"
+  },
+  {
+   "category_name": "运动休闲服装",
+   "node_id": "1048069"
+  },
+  {
+   "category_name": "运动鞋",
+   "node_id": "121876002"
+  },
+  {
+   "category_name": "运动户外辅助用品",
+   "node_id": "121898001"
+  },
+  {
+   "category_name": "游泳用品",
+   "node_id": "1048023"
+  },
+  {
+   "category_name": "涉水运动用品",
+   "node_id": "1044740"
+  },
+  {
+   "category_name": "游艺设施",
+   "node_id": "1811"
+  },
+  {
+   "category_name": "场地铺设器材",
+   "node_id": "1044639"
+  },
+  {
+   "category_name": "骑行整车",
+   "node_id": "201564618"
+  },
+  {
+   "category_name": "骑行零件",
+   "node_id": "122098001"
+  },
+  {
+   "category_name": "骑行服配",
+   "node_id": "201564924"
+  },
+  {
+   "category_name": "棋牌、休闲运动",
+   "node_id": "1809"
+  },
+  {
+   "category_name": "运动、武术、球服",
+   "node_id": "1048021"
+  },
+  {
+   "category_name": "裁判、计时、计步用具",
+   "node_id": "1044780"
+  },
+  {
+   "category_name": "舞蹈、戏剧用品",
+   "node_id": "1045017"
+  },
+  {
+   "category_name": "羽毛球、网球用品",
+   "node_id": "1044819"
+  },
+  {
+   "category_name": "乒乓球用品",
+   "node_id": "1044825"
+  },
+  {
+   "category_name": "篮球用品",
+   "node_id": "1044810"
+  },
+  {
+   "category_name": "足球用品",
+   "node_id": "122226003"
+  },
+  {
+   "category_name": "排球用品",
+   "node_id": "122248001"
+  },
+  {
+   "category_name": "高尔夫用品",
+   "node_id": "2005"
+  },
+  {
+   "category_name": "台球用品",
+   "node_id": "1044642"
+  },
+  {
+   "category_name": "保龄球用品",
+   "node_id": "1044730"
+  },
+  {
+   "category_name": "棒垒球、曲棍球用品",
+   "node_id": "1044823"
+  },
+  {
+   "category_name": "橄榄球、壁球、手球",
+   "node_id": "1044824"
+  },
+  {
+   "category_name": "球类配套器材",
+   "node_id": "1044785"
+  },
+  {
+   "category_name": "其他球类用品",
+   "node_id": "1044786"
+  },
+  {
+   "category_name": "拳击、搏击运动",
+   "node_id": "201883906"
+  },
+  {
+   "category_name": "登山、攀岩、攀冰用品",
+   "node_id": "2053"
+  },
+  {
+   "category_name": "极限运动用品",
+   "node_id": "74"
+  },
+  {
+   "category_name": "冰鞋、轮滑、滑板",
+   "node_id": "1044794"
+  },
+  {
+   "category_name": "滑雪用品",
+   "node_id": "2013"
+  },
+  {
+   "category_name": "击剑、武术用品",
+   "node_id": "2027"
+  },
+  {
+   "category_name": "田径用品",
+   "node_id": "1828"
+  },
+  {
+   "category_name": "射击、射箭用品",
+   "node_id": "1821"
+  },
+  {
+   "category_name": "体操用品",
+   "node_id": "1820"
+  },
+  {
+   "category_name": "马术用品",
+   "node_id": "1818"
+  },
+  {
+   "category_name": "运动装备加工定制",
+   "node_id": "127394011"
+  },
+  {
+   "category_name": "库存体育运动产品",
+   "node_id": "10538"
+  },
+  {
+   "category_name": "库存娱乐休闲产品",
+   "node_id": "1033452"
+  },
+  {
+   "category_name": "娱乐休闲产品代理加盟",
+   "node_id": "1033450"
+  },
+  {
+   "category_name": "体育运动产品代理加盟",
+   "node_id": "1031803"
+  },
+  {
+   "category_name": "体育运动项目合作",
+   "node_id": "10539"
+  },
+  {
+   "category_name": "其他运动休闲用品",
+   "node_id": "1814"
+  },
+  {
+   "category_name": "运动服饰加工定制",
+   "node_id": "126508002"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "doc": {
+    "node_id": "Shopee category node ID (used for subsequent category_request/category_trend queries).",
+    "category_name": "Category name (multi-language, e.g. Thai \"เดรส\" or English \"Dresses\")."
+  },
+  "data": [
+    {
+      "node_id": "11011338",
+      "category_name": "Bottles & Tumblers"
+    },
+    {
+      "node_id": "11012052",
+      "category_name": "Water Bottles"
+    },
+    {
+      "node_id": "11011337",
+      "category_name": "Cups & Mugs"
+    }
+  ]
+}

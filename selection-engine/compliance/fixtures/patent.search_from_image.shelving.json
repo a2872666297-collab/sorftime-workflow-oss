@@ -1,0 +1,913 @@
+{
+  "doc": {
+    "photo": "Patent first image URL.",
+    "title": "Patent title.",
+    "publication_no": "Patent publication number.",
+    "applicant": "Applicant: individual or organization who filed the patent application and owns the patent.",
+    "application_date": "Application date, format yyyy-MM-dd.",
+    "publication_date": "Publication date, format yyyy-MM-dd.",
+    "similarity": "Image similarity, e.g. 90 means 90%. Only returned by this tool, not available in patent_search_from_keyword."
+  },
+  "data": [
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/05/06/55/1730787467599/USD1050655-D00001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D2019796d1de838ec6be52a35726596eaa23acaa9&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Electric drying rack",
+      "publication_no": "USD1050655S",
+      "applicant": "NINGBO HAISHU SHARNDY BATHROOM FITTINGS COMPANY LIMITED",
+      "application_date": "2022-10-28",
+      "publication_date": "2024-11-05",
+      "similarity": 82.68
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D4/36/23/9/00000001_0000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D14078cf4ac6bb17c897bb6f0d1e40d659aa44887&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Mesh cart",
+      "publication_no": "USD436239S",
+      "applicant": "DESIGN IDEAS, LTD.",
+      "application_date": "2000-03-23",
+      "publication_date": "2001-01-09",
+      "similarity": 78.96
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/07/32/42/1745916765873/USD1073242-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Da444f8bddcb524e2a893fa68f8c155786dbb1710&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Trolley",
+      "publication_no": "USD1073242S",
+      "applicant": "HAY APS",
+      "application_date": "2023-08-17",
+      "publication_date": "2025-04-29",
+      "similarity": 78.31
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/06/75/71/1742289699023/USD1067571-D00010.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Ddcc5fbf11a88ce18545d5ecd1150eded6b6a879c&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Tool storage rack",
+      "publication_no": "USD1067571S",
+      "applicant": "GUANGZHOU CHANGYAOLING TECHNOLOGY CO., LTD",
+      "application_date": "2024-11-25",
+      "publication_date": "2025-03-18",
+      "similarity": 77.87
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D6/37/83/5/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D01fc70881546c7959af1d32238c93dc12ba7e0a3&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Multiple tier wire frame baker's rack",
+      "publication_no": "USD637835S",
+      "applicant": "TABLETOPS UNLIMITED, INC.",
+      "application_date": "2010-07-16",
+      "publication_date": "2011-05-17",
+      "similarity": 77.87
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D6/38/64/0/USD0638640-20110531-D00005.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D3eb6f2e4ae6113a92a22879e64fc889e40d52f9f&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Multiple tier corner rack",
+      "publication_no": "USD638640S",
+      "applicant": "TABLETOPS UNLIMITED, INC.",
+      "application_date": "2010-07-16",
+      "publication_date": "2011-05-31",
+      "similarity": 77.45
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D5/97/34/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D2cb6d62be5499fc7d848b3eb4a93408e9fe7fa63&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Illuminated plant rack",
+      "publication_no": "USD597342S",
+      "applicant": "DICKSON, JOHN",
+      "application_date": "2008-10-02",
+      "publication_date": "2009-08-04",
+      "similarity": 76.56
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D7/47/83/7/USD0747837-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Da5c61752f169c6ed242c7d300ba7c1641b0aadf0&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "File storage rolling cart",
+      "publication_no": "USD747837S",
+      "applicant": "OCEANSTAR DESIGN GROUP INC.",
+      "application_date": "2014-12-17",
+      "publication_date": "2016-01-19",
+      "similarity": 75.19
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D8/71/11/7/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D77a07a8270071868c7bc527263cad5ef5ffe30a5&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Cart",
+      "publication_no": "USD871117S",
+      "applicant": "INNOVATIVE TOOLS & TECHNOLOGIES, INC.",
+      "application_date": "2017-03-30",
+      "publication_date": "2019-12-31",
+      "similarity": 75.18
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/08/83/92/1755073266263/USD1088392-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D797a07d7aa8d56d41620f386b6f3792b548b1e4b&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Tiered cart",
+      "publication_no": "USD1088392S",
+      "applicant": "AMSA, INC",
+      "application_date": "2023-07-10",
+      "publication_date": "2025-08-12",
+      "similarity": 75.08
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D8/57/32/6/USD0857326-D00001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D46958373e765aedab36235a1be1c11bd940670d2&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Rolling storage cart",
+      "publication_no": "USD857326S",
+      "applicant": "HU, YAJUN|EUREKA LLC.",
+      "application_date": "2017-08-22",
+      "publication_date": "2019-08-20",
+      "similarity": 75.04
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/72/24/7/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D0f670d1537c708d78d5532a9b065703e76aa97b1&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Yoga equipment storage rack",
+      "publication_no": "USD972247S",
+      "applicant": "JIANG, CHONG",
+      "application_date": "2022-07-07",
+      "publication_date": "2022-12-06",
+      "similarity": 73.56
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D8/08/69/0/USD0808690-20180130-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D789cfe04fe10c25bbd7dcbef9a488c79eecae294&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Utility rack",
+      "publication_no": "USD808690S",
+      "applicant": "SEVILLE CLASSICS INC.",
+      "application_date": "2016-08-25",
+      "publication_date": "2018-01-30",
+      "similarity": 72.84
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/14/16/24/1787040237878/USD1141624-D00001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D085f1ceb326627498371ab478ae6c011f2a43085&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Rack",
+      "publication_no": "USD1141624S",
+      "applicant": "SHENZHEN CANBANG ELECTRONICS CO., LTD",
+      "application_date": "2025-05-14",
+      "publication_date": "2026-08-18",
+      "similarity": 72.29
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D6/48/16/0/00000003_0000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D3252bcf47cf8570538d9d8894fa10078446f47b3&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelving corner connector",
+      "publication_no": "USD648160S",
+      "applicant": "CAMBRO MANUFACTURING COMPANY",
+      "application_date": "2010-03-17",
+      "publication_date": "2011-11-08",
+      "similarity": 72.17
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D6/83/98/4/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D6cc157c2e8e28e46a50218ed8f4985daa78683e3&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Rack with treadplate beams and perforated columns",
+      "publication_no": "USD683984S",
+      "applicant": "EDSAL MANUFACTURING COMPANY, LLC",
+      "application_date": "2011-10-25",
+      "publication_date": "2013-06-11",
+      "similarity": 71.96
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D7/53/42/1/USD0753421-20160412-D00006.PNG?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D05166ba24177b02d1e3a1e3de6685e7bae756fc9&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Partition plate of storage rack",
+      "publication_no": "USD753421S",
+      "applicant": "WIRE MASTER INDUSTRY CO., LTD.",
+      "application_date": "2015-05-26",
+      "publication_date": "2016-04-12",
+      "similarity": 71.75
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/04/04/55/1724736850347/USD1040455-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Db893a9dd5e424ab8ec3297872084704888742739&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Folding cart",
+      "publication_no": "USD1040455S",
+      "applicant": "ZHU, XUEBEI",
+      "application_date": "2024-03-06",
+      "publication_date": "2024-08-27",
+      "similarity": 71.57
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/90/95/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D6163204b34f6481aac7c95ae0d5610344400fe20&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Plant stand",
+      "publication_no": "USD990953S",
+      "applicant": "SHENZHEN CAMERON TECHNOLOGY CO., LTD.",
+      "application_date": "2022-11-09",
+      "publication_date": "2023-07-04",
+      "similarity": 71.18
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/11/44/50/1771350034318/USD1114450-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D695de5fd8c28e441a596394ebab872fe36ef6229&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Foldable trolley",
+      "publication_no": "USD1114450S",
+      "applicant": "YONGKANG LICHI TOOLS CO., LTD",
+      "application_date": "2024-10-18",
+      "publication_date": "2026-02-17",
+      "similarity": 70.92
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S/D1/13/67/17/1785226377252/USD1136717-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D4704b29401bed813e17313c3b8aa1d5be299b932&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Toilet paper holder with storage",
+      "publication_no": "USD1136717S",
+      "applicant": "CHEN, XIUFENG",
+      "application_date": "2025-01-26",
+      "publication_date": "2026-07-28",
+      "similarity": 70.71
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/03/41/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D85fe4551b96f431378a4d17597a0c46520cd4ecc&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Three tier rolling cart",
+      "publication_no": "USD703412S",
+      "applicant": "MSA PRODUCTS, INC.",
+      "application_date": "2013-01-16",
+      "publication_date": "2014-04-22",
+      "similarity": 70.37
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/99/87/0/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Dfeea984aad9a692a8b956dcd1e87dfad4831ee9f&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Wire rack shelf and Z-beam support",
+      "publication_no": "USD799870S",
+      "applicant": "EDSAL MANUFACTURING COMPANY, LLC",
+      "application_date": "2016-08-01",
+      "publication_date": "2017-10-17",
+      "similarity": 70.31
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/20/72/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D61ec4aca422a3a0e5188fd2f17454616771aba2e&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Shelf",
+      "publication_no": "USD920722S",
+      "applicant": "39F USA INC",
+      "application_date": "2019-11-02",
+      "publication_date": "2021-06-01",
+      "similarity": 70.3
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/04/87/79/1730178456426/USD1048779-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Df6852d46ac23c63c549af2783ca352bdf41278d3&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Filament storage rack",
+      "publication_no": "USD1048779S",
+      "applicant": "ZHOU, YIMEI",
+      "application_date": "2024-06-28",
+      "publication_date": "2024-10-29",
+      "similarity": 70.07
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/12/97/57/1780982412361/USD1129757-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3De5062da5c1048f37614d3220a11380d9e8a10fa0&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Rack",
+      "publication_no": "USD1129757S",
+      "applicant": "SHENZHEN CANBANG ELECTRONICS CO., LTD",
+      "application_date": "2025-05-14",
+      "publication_date": "2026-06-09",
+      "similarity": 70.01
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/14/16/26/1787040791798/USD1141626-D00004.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dc05a796277bfb54fb7f616d0b006acbdd1ce567b&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Storage rack",
+      "publication_no": "USD1141626S",
+      "applicant": "FUJIAN FUHELE SUPPLY CHAIN CO., LTD.",
+      "application_date": "2023-12-11",
+      "publication_date": "2026-08-18",
+      "similarity": 69.93
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/57/78/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Db39abfddd73bf51685a193d4e506ea1ecd2b121b&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Kitchen cart",
+      "publication_no": "USD957783S",
+      "applicant": "TRINITY INTERNATIONAL INDUSTRIES, L.L.C.",
+      "application_date": "2020-10-21",
+      "publication_date": "2022-07-12",
+      "similarity": 69.82
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/06/93/11/1743486939362/USD1069311-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D80bb3df8293b61b5e1f505c1a8cc740b3e0d1f6d&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Storage shelf",
+      "publication_no": "USD1069311S",
+      "applicant": "DONGGUAN HUIERMEI HOUSEHOLD PRODUCTS CO., LTD.",
+      "application_date": "2025-01-09",
+      "publication_date": "2025-04-01",
+      "similarity": 69.82
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/03/39/59/USD1033959-D00011.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D11ed07c584a546dd8ff8d718e6632492b3439238&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Plant stand",
+      "publication_no": "USD1033959S",
+      "applicant": "SHENZHEN CAMERON TECHNOLOGY CO., LTD.",
+      "application_date": "2023-01-26",
+      "publication_date": "2024-07-09",
+      "similarity": 69.68
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/08/32/75/1752020343711/USD1083275-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D89cd1fe8b8e7951e1cda562786a7980af928c805&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Storage cart",
+      "publication_no": "USD1083275S",
+      "applicant": "SHENZHEN KAIDU LINGHANG TECHNOLOGY CO., LTD.",
+      "application_date": "2025-01-24",
+      "publication_date": "2025-07-08",
+      "similarity": 69.64
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/14/57/7/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Df26ae933ba84a7943ea7b32c7be0ab1c2f8866c0&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Shelf support beam",
+      "publication_no": "USD714577S",
+      "applicant": "EDSAL MANUFACTURING COMPANY, LLC",
+      "application_date": "2011-10-25",
+      "publication_date": "2014-10-07",
+      "similarity": 69.64
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D6/36/55/0/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D1d4f9deb23e108c247c768f00fa74a42d8a7fb2d&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Mobile kitchen cart",
+      "publication_no": "USD636550S",
+      "applicant": "TABLETOPS UNLIMITED, INC.",
+      "application_date": "2010-07-16",
+      "publication_date": "2011-04-19",
+      "similarity": 69.61
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D5/17/76/9/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D6da2cc264e54a381bef109bc80ee93512f4ab332&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Portion of a rolling cart",
+      "publication_no": "USD517769S",
+      "applicant": "DESIGN IDEAS, LTD.",
+      "application_date": "2004-04-13",
+      "publication_date": "2006-03-21",
+      "similarity": 69.34
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D6/83/98/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3De1a1d2634ae32ef8441f45e2c54c60dda2c89629&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Rack with treadplate beams, perforated columns and wire shelves",
+      "publication_no": "USD683983S",
+      "applicant": "EDSAL MANUFACTURING COMPANY, LLC",
+      "application_date": "2011-10-25",
+      "publication_date": "2013-06-11",
+      "similarity": 69
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D4/32/82/0/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D23de34132cfb5a43153f5e94e45316250f2b6c5e&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Multi-level rack",
+      "publication_no": "USD432820S",
+      "applicant": "BEAL NEVADA SERVICE CORPORATION",
+      "application_date": "--",
+      "publication_date": "2000-10-31",
+      "similarity": 68.95
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D4/22/43/3/00000001_0000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dd8fe5a6ecb70f18387e279039394cb11f88e52b6&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Computer table",
+      "publication_no": "USD422433S",
+      "applicant": "HO, YUNG-CHI",
+      "application_date": "--",
+      "publication_date": "2000-04-11",
+      "similarity": 68.92
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/32/86/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D25192a983809a9643e425048bf446460d2b98cc6&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Shelf support beam",
+      "publication_no": "USD732863S",
+      "applicant": "EDSAL MANUFACTURING COMPANY, LLC",
+      "application_date": "2014-05-07",
+      "publication_date": "2015-06-30",
+      "similarity": 68.65
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D4/71/03/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Defaba17d498a2c56a439adb444c3b837e257a277&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Multiple-shelf wagon for storage and transport",
+      "publication_no": "USD471033S",
+      "applicant": "KABUSHIKI KAISHA YAMAGUCHI",
+      "application_date": "2002-05-22",
+      "publication_date": "2003-03-04",
+      "similarity": 68.64
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D7/48/88/2/USD0748882-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D71823f57e43203a766458e446d4b317fd2496c52&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Combined adaptable storage and transport cart with suspended shelving",
+      "publication_no": "USD748882S",
+      "applicant": "C.R. DANIELS, INC.|PEAKLOGIX, LLC",
+      "application_date": "2015-01-14",
+      "publication_date": "2016-02-02",
+      "similarity": 68.54
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/05/54/46/1735022278373/USD1055446-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D4801e4b53efcfcae52c837af5499527275fa38e5&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Storage cart",
+      "publication_no": "USD1055446S",
+      "applicant": "DONGGUAN FENGYI HOME FURNISHINGS CO., LTD.|HONGKONG FULLCAN LIMITED",
+      "application_date": "2024-07-11",
+      "publication_date": "2024-12-24",
+      "similarity": 68.35
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/00/79/19/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Dab9898e957e4f14debd8b1e0378213aa1e5543ff&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Plant stand",
+      "publication_no": "USD1007919S",
+      "applicant": "SHENZHEN CAMERON TECHNOLOGY CO., LTD.",
+      "application_date": "2022-11-08",
+      "publication_date": "2023-12-19",
+      "similarity": 68.34
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/77/48/0/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3De46a57875d4290d9bba61f8890620404eeedc874&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Shelving",
+      "publication_no": "USD777480S",
+      "applicant": "TAIWAN SHIN YEH ENTERPRISE CO., LTD.",
+      "application_date": "2015-06-29",
+      "publication_date": "2017-01-31",
+      "similarity": 68.17
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D4/29/09/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D765fc448cc6cf6531b3452ac970ee4284dd80e54&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Display unit",
+      "publication_no": "USD429092S",
+      "applicant": "FEHLBAUM & CO.",
+      "application_date": "--",
+      "publication_date": "2000-08-08",
+      "similarity": 68.06
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D8/25/23/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Dfc3927f81493e2ed6dfeeab97baab9f3d29a414b&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Shelving unit",
+      "publication_no": "USD825233S",
+      "applicant": "ATLANTIC REPRESENTATIONS, INC.",
+      "application_date": "2017-06-02",
+      "publication_date": "2018-08-14",
+      "similarity": 68.05
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D4/63/08/6/USD0463086-20020917-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Df05683992d20a1fe82a8e1ba6828d63b91040d97&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Bath cart",
+      "publication_no": "USD463086S",
+      "applicant": "DECOLIN INC.",
+      "application_date": "2001-03-21",
+      "publication_date": "2002-09-17",
+      "similarity": 67.93
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D4/62/22/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Df095e897285c83e10f802af9017820fa0d827eb9&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "CD holder",
+      "publication_no": "USD462223S",
+      "applicant": "BEER, BENNETT J.",
+      "application_date": "2001-08-06",
+      "publication_date": "2002-09-03",
+      "similarity": 67.88
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/38/12/6/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3De06c55a8f2ee0d9e7603012129a1e23f1e909d3a&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Cart",
+      "publication_no": "USD938126S",
+      "applicant": "NINGBO MEIQI TOOL CO., LTD.",
+      "application_date": "2020-02-18",
+      "publication_date": "2021-12-07",
+      "similarity": 67.84
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/00/78/86/USD1007886-D00012.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D89a14a2249b6f5889d18ca120947aefee5da6f3b&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Plant stand",
+      "publication_no": "USD1007886S",
+      "applicant": "SHENZHEN CAMERON TECHNOLOGY CO., LTD.",
+      "application_date": "2023-01-26",
+      "publication_date": "2023-12-19",
+      "similarity": 67.84
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S/D1/13/83/61/1785823486087/USD1138361-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D0aecd711dc039478fdbf8b4daf600f6ba6d48ec6&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Table",
+      "publication_no": "USD1138361S",
+      "applicant": "XIAMEN XUTU OPTICAL GLASSES CO., LTD.",
+      "application_date": "2025-01-09",
+      "publication_date": "2026-08-04",
+      "similarity": 67.78
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S/D1/15/51/41/1792476614120/USD1155141-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D95373bd14772325d89c0e163cf014a7fe1b5ea2e&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Collapsible cart",
+      "publication_no": "USD1155141S",
+      "applicant": "APEX BRANDS, INC.",
+      "application_date": "2025-09-18",
+      "publication_date": "2026-10-20",
+      "similarity": 67.74
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D7/58/68/8/1727076034280/USD0758688-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Deaf9764896c1091b75135101350427122dde9a90&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Cart",
+      "publication_no": "USD758688S",
+      "applicant": "OLYMPIA TOOLS INTERNATIONAL, INC.",
+      "application_date": "2015-02-09",
+      "publication_date": "2016-06-07",
+      "similarity": 67.71
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/07/87/7/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D52445216e9aa747088f18db2eb43c5452607bfc9&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Kitchen cart with removable drop leaves",
+      "publication_no": "USD907877S",
+      "applicant": "TRINITY INTERNATIONAL INDUSTRIES, L.L.C.",
+      "application_date": "2019-08-01",
+      "publication_date": "2021-01-12",
+      "similarity": 67.61
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D9/81/67/5/USD0981675-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D656b760994c0cc9c89934078c7bd40e33f42ed73&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Folding cart",
+      "publication_no": "USD981675S",
+      "applicant": "JIANGMEN JIUYANG SUPPLY CHAIN CO., LTD",
+      "application_date": "2022-06-16",
+      "publication_date": "2023-03-21",
+      "similarity": 67.58
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/01/48/97/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Da2add0284c2b43ec0179a96526041b2ae4d2507a&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Storage rack",
+      "publication_no": "USD1014897S",
+      "applicant": "JIANGMEN ANLONG HARDWARE TECHNOLOGY CO., LTD.",
+      "application_date": "2021-06-10",
+      "publication_date": "2024-02-13",
+      "similarity": 67.51
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D8/40/72/8/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D39f1a35db691a359c7240ee185bd0e699ec0cb8a&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Utility rack",
+      "publication_no": "USD840728S",
+      "applicant": "SEVILLE CLASSICS, INC.",
+      "application_date": "2018-01-11",
+      "publication_date": "2019-02-19",
+      "similarity": 67.46
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/62/40/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D39e0ea18252c08efb4457170b51a7014893ee036&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Modular utility rack",
+      "publication_no": "USD762402S",
+      "applicant": "SEVILLE CLASSICS, INC.",
+      "application_date": "2015-04-29",
+      "publication_date": "2016-08-02",
+      "similarity": 67.15
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/14/37/03/1787640080771/USD1143703-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D52f79de6d48d3dcfd517650e1804ce3adb0942f1&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Storage rack",
+      "publication_no": "USD1143703S",
+      "applicant": "SHENZHEN TONGHUA WEIYE TECHNOLOGY CO., LTD.",
+      "application_date": "2024-11-01",
+      "publication_date": "2026-08-25",
+      "similarity": 67.15
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D6/25/07/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Dee3ea093c15dad9488ff09057e70b9b9beb4dbfa&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Flower cart",
+      "publication_no": "USD625072S",
+      "applicant": "NINGBO HUIHUANG TROLLEYS CO., LTD.",
+      "application_date": "2009-08-11",
+      "publication_date": "2010-10-05",
+      "similarity": 67.14
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/12/99/49/1781591000394/USD1129949-D00009.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D367444b02aa27723b0eadcdacfee0a4a479bc07a&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Pole for a storage rack",
+      "publication_no": "USD1129949S",
+      "applicant": "RAPYUTA ROBOTICS CO., LTD.",
+      "application_date": "2023-10-04",
+      "publication_date": "2026-06-16",
+      "similarity": 67.02
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D8/98/31/9/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Dac00ca403d17f55d209cebf1055c84dc7dbcf8d1&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Trolley table",
+      "publication_no": "USD898319S",
+      "applicant": "INTER IKEA SYSTEMS B.V.",
+      "application_date": "2019-05-03",
+      "publication_date": "2020-10-06",
+      "similarity": 66.97
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/02/84/10/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D5aa2250221266bb9a876e59a41e8de0112f20077&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Moveable ball storage rack",
+      "publication_no": "USD1028410S",
+      "applicant": "JIANG, XIANMING",
+      "application_date": "2024-02-02",
+      "publication_date": "2024-05-21",
+      "similarity": 66.97
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D9/49/60/7/USD0949607-D00009.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D02ac9fef73e2ce025d3c9b9cc7a391b25f98ad4f&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelf",
+      "publication_no": "USD949607S",
+      "applicant": "JIXING INDUSTRY (SHENZHEN) CO., LTD.",
+      "application_date": "2021-05-06",
+      "publication_date": "2022-04-26",
+      "similarity": 66.9
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/11/30/54/1770715268093/USD1113054-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D7d18fd3bf7aaca8159b4fdd3ef1c41fef6acd9cf&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Collapsible cart",
+      "publication_no": "USD1113054S",
+      "applicant": "APEX BRANDS, INC.",
+      "application_date": "2024-05-30",
+      "publication_date": "2026-02-10",
+      "similarity": 66.83
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D4/26/04/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Dcf43c28e1e71ea1701a0fac2d1ecb4c5ef5f25a2&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Grilling counter",
+      "publication_no": "USD426043S",
+      "applicant": "INTERNATIONAL BUSINESS CORPORATION",
+      "application_date": "--",
+      "publication_date": "2000-05-30",
+      "similarity": 66.82
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/08/56/18/1753207973430/USD1085618-D00011.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D9360fff050ccd25d69bc894f0c5c51e5e8a29527&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Serving trolley",
+      "publication_no": "USD1085618S",
+      "applicant": "CRASTER LIMITED",
+      "application_date": "2022-11-07",
+      "publication_date": "2025-07-22",
+      "similarity": 66.78
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S/D1/11/91/57/1773739663505/USD1119157-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Da01a030c0409557e6fd6f2b6e17a82e2fd080957&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Handle for a collapsible cart",
+      "publication_no": "USD1119157S",
+      "applicant": "APEX BRANDS, INC.",
+      "application_date": "2024-05-30",
+      "publication_date": "2026-03-17",
+      "similarity": 66.76
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/33/47/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Da22752d202395c8e3177b0f6d7ca3f6de703d077&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Shelf support beam",
+      "publication_no": "USD733473S",
+      "applicant": "EDSAL MANUFACTURING COMPANY, LLC",
+      "application_date": "2014-05-12",
+      "publication_date": "2015-07-07",
+      "similarity": 66.75
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/03/61/65/USD1036165-D00003.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dc0cb8e594241dc4cb35bffa37e96eafb4fb42d61&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelving unit",
+      "publication_no": "USD1036165S",
+      "applicant": "KAPROCK MANAGEMENT LLC",
+      "application_date": "2020-09-23",
+      "publication_date": "2024-07-23",
+      "similarity": 66.72
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/27/81/8/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D8ff74575b3c11e17784782e81567d87b37235068&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Cart",
+      "publication_no": "USD927818S",
+      "applicant": "39F USA INC",
+      "application_date": "2020-03-08",
+      "publication_date": "2021-08-10",
+      "similarity": 66.72
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/06/70/19/1742289932829/USD1067019-D00009.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D1e37aa3ae6aa3abb51624db96d46835900e7b134&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Cabinet column",
+      "publication_no": "USD1067019S",
+      "applicant": "LUO, XING",
+      "application_date": "2024-03-18",
+      "publication_date": "2025-03-18",
+      "similarity": 66.66
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/38/65/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D6edc0559ef6563c8c3baf59e160d5873428aa804&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Shelf support beam",
+      "publication_no": "USD738653S",
+      "applicant": "EDSAL MANUFACTURING COMPANY, LLC",
+      "application_date": "2014-05-07",
+      "publication_date": "2015-09-15",
+      "similarity": 66.58
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D4/73/73/2/00000002_0000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D0153f47df4eb70989b44b54d018b5cf5582e4354&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Structure for displaying candle holders",
+      "publication_no": "USD473732S",
+      "applicant": "DESIGN IDEAS, LTD.",
+      "application_date": "2001-12-21",
+      "publication_date": "2003-04-29",
+      "similarity": 66.57
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D1/06/44/88/1740464973142/USD1064488-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D14d08b606e42e330d7986cf7d953e015204ee5f8&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Storage rack",
+      "publication_no": "USD1064488S",
+      "applicant": "LIU, ZHI",
+      "application_date": "2023-01-02",
+      "publication_date": "2025-02-25",
+      "similarity": 66.57
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/13/54/61/1784615167093/USD1135461-D00008.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Db8e42e51f0c69df094e9f05f4d5896661e26f7e3&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelf plate for a storage rack",
+      "publication_no": "USD1135461S",
+      "applicant": "RAPYUTA ROBOTICS CO., LTD.",
+      "application_date": "2023-10-04",
+      "publication_date": "2026-07-21",
+      "similarity": 66.35
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D4/23/82/6/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D32588622a3ebe90a795c02ac1e72d9149965b52e&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Computer table",
+      "publication_no": "USD423826S",
+      "applicant": "HO, YUNG-CHI",
+      "application_date": "--",
+      "publication_date": "2000-05-02",
+      "similarity": 66.35
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D5/46/01/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D4546bfbb942c347a25aaa78c89880aa191b3ce46&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Clothes rack",
+      "publication_no": "USD546013S",
+      "applicant": "PONG, ROBERT",
+      "application_date": "2006-10-13",
+      "publication_date": "2007-07-03",
+      "similarity": 66.33
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/37/01/8/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Dac89d4ecb6e09b7097da1e15d503ddf0a5aa9e71&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Storage rack",
+      "publication_no": "USD937018S",
+      "applicant": "LIU, JUN",
+      "application_date": "2021-03-22",
+      "publication_date": "2021-11-30",
+      "similarity": 66.15
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D8/99/82/6/USD0899826-D00001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D50521d055a8ede3d4b264e4c0b3f17ef19d86790&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelf",
+      "publication_no": "USD899826S",
+      "applicant": "GUANGDONG WIREKING HOUSEWARES & HARDWARE CO., LTD",
+      "application_date": "2020-06-15",
+      "publication_date": "2020-10-27",
+      "similarity": 66.15
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D5/84/90/6/1727068185681/USD0584906-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D41386525c4eab03f6f48ab47cfe7e6f0d2a4e5a1&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Plumbing fixture support",
+      "publication_no": "USD584906S",
+      "applicant": "KOHLER CO.",
+      "application_date": "2008-02-12",
+      "publication_date": "2009-01-20",
+      "similarity": 66.05
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D8/31/29/2/1727070587174/USD0831292-D00010.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D2e1fb3bbf2d23944f11778331fd03b90e2d8a72e&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Wheeled cart",
+      "publication_no": "USD831292S",
+      "applicant": "SUNCAST TECHNOLOGIES, LLC",
+      "application_date": "2017-04-05",
+      "publication_date": "2018-10-16",
+      "similarity": 65.98
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/04/43/57/1727760899540/USD1044357-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D1734d61e927d4fc43747307358c03b0e28788356&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Coat rack",
+      "publication_no": "USD1044357S",
+      "applicant": "LUO, YINGSHAO",
+      "application_date": "2023-03-03",
+      "publication_date": "2024-10-01",
+      "similarity": 65.92
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D7/57/38/6/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3Dd15621aa76a9a98acd3e15f8e6a0164eb8d3725a&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Combined storage and transport cart",
+      "publication_no": "USD757386S",
+      "applicant": "PEAKLOGIX, LLC|C.R. DANIELS, INC.",
+      "application_date": "2015-11-18",
+      "publication_date": "2016-05-24",
+      "similarity": 65.91
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D5/47/97/2/USD0547972-20070807-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D5009694799b3f6acdd7a823833da741fb86932b9&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Desk with bookcase",
+      "publication_no": "USD547972S",
+      "applicant": "PFLASTER ANTIQUES, LTD.",
+      "application_date": "2006-01-05",
+      "publication_date": "2007-08-07",
+      "similarity": 65.85
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D9/45/10/6/USD0945106-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3De2da78c5c9351e94bc7d5d5a366bda1cc05dd51c&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelf organizer",
+      "publication_no": "USD945106S",
+      "applicant": "GAO, YANWEI",
+      "application_date": "2021-04-28",
+      "publication_date": "2022-03-01",
+      "similarity": 65.76
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D4/09/81/1/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D1717928b7cd9de09b5e517f2efc308c0cc9c59ce&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Roll container",
+      "publication_no": "USD409811S",
+      "applicant": "BEKAERT HANDLING & DISPLAY LTD.",
+      "application_date": "--",
+      "publication_date": "--",
+      "similarity": 65.67
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D4/71/38/1/USD0471381-20030311-D00001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D7a4205421a1d15a85872533834f4e17bc383dcf9&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Stacked shelf cart for storage and transport",
+      "publication_no": "USD471381S",
+      "applicant": "KABUSHIKI KAISHA YAMAGUCHI",
+      "application_date": "2002-05-22",
+      "publication_date": "2003-03-11",
+      "similarity": 65.47
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D6/48/15/9/USD0648159-20111108-D00003.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D027b4feb61e4d931264b33539d8f24a7eca4de05&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelving post",
+      "publication_no": "USD648159S",
+      "applicant": "CAMBRO MANUFACTURING COMPANY",
+      "application_date": "2010-02-25",
+      "publication_date": "2011-11-08",
+      "similarity": 65.45
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/12/45/69/1777358654497/USD1124569-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D145682bddf592154509e0b5238755f3183b69ab2&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Mesh cart",
+      "publication_no": "USD1124569S",
+      "applicant": "ZHENG, XIUXI",
+      "application_date": "2025-04-21",
+      "publication_date": "2026-04-28",
+      "similarity": 65.41
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/55/08/3/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D4a85eba29b44ccebb4662c3a57c6b0ce1ef2c69f&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Cart",
+      "publication_no": "USD955083S",
+      "applicant": "B-O-F CORPORATION",
+      "application_date": "2020-10-12",
+      "publication_date": "2022-06-14",
+      "similarity": 65.34
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S1/D9/11/08/4/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D0c7a52270dcbf1c6ae0eb85334fc70592f3e3cef&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Three tier storage shelf",
+      "publication_no": "USD911084S",
+      "applicant": "SABOUNJIAN, SAM C.|SABOUNJIAN, AZAD",
+      "application_date": "2019-07-30",
+      "publication_date": "2021-02-23",
+      "similarity": 65.34
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D7/34/91/4/USD0734914-20150721-D00001.PNG?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D142d31c3d9e49bf25e6060f1f3273347b4c891a9&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Portion of a rolling cart",
+      "publication_no": "USD734914S",
+      "applicant": "PRETTY STAR STORE LLC",
+      "application_date": "2014-07-28",
+      "publication_date": "2015-07-21",
+      "similarity": 65.29
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D4/24/83/6/00000004_0000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D54ac2bb0361379d7690245d9e002a3f2da0bf56a&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Display rack",
+      "publication_no": "USD424836S",
+      "applicant": "ALLTRADE TOOLS, LLC",
+      "application_date": "--",
+      "publication_date": "2000-05-16",
+      "similarity": 65.27
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/S/D1/15/60/89/1793688338942/USD1156089-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D281fa55e8e77e8a4be16ccd3c54e2d8337735165&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Clothes rack",
+      "publication_no": "USD1156089S",
+      "applicant": "ORCA (SHENZHEN) E-COMMERCE CO., LTD.",
+      "application_date": "2025-06-06",
+      "publication_date": "2026-11-03",
+      "similarity": 65.25
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D4/00/67/6/00000003_0000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3De689af072134cf4c0664f435a60c9ff5dbdab465&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelving unit",
+      "publication_no": "USD400676S",
+      "applicant": "GOOD, GLENDON, ROBERT",
+      "application_date": "--",
+      "publication_date": "--",
+      "similarity": 65.19
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/D8/78/70/0/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1795544118%26q-key-time%3D1795511718%3B1795544118%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-cache-control%3Bresponse-expires%26q-signature%3D551a25f544a1bd8122b7b3cbd55966ac21991c15&response-cache-control=no-cache&response-expires=Tue%2C%2024%20Nov%202026%2018%3A15%3A18%20GMT",
+      "title": "Combined shelving unit and storage rack",
+      "publication_no": "USD878700S",
+      "applicant": "ATLANTIC REPRESENTATIONS, INC.",
+      "application_date": "2018-05-22",
+      "publication_date": "2020-03-17",
+      "similarity": 65.17
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S1/D1/11/30/51/1770719675910/USD1113051-D00002.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D113f7935e627ed3823325e53faf5de84142d1669&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Trolley cart",
+      "publication_no": "USD1113051S",
+      "applicant": "SHENZHEN YIHONG TECHNOLOGY CO., LTD.",
+      "application_date": "2024-02-02",
+      "publication_date": "2026-02-10",
+      "similarity": 65.04
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/14/77/63/1789457448689/USD1147763-D00001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dde8dc5a140f135b75b2975b5efbc03cc707f7f11&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelf assembly",
+      "publication_no": "USD1147763S",
+      "applicant": "NICKOLAS BRANDS, LLC",
+      "application_date": "2024-11-26",
+      "publication_date": "2026-09-15",
+      "similarity": 64.92
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/D6/30/81/3/USD0630813-20110111-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D15dee01b7565d7360fd2f3f5b26ec7a0bb809716&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Multiple tier over the sink dish rack",
+      "publication_no": "USD630813S",
+      "applicant": "TABLETOPS UNLIMITED, INC.",
+      "application_date": "2010-07-16",
+      "publication_date": "2011-01-11",
+      "similarity": 64.91
+    },
+    {
+      "photo": "https://data-fulltext-image-thumbnail.zhihuiya.com/US/S/D1/12/99/48/1781590147070/USD1129948-D00008.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1795511718%3B1796116518%26q-key-time%3D1795511718%3B1796116518%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D729a1a4cb70ef1de5c949ce0984ac4eb70a526fe&response-expires=Tue%2C%2001%20Dec%202026%2009%3A15%3A18%20GMT",
+      "title": "Shelf plate for a storage rack",
+      "publication_no": "USD1129948S",
+      "applicant": "RAPYUTA ROBOTICS CO., LTD.",
+      "application_date": "2023-10-04",
+      "publication_date": "2026-06-16",
+      "similarity": 64.91
+    }
+  ]
+}

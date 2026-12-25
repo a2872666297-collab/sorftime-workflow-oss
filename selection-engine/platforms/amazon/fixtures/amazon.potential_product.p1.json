@@ -1,0 +1,837 @@
+{
+  "doc": {
+    "page": "Current page number.",
+    "page_count": "Total number of pages.",
+    "products": "Array of product items. Each item contains the following fields:",
+    "products[].asin": "Product ASIN.",
+    "products[].parent_asin": "Parent ASIN; null if no variants.",
+    "products[].title": "Product title.",
+    "products[].sub_title": "Product subtitle; null if no subtitle.",
+    "products[].brand": "Brand name.",
+    "products[].main_image": "Array of main image URLs.",
+    "products[].price": "Actual selling price. (USD).Value -1: no data for that period.",
+    "products[].list_price": "Original crossed-out price. (USD).Value -1: no data for that period.",
+    "products[].coupon": "Coupon discount. Positive value = amount off(local currency); negative value = percentage discount.Value -1: no data for that period.",
+    "products[].monthly_sales_volume": "Estimated monthly sales volume.Value -1: no data for that period.",
+    "products[].monthly_sales_amount": "Estimated monthly sales revenue. (USD).Value -1: no data for that period.",
+    "products[].yearly_sales_volume": "Estimated annual sales volume.Value -1: no data for that period.",
+    "products[].ratings": "Star rating, out of 5 points.",
+    "products[].rating_count": "Total review count.",
+    "products[].a_plus": "Whether A+ content page exists.",
+    "products[].has_video": "Whether main image video exists.",
+    "products[].has_brand_store": "Whether brand flagship store exists.",
+    "products[].badges": "Amazon badges displayed on the product, e.g. [\"Best Seller\", \"Amazon's Choice\", \"New Release\", \"Deal\", \"Lowest price\"]. Empty array if the product has no badge.",
+    "products[].variation_count": "Number of product variants.",
+    "products[].seller_count": "Number of sellers.",
+    "products[].buybox_seller": "Name of buy box owner.",
+    "products[].online_date": "Launch date, format yyyy-MM-dd.",
+    "products[].category": "Main category, structured {name, node_id}. (Array: [category name, node_id])",
+    "products[].sub_category": "Subcategory, structured {name, node_id, rank}.",
+    "products[].subcategory_rank": "Product sales rank within subcategory.",
+    "products[].peak_season": "Peak selling months, format \"January, February, March\"; null if no obvious peak season."
+  },
+  "page": 1,
+  "page_count": 178,
+  "data": [
+    {
+      "asin": "B0B5DH8499",
+      "parent_asin": "B0B5DH8499",
+      "title": "Nicunom 2 Pack Stackable Plastic Storage Bins Open Front, Clear Pantry Organizer Bin Household Food Storage Bin for Kitchen Countertops Cabinet Shelf",
+      "sub_title": "",
+      "brand": "Nicunom",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41jQTI6Lx6L.jpg",
+      "price": 24.99,
+      "list_price": 26.99,
+      "coupon": 0,
+      "monthly_sales_volume": 61,
+      "monthly_sales_amount": 1524.39,
+      "yearly_sales_volume": 1130,
+      "ratings": 4.6,
+      "rating_count": 171,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 0,
+      "seller_count": 2,
+      "buybox_seller": "Nicunom",
+      "online_date": "2022-06-29",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          2034,
+          "20261016"
+        ]
+      ],
+      "subcategory_rank": 89229,
+      "peak_season": null
+    },
+    {
+      "asin": "B0BK2JWBM6",
+      "parent_asin": "B0F4X9ZSKK",
+      "title": "iDesign 4-Piece Plastic Organizer Bin Set, Clear",
+      "sub_title": "Two 10” x 8” x 5” Bins, Two 10” x 4” x 5” Bins, For Pantry and Cabinet Organization, Made in the USA",
+      "brand": "iDesign",
+      "main_image": "https://m.media-amazon.com/images/I/71nIDvogJ0L.jpg",
+      "price": 32.49,
+      "list_price": 47.99,
+      "coupon": 0,
+      "monthly_sales_volume": 58,
+      "monthly_sales_amount": 1884.42,
+      "yearly_sales_volume": 1090,
+      "ratings": 4.5,
+      "rating_count": 62,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 2,
+      "seller_count": 1,
+      "buybox_seller": "Amazon",
+      "online_date": "2022-12-10",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          2186,
+          "20261015"
+        ]
+      ],
+      "subcategory_rank": 110850,
+      "peak_season": null
+    },
+    {
+      "asin": "B09B6Y37ZY",
+      "parent_asin": "B0CNR84NTX",
+      "title": "KNNRIIM 8Pcs Drawer Dividers, 12.6” x 2.76”, Thick, DIY Organizer Separator, Large Adjustable Dresser Drawer Organizer for Clothes, Bedroom, Bathroom, Kitchen Cutlery, Desk, Office Storage",
+      "sub_title": "",
+      "brand": "KNNRIIM",
+      "main_image": "https://m.media-amazon.com/images/I/51GLF+nQ9fL.jpg",
+      "price": 17.89,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 206,
+      "monthly_sales_amount": 3685.34,
+      "yearly_sales_volume": 1463,
+      "ratings": 3.8,
+      "rating_count": 325,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 9,
+      "seller_count": 1,
+      "buybox_seller": "KnnRiim",
+      "online_date": "2021-10-10",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Clothes Drawer Organizers",
+          "3744461",
+          168,
+          "20261119"
+        ]
+      ],
+      "subcategory_rank": 248673,
+      "peak_season": null
+    },
+    {
+      "asin": "B0BNTFYFF3",
+      "parent_asin": "B0BNTQ544R",
+      "title": "White Marble Kitchen Sponge Holder, Modern Kitchen Sink Caddy with Drain Tray",
+      "sub_title": "",
+      "brand": "Essentra Home",
+      "main_image": "https://m.media-amazon.com/images/I/31cL2IkQQgL.jpg",
+      "price": 20.44,
+      "list_price": 20.44,
+      "coupon": 0,
+      "monthly_sales_volume": 69,
+      "monthly_sales_amount": 1410.36,
+      "yearly_sales_volume": 1152,
+      "ratings": 4.5,
+      "rating_count": 227,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 1,
+      "seller_count": 3,
+      "buybox_seller": "Essentra Home",
+      "online_date": "2023-04-15",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          2869,
+          "20261123"
+        ]
+      ],
+      "subcategory_rank": 162576,
+      "peak_season": null
+    },
+    {
+      "asin": "B0B47VZK3B",
+      "parent_asin": "B0D7GG6HDQ",
+      "title": "Sorbus Fridge Organizers and Storage, Clear Plastic Bins (Large, 8 Pack)",
+      "sub_title": "Easy-access organization for freezers, shelves, drawers, closets and pantries; supports sorting and visibility.",
+      "brand": "Sorbus",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41ihBC3v-cL.jpg",
+      "price": 33.29,
+      "list_price": 41.99,
+      "coupon": 0,
+      "monthly_sales_volume": 1158,
+      "monthly_sales_amount": 38549.82,
+      "yearly_sales_volume": 11471,
+      "ratings": 4.8,
+      "rating_count": 3397,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 9,
+      "seller_count": 5,
+      "buybox_seller": "SELL BELOW COST",
+      "online_date": "2022-06-16",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          188,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 11167,
+      "peak_season": null
+    },
+    {
+      "asin": "B0BMP556N1",
+      "parent_asin": "B0BMP556N1",
+      "title": "Yesland 60 Pack Clear Box for 5.5'x4.25' Greeting Cards, 6 x 4.75 x 1 Inch Plastic Storage Organizer - Fits Standard Card Envelopes, Rectangle Photo Box Cases for Small Business & Stationery",
+      "sub_title": "",
+      "brand": "Yesland",
+      "main_image": "https://m.media-amazon.com/images/I/41zQLy1Xl7L.jpg",
+      "price": 21.98,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 138,
+      "monthly_sales_amount": 3033.24,
+      "yearly_sales_volume": 1127,
+      "ratings": 4.1,
+      "rating_count": 108,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 0,
+      "seller_count": 1,
+      "buybox_seller": "Yesland",
+      "online_date": "2023-01-13",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Card Boxes",
+          "16961051011",
+          73,
+          "20261113"
+        ]
+      ],
+      "subcategory_rank": 172014,
+      "peak_season": null
+    },
+    {
+      "asin": "B0BK2N32H8",
+      "parent_asin": "B0CJ5X8LW3",
+      "title": "Bag Well Sealable Bag Holder for Gallon and Quart Size Food Storage Bags",
+      "sub_title": "Keeps bags open with both hands free, speeds up filling for meal prep or leftovers, folds flat to save kitchen space",
+      "brand": "Bagwell",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/311PgNAyH7L.jpg",
+      "price": 10.99,
+      "list_price": 10.99,
+      "coupon": 0,
+      "monthly_sales_volume": 117,
+      "monthly_sales_amount": 1285.83,
+      "yearly_sales_volume": 2316,
+      "ratings": 4.3,
+      "rating_count": 2367,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 5,
+      "seller_count": 1,
+      "buybox_seller": "Dial Industries",
+      "online_date": "2023-04-19",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          1147,
+          "20261119"
+        ]
+      ],
+      "subcategory_rank": 58460,
+      "peak_season": null
+    },
+    {
+      "asin": "B08PCQLJR2",
+      "parent_asin": "B08PCPN1QR",
+      "title": "OwlGift Freestanding Modern Napkin Holder w/Golden Turquoise Metal Leaf & Brown Wooden Base Design, Tabletop Tissue Dispenser, Napkin Storage Organizer",
+      "sub_title": "",
+      "brand": "Owlgift",
+      "main_image": "https://m.media-amazon.com/images/I/81gkAZuENGL.jpg",
+      "price": 17.99,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 65,
+      "monthly_sales_amount": 1169.35,
+      "yearly_sales_volume": 1401,
+      "ratings": 4.4,
+      "rating_count": 296,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 3,
+      "seller_count": 1,
+      "buybox_seller": "OwlGift",
+      "online_date": "2021-01-14",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Napkin Holders",
+          "16439901",
+          427,
+          "20261025"
+        ]
+      ],
+      "subcategory_rank": 136517,
+      "peak_season": null
+    },
+    {
+      "asin": "B0HDC3J54K",
+      "parent_asin": "B0HDBX425P",
+      "title": "Stainless Steel Utensil Holder with 1.5mm Non-Slip Silicone Base, Open-Front Kitchen Utensil Organizer for Spoons Spatulas Ladles Tongs Whisks, 3.9 x 4.9 Inch Countertop Crock, 1 Pack",
+      "sub_title": "",
+      "brand": "sooshoom",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61k1anvQb3L._AC_SL1254_.jpg",
+      "price": 15.99,
+      "list_price": 15.99,
+      "coupon": 0,
+      "monthly_sales_volume": 602,
+      "monthly_sales_amount": 9625.98,
+      "yearly_sales_volume": 0,
+      "ratings": 3.7,
+      "rating_count": 15,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 5,
+      "seller_count": 1,
+      "buybox_seller": "Sooshoom",
+      "online_date": "2026-08-13",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          331,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 18068,
+      "peak_season": null
+    },
+    {
+      "asin": "B088FHMJN8",
+      "parent_asin": "B09ZV2FZ3X",
+      "title": "100 Pack Watermelon Nets, Reusable Hanging Melon Support Nets",
+      "sub_title": "Melon Hammocks Cradles Fruit Watermelon Net Bag for Watermelon Honeydew Melon Cucumbers",
+      "brand": "Iceyyyy",
+      "main_image": "https://m.media-amazon.com/images/I/51evt8Nj1XL.jpg",
+      "price": 15.99,
+      "list_price": 15.99,
+      "coupon": 0,
+      "monthly_sales_volume": 115,
+      "monthly_sales_amount": 1838.85,
+      "yearly_sales_volume": 8718,
+      "ratings": 4.2,
+      "rating_count": 1089,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 3,
+      "seller_count": 1,
+      "buybox_seller": "iceyyyy",
+      "online_date": "2020-07-02",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          1484,
+          "20261029"
+        ]
+      ],
+      "subcategory_rank": 71099,
+      "peak_season": null
+    },
+    {
+      "asin": "B0C1BRVSGT",
+      "parent_asin": "B0BQ9BH2TJ",
+      "title": "Black 6 Drawer Dresser, Wooden Storage Chest of 6 Drawers, Vertical Large Capacity Clothing Storage Organizer, Tall Dressers for Bedroom, Hallway, Entryway",
+      "sub_title": "",
+      "brand": "Hasuit",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71ESQKXQ-AL._AC_SL1500_.jpg",
+      "price": 149.97,
+      "list_price": 149.97,
+      "coupon": 15,
+      "monthly_sales_volume": 68,
+      "monthly_sales_amount": 9177.96,
+      "yearly_sales_volume": 1093,
+      "ratings": 4,
+      "rating_count": 443,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 2,
+      "seller_count": 1,
+      "buybox_seller": "Hasuit Direct",
+      "online_date": "2023-04-04",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Dressers & Chests of Drawers",
+          "3733261",
+          855,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 616268,
+      "peak_season": null
+    },
+    {
+      "asin": "B07FRVZSR1",
+      "parent_asin": "B0BW13XTMD",
+      "title": "Whrsinlor Wall Mount Heavy Duty Double Utility Tools Hooks with Anti-Slip Coating for Garage Storage Organizer Shovels Chair Hose, 4 Pack 5 Inches Garage Hooks…",
+      "sub_title": "",
+      "brand": "Whrsinlor",
+      "main_image": "https://m.media-amazon.com/images/I/61Vau6mlNTL.jpg",
+      "price": 15.99,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 11,
+      "monthly_sales_amount": 175.89,
+      "yearly_sales_volume": 205,
+      "ratings": 4.8,
+      "rating_count": 134,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 1,
+      "seller_count": 1,
+      "buybox_seller": "Whrsinlor",
+      "online_date": "2018-08-26",
+      "category": [
+        "Tools & Home Improvement",
+        "hi"
+      ],
+      "sub_category": [
+        [
+          "Hooks",
+          "303691011",
+          594,
+          "00010101"
+        ]
+      ],
+      "subcategory_rank": 386085,
+      "peak_season": null
+    },
+    {
+      "asin": "B084BRWRB8",
+      "parent_asin": "B0DP9S8D4V",
+      "title": "iDesign XL Tea Bag Organizer Drawer, Clear, 4-Section",
+      "sub_title": "For Counter, Storage Drawer for Cabinet, Giftable, For Tea Lovers, Multi Use Storage",
+      "brand": "iDesign",
+      "main_image": "https://m.media-amazon.com/images/I/41rsN8pSMwL.jpg",
+      "price": 16.39,
+      "list_price": 19.29,
+      "coupon": 0,
+      "monthly_sales_volume": 593,
+      "monthly_sales_amount": 9719.27,
+      "yearly_sales_volume": 4545,
+      "ratings": 4.8,
+      "rating_count": 1518,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 3,
+      "seller_count": 2,
+      "buybox_seller": "Amazon",
+      "online_date": "2020-02-06",
+      "category": [
+        "Tools & Home Improvement",
+        "hi"
+      ],
+      "sub_category": [
+        [
+          "Home Storage & Organization (Tools & Home Improvement)",
+          "13400631",
+          187,
+          "20261123"
+        ]
+      ],
+      "subcategory_rank": 10027,
+      "peak_season": null
+    },
+    {
+      "asin": "B081D2XSQG",
+      "parent_asin": "B0951VF8G4",
+      "title": "siduater Valet Tray Desktop Storage Organizer – Vegan Leather Catchall Bedside Vanity Tray Nightstand Caddy Holder for Remote Controller, Watch, Keys, Phone, Wallet, Coin, Jewelry (Orange/Black)",
+      "sub_title": "",
+      "brand": "siduater",
+      "main_image": "https://m.media-amazon.com/images/I/612glFTOGJL.jpg",
+      "price": 11.99,
+      "list_price": 0,
+      "coupon": 1.2,
+      "monthly_sales_volume": 112,
+      "monthly_sales_amount": 1208.48,
+      "yearly_sales_volume": 1641,
+      "ratings": 4.5,
+      "rating_count": 422,
+      "a_plus": false,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 26,
+      "seller_count": 1,
+      "buybox_seller": "Avecell",
+      "online_date": "2019-11-26",
+      "category": [
+        "Clothing, Shoes & Jewelry",
+        "fashion"
+      ],
+      "sub_category": [
+        [
+          "Jewelry Trays",
+          "16350351",
+          216,
+          "20261117"
+        ]
+      ],
+      "subcategory_rank": 151955,
+      "peak_season": null
+    },
+    {
+      "asin": "B0BF8CF8P7",
+      "parent_asin": "B09XTFBMVD",
+      "title": "SIBAO Kitchen Cabinet Storage Shelf Rack/Plastic Feet - (13.1 x 10.2 Inch) - Steel Metal - Rust Resistant Finish - Cups, Dishes, Cabinet & Pantry Organization (2, White)",
+      "sub_title": "",
+      "brand": "SIBAO",
+      "main_image": "https://m.media-amazon.com/images/I/51sbDyxkf8L.jpg",
+      "price": 23.99,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 406,
+      "monthly_sales_amount": 9739.94,
+      "yearly_sales_volume": 4000,
+      "ratings": 4.6,
+      "rating_count": 467,
+      "a_plus": false,
+      "has_video": false,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 6,
+      "seller_count": 1,
+      "buybox_seller": "SIBAO",
+      "online_date": "2022-11-07",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          676,
+          "20261029"
+        ]
+      ],
+      "subcategory_rank": 47652,
+      "peak_season": null
+    },
+    {
+      "asin": "B0841Z33QD",
+      "parent_asin": "B08QWZ4Z94",
+      "title": "Foundations Wall-Mounted Diaper Organizer for Daycares, Natural",
+      "sub_title": "3 Large & 8 Small Storage Compartments, Natural Wood Construction, Maximum Durability",
+      "brand": "Foundations",
+      "main_image": "https://m.media-amazon.com/images/I/71wjaF1GnlL._SL1500_.jpg",
+      "price": 249.99,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 52,
+      "monthly_sales_amount": 12999.48,
+      "yearly_sales_volume": 605,
+      "ratings": 4.6,
+      "rating_count": 54,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 2,
+      "seller_count": 1,
+      "buybox_seller": "Foundations Childrens Products",
+      "online_date": "2020-03-15",
+      "category": [
+        "Baby",
+        "baby-products"
+      ],
+      "sub_category": [
+        [
+          "Diaper Stackers & Caddies",
+          "166769011",
+          379,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 54918,
+      "peak_season": null
+    },
+    {
+      "asin": "B0BXXKHWVR",
+      "parent_asin": "B0BG75X7TC",
+      "title": "ANBOXIT Appliance Slider, Wooden Sliding Tray for Coffee Maker",
+      "sub_title": "Coffee Pot Slider for Counter, Kitchen Caddy Rolling Tray (Rustic Brown- Wide)",
+      "brand": "ANBOXIT",
+      "main_image": "https://m.media-amazon.com/images/I/41gYCJdRPRL.jpg",
+      "price": 25.49,
+      "list_price": 29.99,
+      "coupon": 0,
+      "monthly_sales_volume": 981,
+      "monthly_sales_amount": 25005.69,
+      "yearly_sales_volume": 11839,
+      "ratings": 4.5,
+      "rating_count": 1082,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 4,
+      "seller_count": 4,
+      "buybox_seller": "ANBOXIT Direct",
+      "online_date": "2023-06-05",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          162,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 9951,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CFH9GLR3",
+      "parent_asin": "B0D2XKRJKY",
+      "title": "Jaffzora Extra Large Makeup Bag,4 in 1 Cosmetic Storage Organizer Travel Case with 3 Detachable Pouches and Dividers,Pink",
+      "sub_title": "",
+      "brand": "Jaffzora",
+      "main_image": "https://m.media-amazon.com/images/I/71K4RU3R-ML.jpg",
+      "price": 32.79,
+      "list_price": 40.99,
+      "coupon": 0,
+      "monthly_sales_volume": 270,
+      "monthly_sales_amount": 8853.3,
+      "yearly_sales_volume": 2857,
+      "ratings": 4.5,
+      "rating_count": 353,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 2,
+      "seller_count": 1,
+      "buybox_seller": "JAFFZORA US",
+      "online_date": "1970-01-01",
+      "category": [
+        "Beauty & Personal Care",
+        "beauty"
+      ],
+      "sub_category": [
+        [
+          "Cosmetic Bags",
+          "11062771",
+          600,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 49554,
+      "peak_season": null
+    },
+    {
+      "asin": "B0HDJQ19YD",
+      "parent_asin": "B0HDJRZ7DZ",
+      "title": "2 In 1 Multi-functional Kitchen Utensil Holder, Heavy Duty Stainless Steel Pot Lid & Spoon Rack Space-Saving Vertical Stand for Spatulas, Tongs, Ladles, Countertop Organizer，2 Psc",
+      "sub_title": "",
+      "brand": "Generic",
+      "main_image": "https://m.media-amazon.com/images/I/515yT3+ikUL.jpg",
+      "price": 19.99,
+      "list_price": 0,
+      "coupon": 2,
+      "monthly_sales_volume": 2708,
+      "monthly_sales_amount": 48716.92,
+      "yearly_sales_volume": 5334,
+      "ratings": 3,
+      "rating_count": 48,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 3,
+      "seller_count": 1,
+      "buybox_seller": "HJYang",
+      "online_date": "2026-08-09",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Utensil Crocks",
+          "16188247011",
+          5,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 3911,
+      "peak_season": null
+    },
+    {
+      "asin": "B0BRQDZHF2",
+      "parent_asin": "B0BRQCS4KM",
+      "title": "Panana Dresser for Bedroom with 4/5 Drawers, Wooden Chest of Drawers, Storage Organizer Unit Dressers for Bedroom, Living Room, Hallway, Nursery (Black, 5 Drawer)",
+      "sub_title": "",
+      "brand": "Panana",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71PKMdZRcUL._AC_SL1500_.jpg",
+      "price": 130.99,
+      "list_price": 130.99,
+      "coupon": 0,
+      "monthly_sales_volume": 9,
+      "monthly_sales_amount": 1178.91,
+      "yearly_sales_volume": 348,
+      "ratings": 4.2,
+      "rating_count": 152,
+      "a_plus": false,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 2,
+      "seller_count": 2,
+      "buybox_seller": "Panana Home",
+      "online_date": "2023-02-05",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Dressers & Chests of Drawers",
+          "3733261",
+          782,
+          "20261123"
+        ]
+      ],
+      "subcategory_rank": 553092,
+      "peak_season": null
+    }
+  ]
+}

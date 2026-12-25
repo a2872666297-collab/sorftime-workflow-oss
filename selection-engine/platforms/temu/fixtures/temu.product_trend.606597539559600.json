@@ -1,0 +1,62 @@
+{
+  "doc": {
+    "product_id": "Temu product ID.",
+    "sale_count_trend": "Monthly sales count trend, flat alternating array: [month, value, month, value, ...]; null indicates missing data for that month.",
+    "cumulative_sale_count_trend": "Cumulative sales count trend, flat alternating array: [month, value, month, value, ...]; null indicates missing data for that month.",
+    "sale_amount_trend": "Monthly sales amount trend, flat alternating array: [month, value, month, value, ...]; null indicates missing data for that month.",
+    "avg_price_trend": "Average price trend, flat alternating array: [month, value, month, value, ...], value in USD / the site's local currency (main currency unit, not cents); null indicates missing data for that month.",
+    "review_count_trend": "Review count trend, flat alternating array: [month, value, month, value, ...]; null indicates missing data for that month.",
+    "star_trend": "Star rating trend, flat alternating array: [month, value, month, value, ...]; null indicates missing data for that month."
+  },
+  "data": {
+    "product_id": "606597539559600",
+    "sale_count_trend": [
+      "2026-09",
+      null,
+      "2026-10",
+      9000,
+      "2026-11",
+      34100
+    ],
+    "cumulative_sale_count_trend": [
+      "2026-09",
+      null,
+      "2026-10",
+      20000,
+      "2026-11",
+      50000
+    ],
+    "sale_amount_trend": [
+      "2026-09",
+      null,
+      "2026-10",
+      20520,
+      "2026-11",
+      76384
+    ],
+    "avg_price_trend": [
+      "2026-09",
+      null,
+      "2026-10",
+      2.28,
+      "2026-11",
+      2.24
+    ],
+    "review_count_trend": [
+      "2026-09",
+      null,
+      "2026-10",
+      9,
+      "2026-11",
+      99
+    ],
+    "star_trend": [
+      "2026-09",
+      null,
+      "2026-10",
+      4.7,
+      "2026-11",
+      4.8
+    ]
+  }
+}

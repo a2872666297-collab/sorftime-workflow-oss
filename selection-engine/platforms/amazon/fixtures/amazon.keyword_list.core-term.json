@@ -1,0 +1,442 @@
+{
+  "doc": {
+    "keyword": "The trending keyword text.",
+    "keyword_cn": "Chinese translation of the keyword.",
+    "data_update_time": "Data update time of this keyword, in yyyyMMdd format.",
+    "weekly_search_rank": "Weekly search-volume rank.",
+    "search_volume_30d": "Search volume in the last 30 days.",
+    "purchase_volume_after_search_90d": "Purchase volume after searching this keyword in the last 90 days; -1 means no data.",
+    "click_volume_90d": "Click volume in the last 90 days; currently only supported for the US site, shown as -1 when no value.",
+    "search_conversion_rate_90d": "Search conversion rate in the last 90 days; currently only supported for the US site, shown as -1 when no value.",
+    "click_conversion_rate_90d": "Click conversion rate in the last 90 days; currently only supported for the US site, shown as -1 when no value.",
+    "cpc_exact_bid": "Reference CPC exact bid value, in the site's local currency (e.g. USD for the US site), main currency unit, not cents.",
+    "cpc_exact_bid_range": "CPC exact bid range array, [min, max], in the site's local currency (e.g. USD for the US site), main currency unit, not cents.",
+    "top3_product_click_share": "Click-share of the top 3 products in the search results (percentage).",
+    "top3_product_conversion_share": "Conversion-share of the top 3 products in the search results (percentage).",
+    "peak_season": "Peak-season months of search volume; \"均衡\" means no obvious peak throughout the year.",
+    "keyword_category": "Keyword classification, used to identify the intent expressed in search terms; multiple classifications separated by English commas; returns an empty string when no classification is present. The values and concatenation order are the same as the input parameters in this section.",
+    "theoretical_acos_90d": "Theoretical ACOS (percentage) over the last 90 days, derived from the recommended CPC bid, the 90-day click conversion rate and the average price of the top 3 pages of search results. This is a theoretical value and may vary across products. Only available on the US site; other sites return -1."
+  },
+  "data": [
+    {
+      "keyword": "needoh",
+      "keyword_cn": "尼多",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 1,
+      "search_volume_30d": 2997099,
+      "purchase_volume_after_search_90d": 5279813,
+      "click_volume_90d": 93756,
+      "search_conversion_rate_90d": 0.47,
+      "click_conversion_rate_90d": 1.78,
+      "cpc_exact_bid": 0.66,
+      "cpc_exact_bid_range": [
+        0.46,
+        0.79
+      ],
+      "top3_product_click_share": 53.94,
+      "top3_product_conversion_share": 7.52,
+      "peak_season": "3月, 4月, 5月, 6月",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": 264.09
+    },
+    {
+      "keyword": "toilet paper",
+      "keyword_cn": "厕纸",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 3,
+      "search_volume_30d": 2934805,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 1.5,
+      "cpc_exact_bid_range": [
+        1,
+        1.88
+      ],
+      "top3_product_click_share": 27.31,
+      "top3_product_conversion_share": 24.52,
+      "peak_season": "均衡",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "christmas decorations",
+      "keyword_cn": "圣诞装饰品",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 4,
+      "search_volume_30d": 2602737,
+      "purchase_volume_after_search_90d": 585754,
+      "click_volume_90d": 10918,
+      "search_conversion_rate_90d": 0.35,
+      "click_conversion_rate_90d": 1.86,
+      "cpc_exact_bid": 0.8,
+      "cpc_exact_bid_range": [
+        0.51,
+        1.07
+      ],
+      "top3_product_click_share": 7.53,
+      "top3_product_conversion_share": 6.88,
+      "peak_season": "11月, 12月, 10月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": 338.13
+    },
+    {
+      "keyword": "squishy",
+      "keyword_cn": "黏糊糊糊的",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 6,
+      "search_volume_30d": 2870939,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 0.64,
+      "cpc_exact_bid_range": [
+        0.43,
+        0.86
+      ],
+      "top3_product_click_share": 13.13,
+      "top3_product_conversion_share": 7.24,
+      "peak_season": "4月, 5月, 6月, 7月, 8月, 9月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "advent calendar 2026",
+      "keyword_cn": "2026年降临节日历",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 7,
+      "search_volume_30d": 2397160,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 0.62,
+      "cpc_exact_bid_range": [
+        0.45,
+        0.79
+      ],
+      "top3_product_click_share": 19.51,
+      "top3_product_conversion_share": 1.53,
+      "peak_season": "9月, 10月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "paper towels",
+      "keyword_cn": "纸巾",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 8,
+      "search_volume_30d": 2887802,
+      "purchase_volume_after_search_90d": 3398883,
+      "click_volume_90d": 1539985,
+      "search_conversion_rate_90d": 20.51,
+      "click_conversion_rate_90d": 45.31,
+      "cpc_exact_bid": 1.09,
+      "cpc_exact_bid_range": [
+        0.92,
+        1.22
+      ],
+      "top3_product_click_share": 31.39,
+      "top3_product_conversion_share": 28.01,
+      "peak_season": "4月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": 7.2
+    },
+    {
+      "keyword": "ps5",
+      "keyword_cn": "PS5",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 9,
+      "search_volume_30d": 2415386,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 0.72,
+      "cpc_exact_bid_range": [
+        0.5,
+        1.03
+      ],
+      "top3_product_click_share": 60.94,
+      "top3_product_conversion_share": 41.54,
+      "peak_season": "11月, 12月",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "aa batteries",
+      "keyword_cn": "AA 电池",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 11,
+      "search_volume_30d": 2826493,
+      "purchase_volume_after_search_90d": 1542377,
+      "click_volume_90d": 712378,
+      "search_conversion_rate_90d": 21.95,
+      "click_conversion_rate_90d": 46.19,
+      "cpc_exact_bid": 3.12,
+      "cpc_exact_bid_range": [
+        1.59,
+        4.2
+      ],
+      "top3_product_click_share": 45.98,
+      "top3_product_conversion_share": 35.94,
+      "peak_season": "11月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": 33.26
+    },
+    {
+      "keyword": "elf",
+      "keyword_cn": "小精灵",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 12,
+      "search_volume_30d": 1700243,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 0.53,
+      "cpc_exact_bid_range": [
+        0.33,
+        0.66
+      ],
+      "top3_product_click_share": 82.28,
+      "top3_product_conversion_share": 0,
+      "peak_season": "11月, 12月",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "g",
+      "keyword_cn": "G",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 13,
+      "search_volume_30d": 1811788,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 0.75,
+      "cpc_exact_bid_range": [
+        0.56,
+        0.94
+      ],
+      "top3_product_click_share": 91.44,
+      "top3_product_conversion_share": 0,
+      "peak_season": "11月, 12月",
+      "keyword_category": "其他",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "ipad",
+      "keyword_cn": "iPad",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 14,
+      "search_volume_30d": 2719140,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 1.24,
+      "cpc_exact_bid_range": [
+        0.93,
+        1.77
+      ],
+      "top3_product_click_share": 45.73,
+      "top3_product_conversion_share": 25.79,
+      "peak_season": "均衡",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "iphone 18 pro max case",
+      "keyword_cn": "iPhone 18 Pro Max手机壳",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 16,
+      "search_volume_30d": 2812824,
+      "purchase_volume_after_search_90d": 1945024,
+      "click_volume_90d": 147342,
+      "search_conversion_rate_90d": 1.83,
+      "click_conversion_rate_90d": 7.58,
+      "cpc_exact_bid": 3.1,
+      "cpc_exact_bid_range": [
+        1.75,
+        3.88
+      ],
+      "top3_product_click_share": 11.65,
+      "top3_product_conversion_share": 8.67,
+      "peak_season": "9月, 10月",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "medicube",
+      "keyword_cn": "医科",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 18,
+      "search_volume_30d": 2616868,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 0.76,
+      "cpc_exact_bid_range": [
+        0.51,
+        0.97
+      ],
+      "top3_product_click_share": 22.94,
+      "top3_product_conversion_share": 20.99,
+      "peak_season": "7月",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "magnesium glycinate",
+      "keyword_cn": "甘氨酸镁",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 20,
+      "search_volume_30d": 2739752,
+      "purchase_volume_after_search_90d": 2550271,
+      "click_volume_90d": 535930,
+      "search_conversion_rate_90d": 8.35,
+      "click_conversion_rate_90d": 21.01,
+      "cpc_exact_bid": 3.67,
+      "cpc_exact_bid_range": [
+        2.3,
+        4.36
+      ],
+      "top3_product_click_share": 28.39,
+      "top3_product_conversion_share": 22.32,
+      "peak_season": "12月, 1月, 5月, 7月, 8月, 9月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "kindle",
+      "keyword_cn": "点燃",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 21,
+      "search_volume_30d": 2620780,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 0.56,
+      "cpc_exact_bid_range": [
+        0.33,
+        0.7
+      ],
+      "top3_product_click_share": 46.55,
+      "top3_product_conversion_share": 22.04,
+      "peak_season": "均衡",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "lego",
+      "keyword_cn": "乐高",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 22,
+      "search_volume_30d": 2305961,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 0.82,
+      "cpc_exact_bid_range": [
+        0.48,
+        0.99
+      ],
+      "top3_product_click_share": 11.7,
+      "top3_product_conversion_share": 9.99,
+      "peak_season": "11月",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "toothpaste",
+      "keyword_cn": "牙膏",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 23,
+      "search_volume_30d": 2675768,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 3.2,
+      "cpc_exact_bid_range": [
+        1.78,
+        4
+      ],
+      "top3_product_click_share": 18.6,
+      "top3_product_conversion_share": 18.71,
+      "peak_season": "10月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "airpods",
+      "keyword_cn": "AirPods",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 24,
+      "search_volume_30d": 2531613,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 1.35,
+      "cpc_exact_bid_range": [
+        0.89,
+        1.88
+      ],
+      "top3_product_click_share": 61.66,
+      "top3_product_conversion_share": 56.84,
+      "peak_season": "11月",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "aaa batteries",
+      "keyword_cn": "aaa 电池",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 26,
+      "search_volume_30d": 2628724,
+      "purchase_volume_after_search_90d": 1300701,
+      "click_volume_90d": 611754,
+      "search_conversion_rate_90d": 23.96,
+      "click_conversion_rate_90d": 47.03,
+      "cpc_exact_bid": 2.46,
+      "cpc_exact_bid_range": [
+        1.63,
+        2.92
+      ],
+      "top3_product_click_share": 47.28,
+      "top3_product_conversion_share": 38.97,
+      "peak_season": "9月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": 25.75
+    },
+    {
+      "keyword": "owala",
+      "keyword_cn": "奥瓦拉",
+      "data_update_time": "20261117",
+      "weekly_search_rank": 27,
+      "search_volume_30d": 2649987,
+      "purchase_volume_after_search_90d": -1,
+      "click_volume_90d": 0,
+      "search_conversion_rate_90d": -1,
+      "click_conversion_rate_90d": -1,
+      "cpc_exact_bid": 2.05,
+      "cpc_exact_bid_range": [
+        1.54,
+        2.56
+      ],
+      "top3_product_click_share": 29.77,
+      "top3_product_conversion_share": 6.64,
+      "peak_season": "9月",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    }
+  ]
+}

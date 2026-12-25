@@ -1,0 +1,48 @@
+{
+ "doc": {
+  "item_index": "Sequence number of the current reply.",
+  "item_total": "Total number of replies.",
+  "comment_id": "Reply ID (t1_ prefixed).",
+  "parent_comment_id": "Parent ID; the post ID (t3_ prefixed) for direct replies to the post, or the parent reply ID (t1_ prefixed) for nested replies.",
+  "author": "Username of the reply author.",
+  "content": "Reply content.",
+  "content_resource": "Reply image URL; null when unavailable.",
+  "like_count": "Number of likes.",
+  "published_time": "Reply publish time."
+ },
+ "data": [
+  {
+   "item_index": 1,
+   "item_total": 3,
+   "comment_id": "t1_o1lnhwv",
+   "parent_comment_id": "",
+   "author": "mainecheryl",
+   "content": "Lovely! I love star blocks. You did great!",
+   "content_resource": "",
+   "like_count": 4,
+   "published_time": "2026-01-25"
+  },
+  {
+   "item_index": 2,
+   "item_total": 3,
+   "comment_id": "t1_o1n5s3y",
+   "parent_comment_id": "t1_o1lnhwv",
+   "author": "remembersarah18",
+   "content": "Thank you so much :)))",
+   "content_resource": "",
+   "like_count": 1,
+   "published_time": "2026-01-25"
+  },
+  {
+   "item_index": 3,
+   "item_total": 3,
+   "comment_id": "t1_o1n5s5s",
+   "parent_comment_id": "t1_o1n5s3y",
+   "author": "AutoModerator",
+   "content": "Due to a recent influx of stolen content and post brigading, Posts from young accounts require moderator review before they are approved. Please give us some time to take a look; this may take up to 24 hours or more. You can also double-check the posting rules in the meantime to ensure your post does not get removed. \nI am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.",
+   "content_resource": "",
+   "like_count": 1,
+   "published_time": "2026-01-25"
+  }
+ ]
+}

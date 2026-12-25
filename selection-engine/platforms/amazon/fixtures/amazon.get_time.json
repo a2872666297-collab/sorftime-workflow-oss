@@ -1,0 +1,8 @@
+{
+  "doc": {
+    "current_time": "The current server time, a plain text string in the format yyyy-MM-dd HH:mm:ss."
+  },
+  "data": {
+    "current_time": "2026-11-24 18:17:07"
+  }
+}

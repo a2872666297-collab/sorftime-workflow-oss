@@ -1,0 +1,104 @@
+{
+ "doc": {
+  "month": "Month, format yyyy-MM.",
+  "sales_volume": "Monthly sales volume of this ASIN."
+ },
+ "data": [
+  {
+   "month": "2024-12",
+   "sales_volume": 10000
+  },
+  {
+   "month": "2025-01",
+   "sales_volume": 10000
+  },
+  {
+   "month": "2025-02",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2025-03",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2025-04",
+   "sales_volume": 7000
+  },
+  {
+   "month": "2025-05",
+   "sales_volume": 6000
+  },
+  {
+   "month": "2025-06",
+   "sales_volume": 7000
+  },
+  {
+   "month": "2025-07",
+   "sales_volume": 10000
+  },
+  {
+   "month": "2025-08",
+   "sales_volume": 9000
+  },
+  {
+   "month": "2025-09",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2025-10",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2025-11",
+   "sales_volume": 7000
+  },
+  {
+   "month": "2025-12",
+   "sales_volume": 6000
+  },
+  {
+   "month": "2026-01",
+   "sales_volume": 9000
+  },
+  {
+   "month": "2026-02",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2026-03",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2026-04",
+   "sales_volume": 7000
+  },
+  {
+   "month": "2026-05",
+   "sales_volume": 4000
+  },
+  {
+   "month": "2026-06",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2026-07",
+   "sales_volume": 9000
+  },
+  {
+   "month": "2026-08",
+   "sales_volume": 9000
+  },
+  {
+   "month": "2026-09",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2026-10",
+   "sales_volume": 8000
+  },
+  {
+   "month": "2026-11",
+   "sales_volume": 8000
+  }
+ ]
+}

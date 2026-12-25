@@ -1,0 +1,218 @@
+{
+ "doc": {
+  "quora_id": "Question ID.",
+  "title": "Question title; Quora posts do not have a separate body field, the title is the main post content.",
+  "published_time": "Question publish time.",
+  "post_type": "Question type: problem=Help Request, inquiry=Purchase Consultation, complaint=Complaint, experience_share=Experience Sharing, discussion=Discussion, innovation=Innovation, other=Other.",
+  "main_post_sentiment": "Main post sentiment: positive=Positive, neutral=Neutral, negative=Negative.",
+  "reply_sentiment_ratio": "Sentiment ratio of answers, in JSON format; returns null when there are no answers.",
+  "reply_sentiment_ratio.positive": "Proportion of positive sentiment answers.",
+  "reply_sentiment_ratio.neutral": "Proportion of neutral sentiment answers.",
+  "reply_sentiment_ratio.negative": "Proportion of negative sentiment answers.",
+  "product": "Brand, product, or key component involved in the post; returns null when no product appears in the original text.",
+  "summary": "Summary of the core content of the question (in English, including solutions given in the answers).",
+  "url": "Original Quora post link.",
+  "item_index": "Index of the current item.",
+  "item_total": "Total number of related questions."
+ },
+ "data": [
+  {
+   "quora_id": "220376959",
+   "title": "What's one simple baby care product that new parents often forget to buy?",
+   "published_time": "2025-11-27",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": {
+    "Positive": 1,
+    "Neutral": 0,
+    "Negative": 0
+   },
+   "product": "baby nail clippers",
+   "summary": "New parents often forget to buy baby nail clippers. A parent from Everett, WA shares that newborn nails can be long at delivery and grow very fast.",
+   "url": "https://www.quora.com/Whats-one-simple-baby-care-product-that-new-parents-often-forget-to-buy",
+   "item_index": 1,
+   "item_total": 14
+  },
+  {
+   "quora_id": "225641651",
+   "title": "What type of power supply does the Govee outdoor lamp post light use?",
+   "published_time": "2026-06-08",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "Govee outdoor lamp post light",
+   "summary": "User seeking information on the type of power supply used by Govee outdoor lamp post lights. No replies available to provide specifications or recommendations.",
+   "url": "https://www.quora.com/unanswered/What-type-of-power-supply-does-the-Govee-outdoor-lamp-post-light-use",
+   "item_index": 2,
+   "item_total": 14
+  },
+  {
+   "quora_id": "226757049",
+   "title": "Can LED red light therapy reach deep tissue?",
+   "published_time": "2026-07-21",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": {
+    "Positive": 0,
+    "Neutral": 0.85,
+    "Negative": 0.15
+   },
+   "product": "LED red light therapy, near-infrared (NIR) light",
+   "summary": "Can LED red light therapy reach deep tissue? Visible red light (630-670nm) penetrates only 1-2mm for skin benefits, while near-infrared (NIR) light (810-850nm) reaches up to 3cm into muscles, tendons, and joints via photobiomodulation; effective deep treatment requires clinical-grade irradiance and specific NIR wavelengths.",
+   "url": "https://www.quora.com/Can-LED-red-light-therapy-reach-deep-tissue",
+   "item_index": 3,
+   "item_total": 14
+  },
+  {
+   "quora_id": "221910612",
+   "title": "Do you think products such as the Seletti Bic Lamp will remain popular in the home decor market for a while?",
+   "published_time": "2026-01-19",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "Seletti Bic Lamp",
+   "summary": "Inquiry about the long-term popularity of products such as the Seletti Bic Lamp in the home decor market.",
+   "url": "https://www.quora.com/unanswered/Do-you-think-products-such-as-the-Seletti-Bic-Lamp-will-remain-popular-in-the-home-decor-market-for-a-while",
+   "item_index": 4,
+   "item_total": 14
+  },
+  {
+   "quora_id": "221370783",
+   "title": "Why might a police officer pull someone over for something as minor as a dangling license plate light?",
+   "published_time": "2026-01-01",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "police officer, license plate light",
+   "summary": "Why do police officers pull drivers over for minor issues like a dangling license plate light?",
+   "url": "https://www.quora.com/Why-might-a-police-officer-pull-someone-over-for-something-as-minor-as-a-dangling-license-plate-light",
+   "item_index": 5,
+   "item_total": 14
+  },
+  {
+   "quora_id": "226808173",
+   "title": "Are photochromic progressive lenses worth the extra cost over standard power lenses for someone who's always outdoors?",
+   "published_time": "2026-07-23",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": {
+    "Positive": 0.67,
+    "Neutral": 0.33,
+    "Negative": 0
+   },
+   "product": "photochromic progressive lenses prescription sunglasses UV protection blue light",
+   "summary": "Are photochromic progressive lenses worth the extra cost for someone who is always outdoors? For outdoor users, these adaptive lenses offer significant benefits by automatically darkening in sunlight and clearing indoors, eliminating the need for separate prescription sunglasses. They provide built-in UV protection against harmful blue wavelengths linked to cataract formation and macular degeneration, reducing long-term eye damage risks. While they may darken slower in extreme cold or inside cars due to windshield UV blocking, the convenience of one pair handling all lighting conditions and the health protection justify the higher upfront cost compared to standard power lenses.",
+   "url": "https://www.quora.com/Are-photochromic-progressive-lenses-worth-the-extra-cost-over-standard-power-lenses-for-someone-whos-always-outdoors",
+   "item_index": 6,
+   "item_total": 14
+  },
+  {
+   "quora_id": "225380915",
+   "title": "Does office lighting affect productivity in India?",
+   "published_time": "2026-05-28",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": {
+    "Positive": 1,
+    "Neutral": 0,
+    "Negative": 0
+   },
+   "product": "office lighting, LED fixtures, fluorescent lights",
+   "summary": "Does office lighting affect productivity in India? Poor lighting causes eye strain, fatigue, and stress, disrupting circadian rhythms. In Indian offices using outdated systems or lacking daylight, impact is pronounced. Research from Philips and WELL Building Institute shows high-CCT lighting improves alertness by 28% and reduces sleepiness by 31%. Recommendations include specifying tunable LED fixtures at 4000–4500K with CRI 90+ calibrated to 500–750 lux, ensuring 75% of spaces are within 7.5m of windows, and prioritizing human-centric systems over cost-cutting.",
+   "url": "https://www.quora.com/unanswered/Does-office-lighting-affect-productivity-in-India",
+   "item_index": 7,
+   "item_total": 14
+  },
+  {
+   "quora_id": "227423042",
+   "title": "Can a trader's choice of office lighting significantly reduce the mental fatigue that leads to poor risk decisions late in the day?",
+   "published_time": "2026-08-17",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "office lighting",
+   "summary": "Traders investigating whether office lighting choices can reduce mental fatigue that leads to poor risk decisions late in the day.",
+   "url": "https://www.quora.com/Can-a-traders-choice-of-office-lighting-significantly-reduce-the-mental-fatigue-that-leads-to-poor-risk-decisions-late-in-the-day",
+   "item_index": 8,
+   "item_total": 14
+  },
+  {
+   "quora_id": "225689702",
+   "title": "What is the best HP laptop showroom in Ranchi for genuine HP laptops and accessories?",
+   "published_time": "2026-06-09",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "HP laptop showroom Ranchi",
+   "summary": "Search for the best HP laptop showroom in Ranchi to purchase genuine HP laptops and accessories.",
+   "url": "https://www.quora.com/unanswered/What-is-the-best-HP-laptop-showroom-in-Ranchi-for-genuine-HP-laptops-and-accessories",
+   "item_index": 9,
+   "item_total": 14
+  },
+  {
+   "quora_id": "220727619",
+   "title": "Who do you think is the primary target audience for Aura's new \"text to frame\" feature for its digital picture frame?",
+   "published_time": "2025-12-09",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "Aura digital picture frame text to frame feature",
+   "summary": "User asks about the primary target audience for Aura's new text-to-frame feature for digital picture frames.",
+   "url": "https://www.quora.com/unanswered/Who-do-you-think-is-the-primary-target-audience-for-Auras-new-text-to-frame-feature-for-its-digital-picture-frame",
+   "item_index": 10,
+   "item_total": 14
+  },
+  {
+   "quora_id": "220727617",
+   "title": "What are your thoughts on Aura's new \"text to frame\" feature for its digital picture frames?",
+   "published_time": "2025-12-09",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "Aura digital picture frame text to frame feature",
+   "summary": "User seeks opinions on Aura's new text-to-frame feature for digital picture frames.",
+   "url": "https://www.quora.com/unanswered/What-are-your-thoughts-on-Auras-new-text-to-frame-feature-for-its-digital-picture-frames",
+   "item_index": 11,
+   "item_total": 14
+  },
+  {
+   "quora_id": "220727623",
+   "title": "What are some potential security concerns that you have about Aura's new \"text to frame\" feature for its digital picture frame?",
+   "published_time": "2025-12-09",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "Aura text to frame feature digital picture frames",
+   "summary": "Concerns regarding potential security risks associated with Aura's new text to frame feature for digital picture frames are raised by users.",
+   "url": "https://www.quora.com/unanswered/What-are-some-potential-security-concerns-that-you-have-about-Auras-new-text-to-frame-feature-for-its-digital-picture-frame",
+   "item_index": 12,
+   "item_total": 14
+  },
+  {
+   "quora_id": "220727622",
+   "title": "How user-friendly is Aura's \"text to frame\" feature for its digital picture frames?",
+   "published_time": "2025-12-09",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "Aura text to frame feature digital picture frames",
+   "summary": "Users inquiring about the user-friendliness and ease of use of Aura's text to frame feature for its digital picture frames.",
+   "url": "https://www.quora.com/unanswered/How-user-friendly-is-Auras-text-to-frame-feature-for-its-digital-picture-frames",
+   "item_index": 13,
+   "item_total": 14
+  },
+  {
+   "quora_id": "220727621",
+   "title": "What are some challenges that you think Aura might face when trying to get people to use the new \"text to frame\" feature for its digital picture frames?",
+   "published_time": "2025-12-09",
+   "post_type": "inquiry",
+   "main_post_sentiment": "neutral",
+   "reply_sentiment_ratio": null,
+   "product": "Aura text to frame feature digital picture frames",
+   "summary": "Potential challenges for users adopting Aura's new text to frame feature on digital picture frames are being discussed, focusing on adoption barriers and usability hurdles.",
+   "url": "https://www.quora.com/unanswered/What-are-some-challenges-that-you-think-Aura-might-face-when-trying-to-get-people-to-use-the-new-text-to-frame-feature-for-its-digital-picture-frames",
+   "item_index": 14,
+   "item_total": 14
+  }
+ ]
+}

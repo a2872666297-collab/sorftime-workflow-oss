@@ -1,0 +1,151 @@
+{
+  "doc": {
+    "page": "Page where the exposure occurred (e.g. \"Page 1\", \"Page 3\").",
+    "position": "Exposure position text (e.g. \"Pos X/Y\", X is the rank on the page, Y is the total number of exposure slots on the page).",
+    "position_type": "Exposure position type. Values: Organic exposure / ad exposure.",
+    "position_name": "Exposure position name. Values: Organic position / SP ad / brand ad / video ad.",
+    "time": "Exposure time, in yyyy-MM-dd HH:mm format."
+  },
+  "data": [
+    {
+      "page": "Page 2",
+      "position": "Pos 11/56",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-24 01:45"
+    },
+    {
+      "page": "Page 2",
+      "position": "Pos 37/60",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-23 01:45"
+    },
+    {
+      "page": "Page 2",
+      "position": "Pos 36/56",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-22 01:47"
+    },
+    {
+      "page": "Page 2",
+      "position": "Pos 37/59",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-21 11:39"
+    },
+    {
+      "page": "Page 2",
+      "position": "Pos 32/58",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-21 01:43"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 53/59",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-20 01:41"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 45/58",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-19 03:46"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 55/56",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-18 22:29"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 41/56",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-17 01:39"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 48/58",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-16 01:36"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 46/57",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-15 01:41"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 49/56",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-14 01:39"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 33/57",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-13 11:18"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 50/60",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-13 01:42"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 44/58",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-12 02:39"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 48/56",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-11 08:22"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 40/84",
+      "position_type": "Organic",
+      "position_name": "Organic",
+      "time": "2026-11-10 15:40"
+    },
+    {
+      "page": "Page 3",
+      "position": "Pos 38/79",
+      "position_type": "Ad",
+      "position_name": "SP Ad",
+      "time": "2026-11-10 14:02"
+    },
+    {
+      "page": "Page 1",
+      "position": "Pos 42/84",
+      "position_type": "Ad",
+      "position_name": "SP Ad",
+      "time": "2026-11-10 14:02"
+    },
+    {
+      "page": "Page 2",
+      "position": "Pos 21/81",
+      "position_type": "Ad",
+      "position_name": "SP Ad",
+      "time": "2026-11-10 14:02"
+    }
+  ]
+}

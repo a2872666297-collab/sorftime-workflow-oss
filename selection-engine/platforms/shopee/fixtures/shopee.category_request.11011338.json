@@ -1,0 +1,1014 @@
+{
+ "doc": {
+  "sub_category": "Whether it is a sub-category (true=sub-category, false=non-sub-category).",
+  "products": "Array of Best Seller products for the current page.",
+  "products.title": "Product title.",
+  "products.photo": "Array of product image URLs.",
+  "products.product_id": "Shopee product ID.",
+  "products.price": "Current selling price (in the site's local currency, e.g. MYR for the MY site).",
+  "products.list_price": "List price / original price (in the site's local currency, e.g. MYR for the MY site).",
+  "products.sales_count": "Monthly sales volume (units).-1 means it cannot be calculated.",
+  "products.sales_amount": "Monthly sales amount (in the site's local currency, e.g. MYR for the MY site). -1 means it cannot be calculated.",
+  "products.his_sales_count": "Cumulative sales volume (units).",
+  "products.shop_id": "Shop ID.",
+  "products.shop_name": "Shop name.",
+  "products.shop_location": "Shop location (string, may be empty).",
+  "products.shop_loc_type": "Shop location type (local store / cross-border store).",
+  "products.shop_type": "Shop type (ordinary store / preferred store / flagship store).",
+  "products.discount": "Discount rate (decimal, e.g. 0.13 = 13% off).",
+  "products.brand": "Brand name (may include Thai transliteration).",
+  "products.brand_id": "Brand ID.",
+  "products.ratings": "Product overall star rating (out of 5).",
+  "products.ratings_count": "Number of ratings.",
+  "products.sale_time": "Listing date (yyyy-MM-dd).",
+  "products.coupon_str": "Shop coupon description text.",
+  "products.rating_detail": "Rating count breakdown [1-star, 2-star, 3-star, 4-star, 5-star].",
+  "products.bsr_category": "BSR category array [category_name, category_id, rank].",
+  "products.sales_calc_time": "Sales calculation time.",
+  "products.sale_is_correction": "Sales correction time."
+ },
+ "data": {
+  "sub_category": true,
+  "products": [
+   {
+    "title": "SWM [400ml ] Botol Air Mini Simple Plain Color Mini Water Bottle Portable Kids Vacuum Flask Insulated Tumbler Daily Use",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825aj-mtap4djykjy98a_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-81ztw-mmoby32xehac4c_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-81ztg-mmoby39geq6dfb_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-81zwq-mmoby3g8e39gf9_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-81ztk-mmoby3lel5aa9c_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-81ztf-mmoby3pzoa2ra5_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-81zv5-mmoby3u6y7ep57_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-81zvh-mmoby4175ybnc2_tn"
+    ],
+    "product_id": "47008281040",
+    "price": 2.19,
+    "list_price": 6.43,
+    "sales_count": 4660,
+    "sales_amount": 10205.4,
+    "his_sales_count": 5813,
+    "shop_id": "653558623",
+    "shop_name": "stationeryworldosqb.sg",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.66,
+    "brand": "N/A",
+    "brand_id": "",
+    "ratings": 4.43,
+    "ratings_count": 750,
+    "sale_time": "2026-04-05",
+    "coupon_str": "",
+    "rating_detail": [
+     49,
+     12,
+     61,
+     72,
+     556
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "1"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Owala Water Bottle FreeSip 24oz",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8257u-mubs2cykg1kz3d_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258x-mqreyp0y991p74_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825b6-mqreyp0yanm554_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258l-mqreyzrqm1ovc8_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8259u-mqreyp13eo02e6_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825a0-mqreyp0zmex7eb_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258n-mqreyp15cwe8c5_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825ac-mqreyp0y6fwt9f_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258k-mqreyp155vk3f8_tn"
+    ],
+    "product_id": "51652580587",
+    "price": 47.99,
+    "list_price": 0,
+    "sales_count": 1103,
+    "sales_amount": 52932.97,
+    "his_sales_count": 2174,
+    "shop_id": "1669343109",
+    "shop_name": "Owala SG",
+    "shop_location": "",
+    "shop_loc_type": "本土店",
+    "shop_type": "普通店",
+    "discount": 0,
+    "brand": "Owala",
+    "brand_id": "4798464",
+    "ratings": 4.93,
+    "ratings_count": 482,
+    "sale_time": "2025-12-04",
+    "coupon_str": "",
+    "rating_detail": [
+     2,
+     0,
+     4,
+     17,
+     459
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "404"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "2"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-17"
+   },
+   {
+    "title": "Silicone Bottle Boot Compatible with owala Freesip 16oz/24oz/32oz/30oz Stainless Steel Water Bottles and 25oz Plastic Water Bottles",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134201-822xp-mhztw2k4x4ap19_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7rdvt-lypgwgpc91luce_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-820l4-mqryouqtle6ja0_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-820l4-mqryoljt0e17a9_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-820l4-mozzc625biml40_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-820l4-mqnegfg4wq2r1b_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-820l4-mqned3f4ojda37_tn"
+    ],
+    "product_id": "25184542729",
+    "price": 1.85,
+    "list_price": 8.07,
+    "sales_count": 948,
+    "sales_amount": 1753.8,
+    "his_sales_count": 39123,
+    "shop_id": "1174019561",
+    "shop_name": "Yeezz.sg",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.77,
+    "brand": "Owala",
+    "brand_id": null,
+    "ratings": 4.88,
+    "ratings_count": 8386,
+    "sale_time": "2024-08-09",
+    "coupon_str": "$0.5 off",
+    "rating_detail": [
+     53,
+     34,
+     145,
+     414,
+     7740
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "1"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "3"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "🇸🇬 SELLER - Owala Replacement Stopper Compatible with Owala FreeSip 24/32/40oz Bottle Seal Ring Silicone Seal Bottle Cap Replacement Parts",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn88tdyrxebd_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn8e6s3r5a4e_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn8e723d2ad3_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn8e7c2xwue4_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn8ftlpote50_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn8hf1dmi690_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn8rpqb6cibf_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn8smqyucu5e_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-7ras8-m7hn8v8j5m8y09_tn"
+    ],
+    "product_id": "25042817409",
+    "price": 3.47,
+    "list_price": 8.71,
+    "sales_count": 882,
+    "sales_amount": 3060.54,
+    "his_sales_count": 9546,
+    "shop_id": "1107167711",
+    "shop_name": "UPUP Mall",
+    "shop_location": "",
+    "shop_loc_type": "本土店",
+    "shop_type": "普通店",
+    "discount": 0.6,
+    "brand": "Owala",
+    "brand_id": "4798464",
+    "ratings": 4.77,
+    "ratings_count": 646,
+    "sale_time": "2025-03-18",
+    "coupon_str": "0.45",
+    "rating_detail": [
+     12,
+     10,
+     19,
+     34,
+     571
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "2"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "4"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-15"
+   },
+   {
+    "title": "SG Authentic Owala FreeSip  Insulated Stainless Steel Water Bottle with Straw, BPA-Free Reusable Sports Bottle",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134201-82586-mtmmryppogsidb_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825b3-mtmmrywar5s48b_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825b8-mtmmrz27wvt008_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-82591-mtmmrz70an7n44_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825am-mtmmrzbnkhdz4c_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-82597-mtmmrzfrydj9d3_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825as-mtmmrzk5igapd1_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8258y-mtmmrzq8snwleb_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8258e-mtmmrzwalhxgf0_tn"
+    ],
+    "product_id": "51518480410",
+    "price": 21.98,
+    "list_price": 99,
+    "sales_count": 594,
+    "sales_amount": 13056.12,
+    "his_sales_count": 672,
+    "shop_id": "1709404423",
+    "shop_name": "N/A",
+    "shop_location": "",
+    "shop_loc_type": "未知",
+    "shop_type": "普通店",
+    "discount": 0.78,
+    "brand": "Owala",
+    "brand_id": "4798464",
+    "ratings": 4.81,
+    "ratings_count": 88,
+    "sale_time": "2026-09-28",
+    "coupon_str": "",
+    "rating_detail": [
+     2,
+     1,
+     1,
+     4,
+     80
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "5"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-15"
+   },
+   {
+    "title": "304 Stainless Steel Thermos Bottle–Insulated Vacuum Tumbler for Hot & Cold Drinks 890ml 保温水壶Thermo Cup w Straw & Handle",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134201-822xz-mi3xhadzru2pf2_tn",
+     "https://down-sg.img.susercontent.com/file/my-11134207-7r992-lyn3kd69f0bk7f_tn",
+     "https://down-sg.img.susercontent.com/file/my-11134207-7r98o-lzh7zu2o2tex3b_tn",
+     "https://down-sg.img.susercontent.com/file/my-11134207-7r98w-lzh7zwcir14093_tn",
+     "https://down-sg.img.susercontent.com/file/my-11134207-7r98t-lyn3kd55f8fd1d_tn",
+     "https://down-sg.img.susercontent.com/file/my-11134207-7r991-lzh800t67xpc8b_tn",
+     "https://down-sg.img.susercontent.com/file/my-11134207-7r98u-lzeg3q5ozl2hfd_tn"
+    ],
+    "product_id": "41103440339",
+    "price": 6.02,
+    "list_price": 11.88,
+    "sales_count": 519,
+    "sales_amount": 3124.38,
+    "his_sales_count": 4162,
+    "shop_id": "1299445769",
+    "shop_name": "Shopee Choice MY",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.49,
+    "brand": "LocknLock",
+    "brand_id": "1802006",
+    "ratings": 4.98,
+    "ratings_count": 154880,
+    "sale_time": "2025-06-06",
+    "coupon_str": "25% off",
+    "rating_detail": [
+     243,
+     136,
+     561,
+     1317,
+     152623
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "6"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Owala Water Bottle FreeSip 32oz",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81zwu-mmtwsuhdbbig1c_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8226z-mhubgimgqakhda_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8226t-mhubgimd6gw0fa_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8227o-mhubgimhz8qucd_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8226r-mhubgimhjshxc2_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8226y-mhubgimhgzd1b4_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8226l-mhubgimhidxha6_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81zuy-mmtwy1ge8yrqf0_tn"
+    ],
+    "product_id": "49252599686",
+    "price": 55.99,
+    "list_price": 0,
+    "sales_count": 511,
+    "sales_amount": 28610.89,
+    "his_sales_count": 1028,
+    "shop_id": "1669343109",
+    "shop_name": "Owala SG",
+    "shop_location": "",
+    "shop_loc_type": "本土店",
+    "shop_type": "普通店",
+    "discount": 0,
+    "brand": "Owala",
+    "brand_id": "4798464",
+    "ratings": 4.98,
+    "ratings_count": 220,
+    "sale_time": "2025-12-04",
+    "coupon_str": "",
+    "rating_detail": [
+     0,
+     0,
+     2,
+     1,
+     217
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "8"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Replacement Lid for Owala Freesip Compatible with Owala Cup 16oz 24oz 32oz 40oz",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7renj-m8mxethyk9hx62_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7reou-m8mvsz5zx7e1e9_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7repx-m8mvszqiyy55c4_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7reo5-m8mvt24jh2s9f0_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7rep4-m8mxeuj5399j4c_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7ren9-m8mvt1ku9v2v52_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7req5-m8mvt0du27br72_tn"
+    ],
+    "product_id": "28483614528",
+    "price": 7.59,
+    "list_price": 8.59,
+    "sales_count": 500,
+    "sales_amount": 3795,
+    "his_sales_count": 6453,
+    "shop_id": "1093655662",
+    "shop_name": "IMC009.sg",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.12,
+    "brand": "--",
+    "brand_id": "1231510",
+    "ratings": 4.78,
+    "ratings_count": 1447,
+    "sale_time": "2025-04-16",
+    "coupon_str": "0.15",
+    "rating_detail": [
+     17,
+     14,
+     52,
+     100,
+     1264
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "6"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "7"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Owala Water Bottle FreeSip Tritan 25oz",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81zte-mmtxh7m9zwg6c0_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825ak-ms8h76go3lky92_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-822zx-mo68q3nu2eio7f_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81zu7-mmtxi1fpjtaa1e_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81zwe-mmtxhf92ozk302_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81zwv-mmtxhfacf952f1_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81zug-mmtxhf9i9g5e59_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81zwj-mmtxhfa9doug20_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-81ztp-mmtxhjzkluysbb_tn"
+    ],
+    "product_id": "47752605761",
+    "price": 27.99,
+    "list_price": 0,
+    "sales_count": 458,
+    "sales_amount": 12819.42,
+    "his_sales_count": 1997,
+    "shop_id": "1669343109",
+    "shop_name": "Owala SG",
+    "shop_location": "",
+    "shop_loc_type": "本土店",
+    "shop_type": "普通店",
+    "discount": 0,
+    "brand": "Owala",
+    "brand_id": "4798464",
+    "ratings": 4.97,
+    "ratings_count": 409,
+    "sale_time": "2025-12-04",
+    "coupon_str": "",
+    "rating_detail": [
+     1,
+     0,
+     1,
+     5,
+     402
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "98"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "9"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Portable Water Bottle Glass With Straw Large Capacity 2L/1.5L Plastic PC Shockproof Safe And Healthy Materials Water Bottle With Straw",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r98y-ltd6iwujprama5_tn",
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r98v-ltd6iwujws4uf6_tn",
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r991-ltd6uz18548t53_tn",
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r98s-ltd6iwujtyzya7_tn",
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r98s-ltd6uz0y5izyc4_tn",
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r992-ltd6uz186it946_tn",
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r98x-ltd6iwujr5v2c6_tn",
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r992-ltd6iwujskfi5c_tn",
+     "https://down-sg.img.susercontent.com/file/th-11134207-7r991-ltd6iwujvdke1a_tn"
+    ],
+    "product_id": "28486870758",
+    "price": 7.09,
+    "list_price": 16.9,
+    "sales_count": 454,
+    "sales_amount": 3218.86,
+    "his_sales_count": 787,
+    "shop_id": "758522597",
+    "shop_name": "scyedgq3y2si.sg",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.58,
+    "brand": "Tupperware",
+    "brand_id": "",
+    "ratings": 4.83,
+    "ratings_count": 160,
+    "sale_time": "2025-05-23",
+    "coupon_str": "$5 off",
+    "rating_detail": [
+     1,
+     0,
+     5,
+     14,
+     140
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "226"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-17"
+   },
+   {
+    "title": "Thermos Cup set corporate teacher hadiah hari guru water tumbler Vacuum flask Thermos botol air Water Bottle 保温杯套礼物",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134201-820me-mnmh42bmguf699_tn",
+     "https://down-sg.img.susercontent.com/file/my-11134207-7qul8-ljpm4kqxtzkm68_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7qvdh-ljpncvobjd07c0_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7qve1-ljpncwd0j80m03_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7qves-ljpncx7jajlg5f_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7qvg3-ljpncya3q3nuae_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7qvd4-ljpncyzmoqvm31_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7rbm2-ln2q7i3b1torf6_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7rbkc-ln2q7i76w4p2cb_tn"
+    ],
+    "product_id": "28980029095",
+    "price": 5.79,
+    "list_price": 6.53,
+    "sales_count": 434,
+    "sales_amount": 2512.86,
+    "his_sales_count": 6749,
+    "shop_id": "268032413",
+    "shop_name": "cassiecyt.sg",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.11,
+    "brand": "--",
+    "brand_id": "1234232",
+    "ratings": 4.51,
+    "ratings_count": 10180,
+    "sale_time": "2025-03-18",
+    "coupon_str": "0",
+    "rating_detail": [
+     499,
+     298,
+     659,
+     808,
+     7916
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "16"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "10"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Krisnatex Canvas Bottle Bag natural POLOS - Bag Tote Bottle Drinking Place Water Bottle Bag",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/1bdfa9a01d0e794004e0f4e68f9b9e0e_tn",
+     "https://down-sg.img.susercontent.com/file/id-11134207-7ras8-m5ux8udxz6zae5_tn",
+     "https://down-sg.img.susercontent.com/file/254a6df9cd8707d78912e3c83978a6f3_tn",
+     "https://down-sg.img.susercontent.com/file/998d8c31e853f99d1104e97525ba84c6_tn"
+    ],
+    "product_id": "25089584954",
+    "price": 3.82,
+    "list_price": 0,
+    "sales_count": 353,
+    "sales_amount": 1348.46,
+    "his_sales_count": 2078,
+    "shop_id": "241290302",
+    "shop_name": "krisnatex.sg",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0,
+    "brand": "CHUMS",
+    "brand_id": "1800832",
+    "ratings": 4.93,
+    "ratings_count": 3461,
+    "sale_time": "2024-12-19",
+    "coupon_str": "$1.4 off",
+    "rating_detail": [
+     1,
+     3,
+     22,
+     193,
+     3242
+    ],
+    "bsr_category": [
+     [
+      "Totes",
+      "11012687",
+      "193"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "11"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "5 Pcs Replacement Stopper For Owala Free Sip Silicone Anti-Spill Lid Stopper Water Bottle Top Lid Compatible With Owala FreeSip",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134201-82622-mk16dy9wt62v54_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8261e-mk16e3t7aark69_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8260m-mk16e5xsg3ya5d_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-82609-mk16e7928iyo1e_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825zz-mk16eakf9csh01_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-82612-mk16egagz7d068_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8262v-mk16ek4w6eq0e1_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8261v-mk16eob2q9du48_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8262u-mk16eq8wq5tu0d_tn"
+    ],
+    "product_id": "46305551441",
+    "price": 4.74,
+    "list_price": 9.53,
+    "sales_count": 343,
+    "sales_amount": 1625.82,
+    "his_sales_count": 2332,
+    "shop_id": "313937852",
+    "shop_name": "ZTOYL",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.5,
+    "brand": "--",
+    "brand_id": "",
+    "ratings": 4.84,
+    "ratings_count": 391,
+    "sale_time": "2026-01-29",
+    "coupon_str": "0.36",
+    "rating_detail": [
+     7,
+     3,
+     7,
+     13,
+     361
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "28"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "12"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Universal Water Bottle Shoulder Strap Compatible with 12oz–40oz Water Bottles, Fits 6–10cm Diameter",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/cn-11134207-820l4-mqauy8lryi9t2f_tn",
+     "https://down-sg.img.susercontent.com/file/cn-11134207-820l4-mqauy8lsz11nbd_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7rav6-max5qm59in7n78_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7rasi-max5qnk1j5gi8c_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7ravr-mb4wbj9tjrdc8e_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7rau7-max5qo90ftyu68_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-7rav8-max5qoyte12hce_tn"
+    ],
+    "product_id": "40654313037",
+    "price": 4.97,
+    "list_price": 16.52,
+    "sales_count": 342,
+    "sales_amount": 1699.74,
+    "his_sales_count": 4699,
+    "shop_id": "1174019561",
+    "shop_name": "Yeezz.sg",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.7,
+    "brand": "Owala",
+    "brand_id": "4798464",
+    "ratings": 4.89,
+    "ratings_count": 904,
+    "sale_time": "2025-06-13",
+    "coupon_str": "20% off",
+    "rating_detail": [
+     5,
+     7,
+     11,
+     39,
+     842
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "12"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "13"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Silicone Bottle Boot Compatible with FreeSip 16oz/24oz/32oz Water Bottles, Anti-Slip Protective Bottom Sleeve",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8258z-mtpn8gbthwjmf9_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825an-mtpn8h7fmjnu2a_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-8259l-mtpn8hvcyi2y0e_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-82584-mtpn8igjx98g54_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134201-825a6-mtpn8j5i8vlw5b_tn"
+    ],
+    "product_id": "29263919379",
+    "price": 4.57,
+    "list_price": 7.73,
+    "sales_count": 330,
+    "sales_amount": 1508.1,
+    "his_sales_count": 1702,
+    "shop_id": "1174019561",
+    "shop_name": "Yeezz.sg",
+    "shop_location": "",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.41,
+    "brand": "Thermos",
+    "brand_id": "1234232",
+    "ratings": 4.91,
+    "ratings_count": 562,
+    "sale_time": "2024-10-14",
+    "coupon_str": "$20 off",
+    "rating_detail": [
+     3,
+     1,
+     4,
+     26,
+     528
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "14"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Evorie Tritan Kids Spout/Straw Water Bottle, Easily to Drink for 18+ Months Award-wiiing BPA-Free 380 ML",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134207-824g7-mpx3tcjn4q2z7c_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825ah-mqqzv98iin7y9e_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8259x-mqqzv9895iwx0f_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-82586-mqqzv98gg74df5_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825a4-mqqzv98g25fme5_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258q-mqqzv989grgvd0_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258o-mqqzv98gesjx8d_tn"
+    ],
+    "product_id": "23928654914",
+    "price": 22.9,
+    "list_price": 24.9,
+    "sales_count": 323,
+    "sales_amount": 7396.7,
+    "his_sales_count": 10014,
+    "shop_id": "280912710",
+    "shop_name": "Evorie Official Store",
+    "shop_location": "",
+    "shop_loc_type": "本土店",
+    "shop_type": "普通店",
+    "discount": 0.08,
+    "brand": "Evorie",
+    "brand_id": "1231510",
+    "ratings": 4.95,
+    "ratings_count": 1765,
+    "sale_time": "2023-03-02",
+    "coupon_str": "$6 off",
+    "rating_detail": [
+     4,
+     4,
+     11,
+     44,
+     1702
+    ],
+    "bsr_category": [
+     [
+      "Water Bottles & Accessories",
+      "101241",
+      "7"
+     ],
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "15"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-15"
+   },
+   {
+    "title": "SG Ready Stock Owala x Pokémon  FreeSip Water Bottle 16oz 24oz 32oz Insulated Stainless Steel Bottle with Straw",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825a4-mtwhrkw916h2a8_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258r-mtwhrkw92l1i24_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825b7-mtwhrkw75r7sf8_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825at-mtwhrkwa7bid59_tn"
+    ],
+    "product_id": "45918771534",
+    "price": 27.83,
+    "list_price": 89,
+    "sales_count": 322,
+    "sales_amount": 8961.26,
+    "his_sales_count": 389,
+    "shop_id": "1709404423",
+    "shop_name": "N/A",
+    "shop_location": "",
+    "shop_loc_type": "未知",
+    "shop_type": "普通店",
+    "discount": 0.69,
+    "brand": "N/A",
+    "brand_id": "",
+    "ratings": 4.93,
+    "ratings_count": 72,
+    "sale_time": "2026-10-04",
+    "coupon_str": "",
+    "rating_detail": [
+     0,
+     0,
+     1,
+     3,
+     68
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "16"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Owala Bottle Boot - FreeSip",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825bb-msozgp4fkbuwd5_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8259c-msozgs69f4zt5d_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825aj-msozgv8xwlxc19_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258i-msozgva6yzut4e_tn"
+    ],
+    "product_id": "54417323040",
+    "price": 9.49,
+    "list_price": 0,
+    "sales_count": 271,
+    "sales_amount": 2571.79,
+    "his_sales_count": 459,
+    "shop_id": "1669343109",
+    "shop_name": "Owala SG",
+    "shop_location": "",
+    "shop_loc_type": "本土店",
+    "shop_type": "普通店",
+    "discount": 0,
+    "brand": "Owala",
+    "brand_id": "4798464",
+    "ratings": 4.93,
+    "ratings_count": 115,
+    "sale_time": "2026-09-04",
+    "coupon_str": "",
+    "rating_detail": [
+     0,
+     0,
+     2,
+     4,
+     109
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "17"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-15"
+   },
+   {
+    "title": "SG Owala FreeSip 24/32oz Stainless-Steel WaterBottle with Locking Push-Button Lid",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825av-mu35opac0ohucd_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825al-msn4qg8mu96te5_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-82592-msn4qio0wb2f5c_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-82589-msn4qkz7hgcie0_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825az-msn4qn85dr7t76_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8257u-msn4qqtrzk7b96_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8258a-mu35oylghczkdb_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-825ae-mu35p3ulmo0798_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8259c-mu35p5wvhh537f_tn"
+    ],
+    "product_id": "46868977701",
+    "price": 23.5,
+    "list_price": 100,
+    "sales_count": 261,
+    "sales_amount": 6133.5,
+    "his_sales_count": 314,
+    "shop_id": "1915858457",
+    "shop_name": "N/A",
+    "shop_location": "",
+    "shop_loc_type": "未知",
+    "shop_type": "普通店",
+    "discount": 0.77,
+    "brand": "N/A",
+    "brand_id": "",
+    "ratings": 4.84,
+    "ratings_count": 58,
+    "sale_time": "2026-10-09",
+    "coupon_str": "",
+    "rating_detail": [
+     0,
+     0,
+     3,
+     3,
+     52
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "18"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-23"
+   },
+   {
+    "title": "Owala Water Bottle SmoothSip Slider 12oz",
+    "photo": [
+     "https://down-sg.img.susercontent.com/file/sg-11134207-82604-mk0dykciy3glb2_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-820no-mnmaivblr5zcff_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-820og-mnmaj131arr5e4_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-820mv-mnmaix1d7xts05_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8225g-mhubtcnuelts16_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8226q-mhubtcnhj2fc5b_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-82271-mhubtcnf2kna6e_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8225i-mhubtcngmrd016_tn",
+     "https://down-sg.img.susercontent.com/file/sg-11134207-8262f-mk0dzv29og03c1_tn"
+    ],
+    "product_id": "46052605953",
+    "price": 39.99,
+    "list_price": 0,
+    "sales_count": 246,
+    "sales_amount": 9837.54,
+    "his_sales_count": 607,
+    "shop_id": "1669343109",
+    "shop_name": "Owala SG",
+    "shop_location": "",
+    "shop_loc_type": "本土店",
+    "shop_type": "普通店",
+    "discount": 0,
+    "brand": "Owala",
+    "brand_id": "4798464",
+    "ratings": 4.94,
+    "ratings_count": 113,
+    "sale_time": "2025-12-04",
+    "coupon_str": "",
+    "rating_detail": [
+     0,
+     0,
+     1,
+     5,
+     107
+    ],
+    "bsr_category": [
+     [
+      "Bottles & Tumblers",
+      "11011338",
+      "19"
+     ]
+    ],
+    "sales_calc_time": "2026-11-23",
+    "sale_is_correction": "2026-11-15"
+   }
+  ]
+ }
+}

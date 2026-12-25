@@ -1,0 +1,959 @@
+{
+  "doc": {
+    "title": "Product title.",
+    "photo": "Product main image URL.",
+    "url": "1688 product detail page URL.",
+    "price": "Product selling price (in CNY).",
+    "product_id": "1688 product ID (offer id), used for subsequent detail/variation queries.",
+    "store_name": "Supplier store name.",
+    "service_score": "Overall service score (out of 5).",
+    "service_score_detail": "Array of service score breakdown.",
+    "service_score_detail.title": "Score dimension name (e.g. procurement inquiry, logistics timeliness, dispute resolution, quality experience, return & exchange experience).",
+    "service_score_detail.score": "Score of this dimension (out of 5).",
+    "online_date": "Product listing date (yyyy-MM-dd).",
+    "sales_of_30d": "Sales volume in the last 30 days (units).",
+    "wholesale_price_range": "Array of wholesale tiered prices.",
+    "wholesale_price_range.price": "Unit price of this tier (string, in CNY).",
+    "wholesale_price_range.purchase_quantity": "Purchase quantity condition for this tier (e.g. ≥1, 500~999 units).",
+    "repurchase_rate": "Repurchase rate (percentage value).",
+    "shipping_origin": "Shipping origin location.",
+    "shipping_time": "Shipping/dispatch time (e.g. \"ships within 24 hours\").",
+    "seller_identities": "Array of seller identity tags (e.g. \"super factory\", \"powerful merchant\").",
+    "offer_identities": "Array of offer/product tags (e.g. \"selected\").",
+    "review_count": "Number of reviews.",
+    "score": "Product rating score (out of 5).",
+    "sku_count": "Number of SKUs (variations).",
+    "min_order_quantity": "Minimum order quantity (integer, taken from the first purchase_quantity of wholesale_price_range).",
+    "is_drop_shipping": "Whether one-piece dropshipping is supported (boolean, true means supported).",
+    "stock_count": "Stock count (integer)."
+  },
+  "data": [
+    {
+      "title": "代发批发厨房置物架微波炉落地金属收纳家居浴室烤箱多层储物架子",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01C1A0jv2Bs301UX7FW_!!3357798393-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/586139926809.html",
+      "price": 77,
+      "product_id": "586139926809",
+      "store_name": "深圳市家家双龙家居有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 3.33
+        },
+        {
+          "title": "退换体验",
+          "score": 3.67
+        }
+      ],
+      "online_date": "2019-01-14",
+      "sales_of_30d": 90,
+      "wholesale_price_range": [
+        {
+          "price": "77",
+          "purchase_quantity": "≥1"
+        }
+      ],
+      "repurchase_rate": 0,
+      "shipping_origin": "深圳市",
+      "shipping_time": "深圳市",
+      "seller_identities": [
+        "一件代发"
+      ],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 720,
+      "score": 5,
+      "sku_count": 45,
+      "min_order_quantity": 1,
+      "is_drop_shipping": true,
+      "stock_count": 15518
+    },
+    {
+      "title": "304不锈钢厨房置物架壁挂式刀具调料筷子挂钩砧板家用品收纳大全",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01VWz2Cn1DKjUtkqcOV_!!2395460198-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/956290345731.html",
+      "price": 0,
+      "product_id": "956290345731",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架不锈钢调料调味品酱油瓶台面式斜放分多层收纳架子神器",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01jM0C6CegP5D2deMC_!!2222778287642-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1084551404588.html",
+      "price": 0,
+      "product_id": "1084551404588",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架落地多层简易家用柜子多功能橱柜餐边微波炉储物柜收纳",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01Z3kiAa1Wz14ottPun_!!2221359392858-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1034226618574.html",
+      "price": 0,
+      "product_id": "1034226618574",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房碗柜置物架铝合金餐边柜子多层收纳橱柜简易家用储物收纳厨柜",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01ckNMBR26eFCQZBncE_!!2212287467686-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/709945830320.html",
+      "price": 0,
+      "product_id": "709945830320",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "跨境厨房收纳层架家用多功能不锈钢伸缩架客厅卧室储物分层置物架",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01FCfM2m1xhbgRmpvjM_!!2220074276475-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1072638709376.html",
+      "price": 0,
+      "product_id": "1072638709376",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "双层铁艺木制厨房置物架 台面调料收纳架 多功能家用储物架",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01REHATSUnjFL2b8G8_!!2213275723572-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1073245899581.html",
+      "price": 0,
+      "product_id": "1073245899581",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "跨境厨房置物架可伸缩悬挂分层调料挂架橱柜内吊柜下衣柜收纳挂篮",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01T21IVw1xvLQC2H7X7_!!2207305526505-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/857389641492.html",
+      "price": 0,
+      "product_id": "857389641492",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "碗碟收纳架沥水篮碗架碗盘碗筷放碗盘子双层新款不锈钢厨房置物架",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN010k1Meh1hnWs4wJGdU_!!2218263134322-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/954105569596.html",
+      "price": 51,
+      "product_id": "954105569596",
+      "store_name": "温州市云轩家居科技有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 3.5
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 3
+        },
+        {
+          "title": "退换体验",
+          "score": 4
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [
+        {
+          "price": "51",
+          "purchase_quantity": "≥1"
+        }
+      ],
+      "repurchase_rate": 46,
+      "shipping_origin": "温州市",
+      "shipping_time": "温州市",
+      "seller_identities": [
+        "镇店之宝"
+      ],
+      "offer_identities": [
+        "超级工厂",
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 40,
+      "score": 4.6,
+      "sku_count": 0,
+      "min_order_quantity": 1,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "家用厨房置物架多层落地多功能架子收纳货架微波炉橱柜烤箱锅架",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01VrQT9p1gOy4gDbSj9_!!2222247084133-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1043766098236.html",
+      "price": 0,
+      "product_id": "1043766098236",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架落地多层可移动房间整理收纳架子多功能调料果蔬收纳篮",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01oO0an7pngjB2c8hM_!!2207714923839-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1074287875006.html",
+      "price": 0,
+      "product_id": "1074287875006",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架可移动多层落地微波炉烤箱多功能收纳锅架家用货架储物",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01XqpaOYCsLmI32pKq_!!2211902869667-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1096025921716.html",
+      "price": 0,
+      "product_id": "1096025921716",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架多层落地可拆卸移动铁艺收纳筐小推车零食杂物水果收纳",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN015yRkF61w1BHfOOGiR_!!2219484576247-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/935110100747.html",
+      "price": 0,
+      "product_id": "935110100747",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架微波炉烤箱收纳架可伸缩家用台面加厚加粗多层置物架",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01wDZoXa1EUBKRGwolz_!!2219440190354-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1017865851855.html",
+      "price": 0,
+      "product_id": "1017865851855",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架落地多层防尘洞洞板储物柜家用多功能餐边柜橱柜收纳柜",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01yLcZSvPLvmJ2deMC_!!2223053747734-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1098275281002.html",
+      "price": 0,
+      "product_id": "1098275281002",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架双层可伸缩微波炉烤箱收纳架多功能调料收纳置物架工厂",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01JxRufGRAZhK3thOC_!!2219515772662-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1098648672867.html",
+      "price": 0,
+      "product_id": "1098648672867",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "不锈钢正方形厨房置物架夹缝收纳架落地微波炉家用双层储物小架子",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01eSOicwBJrJH1chua_!!2222869629759-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1079369774389.html",
+      "price": 23.39,
+      "product_id": "1079369774389",
+      "store_name": "龙川县铁场镇东群百货店",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 2
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2026-09-02",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [
+        {
+          "price": "23.39",
+          "purchase_quantity": "≥1"
+        }
+      ],
+      "repurchase_rate": 0.8,
+      "shipping_origin": "",
+      "shipping_time": "",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 24,
+      "min_order_quantity": 1,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架落地蔬菜零食不锈钢抽屉家用放水果可移动多层收纳推车",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01lkF3RcD0N9D3thOC_!!2220755568269-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1076907232068.html",
+      "price": 0,
+      "product_id": "1076907232068",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架落地多层桌面防尘收纳多功能餐边收纳架夹缝角落架",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01JaHgrJ25dxHUhIgrg_!!2214219917550-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/828397008102.html",
+      "price": 0,
+      "product_id": "828397008102",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2024-08-25",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    },
+    {
+      "title": "厨房置物架大容量多层免打孔调料架多功能壁挂调料调味瓶收纳架子",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN015AQubS1CEUWGd9WFv_!!2842520049-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1005352060458.html",
+      "price": 0,
+      "product_id": "1005352060458",
+      "store_name": null,
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "",
+      "sales_of_30d": 0,
+      "wholesale_price_range": [],
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": null,
+      "seller_identities": [],
+      "offer_identities": [],
+      "review_count": 2,
+      "score": 5,
+      "sku_count": 0,
+      "min_order_quantity": 0,
+      "is_drop_shipping": false,
+      "stock_count": 0
+    }
+  ]
+}

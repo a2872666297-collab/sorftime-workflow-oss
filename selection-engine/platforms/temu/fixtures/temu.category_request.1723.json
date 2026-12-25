@@ -1,0 +1,551 @@
+{
+  "doc": {
+    "is_sub_category": "Whether it is a leaf category (true=yes, false=no).",
+    "products": "Best Seller product list under the category.",
+    "products.product_id": "Temu product ID.",
+    "products.product_name": "Product title.",
+    "products.photo": "Product main image URL.",
+    "products.store_name": "Store name (may be the store display name or a numeric ShopId).",
+    "products.brand_name": "Brand name.",
+    "products.cumulative_sale_count": "Cumulative sales count of the product.",
+    "products.monthly_sale_count": "Monthly sales count of the product.",
+    "products.monthly_sale_amount": "Monthly sales amount of the product (in USD / the site's local currency, main currency unit; not cents).",
+    "products.monthly_sale_count_growth": "Month-over-month growth of the product's monthly sales count (%).",
+    "products.price": "Product selling price (in USD / the site's local currency, main currency unit; not cents).",
+    "products.managed_type": "Management type (Semi-managed / Fully-managed, etc.).",
+    "products.review_count": "Product review count.",
+    "products.star": "Product star rating.",
+    "products.sale_time": "Product listing date (yyyy-MM-dd).",
+    "products.department": "Department (top-level category) the product belongs to.",
+    "products.department.name": "Department name.",
+    "products.department.node_id": "Department node ID.",
+    "products.bsr_category": "BSR (Best Seller Rank) category array the product ranks in.",
+    "products.bsr_category.name": "BSR category name.",
+    "products.bsr_category.node_id": "BSR category node ID."
+  },
+  "data": {
+    "is_sub_category": true,
+    "products": [
+      {
+        "product_id": "605610334596885",
+        "product_name": "Amoichic 现代厨房纸巾架 橱柜下挂式纸巾分配器 节省空间设计 耐用塑料材质 浴室配件 商用住宅适用 小公寓必备",
+        "photo": "https://img.kwcdn.com/product/fancy/d53aab5e-a508-4f7f-83b8-32d1e6a57f2f.jpg",
+        "store_name": "Lyla",
+        "brand_name": "AMOICHIC",
+        "cumulative_sale_count": 751000,
+        "monthly_sale_count": 52883,
+        "monthly_sale_amount": 160764.32,
+        "monthly_sale_count_growth": 0,
+        "price": 3.04,
+        "managed_type": "全托管",
+        "review_count": 4408,
+        "star": 4.2,
+        "sale_time": "2026-01-09",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "601101960325235",
+        "product_name": "1个 厨房毛巾架 柜门毛巾杆 柜门适用 厨房洗碗巾挂钩架 厨房毛巾收纳架",
+        "photo": "https://img.kwcdn.com/product/fancy/21564c08-e147-4a55-88b8-b9baf7b7c541.jpg",
+        "store_name": "Lyla",
+        "brand_name": "AMOICHIC",
+        "cumulative_sale_count": 582000,
+        "monthly_sale_count": 39524,
+        "monthly_sale_amount": 72724.16,
+        "monthly_sale_count_growth": 0,
+        "price": 1.84,
+        "managed_type": "全托管",
+        "review_count": 4776,
+        "star": 4.6,
+        "sale_time": "2025-08-04",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "606597539559600",
+        "product_name": "2个装，可容纳3卷厨房纸/保鲜膜/锡纸壁挂支架，收纳架（容纳直径不超过50毫米的卷筒），节省空间，（含胶带） 无孔安装.",
+        "photo": "https://img.kwcdn.com/product/open/6e7b6da29b224acd98fca5ea6d86759b-goods.jpeg",
+        "store_name": "634418230165838",
+        "brand_name": "",
+        "cumulative_sale_count": 48000,
+        "monthly_sale_count": 34700,
+        "monthly_sale_amount": 77728,
+        "monthly_sale_count_growth": 0,
+        "price": 2.24,
+        "managed_type": "全托管",
+        "review_count": 95,
+        "star": 4.8,
+        "sale_time": "2026-10-23",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "601099744574309",
+        "product_name": "随机多件装（10/20/30个装）可重复使用塑料食品袋夹 - 防潮防尘厨房储物保鲜好帮手",
+        "photo": "https://img.kwcdn.com/product/fancy/67d771f8-5d77-4a34-aa0f-5af8759a7549.jpg",
+        "store_name": "634418216553769",
+        "brand_name": "PEEJAA",
+        "cumulative_sale_count": 394000,
+        "monthly_sale_count": 21281,
+        "monthly_sale_amount": 30644.64,
+        "monthly_sale_count_growth": 0,
+        "price": 1.44,
+        "managed_type": "全托管",
+        "review_count": 786,
+        "star": 4.7,
+        "sale_time": "2025-09-02",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "607254803747500",
+        "product_name": "16pcs Airtight Glass Food Storage Containers, Outdoor Picnic, Lunch Box, Microwave, Oven Safe - Perfect For Salad, Fruit, Vegetables And Sandwiches, Lunch Box | Airtight Storage | Durable Glass, Food Storage Containers (8 Lids + 8 Containers)",
+        "photo": "https://img.kwcdn.com/product/fancy/e14fd074-8664-4f12-b778-f9a6c030a9f7.jpg",
+        "store_name": "DD Velocity",
+        "brand_name": "VAETTLO",
+        "cumulative_sale_count": 30900,
+        "monthly_sale_count": 19019,
+        "monthly_sale_amount": 225945.72,
+        "monthly_sale_count_growth": 0,
+        "price": 11.88,
+        "managed_type": "半托管",
+        "review_count": 2955,
+        "star": 4.9,
+        "sale_time": "2026-08-28",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "605890715420350",
+        "product_name": "四格大容量透明调味品收纳盒, 可拆卸分隔板, 多用途厨房收纳盒, 冰箱储物盒, 适合台面使用, 多用途厨房调料收纳盒, 节省台面和橱柜空间, 可调节自由组合, 面调味品整理收纳盒子, 免安装/ 承重耐用/ 隔板厨房橱柜调料袋分格置物架, 台面调味品瓶罐收纳神器",
+        "photo": "https://img.kwcdn.com/product/fancy/1b651355-55c7-4cf5-9d5a-076b14a82fa3.jpg",
+        "store_name": "Beyond selection",
+        "brand_name": "",
+        "cumulative_sale_count": 141000,
+        "monthly_sale_count": 16278,
+        "monthly_sale_amount": 44113.38,
+        "monthly_sale_count_growth": 0,
+        "price": 2.71,
+        "managed_type": "全托管",
+        "review_count": 643,
+        "star": 4.7,
+        "sale_time": "2026-02-13",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "607648732792390",
+        "product_name": "可爱沥水海绵架 皂碟 浴室厨房水槽置物架 收纳托盘 家居浴室台面装饰配件",
+        "photo": "https://img.kwcdn.com/product/fancy/a0a013b6-5882-471d-93ed-856fc096447b.jpg",
+        "store_name": "LinoDepot",
+        "brand_name": "ZWW",
+        "cumulative_sale_count": 19700,
+        "monthly_sale_count": 15300,
+        "monthly_sale_amount": 36720,
+        "monthly_sale_count_growth": 0,
+        "price": 2.4,
+        "managed_type": "全托管",
+        "review_count": 390,
+        "star": 4.8,
+        "sale_time": "2026-10-10",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "606743568458931",
+        "product_name": "37件装高端一次性自粘黑板贴纸（含笔）- 实用标签贴，适用于罐子、盒子、食品容器 - 优雅厨房收纳配件",
+        "photo": "https://img.kwcdn.com/product/open/5077d6e073914b6987575cfbbe8d77cc-goods.jpeg",
+        "store_name": "634418229676333",
+        "brand_name": "",
+        "cumulative_sale_count": 26000,
+        "monthly_sale_count": 13171,
+        "monthly_sale_amount": 30820.14,
+        "monthly_sale_count_growth": 0,
+        "price": 2.34,
+        "managed_type": "全托管",
+        "review_count": 550,
+        "star": 4.6,
+        "sale_time": "2026-09-28",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "601100976987622",
+        "product_name": "4件装硅胶冰箱垫 - 防水防油非食品接触垫，2种颜色（蓝/白）适用于冰箱、架子、抽屉、橱柜 - 易清洁、耐用、节省空间设计",
+        "photo": "https://img.kwcdn.com/product/open/884221ea5a8b43faa0090fd6718e76a8-goods.jpeg",
+        "store_name": "Global Select Goods",
+        "brand_name": "ALL INTO",
+        "cumulative_sale_count": 352000,
+        "monthly_sale_count": 12461,
+        "monthly_sale_amount": 40498.25,
+        "monthly_sale_count_growth": 0,
+        "price": 3.25,
+        "managed_type": "全托管",
+        "review_count": 5694,
+        "star": 4.7,
+        "sale_time": "2025-09-18",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "606454832544295",
+        "product_name": "Adjustable Hanging Sink Organizer Basket - Space-Saving Sponge, Brush And Cleaning Tool - Drain Rack, Multi-Compartment Durable Plastic - Ergonomic Faucet Storage Hook - Kitchen Sink Organizer - Sturdy Construction",
+        "photo": "https://img.kwcdn.com/product/open/1a8354b899ea498b805cf771db4741be-goods.jpeg",
+        "store_name": "634418227795220",
+        "brand_name": "ZKPWRA",
+        "cumulative_sale_count": 64000,
+        "monthly_sale_count": 11667,
+        "monthly_sale_amount": 25317.39,
+        "monthly_sale_count_growth": 0,
+        "price": 2.17,
+        "managed_type": "全托管",
+        "review_count": 933,
+        "star": 4.7,
+        "sale_time": "2026-06-18",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "601100702486541",
+        "product_name": "1件 现代厨房毛巾架，无需打孔，门挂式毛巾杆，适用于橱柜门上的毛巾挂架，非常适合收纳毛巾、抹布、手套",
+        "photo": "https://img.kwcdn.com/product/fancy/e5eee50e-87c7-47e4-b1f4-181f1e0e9804.jpg",
+        "store_name": "Tableware Boy",
+        "brand_name": "JADELOTUS",
+        "cumulative_sale_count": 86700,
+        "monthly_sale_count": 11100,
+        "monthly_sale_amount": 16650,
+        "monthly_sale_count_growth": 0,
+        "price": 1.5,
+        "managed_type": "全托管",
+        "review_count": 313,
+        "star": 4.5,
+        "sale_time": "2025-06-06",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "601099983835595",
+        "product_name": "4-Piece Set of Large Capacity Fruit Storage Containers with Removable Drain Colander, Airtight Food Keeper for Fridge & Dishwasher Safe, Extends Freshness for Berries, Fruits & Vegetables, 2 Boxes + 2 Drain Baskets",
+        "photo": "https://img.kwcdn.com/product/fancy/1d854efc-2c6d-41fb-ad2d-5e7d1c27728d.jpg",
+        "store_name": "Good Product One",
+        "brand_name": "UZONZOM",
+        "cumulative_sale_count": 131000,
+        "monthly_sale_count": 10268,
+        "monthly_sale_amount": 61608,
+        "monthly_sale_count_growth": 0,
+        "price": 6,
+        "managed_type": "全托管",
+        "review_count": 4618,
+        "star": 4.6,
+        "sale_time": "2025-08-04",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "606385962109805",
+        "product_name": "2026厨房纸巾架，带加固底座 - 节省空间的台面储物单元- 现代设计风格，适用于纸巾和卫生纸 - 耐用的厨房用具储物解决方案 - 厨房纸巾架",
+        "photo": "https://img.kwcdn.com/product/fancy/183683ed-8b9e-4312-a951-a93fd81b76a1.jpg",
+        "store_name": "634418221046087",
+        "brand_name": "",
+        "cumulative_sale_count": 42000,
+        "monthly_sale_count": 10120,
+        "monthly_sale_amount": 34610.4,
+        "monthly_sale_count_growth": 0,
+        "price": 3.42,
+        "managed_type": "全托管",
+        "review_count": 452,
+        "star": 4.5,
+        "sale_time": "2026-08-15",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "607632995808355",
+        "product_name": "1pc Multi-functional Kitchen Paper Towel Holder, Modern Kitchen Towel Rack, Made of Sturdy Plastic, No-Drill Installation, Space-Saving, Suitable for Commercial and Home Environments, A Must-Have Kitchen Essential for Your Home. A Great Gift",
+        "photo": "https://img.kwcdn.com/product/open/bba0ef0d28cf4441a6047cfad44d436a-goods.jpeg",
+        "store_name": "Premium Select shop",
+        "brand_name": "CAPYBARA",
+        "cumulative_sale_count": 15000,
+        "monthly_sale_count": 9933,
+        "monthly_sale_amount": 34666.17,
+        "monthly_sale_count_growth": 0,
+        "price": 3.49,
+        "managed_type": "全托管",
+        "review_count": 91,
+        "star": 3.9,
+        "sale_time": "2026-10-22",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "605876471591444",
+        "product_name": "16pcs玻璃密封食品储物盒容器，冰箱收纳盒，密封防漏、易清洁设计，微波炉/冷冻室/洗碗机安全，适用于餐前准备与便当盒（8个盖子+8个容器）午餐盒",
+        "photo": "https://img.kwcdn.com/product/fancy/e41d9388-4fa9-4f22-8489-6137858078c3.jpg",
+        "store_name": "634418220158367",
+        "brand_name": "ASNEWS",
+        "cumulative_sale_count": 40300,
+        "monthly_sale_count": 9627,
+        "monthly_sale_amount": 104934.3,
+        "monthly_sale_count_growth": 0,
+        "price": 10.9,
+        "managed_type": "半托管",
+        "review_count": 3612,
+        "star": 4.8,
+        "sale_time": "2026-06-24",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "606172824317297",
+        "product_name": "APPKER 防锈勺托带盖子收纳，耐热锅盖托，多功能刮勺架，烹饪时可用于灶台和厨房台面",
+        "photo": "https://img.kwcdn.com/product/fancy/184ff0ec-c837-40ce-a78b-fd37438508d7.jpg",
+        "store_name": "appker home",
+        "brand_name": "APPKER",
+        "cumulative_sale_count": 22800,
+        "monthly_sale_count": 9200,
+        "monthly_sale_amount": 44712,
+        "monthly_sale_count_growth": 0,
+        "price": 4.86,
+        "managed_type": "全托管",
+        "review_count": 377,
+        "star": 4.6,
+        "sale_time": "2026-09-08",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "606079761132757",
+        "product_name": "10件装食品级冰箱保鲜盒带盖（5盒+5盖），800毫升/28.41盎司，日式冰箱收纳盒，厨房食品专用冷冻储存容器。可重复使用保鲜密封盒。防漏可叠放密封盒",
+        "photo": "https://img.kwcdn.com/product/fancy/ab787df2-76ed-4aac-b8cb-b2de6d7c56b7.jpg",
+        "store_name": "QHtwzk",
+        "brand_name": "",
+        "cumulative_sale_count": 42500,
+        "monthly_sale_count": 8993,
+        "monthly_sale_amount": 74462.04,
+        "monthly_sale_count_growth": 0,
+        "price": 8.28,
+        "managed_type": "全托管",
+        "review_count": 215,
+        "star": 4.7,
+        "sale_time": "2026-07-18",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "601101722936792",
+        "product_name": "4件每套，包含3小杯+1水杯，保温杯套装，不锈钢瓶 500 毫升/16.9 盎司绝缘，非常适合热饮和冷饮，非常适合商务和学校 三盖便携式时尚现货商务活动礼品套装不锈钢杯",
+        "photo": "https://img.kwcdn.com/product/fancy/4167ab61-af8a-44c6-8f52-4c99d5ff5d07.jpg",
+        "store_name": "634418224036255",
+        "brand_name": "YEIUIEFI",
+        "cumulative_sale_count": 94300,
+        "monthly_sale_count": 8933,
+        "monthly_sale_amount": 46272.94,
+        "monthly_sale_count_growth": 0,
+        "price": 5.18,
+        "managed_type": "半托管",
+        "review_count": 7372,
+        "star": 4.5,
+        "sale_time": "2025-06-25",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "601101162429738",
+        "product_name": "2件装水槽下置物架带滑动层板——耐用抽拉式橱柜收纳架，适用于浴室与厨房，节省空间的储物方案，流线型设计",
+        "photo": "https://img.kwcdn.com/product/fancy/028dd210-2a2b-4aa3-87b6-2b88b9ec77ee.jpg",
+        "store_name": "GSHOME",
+        "brand_name": "GROWSUN",
+        "cumulative_sale_count": 148000,
+        "monthly_sale_count": 8882,
+        "monthly_sale_amount": 122926.88,
+        "monthly_sale_count_growth": 0,
+        "price": 13.84,
+        "managed_type": "半托管",
+        "review_count": 14699,
+        "star": 4.7,
+        "sale_time": "2025-05-26",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      },
+      {
+        "product_id": "605560925743945",
+        "product_name": "Wall Hook Set with 9pcs Adhesive Hooks, Easy Installation Without Drilling, Suitable for Bathroom, Kitchen, and Home Storage. Transparent Adhesive Hooks Can Be Used to Hang Towels, Utensils, Keys, and Other Items, Making Them a Space-saving Storage",
+        "photo": "https://img.kwcdn.com/product/fancy/0e02bb0d-22fa-4b31-bc20-a6e1938465cf.jpg",
+        "store_name": "634418229243253",
+        "brand_name": "",
+        "cumulative_sale_count": 26000,
+        "monthly_sale_count": 8706,
+        "monthly_sale_amount": 16454.34,
+        "monthly_sale_count_growth": 0,
+        "price": 1.89,
+        "managed_type": "全托管",
+        "review_count": 12,
+        "star": 4.7,
+        "sale_time": "2026-10-08",
+        "department": {
+          "name": "Home & Kitchen",
+          "node_id": "36"
+        },
+        "bsr_category": [
+          {
+            "name": "Kitchen Storage & Organization",
+            "node_id": "1723"
+          }
+        ]
+      }
+    ]
+  }
+}

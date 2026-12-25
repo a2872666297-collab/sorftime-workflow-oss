@@ -1,0 +1,838 @@
+{
+  "doc": {
+    "page": "Current page number.",
+    "page_count": "Total number of pages.",
+    "products": "Array of product items. Each item contains the following fields:",
+    "products[].asin": "Product ASIN.",
+    "products[].parent_asin": "Parent ASIN; null if no variants.",
+    "products[].title": "Product title.",
+    "products[].sub_title": "Product subtitle; null if no subtitle.",
+    "products[].brand": "Brand name.",
+    "products[].main_image": "Array of main image URLs.",
+    "products[].price": "Actual selling price. (USD).Value -1: no data for that period.",
+    "products[].list_price": "Original crossed-out price. (USD).Value -1: no data for that period.",
+    "products[].coupon": "Coupon discount. Positive value = amount off(local currency); negative value = percentage discount.Value -1: no data for that period.",
+    "products[].monthly_sales_volume": "Estimated monthly sales volume.Value -1: no data for that period.",
+    "products[].monthly_sales_amount": "Estimated monthly sales revenue. (USD).Value -1: no data for that period.",
+    "products[].yearly_sales_volume": "Estimated annual sales volume.Value -1: no data for that period.",
+    "products[].ratings": "Star rating, out of 5 points.",
+    "products[].rating_count": "Total review count.",
+    "products[].a_plus": "Whether A+ content page exists.",
+    "products[].has_video": "Whether main image video exists.",
+    "products[].has_brand_store": "Whether brand flagship store exists.",
+    "products[].badges": "Amazon badges displayed on the product, e.g. [\"Best Seller\", \"Amazon's Choice\", \"New Release\", \"Deal\", \"Lowest price\"]. Empty array if the product has no badge.",
+    "products[].variation_count": "Number of product variants.",
+    "products[].seller_count": "Number of sellers.",
+    "products[].buybox_seller": "Name of buy box owner.",
+    "products[].online_date": "Launch date, format yyyy-MM-dd.",
+    "products[].category": "Main category, structured {name, node_id}. (Array: [category name, node_id])",
+    "products[].sub_category": "Subcategory, structured {name, node_id, rank}.",
+    "products[].subcategory_rank": "Product sales rank within subcategory.",
+    "products[].peak_season": "Peak selling months, format \"January, February, March\"; null if no obvious peak season."
+  },
+  "page": 1,
+  "page_count": 21,
+  "data": [
+    {
+      "asin": "B01LYZ7U4I",
+      "parent_asin": "B0GZ4ZCRPW",
+      "title": "Amazon Basics 3-Shelf Adjustable Heavy Duty Storage Shelving Unit on 2' Wheels, Metal Wire Rack for Garage, Utility Shelving with Leveling Feet, 23.2'L x 13.4'W x 32.75'H, Black",
+      "sub_title": "",
+      "brand": "Amazon Basics",
+      "main_image": "https://m.media-amazon.com/images/I/71yjzCYR8KL._AC_SL1500_.jpg",
+      "price": 30.31,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 53201,
+      "monthly_sales_amount": 1612522.31,
+      "yearly_sales_volume": 358022,
+      "ratings": 4.6,
+      "rating_count": 264607,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 19,
+      "seller_count": 2,
+      "buybox_seller": "Amazon",
+      "online_date": "2017-02-23",
+      "category": [
+        "Our Brands",
+        "private-brands"
+      ],
+      "sub_category": [
+        [
+          "Standing Shelf Units",
+          "3744001",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 102,
+      "peak_season": null
+    },
+    {
+      "asin": "B08B7GLYZC",
+      "parent_asin": "B0GHZJYTCC",
+      "title": "Rubbermaid Brilliance Glass Food Storage Containers, 3.2-Cup, 4-Count",
+      "sub_title": "Oven-Safe up to 450 Degrees F, 100% Airtight and Leakproof, Splatter-Free Microwaving with Vents",
+      "brand": "Rubbermaid",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41KDjtbyOsL.jpg",
+      "price": 29.99,
+      "list_price": 41.99,
+      "coupon": 0,
+      "monthly_sales_volume": 43630,
+      "monthly_sales_amount": 1308463.7,
+      "yearly_sales_volume": 406479,
+      "ratings": 4.6,
+      "rating_count": 14870,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 6,
+      "seller_count": 2,
+      "buybox_seller": "Amazon",
+      "online_date": "2020-08-07",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Food Container Sets",
+          "3744021",
+          2,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 12,
+      "peak_season": null
+    },
+    {
+      "asin": "B0F996DMN2",
+      "parent_asin": "B0H7T8FFXQ",
+      "title": "SONGMICS Dresser for Bedroom, Tall Dresser with 6 Fabric Drawers",
+      "sub_title": "Chest of Drawers with Steel Frame, for Closet & Entryway, Ink Black and Ebony Black, BELLAH Collection ULGS123B01S",
+      "brand": "SONGMICS",
+      "main_image": "https://m.media-amazon.com/images/I/31toWFX8RLL.jpg",
+      "price": 36.54,
+      "list_price": 42.99,
+      "coupon": 0,
+      "monthly_sales_volume": 34381,
+      "monthly_sales_amount": 1256281.74,
+      "yearly_sales_volume": 262718,
+      "ratings": 4.3,
+      "rating_count": 8380,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 34,
+      "seller_count": 2,
+      "buybox_seller": "Amazon",
+      "online_date": "2025-08-29",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Dressers & Chests of Drawers",
+          "3733261",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 478,
+      "peak_season": null
+    },
+    {
+      "asin": "B09PG1ZH49",
+      "parent_asin": "B0DL5KL4XT",
+      "title": "Furinno PASIR Book Shelf, 5-Tier Modern Bookshelf, Open Shelves Bookcase 9 x 12 x 52, Easy Assembly, for Living Room, Bedroom, Home Office, White",
+      "sub_title": "",
+      "brand": "Furinno",
+      "main_image": "https://m.media-amazon.com/images/I/31BHuHIvK6L.jpg",
+      "price": 35.99,
+      "list_price": 43.14,
+      "coupon": 0,
+      "monthly_sales_volume": 26041,
+      "monthly_sales_amount": 937215.59,
+      "yearly_sales_volume": 229200,
+      "ratings": 4.3,
+      "rating_count": 102735,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 104,
+      "seller_count": 2,
+      "buybox_seller": "Amazon",
+      "online_date": "2022-01-06",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Bookcases",
+          "10824421",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 681,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CDXLYN2W",
+      "parent_asin": "B0FHHLJ3FL",
+      "title": "Vtopmart Clear Stackable Storage Drawers, 2 Pack Wide Plastic Organizers",
+      "sub_title": "Clear Pull-Out Plastic Drawers, Stackable Design for Makeup Palettes, Cosmetics, Beauty Supplies, Vanity, Cabinet and Desk",
+      "brand": "Vtopmart",
+      "main_image": "https://m.media-amazon.com/images/I/316T8lzyRsL.jpg",
+      "price": 26.99,
+      "list_price": 28.99,
+      "coupon": 0,
+      "monthly_sales_volume": 25559,
+      "monthly_sales_amount": 689837.41,
+      "yearly_sales_volume": 267445,
+      "ratings": 4.8,
+      "rating_count": 2182,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 17,
+      "seller_count": 2,
+      "buybox_seller": "Vtopmart Direct",
+      "online_date": "2023-08-08",
+      "category": [
+        "Beauty & Personal Care",
+        "beauty"
+      ],
+      "sub_category": [
+        [
+          "Cosmetic Display Cases",
+          "13861693011",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 924,
+      "peak_season": null
+    },
+    {
+      "asin": "B0FNRH6B2N",
+      "parent_asin": "B0FNRN959X",
+      "title": "8-Drawer Dresser for Bedroom, Anti-Tip Tall Storage Organizer",
+      "sub_title": "Chest of Drawers with Wooden Top and Metal Frame Fabric Bins for Closet, Living Room, Hallway, Entryway, Black",
+      "brand": "SageNest",
+      "main_image": "https://m.media-amazon.com/images/I/41oIqRGp5SL.jpg",
+      "price": 37.06,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 24753,
+      "monthly_sales_amount": 917346.18,
+      "yearly_sales_volume": 144691,
+      "ratings": 4.2,
+      "rating_count": 3546,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 38,
+      "seller_count": 1,
+      "buybox_seller": "Amazon",
+      "online_date": "2025-09-11",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Dressers & Chests of Drawers",
+          "3733261",
+          2,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 1809,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CWH7JL3Y",
+      "parent_asin": "B0D6NKYQ9Z",
+      "title": "Veken Coffee Canister with Window, Airtight Stainless Steel Container, 22OZ",
+      "sub_title": "Gifts For Women, Kitchen Food Storage for Beans,Ground,Espresso,Rice,Tea,Sugar,Cereal,Bar Accessories,Lids,Jars, Scoop, Cream",
+      "brand": "Veken",
+      "main_image": "https://m.media-amazon.com/images/I/41hyBZRWvTL.jpg",
+      "price": 23.73,
+      "list_price": 31.99,
+      "coupon": 0,
+      "monthly_sales_volume": 24557,
+      "monthly_sales_amount": 582737.61,
+      "yearly_sales_volume": 214690,
+      "ratings": 4.8,
+      "rating_count": 12699,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 25,
+      "seller_count": 3,
+      "buybox_seller": "Aborder Products",
+      "online_date": "2024-05-15",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Food Jars & Canisters",
+          "9833720011",
+          21,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 202,
+      "peak_season": null
+    },
+    {
+      "asin": "B0FDWLX8QP",
+      "parent_asin": "B0GYZPXHQ7",
+      "title": "8 Pack Extra Large Cushion Storage Bags with Lids, Clear",
+      "sub_title": "Reinforced Handles & Heavy-Duty Zippers Storage Bags Bins, Moving Bags Boxes Totes for Clothes Packing, Dorms, College",
+      "brand": "ukeetap",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71DThUXi5xL._AC_SL1500_.jpg",
+      "price": 24.69,
+      "list_price": 29.99,
+      "coupon": 0,
+      "monthly_sales_volume": 24427,
+      "monthly_sales_amount": 603102.63,
+      "yearly_sales_volume": 368145,
+      "ratings": 4.8,
+      "rating_count": 5404,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 8,
+      "seller_count": 2,
+      "buybox_seller": "Ukeetap",
+      "online_date": "2025-08-19",
+      "category": [
+        "Patio, Lawn & Garden",
+        "lawn-garden"
+      ],
+      "sub_category": [
+        [
+          "Patio Cushion Storage Bags",
+          "23737701011",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 30,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CFQFMC4F",
+      "parent_asin": "B0D2RHD5Y9",
+      "title": "Under Sink Organizer, L-Shaped 2 Tier Pull Out Cabinet Organizer",
+      "sub_title": "Slide Out Under Cabinet Storage, For Kitchen and Bathroom, Metal Under Sink Storage with Sliding Drawer, 50 lbs, White 2 Pack",
+      "brand": "REALINN",
+      "main_image": "https://m.media-amazon.com/images/I/7190ZkFw6KL._AC_SL1500_.jpg",
+      "price": 35.19,
+      "list_price": 43.99,
+      "coupon": 0,
+      "monthly_sales_volume": 23997,
+      "monthly_sales_amount": 844454.43,
+      "yearly_sales_volume": 207002,
+      "ratings": 4.4,
+      "rating_count": 16336,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 8,
+      "seller_count": 4,
+      "buybox_seller": "REALINN",
+      "online_date": "2023-08-15",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Under-Sink Organizers",
+          "3744231",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 103,
+      "peak_season": null
+    },
+    {
+      "asin": "B0FMJN6818",
+      "parent_asin": "B0FFSYBM8P",
+      "title": "Pink Moving Bags 200LB Heavy Duty 8 Pack Storage Bags",
+      "sub_title": "Extra Large 15x13x28in, Laminated Water-Resistant, Rated to 200lb, Folds Flat",
+      "brand": "SummitFlare",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61sga+wFspL._AC_SL1500_.jpg",
+      "price": 26.99,
+      "list_price": 26.99,
+      "coupon": 0,
+      "monthly_sales_volume": 22459,
+      "monthly_sales_amount": 606168.41,
+      "yearly_sales_volume": 235143,
+      "ratings": 4.6,
+      "rating_count": 3563,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 39,
+      "seller_count": 1,
+      "buybox_seller": "HUANG TONG",
+      "online_date": "2025-10-07",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Moving Bags",
+          "118688596011",
+          3,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 1223,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CXLK9PJ9",
+      "parent_asin": "B0FDJRW4ST",
+      "title": "Vtopmart Clear Stackable Storage Drawers Set of 5, Plastic Organizer Bins",
+      "sub_title": "Multi-purpose Boxes for Baby Bottle Storage, Ideal for Kichen, Vanity, Bathroom, Undersink, Cabinet, Pantry Organization",
+      "brand": "Vtopmart",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/716RSrzjH4L._AC_SL1500_.jpg",
+      "price": 37.04,
+      "list_price": 44.99,
+      "coupon": 0,
+      "monthly_sales_volume": 22079,
+      "monthly_sales_amount": 817806.16,
+      "yearly_sales_volume": 418389,
+      "ratings": 4.8,
+      "rating_count": 2065,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice",
+        "Best Seller"
+      ],
+      "variation_count": 16,
+      "seller_count": 2,
+      "buybox_seller": "Vtopmart Direct",
+      "online_date": "2024-03-23",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Bathroom Sink Vanity Trays",
+          "13749831",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 600,
+      "peak_season": null
+    },
+    {
+      "asin": "B0DPKBLDBD",
+      "parent_asin": "B0HJQ77ZN7",
+      "title": "Vtopmart 2 Pack Large Clear Stackable Plastic Storage Drawers for Closet",
+      "sub_title": "Easily Assemble Bathroom Undersink Organizers,Plastic Storage Bins for Cabinet,Kitchen Pantry Organization",
+      "brand": "Vtopmart",
+      "main_image": "https://m.media-amazon.com/images/I/41DdGQb6odL.jpg",
+      "price": 38.99,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 21839,
+      "monthly_sales_amount": 851502.61,
+      "yearly_sales_volume": 137709,
+      "ratings": 4.7,
+      "rating_count": 7857,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 11,
+      "seller_count": 1,
+      "buybox_seller": "Vtopmart Direct",
+      "online_date": "2024-12-04",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Storage Drawer Units",
+          "3744431",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 829,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CQ58G9TD",
+      "parent_asin": "B0HQMV7PVM",
+      "title": "GONGSHI Vacuum Seal Bags for Clothing Travel & Home Storage, Travel Vacuum Bags with Pump,Space Saver for Blankets, Comforters, Pillows, Clothes,24 Combo with Electric Pump",
+      "sub_title": "",
+      "brand": "GONGSHI",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/716auOs+I9L._AC_SL1500_.jpg",
+      "price": 20.88,
+      "list_price": 43.97,
+      "coupon": 0,
+      "monthly_sales_volume": 20446,
+      "monthly_sales_amount": 426912.48,
+      "yearly_sales_volume": 282069,
+      "ratings": 4.2,
+      "rating_count": 11394,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 12,
+      "seller_count": 5,
+      "buybox_seller": "GONGSHI",
+      "online_date": "2024-02-23",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Space Saver Bags",
+          "3744541",
+          5,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 694,
+      "peak_season": null
+    },
+    {
+      "asin": "B0FG6MR8HJ",
+      "parent_asin": "B0FG6NMMDX",
+      "title": "20-30 Pairs Over the Door Shoe Organizer, 10-Tier Door Shoes Rack",
+      "sub_title": "Black Clear Pockets Hanging Shoe Storage for Closet, Handing Shoes Holder Fit All the Family’s Sneakers, Boots, Heels",
+      "brand": "UVIAHOMI",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81j5d1-eazL._AC_SL1500_.jpg",
+      "price": 25.98,
+      "list_price": 25.98,
+      "coupon": 0,
+      "monthly_sales_volume": 19162,
+      "monthly_sales_amount": 497828.76,
+      "yearly_sales_volume": 161698,
+      "ratings": 4.7,
+      "rating_count": 2687,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 6,
+      "seller_count": 1,
+      "buybox_seller": "UVIAHOMI",
+      "online_date": "2025-07-21",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Over the Door Shoe Organizers",
+          "11601917011",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 1050,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CL9NHS27",
+      "parent_asin": "B0HJZX1YB2",
+      "title": "5 Pack Stackable Closet Storage Basket - Stackable Storage Bins",
+      "sub_title": "Multifunctional & Foldable Closet Organizer Waterproof, Wardrobe Cupboard Space-Saving Storage Drawer Organizer",
+      "brand": "caktraie",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71j55FnA0SL._AC_SL1500_.jpg",
+      "price": 34.14,
+      "list_price": 55.99,
+      "coupon": 0,
+      "monthly_sales_volume": 18924,
+      "monthly_sales_amount": 646065.36,
+      "yearly_sales_volume": 125022,
+      "ratings": 4.5,
+      "rating_count": 3155,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 3,
+      "seller_count": 13,
+      "buybox_seller": "Woot",
+      "online_date": "2024-02-01",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Closet Mounted Storage & Organization Systems",
+          "165119011",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 1390,
+      "peak_season": null
+    },
+    {
+      "asin": "B0HLG4L7ZS",
+      "parent_asin": "B0HQ3L7TKQ",
+      "title": "5 Pack Closet Organizers and Storage, Reinforced Stackable Closet 16.73' in",
+      "sub_title": "Foldable Closet Storage Bins for Clothes, Towels, Stackable Wardrobe Shelf Organizer for Bedroom & Laundry Room",
+      "brand": "SNSLXH",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51E4FI31kFL.jpg",
+      "price": 34.18,
+      "list_price": 59.99,
+      "coupon": 0,
+      "monthly_sales_volume": 18509,
+      "monthly_sales_amount": 632637.62,
+      "yearly_sales_volume": 199212,
+      "ratings": 4.5,
+      "rating_count": 5523,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 5,
+      "seller_count": 15,
+      "buybox_seller": "Woot",
+      "online_date": "2026-10-02",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Closet Shelves",
+          "167326011",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 597,
+      "peak_season": null
+    },
+    {
+      "asin": "B0F92JPR7C",
+      "parent_asin": "B0F91M7JN6",
+      "title": "6 Pack Moving Bags Heavy Duty 210GSM with Full-Open Side Zipper, 93L 220lbs Waterproof Foldable Storage Totes for College Dorm Move-In, Moving Boxes Alternative & Home Organization, Blue",
+      "sub_title": "",
+      "brand": "RMOHRO",
+      "main_image": "https://m.media-amazon.com/images/I/71tNKJBwAPL._AC_SL1500_.jpg",
+      "price": 18.69,
+      "list_price": 21.99,
+      "coupon": 0,
+      "monthly_sales_volume": 18266,
+      "monthly_sales_amount": 341391.54,
+      "yearly_sales_volume": 287916,
+      "ratings": 4.5,
+      "rating_count": 5252,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 12,
+      "seller_count": 1,
+      "buybox_seller": "RMOHRO",
+      "online_date": "2025-05-30",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Moving Bags",
+          "118688596011",
+          2,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 537,
+      "peak_season": null
+    },
+    {
+      "asin": "B0BC8VSWC7",
+      "parent_asin": "B0FBGFJSYF",
+      "title": "Vtopmart 6 Pack Clear Stackable Storage Bins with Lids and Handles, Large",
+      "sub_title": "BPA-free Plastic, Organize Vertically, For Pantry Kitchen Fridge Cabinet Closet Bathroom, Built to Last, Easy to Move",
+      "brand": "Vtopmart",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81tHqvDlUyL._AC_SL1500_.jpg",
+      "price": 26.34,
+      "list_price": 30.99,
+      "coupon": 0,
+      "monthly_sales_volume": 17972,
+      "monthly_sales_amount": 473382.48,
+      "yearly_sales_volume": 222906,
+      "ratings": 4.6,
+      "rating_count": 6912,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 15,
+      "seller_count": 1,
+      "buybox_seller": "Vtopmart Direct",
+      "online_date": "2022-10-24",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          4,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 530,
+      "peak_season": null
+    },
+    {
+      "asin": "B08ZK5WDWN",
+      "parent_asin": "B0B55PJTPV",
+      "title": "Vtopmart Airtight Food Storage Containers with Lids, 24 pcs, Black",
+      "sub_title": "For Cereal Pasta Snack Flour Sugar, BPA Free, Airtight Seal, Multiple Sizes, Dishwasher Safe (Not Lids), Includes 24 Labels",
+      "brand": "Vtopmart",
+      "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/815-8TBdlnL._AC_SL1500_.jpg",
+      "price": 29.98,
+      "list_price": 35.99,
+      "coupon": 0,
+      "monthly_sales_volume": 17911,
+      "monthly_sales_amount": 536971.78,
+      "yearly_sales_volume": 194564,
+      "ratings": 4.7,
+      "rating_count": 29027,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 2,
+      "seller_count": 3,
+      "buybox_seller": "Vtopmart Direct",
+      "online_date": "2021-05-25",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Food Container Sets",
+          "3744021",
+          12,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 309,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CB5H9MWN",
+      "parent_asin": "B0CMHR4F4X",
+      "title": "SONGMICS Cabinet Organizer Shelf, Set of 2 Spice Rack, Kitchen Storage",
+      "sub_title": "Kitchen Counter Storage Spice Rack, Bamboo, Steel, Light Bamboo and Matte Black, BYSTRO Collection UKCS200B01",
+      "brand": "SONGMICS",
+      "main_image": "https://m.media-amazon.com/images/I/71F2oHqJIUL._AC_SL1500_.jpg",
+      "price": 28.25,
+      "list_price": 34.99,
+      "coupon": 0,
+      "monthly_sales_volume": 16524,
+      "monthly_sales_amount": 466803,
+      "yearly_sales_volume": 175011,
+      "ratings": 4.5,
+      "rating_count": 18540,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 25,
+      "seller_count": 8,
+      "buybox_seller": "SONGMICS HOME US",
+      "online_date": "2023-11-03",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Home Cabinet Accessories",
+          "695477011",
+          2,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 321,
+      "peak_season": null
+    }
+  ]
+}

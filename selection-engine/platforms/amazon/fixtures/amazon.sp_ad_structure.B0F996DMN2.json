@@ -1,0 +1,812 @@
+{
+  "doc": {
+    "asin": "Product ASIN. The variation ASIN that ran the SP ad.",
+    "keyword": "Keyword name.",
+    "ad_group_id": "SP ad group ID.",
+    "campaign_id": "SP campaign ID.",
+    "first_record_time": "First time this combination was recorded within the data window (yyyy-MM-dd HH:mm:ss).",
+    "last_record_time": "Last time this combination was recorded within the data window (yyyy-MM-dd HH:mm:ss)."
+  },
+  "data": [
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "small dresser for kids",
+      "ad_group_id": "300826714516002",
+      "campaign_id": "A04828872EJJWUKLXWVWR",
+      "first_record_time": "2026-11-24 17:06:10",
+      "last_record_time": "2026-11-24 17:06:10"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dresser for small bedroom",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-24 16:01:54",
+      "last_record_time": "2026-11-24 16:01:54"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "nightstand for kids room",
+      "ad_group_id": "300822026473402",
+      "campaign_id": "A10009031P8MTQT77FBVD",
+      "first_record_time": "2026-11-24 14:26:54",
+      "last_record_time": "2026-11-24 14:26:54"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "￼dresser",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-24 13:07:01",
+      "last_record_time": "2026-11-24 13:07:01"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "cajonera para ropa",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-24 11:55:44",
+      "last_record_time": "2026-11-24 11:55:44"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "chest of drawers for closet",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-24 11:11:28",
+      "last_record_time": "2026-11-24 11:11:28"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "wlive",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-24 10:33:33",
+      "last_record_time": "2026-11-24 10:38:52"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "storage drawers for closet",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-24 09:27:46",
+      "last_record_time": "2026-11-24 09:27:46"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "mid century modern dresser",
+      "ad_group_id": "301043973042602",
+      "campaign_id": "A03692134JEU284FJXBF",
+      "first_record_time": "2026-11-24 09:27:43",
+      "last_record_time": "2026-11-24 09:27:43"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dresser small",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-24 08:27:06",
+      "last_record_time": "2026-11-24 08:27:06"
+    },
+    {
+      "asin": "B0F997X9QT",
+      "keyword": "white drawers",
+      "ad_group_id": "301106346217602",
+      "campaign_id": "A08593972LO7D846PHD3U",
+      "first_record_time": "2026-11-24 05:23:30",
+      "last_record_time": "2026-11-24 05:23:30"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "boy dressers for bedroom",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-24 04:36:18",
+      "last_record_time": "2026-11-24 04:36:18"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "large dresser",
+      "ad_group_id": "301068873588502",
+      "campaign_id": "A01269493NCPPJN6T1O6K",
+      "first_record_time": "2026-11-24 03:10:51",
+      "last_record_time": "2026-11-24 03:10:51"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "fabric wardrobe",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-24 01:59:38",
+      "last_record_time": "2026-11-24 01:59:38"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "storage drawers",
+      "ad_group_id": "300833856116802",
+      "campaign_id": "A057277872NXFJVQQV76",
+      "first_record_time": "2026-11-23 22:35:08",
+      "last_record_time": "2026-11-23 22:35:08"
+    },
+    {
+      "asin": "B0F997X9QT",
+      "keyword": "storage drawers",
+      "ad_group_id": "301411344711402",
+      "campaign_id": "A06766432J64YVLFFPDNS",
+      "first_record_time": "2026-11-23 22:35:08",
+      "last_record_time": "2026-11-23 22:35:08"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "pink drawer",
+      "ad_group_id": "301060576705702",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-23 16:29:31",
+      "last_record_time": "2026-11-23 16:29:31"
+    },
+    {
+      "asin": "B0F997X9QT",
+      "keyword": "storage drawers",
+      "ad_group_id": "301106367241002",
+      "campaign_id": "A04828872EJJWUKLXWVWR",
+      "first_record_time": "2026-11-23 16:16:04",
+      "last_record_time": "2026-11-23 16:16:04"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "closet dresser",
+      "ad_group_id": "301144240826702",
+      "campaign_id": "A01357951BJ8NQQEMF0PD",
+      "first_record_time": "2026-11-23 14:12:33",
+      "last_record_time": "2026-11-23 14:12:33"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "cloth dressers for bedroom",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-23 13:56:26",
+      "last_record_time": "2026-11-23 13:56:26"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "storage drawers",
+      "ad_group_id": "300826714516002",
+      "campaign_id": "A04828872EJJWUKLXWVWR",
+      "first_record_time": "2026-11-23 10:54:52",
+      "last_record_time": "2026-11-23 10:54:52"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "bedroom dresser",
+      "ad_group_id": "300961079798302",
+      "campaign_id": "A0546465OMUAYA8WHZI7",
+      "first_record_time": "2026-11-23 10:54:27",
+      "last_record_time": "2026-11-23 10:54:27"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "wide dresser for bedroom",
+      "ad_group_id": "301060576705702",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-23 07:56:45",
+      "last_record_time": "2026-11-23 07:56:45"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "3 drawer plastic storage",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-23 07:44:42",
+      "last_record_time": "2026-11-23 07:44:42"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "tall dresser",
+      "ad_group_id": "300826714516002",
+      "campaign_id": "A04828872EJJWUKLXWVWR",
+      "first_record_time": "2026-11-23 06:54:25",
+      "last_record_time": "2026-11-23 06:54:25"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser for kids bedroom",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-23 06:54:12",
+      "last_record_time": "2026-11-23 06:54:12"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "fabric wide dresser",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-23 06:12:33",
+      "last_record_time": "2026-11-23 06:12:33"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "cabinet black",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-23 05:43:01",
+      "last_record_time": "2026-11-23 05:43:01"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "tall organizer with drawers",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-23 04:52:41",
+      "last_record_time": "2026-11-23 04:52:41"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "storage for clothes",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-23 04:42:38",
+      "last_record_time": "2026-11-23 04:42:38"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "short drawers",
+      "ad_group_id": "301060576705702",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-23 04:40:39",
+      "last_record_time": "2026-11-23 04:40:39"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "fully assembled dressers",
+      "ad_group_id": "301068873588502",
+      "campaign_id": "A01269493NCPPJN6T1O6K",
+      "first_record_time": "2026-11-23 03:31:06",
+      "last_record_time": "2026-11-23 03:31:06"
+    },
+    {
+      "asin": "B0F997X9QT",
+      "keyword": "dresser tall",
+      "ad_group_id": "301106367241002",
+      "campaign_id": "A04828872EJJWUKLXWVWR",
+      "first_record_time": "2026-11-23 01:20:41",
+      "last_record_time": "2026-11-23 01:20:41"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "in closet drawers",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-23 00:58:43",
+      "last_record_time": "2026-11-23 00:58:43"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "muebles para ropa",
+      "ad_group_id": "300833856116802",
+      "campaign_id": "A057277872NXFJVQQV76",
+      "first_record_time": "2026-11-23 00:50:25",
+      "last_record_time": "2026-11-23 00:50:25"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "gavetas para organizar ropa",
+      "ad_group_id": "300822026473402",
+      "campaign_id": "A10009031P8MTQT77FBVD",
+      "first_record_time": "2026-11-22 16:10:25",
+      "last_record_time": "2026-11-22 16:10:25"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser deep drawers",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-22 14:06:11",
+      "last_record_time": "2026-11-22 14:06:11"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser for kids",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-22 11:55:24",
+      "last_record_time": "2026-11-22 11:55:24"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "clearance dressers",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-22 11:30:09",
+      "last_record_time": "2026-11-22 11:30:09"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dresser industrial",
+      "ad_group_id": "301060576705702",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-22 11:09:00",
+      "last_record_time": "2026-11-22 11:09:00"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "chest of drawers for closet",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-22 11:06:16",
+      "last_record_time": "2026-11-22 11:06:16"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "wide storage drawers",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-22 10:51:23",
+      "last_record_time": "2026-11-22 10:51:23"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "fabric dresser",
+      "ad_group_id": "301144240826702",
+      "campaign_id": "A01357951BJ8NQQEMF0PD",
+      "first_record_time": "2026-11-22 10:43:34",
+      "last_record_time": "2026-11-22 10:43:34"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "small dresser",
+      "ad_group_id": "300822026473402",
+      "campaign_id": "A10009031P8MTQT77FBVD",
+      "first_record_time": "2026-11-22 10:43:00",
+      "last_record_time": "2026-11-22 10:43:00"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "felt dresser",
+      "ad_group_id": "300822026473402",
+      "campaign_id": "A10009031P8MTQT77FBVD",
+      "first_record_time": "2026-11-22 09:25:48",
+      "last_record_time": "2026-11-22 09:25:48"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser for closet",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-22 09:04:15",
+      "last_record_time": "2026-11-22 09:04:15"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "mid century dressers",
+      "ad_group_id": "301068873588502",
+      "campaign_id": "A01269493NCPPJN6T1O6K",
+      "first_record_time": "2026-11-22 08:39:43",
+      "last_record_time": "2026-11-22 08:39:43"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "storage chest for bedroom",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-22 08:04:36",
+      "last_record_time": "2026-11-22 08:04:36"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "small dressers for closet",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-22 05:52:10",
+      "last_record_time": "2026-11-22 05:52:10"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "kids dressers for bedroom",
+      "ad_group_id": "300822269125302",
+      "campaign_id": "A08419533GR640GMFMFGE",
+      "first_record_time": "2026-11-22 02:58:30",
+      "last_record_time": "2026-11-22 02:58:30"
+    },
+    {
+      "asin": "B0F997X9QT",
+      "keyword": "plastic dresser",
+      "ad_group_id": "301067316205802",
+      "campaign_id": "A01375283M5JJFGXXN11B",
+      "first_record_time": "2026-11-22 02:27:38",
+      "last_record_time": "2026-11-22 02:27:38"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "short drawers for closet",
+      "ad_group_id": "301060576705702",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-22 01:33:01",
+      "last_record_time": "2026-11-22 01:33:01"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "kids drawers",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-21 14:32:00",
+      "last_record_time": "2026-11-21 14:32:00"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dresser for boys bedroom",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-21 14:01:35",
+      "last_record_time": "2026-11-21 14:01:35"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "desser",
+      "ad_group_id": "300833856116802",
+      "campaign_id": "A057277872NXFJVQQV76",
+      "first_record_time": "2026-11-21 13:02:54",
+      "last_record_time": "2026-11-21 13:02:54"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "bedroom clothes storage",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-21 12:00:25",
+      "last_record_time": "2026-11-21 12:00:25"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "mens dresser",
+      "ad_group_id": "300822026473402",
+      "campaign_id": "A10009031P8MTQT77FBVD",
+      "first_record_time": "2026-11-21 11:30:09",
+      "last_record_time": "2026-11-21 11:30:09"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "clothes shelves",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-21 10:35:40",
+      "last_record_time": "2026-11-21 10:35:40"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "clothing shelves",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-21 10:26:38",
+      "last_record_time": "2026-11-21 10:26:38"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "nursery dresser",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-21 09:57:58",
+      "last_record_time": "2026-11-21 09:57:58"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "stackable dresser",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-21 09:01:33",
+      "last_record_time": "2026-11-21 09:01:34"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "storage dresser",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-21 05:49:09",
+      "last_record_time": "2026-11-21 05:49:09"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "girls dresser",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-21 05:07:32",
+      "last_record_time": "2026-11-21 05:07:32"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "kids clothing storage",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-21 03:17:23",
+      "last_record_time": "2026-11-21 03:17:23"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "gaveteros para guardar ropa",
+      "ad_group_id": "300822026473402",
+      "campaign_id": "A10009031P8MTQT77FBVD",
+      "first_record_time": "2026-11-21 03:07:45",
+      "last_record_time": "2026-11-21 03:07:45"
+    },
+    {
+      "asin": "B0F997X9QT",
+      "keyword": "bedroom dresser",
+      "ad_group_id": "301106334257202",
+      "campaign_id": "A0546465OMUAYA8WHZI7",
+      "first_record_time": "2026-11-21 00:36:24",
+      "last_record_time": "2026-11-22 04:53:15"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "small bedroom storage solutions",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 23:12:17",
+      "last_record_time": "2026-11-20 23:12:17"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "low profile dresser",
+      "ad_group_id": "301068873588502",
+      "campaign_id": "A01269493NCPPJN6T1O6K",
+      "first_record_time": "2026-11-20 22:44:23",
+      "last_record_time": "2026-11-20 22:44:23"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "black dresser for kids bedroom",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 21:57:27",
+      "last_record_time": "2026-11-20 21:57:27"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dressers & chests of drawers",
+      "ad_group_id": "301068873588502",
+      "campaign_id": "A01269493NCPPJN6T1O6K",
+      "first_record_time": "2026-11-20 20:29:52",
+      "last_record_time": "2026-11-20 20:29:52"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "gavetas para organizar ropa",
+      "ad_group_id": "301060576705702",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-20 15:53:30",
+      "last_record_time": "2026-11-20 15:53:30"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser for baby",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-20 15:22:21",
+      "last_record_time": "2026-11-20 15:22:21"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "fabric drawer organizer",
+      "ad_group_id": "301060576705702",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-20 11:29:31",
+      "last_record_time": "2026-11-20 11:29:31"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser -fabric",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-20 10:57:53",
+      "last_record_time": "2026-11-20 10:57:53"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "deep drawer dressers for bedroom",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 10:55:18",
+      "last_record_time": "2026-11-20 10:55:18"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "drawer unit",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-20 10:39:07",
+      "last_record_time": "2026-11-24 10:52:33"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser with shelves",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 08:58:37",
+      "last_record_time": "2026-11-20 08:58:37"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "black dresser",
+      "ad_group_id": "301144240826702",
+      "campaign_id": "A01357951BJ8NQQEMF0PD",
+      "first_record_time": "2026-11-20 08:44:51",
+      "last_record_time": "2026-11-20 08:44:51"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "6 dresser drawer",
+      "ad_group_id": "301068873588602",
+      "campaign_id": "A01269493NCPPJN6T1O6K",
+      "first_record_time": "2026-11-20 08:17:48",
+      "last_record_time": "2026-11-20 08:17:48"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "storage chest for bedroom",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 08:05:31",
+      "last_record_time": "2026-11-20 08:05:31"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "cube drawers",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 07:34:48",
+      "last_record_time": "2026-11-20 07:34:48"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "tall dresser",
+      "ad_group_id": "301144240826702",
+      "campaign_id": "A01357951BJ8NQQEMF0PD",
+      "first_record_time": "2026-11-20 06:43:18",
+      "last_record_time": "2026-11-20 06:43:18"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "fabric dresser",
+      "ad_group_id": "301060598313902",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-20 06:41:32",
+      "last_record_time": "2026-11-24 06:48:18"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dresser for kids bedroom",
+      "ad_group_id": "301144240826702",
+      "campaign_id": "A01357951BJ8NQQEMF0PD",
+      "first_record_time": "2026-11-20 06:41:02",
+      "last_record_time": "2026-11-21 16:28:49"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser for kids bedroom",
+      "ad_group_id": "301068873588602",
+      "campaign_id": "A01269493NCPPJN6T1O6K",
+      "first_record_time": "2026-11-20 06:41:01",
+      "last_record_time": "2026-11-20 06:41:01"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "armario de ropa",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 05:52:10",
+      "last_record_time": "2026-11-20 05:52:10"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "plastic dressers",
+      "ad_group_id": "301068873588602",
+      "campaign_id": "A01269493NCPPJN6T1O6K",
+      "first_record_time": "2026-11-20 05:35:08",
+      "last_record_time": "2026-11-20 05:35:08"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "fabric drawer dresser",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-20 05:04:50",
+      "last_record_time": "2026-11-20 05:04:50"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dresser set for bedroom",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-20 04:01:27",
+      "last_record_time": "2026-11-20 04:01:27"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "baby closet",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 02:33:20",
+      "last_record_time": "2026-11-20 02:33:20"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dressers & chests of drawers",
+      "ad_group_id": "300822269125302",
+      "campaign_id": "A08419533GR640GMFMFGE",
+      "first_record_time": "2026-11-20 00:39:56",
+      "last_record_time": "2026-11-20 00:39:56"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "dresser for kids bedroom",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-20 00:33:41",
+      "last_record_time": "2026-11-20 10:51:14"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "tall dresser",
+      "ad_group_id": "300822269125302",
+      "campaign_id": "A08419533GR640GMFMFGE",
+      "first_record_time": "2026-11-20 00:32:48",
+      "last_record_time": "2026-11-20 00:32:48"
+    },
+    {
+      "asin": "B0F995TWNQ",
+      "keyword": "clothes storage cabinet",
+      "ad_group_id": "300822028428102",
+      "campaign_id": "A103319837ADEASN6MECS",
+      "first_record_time": "2026-11-19 18:50:45",
+      "last_record_time": "2026-11-19 18:50:45"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "bedroom dresser",
+      "ad_group_id": "301144240826702",
+      "campaign_id": "A01357951BJ8NQQEMF0PD",
+      "first_record_time": "2026-11-19 18:46:35",
+      "last_record_time": "2026-11-19 18:46:35"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dressers & chests of drawers",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-19 18:34:00",
+      "last_record_time": "2026-11-20 00:50:46"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "black long dresser",
+      "ad_group_id": "300961103443602",
+      "campaign_id": "A02830813A39ID19Y6XIE",
+      "first_record_time": "2026-11-19 15:27:10",
+      "last_record_time": "2026-11-19 15:27:10"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "fabric drawer organizer",
+      "ad_group_id": "300822026473402",
+      "campaign_id": "A10009031P8MTQT77FBVD",
+      "first_record_time": "2026-11-19 13:53:52",
+      "last_record_time": "2026-11-19 13:53:52"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "dressers and nightstands set",
+      "ad_group_id": "300822026473402",
+      "campaign_id": "A10009031P8MTQT77FBVD",
+      "first_record_time": "2026-11-19 11:14:59",
+      "last_record_time": "2026-11-19 11:14:59"
+    },
+    {
+      "asin": "B0F995LVQV",
+      "keyword": "storage ottoman",
+      "ad_group_id": "301060576705702",
+      "campaign_id": "A057184533F11IQBYIH3N",
+      "first_record_time": "2026-11-19 10:28:59",
+      "last_record_time": "2026-11-19 10:29:00"
+    }
+  ]
+}

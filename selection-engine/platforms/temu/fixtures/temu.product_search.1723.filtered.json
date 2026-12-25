@@ -1,0 +1,546 @@
+{
+  "doc": {
+    "product_id": "Temu product ID.",
+    "product_name": "Product title.",
+    "photo": "Product main image URL.",
+    "store_name": "Store name (may be the store display name or a numeric ShopId).",
+    "brand_name": "Brand name.",
+    "cumulative_sale_count": "Cumulative sales count of the product.",
+    "monthly_sale_count": "Monthly sales count of the product.",
+    "monthly_sale_amount": "Monthly sales amount of the product (in USD / the site's local currency, main currency unit; not cents).",
+    "monthly_sale_count_growth": "Month-over-month growth of the product's monthly sales count (%).",
+    "price": "Product selling price (in USD / the site's local currency, main currency unit; not cents).",
+    "managed_type": "Management type (Semi-managed / Fully-managed, etc.).",
+    "review_count": "Product comment count.",
+    "star": "Product star rating.",
+    "sale_time": "Product listing date (yyyy-MM-dd).",
+    "department": "Department (top-level category) the product belongs to.",
+    "department.name": "Department name.",
+    "department.node_id": "Department node ID.",
+    "bsr_category": "BSR (Best Seller Rank) category array the product ranks in.",
+    "bsr_category.name": "BSR category name.",
+    "bsr_category.node_id": "BSR category node ID."
+  },
+  "data": [
+    {
+      "product_id": "606597539559600",
+      "product_name": "Set of 2 Wall-mounted Holders for 3 Rolls of Kitchen Paper, Plastic Wrap, or Aluminum Foil; Storage Rack (holds Rolls with a Diameter of up to 50mm); Space-saving; (includes Adhesive Tape); Hole-free Installation.",
+      "photo": "https://img.kwcdn.com/product/open/6e7b6da29b224acd98fca5ea6d86759b-goods.jpeg",
+      "store_name": "",
+      "brand_name": "",
+      "cumulative_sale_count": 50600,
+      "monthly_sale_count": 34700,
+      "monthly_sale_amount": 77728,
+      "monthly_sale_count_growth": 484.86,
+      "price": 2.24,
+      "managed_type": "全托管",
+      "review_count": 99,
+      "star": 4.8,
+      "sale_time": "2026-10-23",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "607648732792390",
+      "product_name": "Cute Drainage Sponge Holder, Soap Dish, Bathroom Kitchen Sink Storage Rack, Storage Tray, Home Bathroom Countertop Decorative Accessory",
+      "photo": "https://img.kwcdn.com/product/fancy/a0a013b6-5882-471d-93ed-856fc096447b.jpg",
+      "store_name": "LinoDepot",
+      "brand_name": "ZWW",
+      "cumulative_sale_count": 20400,
+      "monthly_sale_count": 14900,
+      "monthly_sale_amount": 37399,
+      "monthly_sale_count_growth": 193.65,
+      "price": 2.51,
+      "managed_type": "全托管",
+      "review_count": 427,
+      "star": 4.8,
+      "sale_time": "2026-10-10",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "601100702486541",
+      "product_name": "1pc Kitchen Towel Rack - Towel Bar on Cabinet Door - Perfect for Storing And Organizing Towels, Rags And Gloves - for Cabinet, Towel Rack on Door, for Kitchen Dish Towel Rack Hook, Kitchen Towel Storage Rack",
+      "photo": "https://img.kwcdn.com/product/fancy/e5eee50e-87c7-47e4-b1f4-181f1e0e9804.jpg",
+      "store_name": "Tableware Boy",
+      "brand_name": "JADELOTUS",
+      "cumulative_sale_count": 86700,
+      "monthly_sale_count": 11100,
+      "monthly_sale_amount": 16650,
+      "monthly_sale_count_growth": 19.33,
+      "price": 1.5,
+      "managed_type": "全托管",
+      "review_count": 313,
+      "star": 4.5,
+      "sale_time": "2025-06-06",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "606385962109805",
+      "product_name": "2026 Kitchen Paper Towel Holder with Reinforced Base - Space-Saving Countertop Storage Unit - Modern Design Style, Suitable for Paper Towels and Toilet Paper - Durable Kitchen Utensil Storage Solution - Kitchen Paper Towel Rack",
+      "photo": "https://img.kwcdn.com/product/fancy/183683ed-8b9e-4312-a951-a93fd81b76a1.jpg",
+      "store_name": "",
+      "brand_name": "",
+      "cumulative_sale_count": 42000,
+      "monthly_sale_count": 10070,
+      "monthly_sale_amount": 36654.8,
+      "monthly_sale_count_growth": -6.41,
+      "price": 3.64,
+      "managed_type": "全托管",
+      "review_count": 452,
+      "star": 4.5,
+      "sale_time": "2026-08-15",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "607632995808355",
+      "product_name": "1pc Multi-functional Kitchen Paper Towel Holder, Modern Kitchen Towel Rack, Made of Sturdy Plastic, No-Drill Installation, Space-Saving, Suitable for Commercial and Home Environments, A Must-Have Kitchen Essential for Your Home. A Great Gift",
+      "photo": "https://img.kwcdn.com/product/open/bba0ef0d28cf4441a6047cfad44d436a-goods.jpeg",
+      "store_name": "Premium Select shop",
+      "brand_name": "CAPYBARA",
+      "cumulative_sale_count": 15000,
+      "monthly_sale_count": 9933,
+      "monthly_sale_amount": 34666.17,
+      "monthly_sale_count_growth": 344.83,
+      "price": 3.49,
+      "managed_type": "全托管",
+      "review_count": 91,
+      "star": 3.9,
+      "sale_time": "2026-10-22",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "606172824317297",
+      "product_name": "APPKER Anti-Rust Spoon Rest with Lid Holder Heat-Resistant Pot Lid Rest Multifunctional Spatula Holder While Cooking for Stovetop And Kitchen Counter",
+      "photo": "https://img.kwcdn.com/product/fancy/4dc8477e-0acc-4169-89d7-5ad772863cf4.jpg",
+      "store_name": "appker home",
+      "brand_name": "APPKER",
+      "cumulative_sale_count": 23000,
+      "monthly_sale_count": 9133,
+      "monthly_sale_amount": 49226.87,
+      "monthly_sale_count_growth": 43.08,
+      "price": 5.39,
+      "managed_type": "全托管",
+      "review_count": 377,
+      "star": 4.6,
+      "sale_time": "2026-09-08",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "605560925743945",
+      "product_name": "Wall Hook Set with 9pcs Adhesive Hooks, Easy Installation Without Drilling, Suitable for Bathroom, Kitchen, and Home Storage. Transparent Adhesive Hooks Can Be Used to Hang Towels, Utensils, Keys, and Other Items, Making Them a Space-saving Storage",
+      "photo": "https://img.kwcdn.com/product/fancy/0e02bb0d-22fa-4b31-bc20-a6e1938465cf.jpg",
+      "store_name": "",
+      "brand_name": "",
+      "cumulative_sale_count": 26000,
+      "monthly_sale_count": 8706,
+      "monthly_sale_amount": 16454.34,
+      "monthly_sale_count_growth": 142.64,
+      "price": 1.89,
+      "managed_type": "全托管",
+      "review_count": 12,
+      "star": 4.7,
+      "sale_time": "2026-10-08",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "606079761132757",
+      "product_name": "10pcs Food-Grade Refrigerator Fresh-Keeping Box with Lid (5 Boxes +5 Lids), 800ml/28.41oz, Japanese Refrigerator Storage Box, Special Frozen Storage Container for Kitchen Food. Reusable Fresh-Keeping Sealed Box. Leak-Proof And Stackable Sealed Box",
+      "photo": "https://img.kwcdn.com/product/fancy/ab787df2-76ed-4aac-b8cb-b2de6d7c56b7.jpg",
+      "store_name": "QHtwzk",
+      "brand_name": "",
+      "cumulative_sale_count": 43200,
+      "monthly_sale_count": 8685,
+      "monthly_sale_amount": 73475.1,
+      "monthly_sale_count_growth": -10.01,
+      "price": 8.46,
+      "managed_type": "全托管",
+      "review_count": 221,
+      "star": 4.7,
+      "sale_time": "2026-07-18",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "606713906325075",
+      "product_name": "Minimalist Kitchen Drying Rack, Sink Rag Holder, Space-Saving Storage Solution for Household Kitchen Sinks, Kitchen Counter Organizer",
+      "photo": "https://img.kwcdn.com/product/open/ad0be20f0ab44d0381522c91269c639f-goods.jpeg",
+      "store_name": "Scissor hand CCC",
+      "brand_name": "ZKPWRA",
+      "cumulative_sale_count": 16000,
+      "monthly_sale_count": 7850,
+      "monthly_sale_amount": 16563.5,
+      "monthly_sale_count_growth": 40.18,
+      "price": 2.11,
+      "managed_type": "全托管",
+      "review_count": 254,
+      "star": 4.6,
+      "sale_time": "2026-10-05",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "607284331661231",
+      "product_name": "Easy Kitchen Drain Rack, Kitchen Sink Dishcloth Rack, Space-Saving Storage Solution, Suitable for Kitchen Home Sinks, Kitchen Organizer",
+      "photo": "https://img.kwcdn.com/product/open/0254c08af6324c4ba2628a69f3f2c16c-goods.jpeg",
+      "store_name": "",
+      "brand_name": "",
+      "cumulative_sale_count": 22000,
+      "monthly_sale_count": 7773,
+      "monthly_sale_amount": 15079.62,
+      "monthly_sale_count_growth": -15.65,
+      "price": 1.94,
+      "managed_type": "全托管",
+      "review_count": 62,
+      "star": 4.8,
+      "sale_time": "2026-09-09",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "606160140795862",
+      "product_name": "Kitchen Storage Rack - Random Style Simple · Household Sink · Drainer Basket - Storage Tools - Cloth Rack | Kitchen Storage Rack - Perfect Kitchen Storage Items | Random Styles",
+      "photo": "https://img.kwcdn.com/product/open/14019639a4174fd889f3d2c3a1504245-goods.jpeg",
+      "store_name": "",
+      "brand_name": "HH&WHFTLF",
+      "cumulative_sale_count": 20000,
+      "monthly_sale_count": 7371,
+      "monthly_sale_amount": 45479.07,
+      "monthly_sale_count_growth": 320.48,
+      "price": 6.17,
+      "managed_type": "全托管",
+      "review_count": 113,
+      "star": 4.3,
+      "sale_time": "2026-10-19",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "607647591980538",
+      "product_name": "70pcs 3 Sizes Sealed Food Storage Bags - Reusable Zipper Bags | Durable Zipper Design | Food-Grade Material | High-Quality Food Sealing Bags, Very Suitable for Fresh Produce, Fruits, Grains, Vegetables, And Meat",
+      "photo": "https://img.kwcdn.com/product/open/08cfb81db021430480ae8a0883b52a7e-goods.jpeg",
+      "store_name": "NICELOVELY",
+      "brand_name": "TMBJ",
+      "cumulative_sale_count": 24300,
+      "monthly_sale_count": 7300,
+      "monthly_sale_amount": 31901,
+      "monthly_sale_count_growth": 32.73,
+      "price": 4.37,
+      "managed_type": "全托管",
+      "review_count": 48,
+      "star": 4.7,
+      "sale_time": "2026-10-08",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "607238227895734",
+      "product_name": "Random Style Simple Kitchen Storage Rack, Household Sink, Drainer Basket, Storage Tools, Cloth Rack, Kitchen Storage Rack, Perfect Kitchen Storage Items, Random Styles",
+      "photo": "https://img.kwcdn.com/product/open/38b4252809e44cc8909b10a1f74b796c-goods.jpeg",
+      "store_name": "",
+      "brand_name": "HH&WHFTLF",
+      "cumulative_sale_count": 12000,
+      "monthly_sale_count": 6975,
+      "monthly_sale_amount": 29574,
+      "monthly_sale_count_growth": 40.91,
+      "price": 4.24,
+      "managed_type": "全托管",
+      "review_count": 228,
+      "star": 4.3,
+      "sale_time": "2026-09-09",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "601102585268092",
+      "product_name": "2pcs/1pc, Multipurpose, Plastic, Durable, Hand Wash, No Electricity Needed, Lemon & Onion Shaped, Flip Top, Freezer Safe, Storage Containers That Keep Things Fresh and Organized",
+      "photo": "https://img.kwcdn.com/product/fancy/16214a96-044d-42de-9399-345d3e3dac5f.jpg",
+      "store_name": "calabash Shop",
+      "brand_name": "PANCERKA",
+      "cumulative_sale_count": 69000,
+      "monthly_sale_count": 6349,
+      "monthly_sale_amount": 10094.91,
+      "monthly_sale_count_growth": 78.49,
+      "price": 1.59,
+      "managed_type": "全托管",
+      "review_count": 37,
+      "star": 4.8,
+      "sale_time": "2025-12-05",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "605808238674056",
+      "product_name": "12pcs 6 Containers + 6 Lids Round PP Food Storage Containers Set Airtight Plastic Meal Prep Bowls Microwave Freezer Dishwasher Safe Tack Stackable Kitchen Storage",
+      "photo": "https://img.kwcdn.com/product/fancy/5875912d-d4a8-4a59-84cb-d4e5198a7349.jpg",
+      "store_name": "",
+      "brand_name": "THELIFE",
+      "cumulative_sale_count": 32000,
+      "monthly_sale_count": 5423,
+      "monthly_sale_amount": 70607.46,
+      "monthly_sale_count_growth": -26.72,
+      "price": 13.02,
+      "managed_type": "全托管",
+      "review_count": 153,
+      "star": 4.9,
+      "sale_time": "2026-05-28",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "606102309684086",
+      "product_name": "4pcs Round Salad Sealing Fresh-Keeping Containers, Transparent Food Storage Boxes, Takeout Bento Boxes, Stackable, High-Quality PP Material, Microwave Safe, Suitable for Fruits, Vegetables, Rice, Grains, Etc., Ideal for Kitchen, Refrigerator Storage",
+      "photo": "https://img.kwcdn.com/product/fancy/9e45f5b5-31cd-4307-ae12-5b61c7ce6b7f.jpg",
+      "store_name": "Dont hesitate to read it",
+      "brand_name": "AWAOKO",
+      "cumulative_sale_count": 29000,
+      "monthly_sale_count": 5063,
+      "monthly_sale_amount": 49819.92,
+      "monthly_sale_count_growth": -15.87,
+      "price": 9.84,
+      "managed_type": "全托管",
+      "review_count": 187,
+      "star": 4.8,
+      "sale_time": "2026-07-29",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "601100125038311",
+      "product_name": "3-Layer Refrigerator Egg Holder, Automatic Rolling Refrigerator Egg Storage Box, Refrigerator Egg Dispenser, Can Hold 20 Eggs at Once",
+      "photo": "https://img.kwcdn.com/product/fancy/f54cfaa9-61f2-4d02-a1a3-43e10046dcb8.jpg",
+      "store_name": "",
+      "brand_name": "INSKAM",
+      "cumulative_sale_count": 58000,
+      "monthly_sale_count": 4400,
+      "monthly_sale_amount": 23672,
+      "monthly_sale_count_growth": -29.88,
+      "price": 5.38,
+      "managed_type": "全托管",
+      "review_count": 269,
+      "star": 4.5,
+      "sale_time": "2025-07-22",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "601101763898770",
+      "product_name": "1pc Portable Insulated Lunch Bag Carrier - Suitable for Work, Picnic, Travel - Non-Food Contact Thermally Insulated Tote with Thermal Retention, Compact Cooler Bag for, Sandwiches, Snacks, for, Office, Non-Food Contact",
+      "photo": "https://img.kwcdn.com/product/fancy/13bbc844-9c91-459d-b643-c45131514fe2.jpg",
+      "store_name": "HEART LEAF",
+      "brand_name": "HEART LEAF",
+      "cumulative_sale_count": 57000,
+      "monthly_sale_count": 4400,
+      "monthly_sale_amount": 12804,
+      "monthly_sale_count_growth": -29.04,
+      "price": 2.91,
+      "managed_type": "全托管",
+      "review_count": 482,
+      "star": 4.7,
+      "sale_time": "2025-09-11",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "606589704632268",
+      "product_name": "2pcs Stainless Steel Strong Adhesive Hook, Sponge Holders for Kitchen Sink, Sus304 Sponge Caddy Organizer, Wall/Surface Mount, Drainage Design, Clutter-Free Storage, Bathroom Organizer Rack for Caddy Scrubbers Soaps And Brushes",
+      "photo": "https://img.kwcdn.com/product/open/e26e2326fc884d5e8b80c6143dffd531-goods.jpeg",
+      "store_name": "",
+      "brand_name": "EVER BLOOMING",
+      "cumulative_sale_count": 17000,
+      "monthly_sale_count": 4311,
+      "monthly_sale_amount": 8665.11,
+      "monthly_sale_count_growth": 142.46,
+      "price": 2.01,
+      "managed_type": "全托管",
+      "review_count": 2,
+      "star": 4.5,
+      "sale_time": "2026-11-17",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    },
+    {
+      "product_id": "601100203931041",
+      "product_name": "Lidded Airtight Food Storage Container Set - Kitchen Organizer Box, Suitable for Grains, Nuts, Flour, Rice - Insect-Proof, Moisture-Proof, Portable Leak-Proof Dispensing Storage Container, Suitable for Pantry - Universal",
+      "photo": "https://img.kwcdn.com/product/fancy/c06b2410-d965-4226-9f6b-32b5da03348b.jpg",
+      "store_name": "The only small shop",
+      "brand_name": "",
+      "cumulative_sale_count": 31000,
+      "monthly_sale_count": 4289,
+      "monthly_sale_amount": 20372.75,
+      "monthly_sale_count_growth": -19.53,
+      "price": 4.75,
+      "managed_type": "全托管",
+      "review_count": 119,
+      "star": 4.7,
+      "sale_time": "2026-04-13",
+      "department": {
+        "name": "Home & Kitchen",
+        "node_id": "36"
+      },
+      "bsr_category": [
+        {
+          "name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        }
+      ]
+    }
+  ]
+}

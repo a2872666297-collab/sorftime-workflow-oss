@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "platform": "walmart",
+    "platformName": "Walmart US",
+    "preset": "walmart-blue-ocean",
+    "currency": "USD",
+    "day": "2026-12-08",
+    "site": "US",
+    "selfcheck": false
+  },
+  "candidates": [
+    {
+      "id": "18744320905",
+      "title": "TAIMASI 3-Tier Foldable Metal Shelf with Wheels, Heavy-Duty Movable Wire Rack",
+      "market": "Shelving in Storage & Organization",
+      "price": 36.99,
+      "priceUsd": null,
+      "returnRate": null,
+      "trial": { "ready": false, "reason": "毛利为负（-184.2%）" },
+      "decision": {
+        "go": [],
+        "stop": [],
+        "check": ["毛利或广告费缺数据，算不出广告可投性"],
+        "admissionBlocked": true,
+        "admissionReasons": ["钱不够"],
+        "verdict": "不做"
+      },
+      "econ": {
+        "status": "ok",
+        "error": null,
+        "marginPct": -184.17,
+        "impliedAcosPct": null,
+        "breakEvenAcosPct": -169.43,
+        "gapPt": null,
+        "adKey": "undetermined",
+        "adLabel": "不可判定",
+        "adReason": "缺广告费（CPC / 购买转化率 / 售价至少缺一项）",
+        "adCostPerOrder": null,
+        "grossProfit": -62.67,
+        "landedCost": 55.55,
+        "costBasis": "same-offer",
+        "missing": ["targetAcosPct", "cpc", "purchaseCvrPct"],
+        "caveats": [
+          "1688 报价是\"相似品挂牌/该 offer 自身报价\"，不等于与目标 ASIN 同款，需拿样比对后才可当确定成本。",
+          "头程单价与汇率来自 config 假设（海运普船，未核实，区间见 freight.rangeUsd），非平台实测。",
+          "关税按税号 7323.99.90 分层相加 40.9%；归类以报关行为准。",
+          "退货率按行业基准共识带上沿 8%（家居/厨房（Home & Kitchen）常态 5–8%，行业区间 4–10%，4 个来源、分歧低；行业口径，不是平台实测）",
+          "运费按本品实测重量 18.144kg 估算（1688 报价未给包装重量）"
+        ]
+      }
+    },
+    {
+      "id": "20791063978",
+      "title": "Hyper Tough 5-Shelf Wire Shelving Unit, Black, 72 inch",
+      "market": "Shelving in Storage & Organization",
+      "price": 48.86,
+      "priceUsd": null,
+      "returnRate": null,
+      "trial": { "ready": false, "reason": "毛利为负（-312.2%）" },
+      "decision": {
+        "go": [],
+        "stop": [],
+        "check": [],
+        "admissionBlocked": true,
+        "admissionReasons": ["钱不够"],
+        "verdict": "不做"
+      },
+      "econ": {
+        "status": "ok",
+        "error": null,
+        "marginPct": -312.16,
+        "impliedAcosPct": null,
+        "breakEvenAcosPct": -297.4,
+        "gapPt": null,
+        "adKey": "undetermined",
+        "adLabel": "不可判定",
+        "adReason": "缺广告费（CPC / 购买转化率 / 售价至少缺一项）",
+        "adCostPerOrder": null,
+        "grossProfit": -114.85,
+        "landedCost": 68.2,
+        "costBasis": "same-offer",
+        "missing": ["targetAcosPct", "cpc", "purchaseCvrPct"],
+        "caveats": [
+          "头程单价与汇率来自 config 假设（海运普船，未核实，区间见 freight.rangeUsd），非平台实测。",
+          "退货率按行业基准共识带上沿 8%（家居/厨房（Home & Kitchen）常态 5–8%，行业区间 4–10%，4 个来源、分歧低；行业口径，不是平台实测）",
+          "运费按本品实测重量 50kg 估算（1688 报价未给包装重量）"
+        ]
+      }
+    }
+  ],
+  "trialPlan": null
+}

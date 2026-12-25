@@ -1,0 +1,53 @@
+{
+ "doc": {
+  "asin": "Child variation ASIN",
+  "property": "Variation property string; multiple key:value pairs separated by commas (e.g., \"Color:All the Berries,Size:16 Ounces\"); describes color, size, and other attributes of the child variation.",
+  "sales_volume": "Variation sales volume. Uses the most recently captured page-published sales figure for this child ASIN within the last 15 days; returns -1 if no update has been captured beyond 15 days, which does not indicate zero sales during this period.",
+  "item_index": "Position index of the child variation (number, starting from 1), intended as a rough relative reference rather than an absolute ranking.",
+  "item_total": "Total number of child variations under the parent ASIN (number); indicates how many child variations the parent ASIN has in total."
+ },
+ "data": [
+  {
+   "Asin": "B0FKZY14J9",
+   "Property": "Color:Soft White",
+   "SalesAmount": -1,
+   "ItemIndex": 1,
+   "ItemTotal": 6
+  },
+  {
+   "Asin": "B0FTW1DZ1N",
+   "Property": "Color:Natural Black",
+   "SalesAmount": 50,
+   "ItemIndex": 2,
+   "ItemTotal": 6
+  },
+  {
+   "Asin": "B0GDDN3YNL",
+   "Property": "Color:Snow White",
+   "SalesAmount": -1,
+   "ItemIndex": 3,
+   "ItemTotal": 6
+  },
+  {
+   "Asin": "B0GMHQLZM9",
+   "Property": "Color:Emerald Green",
+   "SalesAmount": 50,
+   "ItemIndex": 4,
+   "ItemTotal": 6
+  },
+  {
+   "Asin": "B0GMJCC8Y4",
+   "Property": "Color:Creamy White",
+   "SalesAmount": -1,
+   "ItemIndex": 5,
+   "ItemTotal": 6
+  },
+  {
+   "Asin": "B0GMJJPNN1",
+   "Property": "Color:Sage Green",
+   "SalesAmount": -1,
+   "ItemIndex": 6,
+   "ItemTotal": 6
+  }
+ ]
+}

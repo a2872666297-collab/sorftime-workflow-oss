@@ -1,0 +1,101 @@
+name: Release draft
+
+# 只有推 v* tag（或手动指定已存在的 tag）才触发。
+# 不自动发布：每一步先校验 tag/package.json/CHANGELOG，再跑检查、生成工件，最后只建 draft release。
+# 发布仍由人看草稿后决定，不自动公开。
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 已存在的 tag（例如 v1.0.3）；必须已推送到远端
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  draft-release:
+    name: 校验 tag、生成工件并建稿
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: 取代码（按 tag）
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref_name }}
+          fetch-depth: 0
+
+      - name: 装 Node（版本取自 .nvmrc）
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: 装依赖（按 lock 文件）
+        run: npm ci
+
+      - name: 版本、CHANGELOG、tag 三者对齐
+        env:
+          RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+        run: node scripts/release/release.mjs --tag="$RELEASE_TAG" --strict-tag
+
+      - name: ESLint 全库
+        run: npm run lint
+
+      - name: Prettier 全库
+        run: npm run format:check
+
+      - name: 核心模块类型检查
+        run: npm run typecheck
+
+      - name: 架构依赖约束
+        run: npm run arch:check
+
+      - name: 静态安全分析
+        run: npm run lint:security
+
+      - name: 依赖漏洞扫描
+        env:
+          NPM_AUDIT_REGISTRY: https://registry.npmjs.org
+        run: npm run audit:deps
+
+      - name: 单元测试与覆盖率阈值
+        run: npm test
+
+      - name: 发布闸门快速档
+        run: npm run gate:fast
+
+      - name: 生成发布工件（zip / SHA256SUMS / CycloneDX SBOM / notes / manifest）
+        env:
+          RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+        run: node scripts/release/release.mjs --tag="$RELEASE_TAG" --strict-tag --build
+
+      - name: 上传发布工件
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-${{ inputs.tag || github.ref_name }}
+          path: out/release/${{ inputs.tag || github.ref_name }}/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: 建草稿 Release（不自动公开）
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          set -euo pipefail
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            echo "Release $RELEASE_TAG 已存在；没有自动改动它，先到 GitHub 看草稿/发布状态再手工处理。" >&2
+            exit 1
+          fi
+          gh release create "$RELEASE_TAG" "out/release/$RELEASE_TAG/"* \
+            --draft --verify-tag \
+            --title "Sorftime 全自动化工作流 $RELEASE_TAG" \
+            --notes-file "out/release/$RELEASE_TAG/release-notes.md"

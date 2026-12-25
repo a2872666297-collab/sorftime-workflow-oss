@@ -1,0 +1,129 @@
+{
+  "doc": {
+    "sample_stats": "Text describing the statistics sample (e.g. \"top 13 products by sales\").",
+    "analysis_results": "Array of product-feature analysis results.",
+    "analysis_results.product_feature": "Product feature name.",
+    "analysis_results.product_count_share": "Count share of products with this feature.",
+    "analysis_results.monthly_sales_share": "Monthly sales share of products with this feature.",
+    "analysis_results.feature_description": "Feature description text."
+  },
+  "data": {
+    "sample_stats": "Statistics sample: top 20 products by sales.",
+    "analysis_results": [
+      {
+        "product_feature": "Stackable Design",
+        "product_count_share": "20.0%",
+        "monthly_sales_share": "16.85%",
+        "feature_description": "Products can be vertically stacked to maximize storage space and organize items efficiently in closets, drawers, or on shelves."
+      },
+      {
+        "product_feature": "Clear/Transparent Material",
+        "product_count_share": "16.0%",
+        "monthly_sales_share": "14.23%",
+        "feature_description": "Made of transparent materials allowing users to easily see contents without opening containers, saving time and maintaining organization."
+      },
+      {
+        "product_feature": "Non-Slip Features",
+        "product_count_share": "16.0%",
+        "monthly_sales_share": "12.94%",
+        "feature_description": "Includes silicone pads or textured bottoms to prevent sliding or movement when the product is used or drawers are pulled out."
+      },
+      {
+        "product_feature": "Easy Assembly (No Tools)",
+        "product_count_share": "16.0%",
+        "monthly_sales_share": "13.87%",
+        "feature_description": "Designed for quick and hassle-free setup without requiring any tools, making installation simple for all users."
+      },
+      {
+        "product_feature": "Space Saving",
+        "product_count_share": "16.0%",
+        "monthly_sales_share": "12.55%",
+        "feature_description": "Optimized designs such as nesting, folding, or vertical stacking help save valuable floor or cabinet space in homes."
+      },
+      {
+        "product_feature": "Durable/Sturdy Construction",
+        "product_count_share": "24.0%",
+        "monthly_sales_share": "18.42%",
+        "feature_description": "Constructed from robust materials like steel, heavy-duty plastic, or reinforced fabric to ensure long-lasting use and stability."
+      },
+      {
+        "product_feature": "Multi-Purpose Use",
+        "product_count_share": "24.0%",
+        "monthly_sales_share": "15.68%",
+        "feature_description": "Versatile products suitable for various locations like kitchens, bathrooms, bedrooms, garages, and offices for different storage needs."
+      },
+      {
+        "product_feature": "Collapsible/Foldable",
+        "product_count_share": "12.0%",
+        "monthly_sales_share": "10.85%",
+        "feature_description": "Can be folded flat or collapsed when not in use, offering convenient compact storage and easy transport."
+      },
+      {
+        "product_feature": "Waterproof/Rust-Resistant",
+        "product_count_share": "12.0%",
+        "monthly_sales_share": "11.24%",
+        "feature_description": "Materials resist water, moisture, and rust, making them ideal for high-humidity environments like bathrooms and showers."
+      },
+      {
+        "product_feature": "Easy to Clean",
+        "product_count_share": "20.0%",
+        "monthly_sales_share": "13.12%",
+        "feature_description": "Surfaces can be quickly wiped with a cloth or are dishwasher-safe, ensuring hygiene and low maintenance effort."
+      },
+      {
+        "product_feature": "Airtight/Leak-Proof",
+        "product_count_share": "8.0%",
+        "monthly_sales_share": "11.56%",
+        "feature_description": "Features secure lids that seal tightly to keep food fresh, prevent leaks, and protect against odors and spills."
+      },
+      {
+        "product_feature": "Built-in Handles",
+        "product_count_share": "16.0%",
+        "monthly_sales_share": "10.45%",
+        "feature_description": "Equipped with sewn-in or pull-out handles for easy portability, carrying, and smooth access to stored items."
+      },
+      {
+        "product_feature": "Heavy Duty/High Weight Capacity",
+        "product_count_share": "12.0%",
+        "monthly_sales_share": "14.32%",
+        "feature_description": "Engineered to support significant weight loads, ensuring stability and safety when storing heavy items."
+      },
+      {
+        "product_feature": "BPA-Free Materials",
+        "product_count_share": "12.0%",
+        "monthly_sales_share": "9.87%",
+        "feature_description": "Made from safe, non-toxic plastics free from BPA, ensuring safety for food contact and household use."
+      },
+      {
+        "product_feature": "Adjustable/Shelf Height Customization",
+        "product_count_share": "8.0%",
+        "monthly_sales_share": "6.54%",
+        "feature_description": "Shelves or compartments can be adjusted to different heights to accommodate items of varying sizes."
+      },
+      {
+        "product_feature": "Renter Friendly/No Damage Installation",
+        "product_count_share": "12.0%",
+        "monthly_sales_share": "10.23%",
+        "feature_description": "Uses adhesive mounting systems that require no drilling or screws, protecting walls from damage during installation."
+      },
+      {
+        "product_feature": "Microwave/Dishwasher Safe",
+        "product_count_share": "8.0%",
+        "monthly_sales_share": "9.12%",
+        "feature_description": "Safe for use in microwaves for reheating and dishwashers for cleaning, offering convenience in daily kitchen tasks."
+      },
+      {
+        "product_feature": "Ventilated/Drainage Design",
+        "product_count_share": "8.0%",
+        "monthly_sales_share": "5.67%",
+        "feature_description": "Features open grids or holes to allow airflow and rapid drainage, preventing moisture buildup and mold."
+      },
+      {
+        "product_feature": "Stability/Safety Features",
+        "product_count_share": "8.0%",
+        "monthly_sales_share": "7.89%",
+        "feature_description": "Includes leveling feet, anti-tip kits, or sturdy frames to prevent wobbling and ensure user safety."
+      }
+    ]
+  }
+}

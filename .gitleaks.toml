@@ -1,0 +1,43 @@
+# gitleaks 配置：官方默认规则集全开，只放行本项目自己的标识符与测试假令牌。
+#
+# 由来：2026-12-14 首次全历史扫描（368 个提交）命中 24 处，全部是 generic-api-key 启发式误报——
+# 被当成"密钥"的是 stages.mjs / methodology.mjs 里的指标键名（如 cs2.notRegulated、cw.top3BrandMax）、
+# workflows.json 里的预设 key（ali1688-sourcing-cost）、archive 里日志字段名（prompt_eval_count）
+# 和测试里用来验脱敏的假令牌（sk-abcdefgh12345678）。没有真密钥。
+#
+# 2026-12-14 收尾收紧：去掉"指标键名形状"和"ali1688-* 形状"两条规则后重扫全部历史（373 个提交），
+# 共 33 条命中 / 14 个不同值（13 个指标键 + 1 个预设 key），全部是上面这些 generic-api-key 误报。
+# 下面改为逐条精确值（首尾锚定、'.' 已转义），不再按值的形状放行；以后出现新的键名会被正常报出来。
+#
+# 放行按"匹配到的值"精确限定（regexTarget = "secret"），不按文件或目录整片放行。
+
+title = "sorftime-workflow gitleaks 配置"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "本项目自己的标识符与测试假令牌（逐条精确值；真实密钥的形状不在其中）"
+regexTarget = "secret"
+regexes = [
+  # 指标键名（selection-engine/knowledge/stages.mjs、methodology.mjs、tests/stage.test.mjs）：<环节代号>.<驼峰字段>
+  '''^comp\.top3BrandMax$''',
+  '''^comp\.top3SellerMax$''',
+  '''^cs2\.notRegulated$''',
+  '''^cs2\.patentCountMax$''',
+  '''^cs2\.patentRisk$''',
+  '''^ct\.top3BrandMax$''',
+  '''^ct2\.notRegulated$''',
+  '''^ct2\.patentCountMax$''',
+  '''^cw\.top3BrandMax$''',
+  '''^cw\.top3SellerMax$''',
+  '''^cw2\.notRegulated$''',
+  '''^cw2\.patentRisk$''',
+  '''^market\.top3BrandMax$''',
+  # workflows.json 里的预设 key
+  '''^ali1688-sourcing-cost$''',
+  # archive 里的 Ollama 日志字段名（generic-api-key 把 "tokens: prompt_eval_count=" 的后半截当成了密钥）
+  '''^prompt_eval_count=$''',
+  # 测试里验脱敏用的假令牌（selection-engine/tests/runtime-reviewer.test.mjs）
+  '''^sk-abcdefgh12345678$''',
+]

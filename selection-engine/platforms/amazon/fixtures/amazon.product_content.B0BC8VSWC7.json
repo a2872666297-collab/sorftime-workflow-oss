@@ -1,0 +1,40 @@
+{
+  "doc": {
+    "asin": "Product ASIN for data linking.",
+    "main_image": "Array of product main image urls; only returned in this tool, not in product_detail.",
+    "description": "Bullet points original text, may contain HTML tags.",
+    "property": "String array of product attribute table in key:value format. (JSON string; after JSON.parse it becomes a flat array with alternating key/value pairs)",
+    "feature": "Buyer focus rating array, each item format: \"FeatureName:Score\". (Empty object {} if no data)",
+    "product_info": "Product Information block array in key:value format from listing middle section. (JSON string; after JSON.parse it becomes a flat array with alternating key/value pairs)",
+    "a_plus_images": "A+ content image url array.",
+    "save_label": "Record product discount labels for full discounts"
+  },
+  "data": {
+    "asin": "B0BC8VSWC7",
+    "main_image": [
+      "https://m.media-amazon.com/images/I/81tHqvDlUyL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71W7vcgfKdL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71yfAlLHtyL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81GZCRDFtPL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71YYPVfzOEL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81ntiTv278L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81FFOMIgFmL._AC_SL1500_.jpg"
+    ],
+    "description": "✅Functional Storage for Any Space: You can use these pantry bins for various things throughout your home to organize and make your life easier. They are fit to pantry organization,ideal for cabinet, kitchen, fridge, bathroom,under sink, closet,laundry room and RV.The clear organizing bins to store drinks, snacks, cans, meat,body face wash, cleaning supplies and daily necessities.<br>✅Clear View and Stackable: The plastic storage bins are clear,so you can see what you want without having to take the whole bin out of the pantry. It will effectively save space by stacking vertical storage when use the lids. Also, these stackable bins can be stacked to maximize space when not in use. Organzed stuffs with these containers to make your home neat.<br>✅Sturdy Material: Made of premium BPA free durable polyethylene material,A storage bin can bear 8kg,the large storage bins are strong enough to support the weight of full bottles and cans,and other items.You can stack other items on the storage bins at will, which plan storage space reasonably.<br>✅Easy to Carry with Built-Handles: The bins built with handles for easy pulling, it make sure that you can select what you need from plastic bins. Besides, it can be easy to transport from place to place. Organize all of your kitchen essentials to make organizing and everyday living with ease, creating a clean and organized home.<br>✅Cleaning Instructions:The temperature range is -20°~ 140°F. Please clean the containers by hand only with mild soap and warm water. These storage bins are NOT dishwasher safe, please do not place in dishwasher. The size of each storage box is: 11 “L x 7.5“ W x 6 “H<br>",
+    "property": "[\"Brand\",\"Vtopmart\",\"Color\",\"clear\",\"Material\",\"Plastic\",\"Special Feature\",\"Stackable\",\"Style\",\"stackable\"]",
+    "feature": {},
+    "product_info": "[\"Item Dimensions L x W x H\",\"11”L x 7.5”W x 6”H\",\"Capacity\",\"6.55 liters\",\"Item Weight\",\"3.21 kg\",\"Number of Items\",\"6\",\"Storage Volume\",\"495  cubic inches\",\"Number of Compartments\",\"1\",\"Unit Count\",\"6 Count\",\"Package Quantity\",\"6\",\"Color\",\"clear\",\"Style Name\",\"stackable\",\"Shape\",\"Rectangular\",\"Pattern\",\"Solid\",\"Material Type\",\"Plastic\",\"Material Features\",\"BPA Free\",\"Other Special Features of the Product\",\"Stackable\",\"Water Resistance Level\",\"Water Resistant\",\"Opening Mechanism\",\"Lift-Off Lid\",\"Brand Name\",\"Vtopmart\",\"Recommended Uses For Product\",\"organizing items\",\"Item Type Name\",\"Bins\",\"Model Number\",\"SVM0301005-DE\",\"Manufacturer Part Number\",\"SVM0301005-DE\",\"Assembly Instructions Description\",\"No assembly required\"]",
+    "a_plus_images": [
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6cc410df-4d74-4c5d-9b84-53534b005502.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/031c1fb8-208a-4dcc-8a72-4e35e6bfffd7.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ea140e8d-f4a4-4465-a23c-bac111c0d9b2.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/79dc462a-4581-4b6b-bd54-cd081881b7cf.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/625caf72-3656-44cb-8fbb-b70e1ded93a5.__CR0,0,150,300_PT0_SX150_V1___.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/052f096e-1738-4c17-9fe7-1c3d6d69e9cb.__AC_SR150,300___.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/9c50d3df-cfed-47e9-81a0-cb236734bc67.__CR0,0,150,300_PT0_SX150_V1___.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/2cfe59ba-f481-4aa5-8153-4cd467895251.__CR0,0,150,300_PT0_SX150_V1___.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media-library-service-media/34604a71-5869-4c12-a22e-fbb85f8b844e.__AC_SR150,300___.jpg"
+    ],
+    "save_label": ""
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "doc": {
+    "product_id": "Shopee product ID.",
+    "title": "Product title.",
+    "price": "Current selling price (in the site's local currency, e.g. MYR for the MY site).",
+    "list_price": "List price / original price (in the site's local currency, e.g. MYR for the MY site).",
+    "sales_count": "Monthly sales volume (units).-1 means it cannot be calculated.",
+    "sales_amount": "Monthly sales amount (in the site's local currency, e.g. MYR for the MY site). -1 means it cannot be calculated.",
+    "his_sales_count": "Cumulative sales volume (units).",
+    "shop_id": "Shop ID.",
+    "shop_name": "Shop name.",
+    "shop_loc_type": "Shop location type (local store / cross-border store).",
+    "shop_type": "Shop type (ordinary store / preferred store / flagship store).",
+    "discount": "Discount rate (decimal).",
+    "brand": "Brand name.",
+    "brand_id": "Brand ID.",
+    "ratings": "Product overall star rating (out of 5).",
+    "ratings_count": "Number of ratings.",
+    "sale_time": "Listing date (yyyy-MM-dd).",
+    "rating_detail": "Rating count breakdown [1-star, 2-star, 3-star, 4-star, 5-star].",
+    "bsr_category": "BSR category array [category_name, category_id, rank]."
+  },
+  "data": {
+    "title": "Tyeso Tumbler With Handle 600/750/900/1050/1200ml 304 Stainless Steel Insulated Water Bottle 保温瓶",
+    "product_id": "24279371580",
+    "price": 12.63,
+    "list_price": 19.51,
+    "sales_count": 382,
+    "sales_amount": 4824.66,
+    "his_sales_count": 11297,
+    "shop_id": "1238597944",
+    "shop_name": "My Choice Official Store",
+    "shop_loc_type": "跨境店",
+    "shop_type": "普通店",
+    "discount": 0.35,
+    "brand": "TYESO",
+    "brand_id": "3853481",
+    "ratings": 4.91,
+    "ratings_count": 4124,
+    "sale_time": "2024-05-09",
+    "rating_detail": [
+      13,
+      9,
+      48,
+      211,
+      3843
+    ],
+    "bsr_category": [
+      [
+        "Water Bottles",
+        "11012052",
+        "11"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+ "doc": {
+  "node_id": "Category NodeId.",
+  "category_name": "Category name.",
+  "product_count": "Number of products in the report sample.",
+  "monthly_sales_volume": "Estimated total monthly sales volume of Top100 products in the category (units).",
+  "monthly_sales_amount": "Estimated total monthly sales amount of Top100 products, in USD.",
+  "average_monthly_sales_volume": "Average monthly sales volume of sample products (units).",
+  "average_monthly_sales_amount": "Average monthly sales amount of sample products, in USD.",
+  "available_product_count": "Count of in-stock salable products in category; null when unavailable.",
+  "average_variation_count": "Average variation count of sample products.",
+  "brand_count": "Number of brands appearing in the sample.",
+  "seller_count": "Number of sellers appearing in the sample.",
+  "walmart_owned_sales_volume_share": "Monthly sales volume share of Walmart-owned products (%).",
+  "average_ratings_count": "Average review count of sample products, 2 decimal places.",
+  "average_star": "Average star rating of sample products, 2 decimal places.",
+  "average_price": "Average selling price of sample products, in USD.",
+  "min_price": "Minimum selling price of sample products, in USD.",
+  "max_price": "Maximum selling price of sample products, in USD.",
+  "average_wfs_fee": "Average WFS fulfillment fee, in USD; null if no data.",
+  "top_n_sales_volume_share": "Stat share group for Top3/Top5/Top10/Top20.",
+  "top_n_sales_volume_share.sample_count": "N value: 3,5,10,20.",
+  "top_n_sales_volume_share.product_sales_volume_share": "Monthly sales volume share of top N products (%).",
+  "top_n_sales_volume_share.brand_sales_volume_share": "Monthly sales volume share of top N brands (%).",
+  "top_n_sales_volume_share.seller_sales_volume_share": "Monthly sales volume share of top N sellers (%)."
+ },
+ "data": {
+  "node_id": "1229749_1086045_3421561",
+  "category_name": "Shop All School Supplies in School Supplies",
+  "product_count": 100,
+  "monthly_sales_volume": 1249767,
+  "monthly_sales_amount": 6108256.47,
+  "average_monthly_sales_volume": 12497.67,
+  "average_monthly_sales_amount": 61082.56,
+  "available_product_count": 0,
+  "average_variation_count": 5,
+  "brand_count": 21,
+  "seller_count": 2,
+  "walmart_owned_sales_volume_share": 99,
+  "average_ratings_count": 6340.49,
+  "average_star": 4.7,
+  "average_price": 5.56,
+  "min_price": 0.5,
+  "max_price": 51.57,
+  "average_wfs_fee": 0,
+  "top_n_sales_volume_share": [
+   {
+    "sample_count": 3,
+    "product_sales_volume_share": 20.41,
+    "brand_sales_volume_share": 78.95,
+    "seller_sales_volume_share": 100
+   },
+   {
+    "sample_count": 5,
+    "product_sales_volume_share": 27.67,
+    "brand_sales_volume_share": 88.05,
+    "seller_sales_volume_share": 100
+   },
+   {
+    "sample_count": 10,
+    "product_sales_volume_share": 41.08,
+    "brand_sales_volume_share": 96.45,
+    "seller_sales_volume_share": 100
+   },
+   {
+    "sample_count": 20,
+    "product_sales_volume_share": 56.95,
+    "brand_sales_volume_share": 99.75,
+    "seller_sales_volume_share": 100
+   }
+  ]
+ }
+}

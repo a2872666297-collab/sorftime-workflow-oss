@@ -1,0 +1,905 @@
+{
+  "doc": {
+    "title": "Product title.",
+    "photo": "Product main image URL.",
+    "url": "1688 product detail page URL.",
+    "price": "Product selling price (Decimal, in CNY).",
+    "product_id": "1688 product ID (offer id).",
+    "store_name": "Supplier store name.",
+    "service_score": "Overall service star rating (out of 5).",
+    "service_score_detail": "Service score breakdown (JSON format, an array, each item has a score dimension and its value).",
+    "service_score_detail.title": "Score dimension name (e.g. purchase consultation, logistics timeliness, dispute resolution, quality experience, return & exchange experience).",
+    "service_score_detail.score": "Score of this dimension (out of 5).",
+    "online_date": "Product listing date (format yyyy-MM-dd).",
+    "sales_of_30d": "Sales quantity in the last 30 days.",
+    "repurchase_rate": "Repurchase rate (unit: %).",
+    "shipping_origin": "Shipping origin location.",
+    "shipping_time": "Shipping/dispatch time (e.g. \"ships within 24 hours\").",
+    "seller_identities": "Array of seller identity tags (e.g. \"super factory\", \"powerful merchant\").",
+    "offer_identities": "Array of offer/product tags (e.g. \"selected\").",
+    "min_order_quantity": "Minimum order quantity (integer).",
+    "is_drop_shipping": "Whether one-piece dropshipping is supported (boolean, true means supported)."
+  },
+  "data": [
+    {
+      "title": "三层家用置物架 整理收纳储物架简约跨境装饰多层置物架收纳",
+      "photo": "https://cbu01.alicdn.com/O1CN015sx4d01eWB5VemHY3_!!2206604923878-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1055877322405.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDVKMSUKFHFUWCHJVNEIRKOIJIUOVSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFCTKCKZEECWKUJNHUGN2QJY3FCPJ5HVDQ1111",
+      "price": 53,
+      "product_id": "1055877322405",
+      "store_name": "东莞市汇延家居用品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.2
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 3
+        }
+      ],
+      "online_date": "2026-06-04 14:47:37",
+      "sales_of_30d": 0,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "厨房置物架 简易客厅落地文件书架铁艺多层花架金属仓库收纳架",
+      "photo": "https://cbu01.alicdn.com/O1CN01XCpLum1TAgbR6hbqN_!!971412342-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/859815391379.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CKZEEKNCEINHEUVCIIVMVIR2OLJNEYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 71,
+      "product_id": "859815391379",
+      "store_name": "东莞市诺尔塑胶有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4.5
+        },
+        {
+          "title": "物流时效",
+          "score": 3.2
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 3.3
+        },
+        {
+          "title": "退换体验",
+          "score": 4.3
+        }
+      ],
+      "online_date": "2024-12-05 12:58:51",
+      "sales_of_30d": 0,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": false
+    },
+    {
+      "title": "厨房置物缝隙锅整理夹缝窄纳蔬菜水果冰箱边小子",
+      "photo": "https://cbu01.alicdn.com/O1CN017DTFwU1nP9E7GV1fb_!!3828445081.jpg",
+      "url": "https://detail.1688.com/offer/995629454495.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2KLJDVKM2EIVHUUVKHKUZEISKPJJLEYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 50.4,
+      "product_id": "995629454495",
+      "store_name": "南阳市俏嘉居商贸有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2025-11-21 16:40:19",
+      "sales_of_30d": 3,
+      "repurchase_rate": 0,
+      "shipping_origin": "河南南阳市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "淘宝物流仓库电商拣货车理货配货分拣车镀铬线网货架分隔板置物架",
+      "photo": "https://cbu01.alicdn.com/O1CN0120wbp6Z6pHF1chua_!!2213334723961-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1078420131086.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDTINCEJFGVEUKHIVNFIQ2NIJMUOWSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFCTKCKZEECWKUJNHUGN2QJY3FCPJ5HVDQ1111",
+      "price": 15,
+      "product_id": "1078420131086",
+      "store_name": "杭州吉宫仓储设备有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4.1
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.3
+        }
+      ],
+      "online_date": "2026-09-02 11:24:06",
+      "sales_of_30d": 5,
+      "repurchase_rate": 0,
+      "shipping_origin": "浙江杭州市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "亚马逊厨房收纳架落地多层家用客厅阳台多层铁架办公室仓库货架",
+      "photo": "https://cbu01.alicdn.com/O1CN01WS6rxb2CiGLptZm7k_!!2219047048507-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/864961885506.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CK5DVCNCUJVGUUWKIIEZFIS2NIJLUYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 49,
+      "product_id": "864961885506",
+      "store_name": "惠州市宜室五金塑胶制品有限公司",
+      "service_score": 3.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 3.5
+        },
+        {
+          "title": "物流时效",
+          "score": 2.1
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 1.6
+        }
+      ],
+      "online_date": "2024-12-19 08:37:09",
+      "sales_of_30d": 6,
+      "repurchase_rate": 50,
+      "shipping_origin": "广东惠州市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "跨境厨房金属线网置物架微波炉收纳整理架多功能家居碳钢平网货架",
+      "photo": "https://cbu01.alicdn.com/O1CN01pyfiYb1aJ75pD63E2_!!2259453308-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/755412766043.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTS2KZDVKMSEINGVEWCHLEZUIQKOIJKEYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 40,
+      "product_id": "755412766043",
+      "store_name": "常熟市虞顺金属制品有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2023-12-13 12:51:19",
+      "sales_of_30d": 6,
+      "repurchase_rate": 0,
+      "shipping_origin": "江苏常熟市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 3,
+      "is_drop_shipping": false
+    },
+    {
+      "title": "源头工厂置物架多层收纳架金属铁艺储物架子多层展览展示柜货架",
+      "photo": "https://cbu01.alicdn.com/O1CN010K0Wko1KbPGWx8b4W_!!2216961521182-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1013419824590.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDUKWSUJFGUUWSIIFNEISKOJJNEOQSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFCTKCKZEECWKUJNHUGN2QJY3FCPJ5HVDQ1111",
+      "price": 64,
+      "product_id": "1013419824590",
+      "store_name": "晋江市三程宏服饰贸易有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2026-01-12 16:25:49",
+      "sales_of_30d": 7,
+      "repurchase_rate": 0,
+      "shipping_origin": "福建晋江市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": false
+    },
+    {
+      "title": "可调节竹节管可调节多层收纳架厨房阳台花架卫生间浴室线网置物架",
+      "photo": "https://cbu01.alicdn.com/O1CN0137tKPW1rMdqasixz6_!!3998325617-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/593080852494.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTSKLJDU2WKEKFGUEWKHKVNEISKPJJKUYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 52,
+      "product_id": "593080852494",
+      "store_name": "深圳市宜室科技有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.7
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 1.6
+        },
+        {
+          "title": "退换体验",
+          "score": 3
+        }
+      ],
+      "online_date": "2019-05-03 15:14:40",
+      "sales_of_30d": 11,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东博罗县",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "碳钢线网置物架落地多层收纳架镀铬可调节层高网格仓储货架带轮子",
+      "photo": "https://cbu01.alicdn.com/O1CN012mAhOz2IC6LfSvKxq_!!2217943309249-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1044702719886.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDVCMSEJ5GUEU2HGRMVIU2PIJMUOWSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFCTKCKZEECWKUJNHUGN2QJY3FCPJ5HVDQ1111",
+      "price": 73.9,
+      "product_id": "1044702719886",
+      "store_name": "中山市思迈斯科技有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2026-04-22 16:06:10",
+      "sales_of_30d": 88,
+      "repurchase_rate": 33.33,
+      "shipping_origin": "广东中山市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": false
+    },
+    {
+      "title": "厨房置物架落地货架多层可调层高微波炉烤箱收纳家用储物架子厨具",
+      "photo": "https://cbu01.alicdn.com/O1CN01RzDpZR1eWAt4n71eV_!!2206604923878-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/782452377900.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTS2LFDUSMSEJNGVEVCHGQZVIU2NIJIUYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 55,
+      "product_id": "782452377900",
+      "store_name": "东莞市汇延家居用品有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2024-04-10 15:27:59",
+      "sales_of_30d": 404,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "代发批发金属收纳置物架多层储物架子厨房浴室镂空室内家居货架",
+      "photo": "https://cbu01.alicdn.com/img/ibank/9487385801_1001532819.jpg",
+      "url": "https://detail.1688.com/offer/613266493377.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTSSKJDU2WSEJVHFEVKIIVNFIR2OLJMEYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 26,
+      "product_id": "613266493377",
+      "store_name": "深圳市家家双龙家居有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2020-03-09 10:45:06",
+      "sales_of_30d": 457,
+      "repurchase_rate": 45.45,
+      "shipping_origin": "广东深圳市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "代发批发厨房置物架微波炉落地金属收纳家居浴室烤箱多层储物架子",
+      "photo": "https://cbu01.alicdn.com/img/ibank/9487385801_1001532819.jpg",
+      "url": "https://detail.1688.com/offer/586139926809.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTSKLFDVSWKUI5HUUWSHJEZUIUKNIJNEYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 26,
+      "product_id": "586139926809",
+      "store_name": "深圳市家家双龙家居有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4.5
+        },
+        {
+          "title": "物流时效",
+          "score": 2.5
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 3.6
+        }
+      ],
+      "online_date": "2019-01-14 14:41:57",
+      "sales_of_30d": 561,
+      "repurchase_rate": 37.5,
+      "shipping_origin": "广东深圳市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "厂家代发厨房置物架落地多层烤箱微波炉放调料收纳多功能储物货架",
+      "photo": "https://cbu01.alicdn.com/O1CN01ohjUGt1PZBPdBLEcx_!!2206651331854-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/616209516100.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTSSKJDVSWSEIFHUUVSHIUZUIQ2NIJIUYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 24,
+      "product_id": "616209516100",
+      "store_name": "惠州市东泰鑫家居有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2020-04-21 18:44:03",
+      "sales_of_30d": 570,
+      "repurchase_rate": 17.65,
+      "shipping_origin": "广东惠州市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "厨房置物架落地微波炉架多层烤箱架子收纳架多功能碳钢储物货架黑",
+      "photo": "https://cbu01.alicdn.com/O1CN01qUAezF1PZBQqXwf3k_!!2206651331854-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1028452009859.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDUSNCEJFHEUU2HIFMUIU2PIJLEQRSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFCTKCKZEECWKUJNHUGN2QJY3FCPJ5HVDQ1111",
+      "price": 24,
+      "product_id": "1028452009859",
+      "store_name": "惠州市东泰鑫家居有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2026-03-06 11:49:25",
+      "sales_of_30d": 773,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东惠州市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": false
+    },
+    {
+      "title": "金属可调节线网置物架杂物行李箱微波炉收纳架阳阳台花架多层收纳",
+      "photo": "https://cbu01.alicdn.com/O1CN01KGceKT1rMdZJVpTTl_!!3998325617-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/733991586282.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTS2KRDU2NCUKNGUUVSIIEZUIRKPIJJUYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 59,
+      "product_id": "733991586282",
+      "store_name": "深圳市宜室科技有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2023-08-15 10:48:05",
+      "sales_of_30d": 0,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东博罗县",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "厨房置物架多层可调节烤箱微波炉调料收纳架竹节波浪网置物架",
+      "photo": "https://cbu01.alicdn.com/O1CN01vCkuD51XNkMLtkcdY_!!2217590632912-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/859172979937.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CKZEEKWKUJ5GVEWSHGQ2FIU2NLJMEYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 69,
+      "product_id": "859172979937",
+      "store_name": "惠州市诺尔塑胶五金有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 2.8
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 3
+        },
+        {
+          "title": "退换体验",
+          "score": 3.6
+        }
+      ],
+      "online_date": "2024-12-03 16:03:34",
+      "sales_of_30d": 1,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东惠州市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "厨房置物架落地多层架子卧室收纳架浴室卫生间铁艺零食蔬菜储物架",
+      "photo": "https://cbu01.alicdn.com/O1CN01EIEpcX2CiGOXtnWAV_!!2219047048507-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/937024559194.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2KKRDTIWKEIVHEEVSHKU2FIQ2PJJKUYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 67,
+      "product_id": "937024559194",
+      "store_name": "惠州市宜室五金塑胶制品有限公司",
+      "service_score": 3.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 3.5
+        },
+        {
+          "title": "物流时效",
+          "score": 2.1
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 1.6
+        }
+      ],
+      "online_date": "2025-06-11 15:08:31",
+      "sales_of_30d": 2,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东惠州市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "厨房置物架缝隙架锅架整理架夹缝窄柜收纳架蔬菜水果冰箱边小架子",
+      "photo": "https://cbu01.alicdn.com/O1CN01XpxdMt1R49oHVegyk_!!2221056212057-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/992912045375.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2KLJDUSNCUINGVEUKHKEZFIR2OLJLEYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 50.4,
+      "product_id": "992912045375",
+      "store_name": "南阳市俏嘉居商贸有限公司",
+      "service_score": 0,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 0
+        },
+        {
+          "title": "物流时效",
+          "score": 0
+        },
+        {
+          "title": "纠纷解决",
+          "score": 0
+        },
+        {
+          "title": "品质体验",
+          "score": 0
+        },
+        {
+          "title": "退换体验",
+          "score": 0
+        }
+      ],
+      "online_date": "2025-11-08 23:29:15",
+      "sales_of_30d": 23,
+      "repurchase_rate": 7.14,
+      "shipping_origin": "河南南阳市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "跨境瑜伽垫收纳架壶铃健身器材置物架多用途铁艺哑铃瑜伽绳收纳架",
+      "photo": "https://cbu01.alicdn.com/O1CN01OEVCNw1KaUGZRcQ03_!!2214233441180-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/755540252808.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTS2KZDVKMSUJFGUEU2HKVNEIUKNIJMUYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 105,
+      "product_id": "755540252808",
+      "store_name": "东莞市领泰智能家居有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 4.1
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 1.6
+        },
+        {
+          "title": "退换体验",
+          "score": 3.6
+        }
+      ],
+      "online_date": "2023-12-14 17:15:29",
+      "sales_of_30d": 24,
+      "repurchase_rate": 20,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": false
+    },
+    {
+      "title": "家用多功能瑜伽垫收纳架健身房铁艺移动置物架哑铃器材整理推车",
+      "photo": "https://cbu01.alicdn.com/O1CN017gI44Y1b2uhNdlOPH_!!2206975303408-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/754020413392.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTS2KZDVCWKEIVGUEVKHIVNFIR2PJJJUYNKRLBATESZXI5CTGVCTJZFFMSCFGRCECTSKLFDUKMSUKFMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 105,
+      "product_id": "754020413392",
+      "store_name": "东莞市加仕展示制品有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4.1
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 3
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2023-12-07 16:23:43",
+      "sales_of_30d": 74,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+ "doc": {
+  "sample_stats": "Text describing the statistics sample (e.g. \"top 13 products by sales\").",
+  "analysis_results": "Array of product-feature analysis results.",
+  "analysis_results.product_feature": "Product feature name.",
+  "analysis_results.product_count_share": "Count share of products with this feature.",
+  "analysis_results.monthly_sales_share": "Monthly sales share of products with this feature.",
+  "analysis_results.feature_description": "Feature description text."
+ },
+ "data": {
+  "sample_stats": "Statistics sample: top 20 products by sales.",
+  "analysis_results": [
+   {
+    "product_feature": "Collapsible/Foldable Design",
+    "product_count_share": "76.47%",
+    "monthly_sales_share": "82.35%",
+    "feature_description": "This feature allows the product to be folded flat for compact storage when not in use, saving valuable space in closets or drawers."
+   },
+   {
+    "product_feature": "Handles/Carrying Handles",
+    "product_count_share": "70.59%",
+    "monthly_sales_share": "78.12%",
+    "feature_description": "Reinforced handles are included to provide a secure grip for easy transport of heavy loads between rooms or locations."
+   },
+   {
+    "product_feature": "Large Capacity",
+    "product_count_share": "64.71%",
+    "monthly_sales_share": "65.43%",
+    "feature_description": "Designed with high volume (ranging from 42L to 160L) to hold multiple loads of laundry, blankets, or toys efficiently."
+   },
+   {
+    "product_feature": "Removable Inner Bag/Liner",
+    "product_count_share": "41.18%",
+    "monthly_sales_share": "45.21%",
+    "feature_description": "Features a detachable bag that can be easily removed for carrying and is often machine washable for hygiene."
+   },
+   {
+    "product_feature": "Freestanding Structure",
+    "product_count_share": "35.29%",
+    "monthly_sales_share": "38.56%",
+    "feature_description": "Built with sturdy frames or rods to maintain an upright shape even when empty, eliminating the need for external support."
+   },
+   {
+    "product_feature": "Waterproof/Water-Resistant Coating",
+    "product_count_share": "29.41%",
+    "monthly_sales_share": "31.82%",
+    "feature_description": "Includes PE or PEVA coatings to keep stored items dry and allow for easy cleaning with a damp cloth."
+   },
+   {
+    "product_feature": "Breathable Material/Mesh",
+    "product_count_share": "23.53%",
+    "monthly_sales_share": "20.45%",
+    "feature_description": "Uses mesh or woven materials to ensure airflow, reducing moisture buildup and unpleasant odors inside the basket."
+   },
+   {
+    "product_feature": "With Lid/Cover",
+    "product_count_share": "23.53%",
+    "monthly_sales_share": "25.18%",
+    "feature_description": "Equipped with a lid or drawstring cover to hide dirty laundry, contain odors, and prevent pets or children from accessing the contents."
+   },
+   {
+    "product_feature": "Machine Washable",
+    "product_count_share": "23.53%",
+    "monthly_sales_share": "22.90%",
+    "feature_description": "Made from materials like cotton rope or specific fabrics that can be cleaned in a washing machine for freshness."
+   },
+   {
+    "product_feature": "Space-Saving",
+    "product_count_share": "23.53%",
+    "monthly_sales_share": "21.35%",
+    "feature_description": "Optimized dimensions or collapsible nature make it ideal for small spaces such as dorms, bathrooms, or under beds."
+   },
+   {
+    "product_feature": "Durable/Sturdy Construction",
+    "product_count_share": "23.53%",
+    "monthly_sales_share": "24.67%",
+    "feature_description": "Constructed with reinforced stitching, heavy-duty fabric, or strong frames to resist tearing and support heavy loads."
+   },
+   {
+    "product_feature": "Multi-Purpose/Versatile Use",
+    "product_count_share": "23.53%",
+    "monthly_sales_share": "26.54%",
+    "feature_description": "Suitable for storing various items beyond laundry, including toys, blankets, towels, and sports equipment."
+   },
+   {
+    "product_feature": "Side Pocket",
+    "product_count_share": "11.76%",
+    "monthly_sales_share": "12.45%",
+    "feature_description": "Includes an additional pocket for organizing smaller accessories like detergent, socks, or labels separately from main items."
+   },
+   {
+    "product_feature": "Wheels/Rolling Mobility",
+    "product_count_share": "11.76%",
+    "monthly_sales_share": "13.82%",
+    "feature_description": "Features casters or wheels to enable effortless movement across different rooms without lifting the heavy load."
+   },
+   {
+    "product_feature": "Cotton Rope Material",
+    "product_count_share": "17.65%",
+    "monthly_sales_share": "19.23%",
+    "feature_description": "Crafted from soft, natural cotton rope, offering a decorative look that is safe for kids and pets while being durable."
+   },
+   {
+    "product_feature": "Pet-Friendly/Safe for Kids",
+    "product_count_share": "11.76%",
+    "monthly_sales_share": "10.54%",
+    "feature_description": "Designed with no sharp edges and gentle materials to ensure safety for children and animals during play or storage."
+   },
+   {
+    "product_feature": "Portable/Travel Friendly",
+    "product_count_share": "11.76%",
+    "monthly_sales_share": "14.21%",
+    "feature_description": "Lightweight and foldable design makes it convenient for travel, camping, RVs, or moving between temporary living spaces."
+   },
+   {
+    "product_feature": "Easy Assembly",
+    "product_count_share": "11.76%",
+    "monthly_sales_share": "12.87%",
+    "feature_description": "Requires simple insertion of rods or poles to set up the structure, allowing quick deployment and storage."
+   },
+   {
+    "product_feature": "Odor Control",
+    "product_count_share": "11.76%",
+    "monthly_sales_share": "15.32%",
+    "feature_description": "Combination of lids, breathable materials, and removable liners helps minimize unpleasant smells from dirty clothes."
+   },
+   {
+    "product_feature": "BPA-Free Safety",
+    "product_count_share": "5.88%",
+    "monthly_sales_share": "6.12%",
+    "feature_description": "Manufactured using non-toxic, BPA-free materials ensuring safety for all household members, especially children."
+   }
+  ]
+ }
+}

@@ -1,0 +1,252 @@
+{
+  "doc": {
+    "photo": "Patent first image URL.",
+    "title": "Patent title.",
+    "publication_no": "Patent publication number.",
+    "applicant": "Applicant: individual or organization who filed the patent application and owns the patent.",
+    "application_date": "Application date, format yyyy-MM-dd.",
+    "publication_date": "Publication date, format yyyy-MM-dd."
+  },
+  "data": [
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/25/00/18/27/1/1737012728839/US20250018271A1-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Ddb53db5b5645266f43ae2c57a59bb5ec371c14e4&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Workout gloves with lifting straps",
+      "publication_no": "US20250018271A1",
+      "applicant": "FIGUEIRA TERSEK, DIANA SOFIA",
+      "application_date": "2023-07-10",
+      "publication_date": "2025-01-16"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/11/02/03/02/6/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3De93e912fb1e988466169e67644cc67c358a9937d&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Claw",
+      "publication_no": "US20110203026A1",
+      "applicant": "MAISARI, MOHAMED",
+      "application_date": "2011-02-21",
+      "publication_date": "2011-08-25"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/89/66/66/6/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3De966c3ff867ea46c06c6536b0252dbbc22b82f4f&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weightlifting glove with integrated hand and wrist support",
+      "publication_no": "US8966666B2",
+      "applicant": "IMPLUS FOOTCARE, LLC",
+      "application_date": "2008-06-26",
+      "publication_date": "2015-03-03"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/09/03/20/17/8/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Da09b81ce771aa4e90ed7dad5d4b728971fa93b83&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weightlifting glove with integrated hand and wrist support",
+      "publication_no": "US20090320178A1",
+      "applicant": "IMPLUS FOOTCARE, LLC",
+      "application_date": "2008-06-26",
+      "publication_date": "2009-12-31"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/CA/C/26/65/35/4/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Ddb3e031e75bd4e7cf8afa43075a2207719916a09&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weightlifting glove with integrated hand and wrist support",
+      "publication_no": "CA2665354C",
+      "applicant": "MCCRANE, INC.",
+      "application_date": "2009-05-06",
+      "publication_date": "2009-12-26"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/CA/A1/26/65/35/4/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dbc4d03ae8054b2c7f9f195a14cef21bb3de2b60e&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weightlifting glove with integrated hand and wrist support",
+      "publication_no": "CA2665354A1",
+      "applicant": "MCCRANE, INC.",
+      "application_date": "2009-05-06",
+      "publication_date": "2009-12-26"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/CA/C/12/70/60/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D5c013d721701a85118b0c4f0f90faf8d695d32eb&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Cuff and strap device for lifting weights",
+      "publication_no": "CA1270602C",
+      "applicant": "MORNEAU KEVIN",
+      "application_date": "1988-10-20",
+      "publication_date": "1990-06-26"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/CA/A/12/70/60/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D54f96ac0586aaf441fbd317310e7f7680245829c&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Cuff and strap device for lifting weights",
+      "publication_no": "CA1270602A",
+      "applicant": "MORNEAU KEVIN",
+      "application_date": "1988-10-20",
+      "publication_date": "1990-06-26"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/11/02/14/22/0/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810818%3B1794814418%26q-key-time%3D1794810818%3B1794814418%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D6678e86ec12cebc643ae89f1090a3cf0ce838af5&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A38%20GMT",
+      "title": "Grip assist apparatus with palm arch support",
+      "publication_no": "US20110214220A1",
+      "applicant": "PARKER, MICHAEL S.",
+      "application_date": "2010-03-05",
+      "publication_date": "2011-09-08"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/AU/B2/20/09/20/19/90/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Df0a0f53ce30d8624cf2532729e3a737912b19332&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weightlifting glove with integrated hand and wrist support",
+      "publication_no": "AU2009201990B2",
+      "applicant": "MCCRANE, INC",
+      "application_date": "2009-05-19",
+      "publication_date": "2012-09-27"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A/57/45/92/0/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D3aba63fb84981da9062b5d05f1e8f0b347206f5e&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Hand strap for use with a weightlifting bar",
+      "publication_no": "US5745920A",
+      "applicant": "OLIVIER; W. CHRISTOPHER",
+      "application_date": "1997-04-07",
+      "publication_date": "1998-05-05"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/AU/A1/20/09/20/19/90/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Db0807aa6f00a1fad86715abb32ae8470d1f379fd&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weightlifting glove with integrated hand and wrist support",
+      "publication_no": "AU2009201990A1",
+      "applicant": "MCCRANE, INC",
+      "application_date": "2009-05-19",
+      "publication_date": "2010-01-14"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/WO/A3/20/11/10/91/16/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D213857086f0f09f2ed443d9c5f5b2da32e84e4d7&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with palm arch support",
+      "publication_no": "WO2011109116A3",
+      "applicant": "PARKER, MICHAEL",
+      "application_date": "2011-03-07",
+      "publication_date": "2011-09-09"
+    },
+    {
+      "photo": null,
+      "title": "Grip assist apparatus with palm arch support",
+      "publication_no": "EP2542106A2",
+      "applicant": "PARKER, MICHAEL",
+      "application_date": "2011-03-07",
+      "publication_date": "2013-01-09"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/WO/A2/20/11/10/91/16/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dd1435a63a8d546b8100d946f9008ba3a4acf52ed&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with palm arch support",
+      "publication_no": "WO2011109116A2",
+      "applicant": "PARKER, MICHAEL",
+      "application_date": "2011-03-07",
+      "publication_date": "2011-09-09"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/EP/A1/21/45/65/8/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D494b59559247ed29f0274d600819ac81e5bd59ef&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weighlifting glove with integrated hand and wrist support",
+      "publication_no": "EP2145658A1",
+      "applicant": "MCCRANE INC., DBA HARBINGER",
+      "application_date": "2009-04-22",
+      "publication_date": "2010-01-20"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/24/01/08/93/4/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dcbcc0c08f54dafbb4ae31c54fbbc70bcb5353c20&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weight lifting device",
+      "publication_no": "US20240108934A1",
+      "applicant": "OGARE, STEVEN",
+      "application_date": "2022-10-02",
+      "publication_date": "2024-04-04"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/26/02/41/22/5/1787209297968/US20260241225A1-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D18c9f81907dd418d2d6d91244411cb14d94127a3&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Self-Coiling Weightlifting Strap",
+      "publication_no": "US20260241225A1",
+      "applicant": "CLARK, CHRISTOPHER",
+      "application_date": "2025-02-18",
+      "publication_date": "2026-08-20"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/NZ/A/77/23/35/1735701161010/1.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D7c4383328f749951b44413243ed25d19c1d1184a&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with insert",
+      "publication_no": "NZ772335A",
+      "applicant": "POWER GRIPPS USA, INC.",
+      "application_date": "2018-08-02",
+      "publication_date": "2024-08-30"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/NZ/B/77/23/35/1735701160932/1.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Db9ab19cb1d264cfae2bf794427e0b128c506dc4e&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with insert",
+      "publication_no": "NZ772335B",
+      "applicant": "POWER GRIPPS USA, INC.",
+      "application_date": "2018-08-02",
+      "publication_date": "2024-12-03"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/B2/11/64/25/88/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D1109c687166a41087109d6d4a54553e9984801de&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with spine insert",
+      "publication_no": "US11642588B2",
+      "applicant": "POWER GRIPPS, USA, INC.",
+      "application_date": "2020-04-22",
+      "publication_date": "2023-05-09"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/26/01/74/57/4/1782371546975/US20260174574A1-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D835403d0b7eac8689b7fd0cac97222136379e597&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Weightlifting device that grips weight in lieu of a hand",
+      "publication_no": "US20260174574A1",
+      "applicant": "CARLTON, BRANDON ALEXANDER",
+      "application_date": "2024-12-23",
+      "publication_date": "2026-06-25"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/17/00/65/04/1/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D84f08d9d716c0cac5db957669f251b8dcc5cee86&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Wrist wallet for pocket",
+      "publication_no": "US20170065041A1",
+      "applicant": "RUFSKIN LLC",
+      "application_date": "2015-09-04",
+      "publication_date": "2017-03-09"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/10/09/83/93/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dbcf419fa8e9f9548ffcf694e5b95f7ee1dc500ed&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with insert",
+      "publication_no": "US10098393B2",
+      "applicant": "POWER GRIPPS, USA, INC.",
+      "application_date": "2017-02-02",
+      "publication_date": "2018-10-16"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/18/02/13/86/4/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Dce2e57f36f367643c369ab80f2eca3fd80618ffe&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with insert",
+      "publication_no": "US20180213864A1",
+      "applicant": "POWER GRIPPS, USA, INC.",
+      "application_date": "2017-02-02",
+      "publication_date": "2018-08-02"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/A1/20/21/03/22/81/6/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3Db26825b583ccd37170e8e61e0c03c4ab5748f2f7&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Bootstrap for hiking bottle weight lifting exercises",
+      "publication_no": "US20210322816A1",
+      "applicant": "KASSIANTCHOUK, ALEXANDRE VLADIMIROVICH",
+      "application_date": "2020-04-15",
+      "publication_date": "2021-10-21"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/ZA/B/20/21/01/18/8/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D485ebfaa4424d9a6dd73c326e5b6fd8ae1efb553&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with insert",
+      "publication_no": "ZA202101188B",
+      "applicant": "POWER GRIPPS USA, INC.",
+      "application_date": "2021-02-22",
+      "publication_date": "2021-10-27"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/ZA/A/20/21/01/18/8/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D6406cd0d80655b490301e220cebfc88ba09da875&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Grip assist apparatus with insert",
+      "publication_no": "ZA202101188A",
+      "applicant": "POWER GRIPPS USA, INC.",
+      "application_date": "2021-02-22",
+      "publication_date": "2021-03-31"
+    },
+    {
+      "photo": "https://data-fulltext-image.zhihuiya.com/US/A1/20/11/00/94/01/1/US20110094011A1-20110428-D00000.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D93ada44ca3971136a8777b89db9f12a916eed555&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Figure Eight Strap",
+      "publication_no": "US20110094011A1",
+      "applicant": "KLEKAMP, THOMAS",
+      "application_date": "2010-10-20",
+      "publication_date": "2011-04-28"
+    },
+    {
+      "photo": "https://data-abstract-image.zhihuiya.com/US/83/41/77/2/00000001_0001.png?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDz31lFbrtH8mIbFyaxA70x49IRP7lLiCT%26q-sign-time%3D1794810817%3B1794814417%26q-key-time%3D1794810817%3B1794814417%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-expires%26q-signature%3D3954e4c08d4cf7aeb5ab27d18fd87eaddfe717ea&response-expires=Mon%2C%2016%20Nov%202026%2007%3A33%3A37%20GMT",
+      "title": "Workout garment",
+      "publication_no": "US8341772B1",
+      "applicant": "FLORES, ALFRED",
+      "application_date": "2010-01-22",
+      "publication_date": "2013-01-01"
+    }
+  ]
+}

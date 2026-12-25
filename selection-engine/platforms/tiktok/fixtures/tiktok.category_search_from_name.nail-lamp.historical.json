@@ -1,0 +1,28 @@
+{
+  "doc": {
+    "node_id": "TikTok category nodeId (string), interchangeable with the node_id returned by tiktok_category_name_search.",
+    "category_name": "TikTok category name (English)."
+  },
+  "data": [
+    {
+      "node_id": "852112",
+      "category_name": "Nail Art Decoration & Accessories"
+    },
+    {
+      "node_id": "824336",
+      "category_name": "Nail Art Kits"
+    },
+    {
+      "node_id": "601591",
+      "category_name": "Nail Art & Nail Polish"
+    },
+    {
+      "node_id": "700790",
+      "category_name": "Manicure & Pedicure Tools"
+    },
+    {
+      "node_id": "977672",
+      "category_name": "Nail Treatments"
+    }
+  ]
+}

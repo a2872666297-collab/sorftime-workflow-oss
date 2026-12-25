@@ -1,0 +1,117 @@
+name: CI
+
+# 三个 job，任何一个不过都算这次检查不通过：
+#   lint       风格与静态安全：ESLint 全库 0 错、Prettier 全库 0 差异、核心模块类型检查通过、静态安全分析高危 0 处
+#   security   密钥与依赖漏洞：gitleaks 扫整仓库 + 全部历史（发现即阻断）、npm audit 高危 / 严重级阻断
+#   test       单元测试 + 覆盖率阈值 + 发布闸门快速档
+# 注意：合并前需人工保持 CI 全绿；开启分支保护与必需检查前，这里的"红"拦不住强行合并；
+# 本地 pre-commit 管密钥/风格，pre-push 再跑类型检查 + 测试覆盖率 + gate:fast。
+# 版本与依赖可复现：Node 版本取仓库里的 .nvmrc，依赖用 package-lock.json 走 npm ci。
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: 风格与静态安全（ESLint / Prettier / 类型检查 / 架构依赖 / SAST）
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 取代码
+        uses: actions/checkout@v4
+
+      - name: 装 Node（版本取自 .nvmrc）
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: 装依赖（按 lock 文件）
+        run: npm ci
+
+      - name: ESLint 全库（0 错才过）
+        run: npm run lint
+
+      - name: Prettier 全库（0 差异才过）
+        run: npm run format:check
+
+      - name: 核心模块类型检查（TypeScript checkJs）
+        run: npm run typecheck
+
+      - name: 架构依赖约束（dependency-cruiser）
+        run: npm run arch:check
+
+      - name: 静态安全分析（高危阻断，中低危只报告）
+        run: npm run lint:security
+
+  security:
+    name: 密钥与依赖漏洞（gitleaks / npm audit）
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 取代码（含全部历史）
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 装 Node（版本取自 .nvmrc）
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: 装 gitleaks（固定版本 + 校验和）
+        run: |
+          set -euo pipefail
+          version=8.30.1
+          dir="$RUNNER_TEMP/gitleaks"
+          mkdir -p "$dir"
+          curl -fsSL "https://github.com/gitleaks/gitleaks/releases/download/v$version/gitleaks_${version}_linux_x64.tar.gz" -o "$dir/gitleaks.tar.gz"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $dir/gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf "$dir/gitleaks.tar.gz" -C "$dir" gitleaks
+          echo "GITLEAKS_BIN=$dir/gitleaks" >> "$GITHUB_ENV"
+
+      - name: 密钥扫描（整仓库 + 全部历史，发现即阻断）
+        run: npm run secrets:history
+
+      - name: 装依赖（按 lock 文件）
+        run: npm ci
+
+      - name: 依赖漏洞扫描（高危 / 严重级阻断）
+        run: npm run audit:deps
+
+  test:
+    name: npm test（含覆盖率阈值）+ gate:fast
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 取代码
+        uses: actions/checkout@v4
+
+      - name: 装 Node（版本取自 .nvmrc）
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: 打印运行环境（排查用）
+        run: node --version && npm --version
+
+      - name: 装依赖（按 lock 文件）
+        run: npm ci
+
+      - name: 单元测试 + 覆盖率阈值（npm test）
+        run: npm test
+
+      - name: 发布闸门快速档（npm run gate:fast）
+        run: npm run gate:fast

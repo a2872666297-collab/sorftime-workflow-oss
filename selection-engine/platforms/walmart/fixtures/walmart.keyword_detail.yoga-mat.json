@@ -1,0 +1,37 @@
+{
+  "doc": {
+    "keyword": "The keyword.",
+    "keyword_cn_name": "Chinese translation of the keyword (machine-translated, may be empty).",
+    "images": "Array of representative product image URLs for the keyword.",
+    "update": "Keyword data update date (yyyyMMDD).",
+    "rank": "Keyword's weekly/monthly search volume rank in the hot-search list.",
+    "search_volume": "Keyword monthly search volume.",
+    "product_count": "Number of products under the keyword.",
+    "search_first_page_avg_price": "Average selling price on the keyword's first search result page (in USD).Value -1: no data for that period.",
+    "search_first_page_avg_reviews": "Average number of reviews on the keyword's first search result page.",
+    "search_first_page_avg_star": "Average star rating on the keyword's first search result page (out of 5)."
+  },
+  "data": {
+    "keyword": "yoga mat",
+    "keyword_cn_name": "瑜伽垫",
+    "images": [
+      "https://i5.walmartimages.com/seo/Athletic-Works-Yoga-Mat-Warm-Aluminum-TPE-68-in-x-24-in-5-mm-with-Carry-Strap_3ebbca4c-d97e-41f1-b981-68e63ad9b4a4.b98c3b583a6691bf163cd3282cdaa056.png",
+      "https://i5.walmartimages.com/seo/Black-High-Density-TPE-Exercise-Mat-with-Carry-Strap_00921e5c-d7cf-4fae-a9a5-31f4431ac027.9442d8afbbbd237cdd7a9e42946b42f4.jpeg",
+      "https://i5.walmartimages.com/seo/Athletic-Works-Yoga-Mat-68-in-x-24-in-5-mm-TPE-Rich-Black-with-Carry-Strap_cfd706a8-d0e4-4b8a-838e-c3d6c4df784b.adc2962177cdd329b2c9b012fcd954f1.png",
+      "https://i5.walmartimages.com/seo/Athletic-Works-Two-Tone-Fitness-Mat-10mm-72inx24in-Blue-Color-NBR-Foam-with-Carry-Strap_ee3b0b73-5739-4acc-b21d-e3f85fcd9206.3b88cafab7629f548611933a0ab68e40.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
+      "https://i5.walmartimages.com/seo/FlexWave-71-x24-Non-Slip-Exercise-Yoga-Mat-Thick-Double-Sided-Grip-Moisture-Proof-Foam-Includes-Free-Adjustable-Strap_e5c8682f-55d6-4947-a859-08904542b258.c419903dd7e459ae01ba636922e30b51.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
+      "https://i5.walmartimages.com/seo/Gaiam-Reversible-Yoga-Mat-Pink-Khaki-24-x-68-5mm-Thickness_e69935e3-f780-4571-a2eb-0071b4242f6a.0a67ca0a412e1bcae36ae81bae192a95.jpeg",
+      "https://i5.walmartimages.com/seo/TPE-MAT-CREAM-GLAZE_8d3a53ff-cf06-4deb-8474-fbdba3840649.db1b1494a161d471cb919fadb0fddc96.jpeg",
+      "https://i5.walmartimages.com/seo/Circuit-Fitness-by-Marcy-Non-Slip-Multi-Purpose-Exercise-Yoga-Mats-with-Carrying-Strap-1-2-Thick-MAT-12-BLACK_92882cf9-8695-4015-8c03-025afdcd3477.e94433059fdb88931c508022da205816.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
+      "https://i5.walmartimages.com/seo/Gaiam-Performance-Yoga-Mat-6mm-Thick-Black_c27379da-d76b-4ff8-8ff0-211876254d2c.5c8c46578f8d69896806faa0c0d22425.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
+      "https://i5.walmartimages.com/seo/Circuit-Fitness-by-Marcy-Non-Slip-Multi-Purpose-Exercise-Yoga-Mats-with-Carrying-Strap-1-4-Thick-MAT-06-BLACK_8a762566-4c38-4d5a-9294-195a0cb6401b.5769f9eeeeca745357b98103ece3e699.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF"
+    ],
+    "update": "20261117",
+    "rank": 345,
+    "search_volume": 217763,
+    "product_count": 823,
+    "search_first_page_avg_price": 16.47,
+    "search_first_page_avg_reviews": 302.3,
+    "search_first_page_avg_star": 4.57
+  }
+}

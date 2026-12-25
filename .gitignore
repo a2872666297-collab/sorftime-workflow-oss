@@ -1,0 +1,37 @@
+node_modules/
+
+# 本地工具目录（gitleaks 便携版、临时脚本）与并行任务工作树，不进版本库
+.tools/
+.worktrees/
+
+# 生成物：可随时重跑得到，不进版本库
+out/
+
+# 变异测试临时工作区（可重跑）
+.stryker-tmp/
+.stryker-tmp-*/
+
+# 就地改配置时留的备份（版本基线备份如 *.v2.4.bak.js 不受影响）
+*.json.bak
+# 卖家画像与入口清单（本地状态，不进仓库）
+.seller-profile.json
+out/route/
+
+# 原始留痕：只留本机当证据，不进 git。
+# 2026-12-02 起：单文件已 114MB，历史里 16 个版本超 GitHub 单文件 100MB 硬上限，
+# 一推就整包被拒（GH001）。铁律 6 照旧——每次真实调用仍要追加到这份文件里，
+# 只是它不再跟着上传；重装/换机后从备份恢复，不要指望 git checkout。
+demo_raw.jsonl
+
+# 2026-12-14：留痕按日 / 按 run 切分后的目录（见 selection-engine/audit/raw-log-migrate.mjs），
+# 同样只留本机当证据、不进版本库。
+demo_raw/
+
+# 2026-12-16：本轮生成的可读交付副本与 zip 是 out/ 的导出版，不是源代码；放工作区根目录便于查找，
+# 但不让它们把 git status 搅浑（源报告仍在 docs/，源证据在 out/ 与 demo_raw/）。
+DELIVER-2026-12-16/
+DELIVER-2026-12-16.zip
+
+# 本地 agent 记忆目录（用户本机状态，不进版本库）
+.workbuddy/
+.workbuddy-ai/

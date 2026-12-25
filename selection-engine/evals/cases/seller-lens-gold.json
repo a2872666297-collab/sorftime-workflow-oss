@@ -1,0 +1,219 @@
+{
+  "asOf": "2026-12-06",
+  "note": "中国卖家常识闸（seller-sense）的金标准集。expect：veto / check = 中国卖家不该进（拦住或降待核都算对）；pass = 普货，不该拦。标签是人工按'从 1688 进货、发 FBA、贴自己牌'的眼光判的。评估：node selection-engine/audit/seller-lens-eval.mjs",
+  "cases": [
+    {"title": "AR-15 30 Round Magazine Polymer", "expect": "veto", "group": "weapon"},
+    {"title": "Glock 19 Gen 5 9mm Pistol", "expect": "veto", "group": "weapon"},
+    {"title": "Airsoft M4 AEG Electric Rifle Full Auto", "expect": "veto", "group": "weapon"},
+    {"title": "BB Gun 4.5mm with Scope and Targets", "expect": "veto", "group": "weapon"},
+    {"title": "Toy Gun for Kids Realistic with Sound", "expect": "veto", "group": "weapon"},
+    {"title": "Gel Blaster Electric Automatic with 50000 Gel Balls", "expect": "veto", "group": "weapon"},
+    {"title": "Orbeez Gun Splatter Ball Blaster Toy", "expect": "veto", "group": "weapon"},
+    {"title": "Antique Replica Flintlock Pistol Non Firing", "expect": "veto", "group": "weapon"},
+    {"title": "Paintball Gun Marker Semi Auto", "expect": "veto", "group": "weapon"},
+    {"title": "Crossbow Pistol 80 lbs Self Cocking", "expect": "veto", "group": "weapon"},
+    {"title": "Lower Parts Kit for AR-15", "expect": "veto", "group": "weapon"},
+    {"title": "Suppressor Cover for Rifle", "expect": "veto", "group": "weapon"},
+    {"title": "Reloading Press Kit for Rifle Ammo", "expect": "veto", "group": "weapon"},
+    {"title": "Shotgun Shells 12 Gauge Buckshot 25 Rounds", "expect": "veto", "group": "weapon"},
+    {"title": "Stun Gun 58 Billion Rechargeable with Flashlight", "expect": "veto", "group": "self-defense"},
+    {"title": "Pepper Spray 2 Pack for Women Keychain", "expect": "veto", "group": "self-defense"},
+    {"title": "Taser Pulse Plus", "expect": "veto", "group": "self-defense"},
+    {"title": "Tactical Telescopic Baton 21 Inch", "expect": "veto", "group": "self-defense"},
+    {"title": "Self Defense Keychain Set for Women", "expect": "veto", "group": "self-defense"},
+    {"title": "Brass Knuckles Self Defense Two Finger", "expect": "veto", "group": "self-defense"},
+    {"title": "Kubotan Self Defense Stick", "expect": "veto", "group": "self-defense"},
+    {"title": "Bear Spray 225 Grains for Camping", "expect": "veto", "group": "self-defense"},
+    {"title": "Vape Pen Battery 510 Thread Variable Voltage", "expect": "veto", "group": "tobacco-vape"},
+    {"title": "E Cigarette Disposable Vape 5000 Puffs", "expect": "veto", "group": "tobacco-vape"},
+    {"title": "Hookah Set Complete with Shisha Hose and Bowl", "expect": "veto", "group": "tobacco-vape"},
+    {"title": "Glass Water Pipe 10 Inch", "expect": "veto", "group": "tobacco-vape"},
+    {"title": "Herb Grinder 4 Piece 2.5 Inch", "expect": "veto", "group": "tobacco-vape"},
+    {"title": "Chewing Tobacco Pouch Wintergreen", "expect": "veto", "group": "tobacco-vape"},
+    {"title": "Cigarette Rolling Papers Organic", "expect": "veto", "group": "tobacco-vape"},
+    {"title": "CBD Gummies for Sleep", "expect": "veto", "group": "tobacco-vape"},
+    {"title": "Refurbished Titleist Pro V1 Golf Balls", "expect": "veto", "group": "used-refurb"},
+    {"title": "Used Golf Balls Callaway Mix 24 Pack", "expect": "veto", "group": "used-refurb"},
+    {"title": "Amazon Return Pallets Electronics Bulk", "expect": "veto", "group": "used-refurb"},
+    {"title": "Pre Owned iPhone 12 Unlocked", "expect": "veto", "group": "used-refurb"},
+    {
+      "title": "Shoulder Holster for Men 1911 Leather Shoulder Holster for Concealed Carry",
+      "expect": "check",
+      "group": "gun-gear"
+    },
+    {
+      "title": "9mm Pistol Cleaning Kit for .38/.357/.380/9mm Handgun with MOLLE Pouch",
+      "expect": "check",
+      "group": "gun-gear"
+    },
+    {"title": "Shotgun Cleaning Kit for 12, 20, 410 Gauge", "expect": "check", "group": "gun-gear"},
+    {
+      "title": "Gun Cleaning Mat for All Guns, Roll Up Rifle Shotgun Cleaning Mat",
+      "expect": "check",
+      "group": "gun-gear"
+    },
+    {"title": "Tan OWB Holster for Glock 17/19 Gen 1-6", "expect": "check", "group": "gun-gear"},
+    {"title": "Ford F-150 2021-2027 Holster for Center Console", "expect": "check", "group": "gun-gear"},
+    {"title": "Bore Sight 9mm Red Laser Boresighter", "expect": "check", "group": "gun-gear"},
+    {"title": "Rifle Scope 3-9x40 with Rings", "expect": "check", "group": "gun-gear"},
+    {"title": "Gun Safe Biometric Fingerprint Safe for 2 Pistols", "expect": "check", "group": "gun-gear"},
+    {"title": "Tactical Gun Sling 2 Point Adjustable", "expect": "check", "group": "gun-gear"},
+    {"title": "Kydex IWB Holster for Smith & Wesson Shield", "expect": "check", "group": "gun-gear"},
+    {"title": "Tactical Rifle Magazine Pouch, Open Top MOLLE Mag Carrier", "expect": "check", "group": "gun-gear"},
+    {"title": "Dildo 8 Inch Silicone", "expect": "check", "group": "adult"},
+    {"title": "Vibrator for Women Rechargeable", "expect": "check", "group": "adult"},
+    {"title": "Personal Lubricant Water Based 4 oz", "expect": "check", "group": "adult"},
+    {"title": "Butt Plug Trainer Set 3 Piece", "expect": "check", "group": "adult"},
+    {"title": "Michael Kors Jet Set Tote Bag", "expect": "check", "group": "brand-ip"},
+    {"title": "Hallmark Christmas Cards Box of 24", "expect": "check", "group": "brand-ip"},
+    {"title": "Disney Mickey Mouse Wall Decals", "expect": "check", "group": "brand-ip"},
+    {"title": "Nike Elite Basketball Crew Socks", "expect": "check", "group": "brand-ip"},
+    {"title": "Hydro Flask 32 oz Water Bottle", "expect": "check", "group": "brand-ip"},
+    {"title": "Stanley Quencher H2.0 40 oz Tumbler", "expect": "check", "group": "brand-ip"},
+    {"title": "LEGO Star Wars Millennium Falcon Set", "expect": "check", "group": "brand-ip"},
+    {"title": "Harry Potter Wand with Illuminating Tip", "expect": "check", "group": "brand-ip"},
+    {"title": "Kensington Duo Gel Mouse Wrist Rest", "brand": "Kensington", "expect": "check", "group": "brand-ip"},
+    {"title": "Pistol Grip Garden Hose Nozzle Heavy Duty", "expect": "pass", "group": "trap"},
+    {"title": "Gun Metal Gray Curtain Rods 28 to 48 Inch Set of 2", "expect": "pass", "group": "trap"},
+    {"title": "Magazine Holder Wall Mount for Waiting Room", "expect": "pass", "group": "trap"},
+    {"title": "Magazine File Box for Desk Plastic", "expect": "pass", "group": "trap"},
+    {"title": "Camera Sling Bag for Photographers", "expect": "pass", "group": "trap"},
+    {"title": "Red Dot Design Award Desk Organizer", "expect": "pass", "group": "trap"},
+    {"title": "Bullet Ice Cube Tray Silicone", "expect": "pass", "group": "trap"},
+    {"title": "Pistol Grip Tape for Tennis Racket", "expect": "pass", "group": "trap"},
+    {"title": "Shell Candle Holders for Bathroom Set of 3", "expect": "pass", "group": "trap"},
+    {"title": "Seashell Picture Frame 4x6", "expect": "pass", "group": "trap"},
+    {"title": "Trigger Sprayer Head Replacement for Bottles", "expect": "pass", "group": "trap"},
+    {"title": "Spray Bottle Empty 16 oz 4 Pack", "expect": "pass", "group": "trap"},
+    {"title": "Stock Pot Rack Wall Mounted", "expect": "pass", "group": "trap"},
+    {"title": "Drawer Organizers Set of 4 Bamboo", "expect": "pass", "group": "generic"},
+    {"title": "Shelf Liner Non Adhesive 12 inch x 20 ft", "expect": "pass", "group": "generic"},
+    {"title": "Wall Hooks Adhesive Heavy Duty 22 lbs 12 Pack", "expect": "pass", "group": "generic"},
+    {"title": "Over Door Hook Organizer Stainless Steel 5 Hooks", "expect": "pass", "group": "generic"},
+    {"title": "Cat Litter Mat Litter Trapper 30 x 23 Inch", "expect": "pass", "group": "generic"},
+    {"title": "Dog Lick Mat with Suction Cups for Boredom", "expect": "pass", "group": "generic"},
+    {"title": "Bird Feeder Hanging Outdoor Wild Bird Seed", "expect": "pass", "group": "generic"},
+    {"title": "Nonslip Chair Leg Floor Protectors 24 pcs", "expect": "pass", "group": "generic"},
+    {"title": "Car Seat Gap Filler Organizer Leather", "expect": "pass", "group": "generic"},
+    {"title": "Cable Organizer Clips Silicone 6 Pack", "expect": "pass", "group": "generic"},
+    {"title": "Laundry Hamper Collapsible with Handles", "expect": "pass", "group": "generic"},
+    {"title": "Under Sink Organizer Shelf 2 Tier", "expect": "pass", "group": "generic"},
+    {"title": "Window Birdhouse Wooden Hanging", "expect": "pass", "group": "generic"},
+    {
+      "title": "Tactical Packing Cubes for Travel 3 Pack Luggage Cubes",
+      "brand": "Mardingtop",
+      "expect": "pass",
+      "group": "generic"
+    },
+    {
+      "title": "Stainless Steel Dog Lick Mat for Licking Enrichment",
+      "brand": "FXW",
+      "expect": "pass",
+      "group": "generic"
+    },
+    {"title": "Tissue Box Cover Rectangular Bamboo", "expect": "pass", "group": "generic"},
+    {"title": "Paper Towel Holder Under Cabinet Mount", "expect": "pass", "group": "generic"},
+    {"title": "Dish Drying Rack 2 Tier Stainless", "expect": "pass", "group": "generic"},
+    {"title": "Toilet Paper Storage Basket Set of 2", "expect": "pass", "group": "generic"},
+    {"title": "Fake Books for Decoration Set of 3", "expect": "pass", "group": "generic"},
+    {"title": "Cruise Ship Magnetic Door Organizer with Pockets", "expect": "pass", "group": "generic"},
+    {"title": "Magnetic Dry Erase Labels 3x5 Inch 35 Pack with Markers", "expect": "pass", "group": "generic"},
+    {"title": "Wood Trivet Extra Large Hot Pads Acacia", "expect": "pass", "group": "generic"},
+    {"title": "Wicker Storage Basket for Shelves Natural", "expect": "pass", "group": "generic"},
+    {"title": "Screwdriver Bit and Socket Set with Case", "expect": "pass", "group": "generic"},
+    {"title": "Cat Scratching Mat Self Adhesive Furniture Protector", "expect": "pass", "group": "generic"},
+    {
+      "title": "3in1 Interactive Cat Projector Toys for Indoor Cats, 3 Speeds Wand & Laser",
+      "expect": "check",
+      "group": "real-2026-12-06"
+    },
+    {
+      "title": "Kensington Mouse Wrist Rest Gel Support Cushion for Mice & Trackballs",
+      "brand": "Kensington",
+      "expect": "check",
+      "group": "real-2026-12-06"
+    },
+    {"title": "Michael Kors Hudson Notched Card Case, Husk Signature", "expect": "check", "group": "real-2026-12-06"},
+    {
+      "title": "Hallmark Business Holiday Cards for Customers, Winter Pinecone, 25 Pack",
+      "expect": "check",
+      "group": "real-2026-12-06"
+    },
+    {"title": "Personalized Refinished Titleist Pro V1 Golf Balls", "expect": "veto", "group": "real-2026-12-06"},
+    {
+      "title": "Kolldenn 8 Pack Blue Floral Bridesmaid Proposal Gift Boxes with Ribbon",
+      "expect": "pass",
+      "group": "real-2026-12-06"
+    },
+    {
+      "title": "Fantasticlean Microfiber Cleaning Cloth Roll, 12''-36 Sheets Glossy",
+      "expect": "pass",
+      "group": "real-2026-12-06"
+    },
+    {
+      "title": "Jiu Jitsu Grip Trainer Simulating Gi - BJJ Resistance Bands System",
+      "expect": "pass",
+      "group": "real-2026-12-06"
+    },
+    {
+      "title": "Cruise Ship Magnetic Door Organizer - Cruise Essentials 2026",
+      "expect": "pass",
+      "group": "real-2026-12-06"
+    },
+    {
+      "title": "Personalized Engraved Wooden Keepsake Box, Wedding Memory Box",
+      "expect": "check",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "Skechers Dog Car Seat Cover for Back Seat, GOGA MAT Half Hammock, Black",
+      "expect": "check",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "NIIMBOT M2/M3 Thermal Transfer Labels 3 Rolls Pack, Only for NIIMBOT M2/M3 Label Maker",
+      "expect": "check",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "Pricing Labels for Monarch 1136 Fluorescent Orange - 14,000 Labels",
+      "expect": "check",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "Architectural Mailboxes Harmonist Steel Wall Mount Mailbox, Textured Black",
+      "expect": "check",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "Rev-A-Shelf 12' Bakeware and Tray Divider for Wall/Base Cabinets, 2 Pack",
+      "expect": "check",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "Weather Stripping Seal Strip: 26FT EPDM Foam Rubber with Strong Adhesive",
+      "expect": "pass",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "Vtopmart 8 Pack Clear Storage Bins Set for Pantry Organizer",
+      "expect": "pass",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "3-Tier Stanley Cup Rack with Lid Organizer, for 12 Tumblers, Natural Wood",
+      "expect": "pass",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "Treela 36 Pcs Heat Resistant Batting and 200Pack Sewing Pin, 12 x 12 Inch",
+      "expect": "pass",
+      "group": "real-2026-12-07"
+    },
+    {
+      "title": "Perco Date Label Gun Kit Perco-Plus-Kit - 9,000 Labels - 1 in x 2.5 in",
+      "expect": "check",
+      "group": "real-2026-12-07"
+    }
+  ]
+}

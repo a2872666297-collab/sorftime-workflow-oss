@@ -1,0 +1,932 @@
+{
+  "doc": {
+    "title": "Product title (may include Thai/Chinese text).",
+    "photo": "Array of product image URLs.",
+    "product_id": "Shopee product ID.",
+    "price": "Current selling price (in the site's local currency, e.g. MYR for the MY site).",
+    "list_price": "List price / original price (in the site's local currency, e.g. MYR for the MY site).",
+    "sales_count": "Monthly sales volume (units).-1 means it cannot be calculated.",
+    "sales_amount": "Monthly sales amount (in the site's local currency, e.g. MYR for the MY site). -1 means it cannot be calculated.",
+    "his_sales_count": "Cumulative sales volume (units).",
+    "shop_id": "Shop ID.",
+    "shop_name": "Shop name (\"N/A\" means not retrieved).",
+    "shop_loc_type": "Shop location type (local/cross-border).",
+    "shop_type": "Shop type.",
+    "discount": "Discount rate (decimal).",
+    "brand": "Brand name.",
+    "ratings": "Star rating (out of 5).",
+    "ratings_count": "Number of ratings.",
+    "sale_time": "Listing date (yyyy-MM-dd).",
+    "coupon_str": "Shop coupon description text.",
+    "rating_detail": "Rating count breakdown.",
+    "bsr_category": "BSR category array.",
+    "sales_calc_time": "Sales calculation time.",
+    "sale_is_correction": "Sales correction time."
+  },
+  "data": [
+    {
+      "title": "Tyeso Tumbler With Handle 600/750/900/1050/1200ml 304 Stainless Steel Insulated Water Bottle 保温瓶",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zwo-mn42uqlr4vlx7d_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6c-lv2spmfccylm50_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd5d-lv2spmxdmkdo5b_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd3m-lv2spn2neued18_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6v-lv2spnbj1urj80_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd59-lv2spnhcuqiy62_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd42-lv2spnu4anv760_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd57-lv2spnzy24pa1e_tn"
+      ],
+      "product_id": "24279371580",
+      "price": 12.63,
+      "list_price": 19.51,
+      "sales_count": 382,
+      "sales_amount": 4824.66,
+      "his_sales_count": 11297,
+      "shop_id": "1238597944",
+      "shop_name": "My Choice Official Store",
+      "shop_loc_type": "跨境店",
+      "shop_type": "普通店",
+      "discount": 0.35,
+      "brand": "TYESO",
+      "ratings": 4.91,
+      "ratings_count": 4124,
+      "sale_time": "2024-05-09",
+      "coupon_str": "50% off",
+      "rating_detail": [
+        13,
+        9,
+        48,
+        211,
+        3843
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "11"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "Tyeso Tumbler With Handle 304 Stainless Steel 530ml/750ml Double Layer Insulated Flask Water Bottle",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zuv-mn42o1gvfricb6_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rfh4-m3k9ep0e08y664_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd3u-lv2s43cykq4z1c_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd60-lv2s44c755iyb5_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6h-lv2s44vmcqng35_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6v-lv2s45203e9maa_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd4r-lv2s435gvoex93_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd5y-lv2s45cjnyuxc2_tn"
+      ],
+      "product_id": "25029359930",
+      "price": 11.54,
+      "list_price": 21.69,
+      "sales_count": 301,
+      "sales_amount": 3473.54,
+      "his_sales_count": 8123,
+      "shop_id": "1238597944",
+      "shop_name": "My Choice Official Store",
+      "shop_loc_type": "跨境店",
+      "shop_type": "普通店",
+      "discount": 0.47,
+      "brand": "TYESO",
+      "ratings": 4.92,
+      "ratings_count": 2799,
+      "sale_time": "2024-05-09",
+      "coupon_str": "50% off",
+      "rating_detail": [
+        3,
+        5,
+        23,
+        164,
+        2604
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "17"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "Montigo Vibrant Candy Roamer Tumbler Small (470ml/16oz)",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825b6-mqbfaj559s7515_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825av-mqbfaj51ai9s60_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825ab-mqbfaj517p4we8_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-82588-mqbfaj516akg81_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8259i-mqbfaj4zc9vybb_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8258h-mqbfaj4y4qa3a2_tn"
+      ],
+      "product_id": "56712491475",
+      "price": 29.45,
+      "list_price": 42.9,
+      "sales_count": 262,
+      "sales_amount": 7715.9,
+      "his_sales_count": 687,
+      "shop_id": "754291755",
+      "shop_name": "MONTIGO Official Store",
+      "shop_loc_type": "未知",
+      "shop_type": "普通店",
+      "discount": 0.31,
+      "brand": "MONTIGO",
+      "ratings": 4.95,
+      "ratings_count": 228,
+      "sale_time": "2026-06-19",
+      "coupon_str": "",
+      "rating_detail": [
+        1,
+        0,
+        2,
+        3,
+        222
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "22"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "TYESO Mini Thermal Tumbler Flask Pocket Water Bottle SUS316 160ml 230ml 310ml",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8257x-ms04rzflshdwc2_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825ab-ms04sw471hxcf4_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8258q-ms04v4zmdon969_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825a8-ms04tg6nvkegc1_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8259l-ms04w72agufa94_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825a7-ms04tqorp05gcd_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825b2-ms04s1sezfno35_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8257w-ms04vefq7ls40e_tn"
+      ],
+      "product_id": "57316165794",
+      "price": 10.99,
+      "list_price": 0,
+      "sales_count": 238,
+      "sales_amount": 2615.62,
+      "his_sales_count": 716,
+      "shop_id": "554129483",
+      "shop_name": "The Corner",
+      "shop_loc_type": "未知",
+      "shop_type": "普通店",
+      "discount": 0,
+      "brand": "TYESO",
+      "ratings": 4.96,
+      "ratings_count": 181,
+      "sale_time": "2026-08-18",
+      "coupon_str": "",
+      "rating_detail": [
+        0,
+        0,
+        0,
+        7,
+        174
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "26"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "TYESO Thermal Tumbler Flask Vacuum Insulated Tumbler Water Bottle",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdxo-mcnwislvrv4k0d_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdxd-mcnwivg9rnzwfd_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdvy-mcnwmrkulb2s86_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdy4-mcnwn4vh4wn0c6_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdw8-mcnwj5hsydq8e4_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdw3-mcnwj9qyq98cb9_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdxv-mcnwjcaiyufn44_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdvk-mcnwj3mdnmvn61_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdwy-mcnwn2i0kk70db_tn"
+      ],
+      "product_id": "27339211983",
+      "price": 13.9,
+      "list_price": 0,
+      "sales_count": 154,
+      "sales_amount": 2140.6,
+      "his_sales_count": 5109,
+      "shop_id": "554129483",
+      "shop_name": "The Corner",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0,
+      "brand": "TYESO",
+      "ratings": 4.95,
+      "ratings_count": 1297,
+      "sale_time": "2025-07-27",
+      "coupon_str": "50% off",
+      "rating_detail": [
+        0,
+        1,
+        11,
+        44,
+        1241
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "47"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "[Limited] Montigo Wildflower Field Roamer Tumbler (970ml/33oz) - Durable Stainless Steel, Temperature Retention, Leakpro",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdy8-mckb3i6yryrbf1_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdxx-mckb3i82t5fbcc_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyj-mckb3i6yryoee5_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdy8-mckb3i6ytd8gcc_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdwu-mckb3i6yus4m74_tn"
+      ],
+      "product_id": "40759949457",
+      "price": 44.47,
+      "list_price": 50.9,
+      "sales_count": 145,
+      "sales_amount": 6448.15,
+      "his_sales_count": 904,
+      "shop_id": "754291755",
+      "shop_name": "MONTIGO Official Store",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0.13,
+      "brand": "MONTIGO",
+      "ratings": 4.93,
+      "ratings_count": 257,
+      "sale_time": "2025-07-24",
+      "coupon_str": "$0.5 off",
+      "rating_detail": [
+        1,
+        1,
+        4,
+        3,
+        248
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "43"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-10"
+    },
+    {
+      "title": "Artch - Swiggy All Variants - Tumbler Bag Bottle Bag",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/id-11134207-81zti-mtdjuvdtl2bu11_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-81ztp-mtdlbj1i9z4498_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-81zte-mtdlbj1i4cuca3_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-81zth-mtdlbj1i75z899_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-81ztf-mtdlbj1i1jpgc1_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-81ztk-mtdn2egh9dzb47_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-81ztp-mtdlbj1ics90f1_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-81ztp-mtdlbj1ibdok60_tn"
+      ],
+      "product_id": "27267689795",
+      "price": 16.79,
+      "list_price": 19.08,
+      "sales_count": 130,
+      "sales_amount": 2182.7,
+      "his_sales_count": 1498,
+      "shop_id": "241068000",
+      "shop_name": "artch.bdg.sg",
+      "shop_loc_type": "跨境店",
+      "shop_type": "普通店",
+      "discount": 0.12,
+      "brand": "Thermos",
+      "ratings": 4.93,
+      "ratings_count": 514,
+      "sale_time": "2024-11-15",
+      "coupon_str": "$0.15 off",
+      "rating_detail": [
+        1,
+        0,
+        3,
+        28,
+        482
+      ],
+      "bsr_category": [
+        [
+          "Bottles & Tumblers",
+          "11011338",
+          "499"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": ""
+    },
+    {
+      "title": "Tyeso Tumbler Japanese Style Thermos Bottle 350/500ml Portable 304 Stainless Steel Water Bottle 保温瓶",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134253-7rfi5-m9hl9vj7va8hd3_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zum-mn42v3f7e5ttf9_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd3y-lv1irr8gr89i9e_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd4o-lv1irrf4hh557f_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6d-lv1irrn65pmi9c_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd5h-lv1irs5rehx9e1_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6i-lv1irsp6m33t1c_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd3n-lv1irt3w1yki18_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd5q-lv1irto56wsq44_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd4v-lv1irtyorhlz0e_tn"
+      ],
+      "product_id": "24729161935",
+      "price": 10.88,
+      "list_price": 21.69,
+      "sales_count": 130,
+      "sales_amount": 1414.4,
+      "his_sales_count": 4613,
+      "shop_id": "1238597944",
+      "shop_name": "My Choice Official Store",
+      "shop_loc_type": "跨境店",
+      "shop_type": "普通店",
+      "discount": 0.5,
+      "brand": "TYESO",
+      "ratings": 4.89,
+      "ratings_count": 1782,
+      "sale_time": "2024-05-08",
+      "coupon_str": "50% off",
+      "rating_detail": [
+        4,
+        4,
+        22,
+        131,
+        1621
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "51"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "Montigo Vibrant Candy Roamer Tumbler Regular (710ml/24oz)",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8259f-mqbfc5n281l78d_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825a1-mqbfc5n0th4w7e_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8259v-mqbfc5qbe8zl41_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-82592-mqbfc5n0p9fk08_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825ap-mqbfc5n0s2kg41_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825aq-mqbfc5n1ejnxf8_tn"
+      ],
+      "product_id": "41131846748",
+      "price": 35.63,
+      "list_price": 50.9,
+      "sales_count": 129,
+      "sales_amount": 4596.27,
+      "his_sales_count": 512,
+      "shop_id": "754291755",
+      "shop_name": "MONTIGO Official Store",
+      "shop_loc_type": "未知",
+      "shop_type": "普通店",
+      "discount": 0.3,
+      "brand": "MONTIGO",
+      "ratings": 4.96,
+      "ratings_count": 171,
+      "sale_time": "2026-06-19",
+      "coupon_str": "",
+      "rating_detail": [
+        0,
+        0,
+        2,
+        3,
+        166
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "52"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "TYESO Thermal Tumbler Flask Water Bottle Vacuum Insulated Stainless Steel Coffee Cup 500ml 710ml",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdx0-m1liujdsbry578_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdxa-m1lj436d9k8v2f_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdvm-m1liujdsbrmm5a_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdvm-m1liujewa5iu7e_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyu-m1liujdsbs8vb3_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyx-m1liujdsbrmv5b_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdy5-m1liujdsbs95c8_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdvc-m1liuje2bd4v2a_tn"
+      ],
+      "product_id": "27664681380",
+      "price": 11.99,
+      "list_price": 0,
+      "sales_count": 124,
+      "sales_amount": 1486.76,
+      "his_sales_count": 2536,
+      "shop_id": "554129483",
+      "shop_name": "The Corner",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0,
+      "brand": "TYESO",
+      "ratings": 4.92,
+      "ratings_count": 769,
+      "sale_time": "2024-10-21",
+      "coupon_str": "$22 off",
+      "rating_detail": [
+        1,
+        0,
+        12,
+        34,
+        722
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "64"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "Montigo Palette Parade Roamer Tumbler (970ml/33oz) - Durable Stainless Steel, Temperature Retention, Leakproof",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zwu-mizkr3othj4645_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81ztn-mizkr3otixom0f_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zuq-mizkr3or2fwhb7_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zvk-mizkr3oodipx2a_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zty-mizkr3oxl0qvd6_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zui-mizkr3r4h91e1b_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zva-mizkr3p35vy842_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-81zw9-mizkr3pl2mm9aa_tn"
+      ],
+      "product_id": "45254048650",
+      "price": 43.26,
+      "list_price": 50.9,
+      "sales_count": 123,
+      "sales_amount": 5320.98,
+      "his_sales_count": 721,
+      "shop_id": "754291755",
+      "shop_name": "MONTIGO Official Store",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0.15,
+      "brand": "MONTIGO",
+      "ratings": 4.95,
+      "ratings_count": 188,
+      "sale_time": "2026-01-02",
+      "coupon_str": "$4 off",
+      "rating_detail": [
+        0,
+        1,
+        0,
+        6,
+        181
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "60"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "💯SG Ready Stock 18oz Kids Tumbler Kids Thermos Bottle Stainless Steel Cute Tumbler botol air tahan sejuk Portable Water Bottle保温杯",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8258x-mg3djr97iux9e9_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-8259h-mfthzobzgf7sa0_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-8257x-mfthzn3lnh8q8f_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-82599-mfthzng9fbbgc4_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-825ac-mfthzny2ysqzd6_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-8259s-mfthzmtc5b7td4_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-825am-mfthzmfo79je61_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-825ag-mfthzoldxxcf3d_tn"
+      ],
+      "product_id": "40174093828",
+      "price": 6.98,
+      "list_price": 7.67,
+      "sales_count": 120,
+      "sales_amount": 837.6,
+      "his_sales_count": 2287,
+      "shop_id": "1228953442",
+      "shop_name": "SG official store",
+      "shop_loc_type": "跨境店",
+      "shop_type": "普通店",
+      "discount": 0.09,
+      "brand": "N/A",
+      "ratings": 4.83,
+      "ratings_count": 488,
+      "sale_time": "2025-10-14",
+      "coupon_str": "$0.5 off",
+      "rating_detail": [
+        4,
+        5,
+        7,
+        38,
+        434
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles & Accessories",
+          "101241",
+          "10"
+        ],
+        [
+          "Bottles & Tumblers",
+          "11011338",
+          "65"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-15"
+    },
+    {
+      "title": "Tyeso Tumbler Non-slip Silicone Coaster Multiple Size Suitable For Multiple Tyeso Mug Tyeso Thermos Use 防滑杯垫",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6w-lv5szhqw67fk68_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-824gq-mf3iwwujf9c894_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-824h1-mf3iwwv5nx1pcf_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdya-mcua6of8aclq49_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdwl-mcua6o9obg6v74_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdy2-mcua6ohg02wna2_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7ra1h-mbm677strmscd4_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7ra3k-mbm677strmyd65_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdxv-mcua6o9ocuoecd_tn"
+      ],
+      "product_id": "19096537780",
+      "price": 4.8,
+      "list_price": 7.52,
+      "sales_count": 108,
+      "sales_amount": 518.4,
+      "his_sales_count": 3833,
+      "shop_id": "1238597944",
+      "shop_name": "My Choice Official Store",
+      "shop_loc_type": "跨境店",
+      "shop_type": "普通店",
+      "discount": 0.36,
+      "brand": "TYESO",
+      "ratings": 4.93,
+      "ratings_count": 1231,
+      "sale_time": "2024-05-11",
+      "coupon_str": "50% off",
+      "rating_detail": [
+        3,
+        1,
+        15,
+        39,
+        1173
+      ],
+      "bsr_category": [
+        [
+          "Coasters",
+          "11011339",
+          "47"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "TUMBLER FREESIP STAINLESS 304 ANTI-SPILL HEAT & COLD RESISTANT HYDROFRESH TUMBLER DRINKING BOTTLE",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/id-11134207-7rbk3-ma2yczlrk7jk9e_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-7rbk8-m6htqb6jmjuxa6_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-7rasb-m5po5c0csqsda5_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-7rasi-m5po5c0cu5ct26_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-7rasm-m5po5c0cvjx943_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-7rash-m5po5c0cwyhpef_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-7rasj-m5po5c0cyd2505_tn",
+        "https://down-sg.img.susercontent.com/file/id-11134207-7rasf-m5po5c0czrml89_tn"
+      ],
+      "product_id": "47257721697",
+      "price": 9.27,
+      "list_price": 14.72,
+      "sales_count": 106,
+      "sales_amount": 982.62,
+      "his_sales_count": 27497,
+      "shop_id": "285102981",
+      "shop_name": "N/A",
+      "shop_loc_type": "未知",
+      "shop_type": "普通店",
+      "discount": 0.37,
+      "brand": "N/A",
+      "ratings": 4.85,
+      "ratings_count": 7641,
+      "sale_time": "2026-03-25",
+      "coupon_str": "",
+      "rating_detail": [
+        61,
+        36,
+        117,
+        532,
+        6895
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "80"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-24"
+    },
+    {
+      "title": "TYESO Vacuum Insulated Tumbler Water Bottle Coffee Cup Car Cup 550ml 710ml Leak-Proof",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8260o-mk6zpdsi80sk3e_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8260z-mk6zpg652io39b_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-82602-mk6zpqupecjle9_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8262w-mk6zpnzlxb7p43_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8262u-mk6zpz7bxzb6f4_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8260v-mk6zq104i70k86_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-825zq-mk6zq763u0ar47_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8261l-mk6zs04ozn5s0c_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-8260q-mk6zs1wgg0sicf_tn"
+      ],
+      "product_id": "51455705332",
+      "price": 13.51,
+      "list_price": 13.99,
+      "sales_count": 103,
+      "sales_amount": 1391.53,
+      "his_sales_count": 733,
+      "shop_id": "554129483",
+      "shop_name": "The Corner",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0.03,
+      "brand": "TYESO",
+      "ratings": 4.92,
+      "ratings_count": 207,
+      "sale_time": "2026-02-02",
+      "coupon_str": "",
+      "rating_detail": [
+        1,
+        0,
+        3,
+        7,
+        196
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "84"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-10-19"
+    },
+    {
+      "title": "Mini Roly-poly Toy Cartoon Tumbler Toy Stress Relief Toy Swinging Toy Goodie Bag Party Flavor 不倒翁",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rave-mapt6upmyuly33_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7ravp-mapt6umb2bf579_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rau7-mapt6umv2ws65f_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-825ax-mrydlwpz3v9i82_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rauk-mapt6usyskmu94_tn"
+      ],
+      "product_id": "41203587305",
+      "price": 0.25,
+      "list_price": 0,
+      "sales_count": 99,
+      "sales_amount": 24.75,
+      "his_sales_count": 1462,
+      "shop_id": "501184027",
+      "shop_name": "GIFTFORYOU",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0,
+      "brand": "N/A",
+      "ratings": 4.75,
+      "ratings_count": 8,
+      "sale_time": "2025-06-08",
+      "coupon_str": "$0.3 off",
+      "rating_detail": [
+        0,
+        0,
+        0,
+        2,
+        6
+      ],
+      "bsr_category": [
+        [
+          "Others",
+          "11011747",
+          "43"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-24"
+    },
+    {
+      "title": "Vacuum Aqua Tumbler Hot And Cold With Bag Insulated Stainless steel Water Bottle With Accessories",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/ph-11134207-820l7-mons8qft3lds17_tn",
+        "https://down-sg.img.susercontent.com/file/ph-11134207-820l5-monsinh2w6ps17_tn",
+        "https://down-sg.img.susercontent.com/file/ph-11134207-820l8-monsjtqp1hj616_tn",
+        "https://down-sg.img.susercontent.com/file/ph-11134207-820l5-monsjlevvke9a8_tn",
+        "https://down-sg.img.susercontent.com/file/ph-11134207-820lf-monslnf7mwb27b_tn",
+        "https://down-sg.img.susercontent.com/file/ph-11134207-820l9-monsmrrj7thn2e_tn",
+        "https://down-sg.img.susercontent.com/file/ph-11134207-820lc-monsnnpqpybw2b_tn",
+        "https://down-sg.img.susercontent.com/file/ph-11134207-7rasj-m6z8lveniuvha9_tn",
+        "https://down-sg.img.susercontent.com/file/ph-11134207-7rasl-m6z8n4f1kr9b3e_tn"
+      ],
+      "product_id": "26083862168",
+      "price": 14.53,
+      "list_price": 31.5,
+      "sales_count": 88,
+      "sales_amount": 1278.64,
+      "his_sales_count": 873,
+      "shop_id": "1521261577",
+      "shop_name": "N/A",
+      "shop_loc_type": "跨境店",
+      "shop_type": "普通店",
+      "discount": 0.54,
+      "brand": "Vacuum Aqua",
+      "ratings": 4.84,
+      "ratings_count": 2874,
+      "sale_time": "2025-04-17",
+      "coupon_str": "12% off",
+      "rating_detail": [
+        28,
+        17,
+        65,
+        166,
+        2598
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "96"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-16"
+    },
+    {
+      "title": "TYESO Thermal Tumbler Flask Water Bottle Car Cup Vacuum Insulated Bottle Stainless Steel Coffee Cup",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdw6-m0q4snsyczowec_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdwd-m0q4sfxnvjrd9f_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rccs-lszrqrp3yzzwbe_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdwi-md1zty6etj3tf3_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7qvem-lfr5rnw8611d3d_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7qvds-lfr5rnw87flt8e_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7qvcu-lfr5rnw88u69cb_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7qvdm-lfr5rnw8a8qp26_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7qvdx-lfr5rnw8bnb5f7_tn"
+      ],
+      "product_id": "19778850569",
+      "price": 6.6,
+      "list_price": 0,
+      "sales_count": 87,
+      "sales_amount": 574.2,
+      "his_sales_count": 13997,
+      "shop_id": "554129483",
+      "shop_name": "The Corner",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0,
+      "brand": "TYESO",
+      "ratings": 4.93,
+      "ratings_count": 4252,
+      "sale_time": "2023-04-19",
+      "coupon_str": "5% off",
+      "rating_detail": [
+        14,
+        7,
+        30,
+        145,
+        4056
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "98"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-24"
+    },
+    {
+      "title": "Tumbler Style Mini Cartoon Tumbler Funny Desktop Toy Swing Relieve Stress Relax Children‘S Toy",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-23010-vulbguezi1lva0_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-23010-uplbguezi1lv18_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-23010-qqlbguezi1lv0d_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-23010-6d1cguezi1lvc7_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-8258v-mrammm5e1m2pee_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-23010-hslbguezi1lv1b_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-23010-fa1cguezi1lvd0_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-23010-987aquezi1lv9f_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-23010-waz0jvezi1lve2_tn"
+      ],
+      "product_id": "22217002986",
+      "price": 0.2,
+      "list_price": 0,
+      "sales_count": 85,
+      "sales_amount": 17,
+      "his_sales_count": 7315,
+      "shop_id": "144788252",
+      "shop_name": "WholesaletoySG",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0,
+      "brand": "Bandai Namco",
+      "ratings": 4.77,
+      "ratings_count": 48,
+      "sale_time": "2023-01-07",
+      "coupon_str": "5% off",
+      "rating_detail": [
+        0,
+        1,
+        1,
+        6,
+        40
+      ],
+      "bsr_category": [
+        [
+          "Others",
+          "11011855",
+          "20"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-11-23"
+    },
+    {
+      "title": "TYESO Thermal Tumbler Flask Water Bottle Vacuum Insulated Stainless Steel Coffee Cup 350ml 500ml",
+      "photo": [
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyv-lxjpe7rjrudi4f_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdwb-lxvdzfyj28i226_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdx6-lxvdzfyj51t24a_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rdvj-lxve9nczgbxi77_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rd3y-lwtqczrm7zie20_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rd3q-lwtqczrm9e2u76_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rd43-lwtqczrmasna68_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134207-7rd5l-lwtqczrmdls64b_tn",
+        "https://down-sg.img.susercontent.com/file/sg-11134201-8258i-mrll1m5bft3a5d_tn"
+      ],
+      "product_id": "27003484233",
+      "price": 10.9,
+      "list_price": 0,
+      "sales_count": 79,
+      "sales_amount": 861.1,
+      "his_sales_count": 1175,
+      "shop_id": "554129483",
+      "shop_name": "The Corner",
+      "shop_loc_type": "本土店",
+      "shop_type": "普通店",
+      "discount": 0,
+      "brand": "TYESO",
+      "ratings": 4.9,
+      "ratings_count": 304,
+      "sale_time": "2024-06-22",
+      "coupon_str": "$0.3 off",
+      "rating_detail": [
+        1,
+        1,
+        6,
+        12,
+        284
+      ],
+      "bsr_category": [
+        [
+          "Water Bottles",
+          "11012052",
+          "118"
+        ]
+      ],
+      "sales_calc_time": "1970-01-01",
+      "sale_is_correction": "2026-10-01"
+    }
+  ]
+}

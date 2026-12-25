@@ -1,0 +1,8 @@
+{
+  "testCountFloor": 2337,
+  "coveragePercent": {
+    "lines": 88,
+    "branches": 75,
+    "functions": 85
+  }
+}

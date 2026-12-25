@@ -1,0 +1,50 @@
+{
+  "doc": {
+    "name": "Temu category display name.",
+    "node_id": "Temu category node ID.",
+    "monthly_sale_count": "Total monthly sales count of Top-100 products in the category.",
+    "monthly_sale_count_share_ratio": "Top-100's share of Top-600 monthly sales count (%).",
+    "monthly_sale_count_mom": "Month-over-month growth of Top-100 monthly sales count (%).",
+    "monthly_sale_amount": "Monthly sales amount of the product (in USD / the site's local currency, main currency unit; not cents).",
+    "avg_price": "Average selling price of Top-100 products (in USD / the site's local currency, main currency unit; not cents).",
+    "avg_review_count": "Average review count of Top-100 products.",
+    "avg_star": "Average star rating of Top-100 products.",
+    "seller_count": "Number of unique sellers in Top-100 products.",
+    "brand_count": "Number of unique brands in Top-100 products.",
+    "top10_product_sale_count_share_ratio": "Top-10 products' share of Top-100 sales count (%).",
+    "top10_seller_sale_count_share_ratio": "Top-10 sellers' share of Top-100 sales count (%).",
+    "semi_managed_shop_count": "Number of semi-managed shops in Top-100.",
+    "semi_managed_shop_sale_count": "Monthly sales count of semi-managed shops in Top-100.",
+    "semi_managed_shop_cumulative_sale_count": "Cumulative sales count of semi-managed shops in Top-100.",
+    "star_seller_count": "Number of star sellers in Top-100.",
+    "star_seller_monthly_sale_count": "Monthly sales count of star sellers in Top-100.",
+    "new_product_count": "Count of new products (listed within 30 days) entering Top-600.",
+    "new_product_sale_count": "Monthly sales count of new products (within 30 days) in Top-600.",
+    "new_product_sale_count_share_ratio": "Share of new-product monthly sales within Top-600 (%)."
+  },
+  "data": [
+    {
+      "name": "Kitchen Storage & Organization",
+      "node_id": "1723",
+      "monthly_sale_count": 688717,
+      "monthly_sale_count_share_ratio": 81,
+      "monthly_sale_count_mom": 0.43,
+      "monthly_sale_amount": 3920530.27,
+      "avg_price": 1.33,
+      "avg_review_count": 3228,
+      "avg_star": 4.68,
+      "seller_count": 90,
+      "brand_count": 48,
+      "top10_product_sale_count_share_ratio": 34.26,
+      "top10_seller_sale_count_share_ratio": 38.29,
+      "semi_managed_shop_count": 23,
+      "semi_managed_shop_sale_count": 153980,
+      "semi_managed_shop_cumulative_sale_count": 1939350,
+      "star_seller_count": 56,
+      "star_seller_monthly_sale_count": 490835,
+      "new_product_count": 2,
+      "new_product_sale_count": 1530,
+      "new_product_sale_count_share_ratio": 0.11
+    }
+  ]
+}

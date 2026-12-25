@@ -1,0 +1,426 @@
+{
+ "doc": {
+  "page": "Current page number.",
+  "pageCount": "Total number of pages.",
+  "products": "Array of product items. Each item contains the following fields:",
+  "products.productId": "MercadoLibre product ID.",
+  "products.title": "Product title.",
+  "products.image": "Main product image URL.",
+  "products.brand": "Brand name.",
+  "products.price": "Current selling price in BRL (Brazilian Real), real-time snapshot.",
+  "products.totalSalesAmount": "Cumulative sales volume since the product was listed, real-time snapshot.",
+  "products.ratings": "Total number of product reviews.",
+  "products.score": "Product star rating, range 0~5.",
+  "products.topNode": "Top-level category object {name, nodeid}.",
+  "products.subNode": "Subcategory object {name, nodeid, rank}.",
+  "products.seller": "Seller name.",
+  "products.sellerId": "Seller ID.",
+  "products.sellerType": "Seller type, returned as the front-end display text (e.g. MercadoLíder, MercadoLíder Gold)."
+ },
+ "data": {
+  "page": 1,
+  "pageCount": 18,
+  "products": [
+   {
+    "productId": "MLB22651622",
+    "title": "Escorredor de Louças Compacto 13 Pratos Porta Talher Preto Metaltru",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_682275-MLA112716520252_062026-OO.jpg",
+    "brand": "Metaltru",
+    "price": 31.9,
+    "totalSalesAmount": 3190000,
+    "ratings": 25188,
+    "score": 4.7,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [],
+    "seller": "Estrela do Lar",
+    "sellerId": "410990167",
+    "sellerType": "MercadoLíder Platinum"
+   },
+   {
+    "productId": "MLB79208824",
+    "title": "Dispenser Detergente 3 em 1 com Porta Esponja Organizador de Pia em Aço Inox para Cozinha Sabão Líquido e Utensílios",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_976584-MLA117700205303_092026-OO.jpg",
+    "brand": "SóLar Variedades Utensílios",
+    "price": 35.76,
+    "totalSalesAmount": 178800,
+    "ratings": 1373,
+    "score": 4.8,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Organizadores para Cozinha",
+      "NodeId": "MLB436305"
+     }
+    ],
+    "seller": "SóLar Variedades Utensílios",
+    "sellerId": "698550553",
+    "sellerType": "MercadoLíder Platinum"
+   },
+   {
+    "productId": "MLB67424105",
+    "title": "Organizador De Mesa Telado Escritório Porta Lápis Porta Canetas Trecos Metal Aramado 4 Divisórias - Meu Número",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_747580-MLA109809367503_032026-V.jpg",
+    "brand": "MEU NÚMERO",
+    "price": 23.99,
+    "totalSalesAmount": 239900,
+    "ratings": 709,
+    "score": 4.9,
+    "topNode": {
+     "Name": "Arte, Papelaria e Armarinho",
+     "NodeId": "MLB1368"
+    },
+    "subNode": [],
+    "seller": "Meu Número",
+    "sellerId": "2210214527",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB67408313",
+    "title": "Kit 12 Potes Plásticos 750ml Para Alimentos Hermético Freezer Microondas Marmita Sem Bpa Organizador Com Tampa E Travas Peculiari",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_771942-MLA113410215292_072026-OO.jpg",
+    "brand": "Peculiari",
+    "price": 47.51,
+    "totalSalesAmount": 475100,
+    "ratings": 1779,
+    "score": 4.8,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Potes para Alimentos",
+      "NodeId": "MLB244658"
+     }
+    ],
+    "seller": "Peculiari",
+    "sellerId": "237743743",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB67696540",
+    "title": "Kit 2 Organizador Colmeia De Roupas Gaveta Guarda Roupa 24 Divisórias Ciclo Alternativa Cor Cinza",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_773320-MLA110132139933_042026-OO.jpg",
+    "brand": "Ciclo Alternativa",
+    "price": 28.99,
+    "totalSalesAmount": 289900,
+    "ratings": 1734,
+    "score": 4.9,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Organizadores de Roupa Intima",
+      "NodeId": "MLB277563"
+     }
+    ],
+    "seller": "Ciclo Alternativa",
+    "sellerId": "1229783004",
+    "sellerType": "MercadoLíder Platinum"
+   },
+   {
+    "productId": "MLB80256688",
+    "title": "Dispenser Porta Detergente 3 em 1 em Aço Inox com Porta Esponja e Utensílios Organizador de Pia para Cozinha e Sabão Líquido - Nany Pink",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_963154-MLA118798990371_102026-OO.jpg",
+    "brand": "NANY PINK",
+    "price": 36.9,
+    "totalSalesAmount": 36900,
+    "ratings": 485,
+    "score": 4.8,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Organizadores para Cozinha",
+      "NodeId": "MLB436305"
+     }
+    ],
+    "seller": "NANY PINK",
+    "sellerId": "1184389095",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB79157969",
+    "title": "Suporte Porta Papel Higiênico Adesivo Parede Banheiro Com Prateleira Porta Celular Sem Furo Organizador 2 em 1 Preto",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_874299-MLA115977223308_092026-OO.jpg",
+    "brand": "Smoofy",
+    "price": 21,
+    "totalSalesAmount": 21000,
+    "ratings": 399,
+    "score": 4.6,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [],
+    "seller": "SMOOFY",
+    "sellerId": "1467652438",
+    "sellerType": "MercadoLíder Platinum"
+   },
+   {
+    "productId": "MLB5808310676",
+    "title": "Suporte Organizador De Bonés Em  Expositor",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_859320-MLB94859280570_102025-V-suporte-organizador-de-bones-em-expositor.jpg",
+    "brand": "Genérica",
+    "price": 37.98,
+    "totalSalesAmount": 189900,
+    "ratings": 512,
+    "score": 4.1,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Organizadores Suspensos",
+      "NodeId": "MLB277794"
+     }
+    ],
+    "seller": "HJJMULTICOMERCIO",
+    "sellerId": "2366362784",
+    "sellerType": "MercadoLíder Platinum"
+   },
+   {
+    "productId": "MLB78859231",
+    "title": "Porta Talheres Expansível Organizador de Gaveta Ajustável 33 a 57cm com 8 Divisórias em Polipropileno Livre de BPA Cinza para Facas Garfos Colheres e Utensílios de Cozinha com Extensor Lateral",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_907724-MLA115661946082_092026-V.jpg",
+    "brand": "PROPIUS",
+    "price": 48.9,
+    "totalSalesAmount": 48900,
+    "ratings": 0,
+    "score": 4.9,
+    "topNode": null,
+    "subNode": [],
+    "seller": null,
+    "sellerId": "",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB77522789",
+    "title": "Kit 2 Organizadores de Gaveta Colmeia 24 Nichos Cada para Roupas Íntimas, Meias, Cuecas, Calcinhas, Lingeries e Acessórios, Organizador de Guarda-Roupa e Closet Dobrável Lavável TNT Cinza",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_753844-MLA116758695069_082026-V.jpg",
+    "brand": "PROPIUS",
+    "price": 32.9,
+    "totalSalesAmount": 32900,
+    "ratings": 169,
+    "score": 4.9,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Organizadores de Roupa Intima",
+      "NodeId": "MLB277563"
+     }
+    ],
+    "seller": "propius",
+    "sellerId": "2309566401",
+    "sellerType": "MercadoLíder Platinum"
+   },
+   {
+    "productId": "MLBU3661592833",
+    "title": "Kit Organizador Escritório Lixeira Porta Treco Lápis Preto",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_889432-MLB113100423325_062026-V--kit-organizador-escritorio-lixeira-porta-treco-lapis-preto.jpg",
+    "brand": "TAMASIA STORE",
+    "price": 51.99,
+    "totalSalesAmount": 259950,
+    "ratings": 489,
+    "score": 5,
+    "topNode": {
+     "Name": "Arte, Papelaria e Armarinho",
+     "NodeId": "MLB1368"
+    },
+    "subNode": [],
+    "seller": "Latamasia",
+    "sellerId": "2576806207",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB67708272",
+    "title": "Porta Papel Toalha Triplo Suporte Rolos Para Cozinha 3 Em 1 Cor Preto Wow World Of Wonders",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_724684-MLA113933250284_072026-OO.jpg",
+    "brand": "WOW WORLD OF WONDERS",
+    "price": 19.01,
+    "totalSalesAmount": 190100,
+    "ratings": 2736,
+    "score": 4.5,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Organizadores para Cozinha",
+      "NodeId": "MLB436305"
+     }
+    ],
+    "seller": "SellNeeds",
+    "sellerId": "565605691",
+    "sellerType": "MercadoLíder Platinum"
+   },
+   {
+    "productId": "MLB76020051",
+    "title": "KIT 5 COLMEIA ORGANIZADORA SAPATOS TENIS SANDALIA TOALHA BANHO RASTEIRINHA CHINELO 40X25X30",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_818831-MLA115353239351_072026-V.jpg",
+    "brand": "STOBAZA",
+    "price": 74.88,
+    "totalSalesAmount": 74880,
+    "ratings": 0,
+    "score": 4.8,
+    "topNode": null,
+    "subNode": [
+     {
+      "Name": "Organizadores de Roupa Intima",
+      "NodeId": "MLB277563"
+     }
+    ],
+    "seller": null,
+    "sellerId": "",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB76327963",
+    "title": "Kit 3 Sacos a Vácuo Organizador de Roupas com Bomba Manual para Cobertor e Viagem",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_966470-MLA115582169189_082026-OO.jpg",
+    "brand": "Divinamente",
+    "price": 21.49,
+    "totalSalesAmount": 21490,
+    "ratings": 168,
+    "score": 4.9,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [],
+    "seller": "SKYHUBCOMERCIO",
+    "sellerId": "3320828170",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB67484476",
+    "title": "Porta Papel Toalha de Bambu Natural para Cozinha, Organizador Decorativo e Resistente à Umidade Cart Smart",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_709928-MLA109083722156_042026-V.jpg",
+    "brand": "CART SMART",
+    "price": 22.37,
+    "totalSalesAmount": 111850,
+    "ratings": 931,
+    "score": 4.9,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Porta Guardanapos",
+      "NodeId": "MLB251373"
+     }
+    ],
+    "seller": "CARTUTILIDADES",
+    "sellerId": "1670232806",
+    "sellerType": "MercadoLíder Gold"
+   },
+   {
+    "productId": "MLBU4434784012",
+    "title": "Kit 2 Caixas Organizadoras Com Tampa 3,6l Empilhavel Closet",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_640877-MLB113781949082_072026-V--kit-2-caixas-organizadoras-com-tampa-36l-empilhavel-closet.jpg",
+    "brand": "Caixa Multiuso Organizador Decoração Prateleira Bau Banheiro Closet",
+    "price": 38.9,
+    "totalSalesAmount": 38900,
+    "ratings": 168,
+    "score": 4.8,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Caixas Decorativas",
+      "NodeId": "MLB186811"
+     }
+    ],
+    "seller": "ALFAASHOPP",
+    "sellerId": "2183099960",
+    "sellerType": "MercadoLíder Platinum"
+   },
+   {
+    "productId": "MLB79418979",
+    "title": "Kit 4 Caixas Organizadoras Dobrável Com Tampa Grande De Roupas Armário Guarda Roupas Closet Multiuso Ropas Intimas Cor Xadrez Marca Decorales",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_728802-MLA116522315740_092026-V.jpg",
+    "brand": "DECORALES",
+    "price": 68.9,
+    "totalSalesAmount": 34450,
+    "ratings": 0,
+    "score": 4.5,
+    "topNode": null,
+    "subNode": [],
+    "seller": null,
+    "sellerId": "",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB78308171",
+    "title": "Kit 10 Organizador Geladeira Armário Cozinha Despensa Lavanderia Gaveta Escritório Multiuso Acrílico",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_950237-MLA116792083715_082026-V.jpg",
+    "brand": "PLASTUTTI",
+    "price": 96.6,
+    "totalSalesAmount": 48300,
+    "ratings": 0,
+    "score": 4.9,
+    "topNode": null,
+    "subNode": [],
+    "seller": null,
+    "sellerId": "",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB78931430",
+    "title": "Porta Talheres De gaveta Com 5 Compartimentos Para Talher Bandeja Organizadora De utensílios De Cozinha Em Plastico Resistente Divisórias Separador Garfo Faca Colher Organizador Multiuso",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_776333-MLA115754226840_092026-V.jpg",
+    "brand": "LIBERYCASA",
+    "price": 19,
+    "totalSalesAmount": 9500,
+    "ratings": 0,
+    "score": 4.9,
+    "topNode": null,
+    "subNode": [],
+    "seller": null,
+    "sellerId": "",
+    "sellerType": "UnKnown"
+   },
+   {
+    "productId": "MLB72067338",
+    "title": "Faqueiro Suporte Porta Facas Em Bambu Premium Com Espaço Para Tesoura Cozinha Organizador Carneiri",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_804992-MLA112999411945_062026-V.jpg",
+    "brand": "CARNEIRI",
+    "price": 29.99,
+    "totalSalesAmount": 29990,
+    "ratings": 287,
+    "score": 4.6,
+    "topNode": {
+     "Name": "Casa, Móveis e Decoração",
+     "NodeId": "MLB1574"
+    },
+    "subNode": [
+     {
+      "Name": "Organizadores para Cozinha",
+      "NodeId": "MLB436305"
+     }
+    ],
+    "seller": "carneiri",
+    "sellerId": "2314855947",
+    "sellerType": "MercadoLíder Gold"
+   }
+  ]
+ }
+}

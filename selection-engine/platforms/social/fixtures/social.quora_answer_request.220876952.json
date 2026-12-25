@@ -1,0 +1,55 @@
+{
+ "doc": {
+  "item_index": "Index of the current answer.",
+  "item_total": "Total number of answers.",
+  "author": "Username of the answerer.",
+  "author_credential": "Identity credential of the answerer; returns an empty string when no data is available.",
+  "content": "Answer body content.",
+  "content_image": "Answer images, in JSON array format; returns an empty array when there are no images.",
+  "content_link": "Answer external links, in JSON array format; returns an empty array when there are no links.",
+  "content_link.title": "Link anchor text.",
+  "content_link.url": "Link URL.",
+  "content_video": "Answer video URL, in URL format; returns an empty string when there is no video.",
+  "like_count": "Number of likes.",
+  "view_count": "Number of views.",
+  "published_time": "Answer publish time."
+ },
+ "data": [
+  {
+   "item_index": 1,
+   "item_total": 3,
+   "author": "Lucy Baby",
+   "author_credential": "İ am incontant",
+   "content": "Bring the nice smell of baby diapers back to adult diapers.",
+   "content_image": "[]",
+   "content_link": "[]",
+   "like_count": 8,
+   "view_count": 252,
+   "published_time": "2025-12-15"
+  },
+  {
+   "item_index": 2,
+   "item_total": 3,
+   "author": "Howard",
+   "author_credential": "BS Bachelor of Science in Biology, UNC (1978)",
+   "content": "Better stretchable in the waist of large baby diapers would make them easier to wear and able to wear as they age. I hate adult size diapers because they are to bulky.",
+   "content_image": "[]",
+   "content_link": "[]",
+   "like_count": 1,
+   "view_count": 173,
+   "published_time": "2025-12-19"
+  },
+  {
+   "item_index": 3,
+   "item_total": 3,
+   "author": "Art Jaklic",
+   "author_credential": "Sales Associate Plumbing Dept.",
+   "content": "Super capacity.",
+   "content_image": "[]",
+   "content_link": "[]",
+   "like_count": 0,
+   "view_count": 71,
+   "published_time": "2025-12-15"
+  }
+ ]
+}

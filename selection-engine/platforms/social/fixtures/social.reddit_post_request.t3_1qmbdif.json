@@ -1,0 +1,30 @@
+{
+ "doc": {
+  "reddit_id": "Post ID (t3_ prefixed).",
+  "subreddit": "Subreddit where the post was published.",
+  "author": "Username of the poster.",
+  "published_time": "Post publish time.",
+  "title": "Post title.",
+  "content_type": "Post content type; text for text posts, link for link posts.",
+  "content": "Full text of the post.",
+  "content_image": "Post image URL; null when unavailable.",
+  "content_video": "Post video URL; null when unavailable.",
+  "content_link": "External link URL; null when unavailable.",
+  "like_count": "Number of likes.",
+  "reply_count": "Total number of replies."
+ },
+ "data": {
+  "RedditId": "t3_1qmbdif",
+  "Subreddit": "r/quilting",
+  "Author": "remembersarah18",
+  "PublishedTime": "2026-01-25",
+  "Title": "My first “big” quilt",
+  "ContentType": "image",
+  "Content": "Last year was the year I really got into quilting. I made a handful of baby and stroller (or small) quilts but I finally finished this one for my kids twin bed. It’s not perfect but it fits her personality and I am so proud of it! \n High loft batting, tied, fabric from thrift stores, fabric stores, Etsy, and some other places ❤️",
+  "ContentImage": "https://i.redd.it/x58ue82suffg1.jpeg",
+  "ContentVideo": "",
+  "ContentLink": "",
+  "LikeCount": 145,
+  "ReplyCount": 3
+ }
+}

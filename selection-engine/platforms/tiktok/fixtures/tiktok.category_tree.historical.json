@@ -1,0 +1,39 @@
+{
+  "doc": {
+    "category_name": "Category name.",
+    "node_id": "Category NodeID, used as input for subsequent category-scoped product/report/trend/keyword queries.",
+    "children": "Array of child categories; each element contains category_name and node_id.",
+    "children.category_name": "Category name of the child category.",
+    "children.node_id": "NodeID of the child category."
+  },
+  "data": [
+    {
+      "category_name": "Home Care Supplies",
+      "node_id": "852232"
+    },
+    {
+      "category_name": "Bathroom Supplies",
+      "node_id": "851976"
+    },
+    {
+      "category_name": "Home Organizers",
+      "node_id": "851848"
+    },
+    {
+      "category_name": "Home Decor",
+      "node_id": "852104"
+    },
+    {
+      "category_name": "Festive & Party Supplies",
+      "node_id": "852488"
+    },
+    {
+      "category_name": "Laundry Tools & Accessories",
+      "node_id": "852360"
+    },
+    {
+      "category_name": "Miscellaneous Home",
+      "node_id": "852616"
+    }
+  ]
+}

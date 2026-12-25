@@ -1,0 +1,1116 @@
+{
+  "doc": {
+    "category_name": "Category name.",
+    "node_id": "Category NodeID, used as input for subsequent category-scoped product/report/trend/keyword queries.",
+    "children": "Array of child categories; each element contains category_name and node_id.",
+    "children.category_name": "Category name of the child category.",
+    "children.node_id": "NodeID of the child category."
+  },
+  "data": [
+    {
+      "category_name": "Women's Apparel",
+      "node_id": "11012819",
+      "children": [
+        {
+          "category_name": "Tops",
+          "node_id": "11027727"
+        },
+        {
+          "category_name": "Dresses",
+          "node_id": "11027710"
+        },
+        {
+          "category_name": "Traditional Wear",
+          "node_id": "11012959"
+        },
+        {
+          "category_name": "Socks & Tights",
+          "node_id": "11012954"
+        },
+        {
+          "category_name": "Skirts",
+          "node_id": "11012944"
+        },
+        {
+          "category_name": "Shorts",
+          "node_id": "11012935"
+        },
+        {
+          "category_name": "Pants & Leggings",
+          "node_id": "11012923"
+        },
+        {
+          "category_name": "Outerwear",
+          "node_id": "11012911"
+        },
+        {
+          "category_name": "Occasion wear",
+          "node_id": "11012905"
+        },
+        {
+          "category_name": "Muslim Wear",
+          "node_id": "11012888"
+        },
+        {
+          "category_name": "Maternity Wear",
+          "node_id": "11012882"
+        },
+        {
+          "category_name": "Matching sets",
+          "node_id": "11012880"
+        },
+        {
+          "category_name": "Lingerie & Sleepwear",
+          "node_id": "11012871"
+        },
+        {
+          "category_name": "Jumpsuits & Playsuits",
+          "node_id": "11012864"
+        },
+        {
+          "category_name": "Denim",
+          "node_id": "11012854"
+        },
+        {
+          "category_name": "Curve & Plus Size",
+          "node_id": "11012847"
+        },
+        {
+          "category_name": "Beachwear",
+          "node_id": "11012836"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027725"
+        }
+      ]
+    },
+    {
+      "category_name": "Men's Wear",
+      "node_id": "11012963",
+      "children": [
+        {
+          "category_name": "Traditional Wear",
+          "node_id": "11027774"
+        },
+        {
+          "category_name": "Pants",
+          "node_id": "11027757"
+        },
+        {
+          "category_name": "Occasion Wear",
+          "node_id": "11027745"
+        },
+        {
+          "category_name": "Muslim Wear",
+          "node_id": "11027737"
+        },
+        {
+          "category_name": "Underwear",
+          "node_id": "11013072"
+        },
+        {
+          "category_name": "T-Shirts",
+          "node_id": "11013062"
+        },
+        {
+          "category_name": "Sweaters & Cardigans",
+          "node_id": "11013051"
+        },
+        {
+          "category_name": "Shorts & Bermudas",
+          "node_id": "11013037"
+        },
+        {
+          "category_name": "Shirts",
+          "node_id": "11013023"
+        },
+        {
+          "category_name": "Jeans",
+          "node_id": "11012986"
+        },
+        {
+          "category_name": "Jackets & Coats",
+          "node_id": "11012977"
+        },
+        {
+          "category_name": "Accessories",
+          "node_id": "11012964"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027748"
+        }
+      ]
+    },
+    {
+      "category_name": "Mobile & Gadgets",
+      "node_id": "11013350",
+      "children": [
+        {
+          "category_name": "Audio",
+          "node_id": "11027829"
+        },
+        {
+          "category_name": "Overseas Sim Cards",
+          "node_id": "11013470"
+        },
+        {
+          "category_name": "Mobile Phones & Tablets",
+          "node_id": "11013448"
+        },
+        {
+          "category_name": "Mobile Accessories",
+          "node_id": "11013434"
+        },
+        {
+          "category_name": "Memory Cards",
+          "node_id": "11013420"
+        },
+        {
+          "category_name": "Gadgets",
+          "node_id": "11013395"
+        },
+        {
+          "category_name": "Digital Wearables",
+          "node_id": "11013390"
+        },
+        {
+          "category_name": "Batteries & Powerbanks",
+          "node_id": "11013358"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027841"
+        }
+      ]
+    },
+    {
+      "category_name": "Home & Living",
+      "node_id": "11000001",
+      "children": [
+        {
+          "category_name": "Tools, DIY & Outdoors",
+          "node_id": "11011433"
+        },
+        {
+          "category_name": "Stationery & Supplies",
+          "node_id": "11011392"
+        },
+        {
+          "category_name": "Security & Surveillance",
+          "node_id": "11011381"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11011380"
+        },
+        {
+          "category_name": "Lighting",
+          "node_id": "11011364"
+        },
+        {
+          "category_name": "Kitchen & Dining",
+          "node_id": "11011332"
+        },
+        {
+          "category_name": "Housekeeping",
+          "node_id": "11011311"
+        },
+        {
+          "category_name": "Home Organisation",
+          "node_id": "11011297"
+        },
+        {
+          "category_name": "Home Decor",
+          "node_id": "11011273"
+        },
+        {
+          "category_name": "Beddings",
+          "node_id": "11011220"
+        },
+        {
+          "category_name": "Bathroom",
+          "node_id": "11011195"
+        },
+        {
+          "category_name": "Aromatherapy",
+          "node_id": "11011178"
+        },
+        {
+          "category_name": "Furniture",
+          "node_id": "11001566"
+        }
+      ]
+    },
+    {
+      "category_name": "Computers & Peripherals",
+      "node_id": "11013247",
+      "children": [
+        {
+          "category_name": "Storage",
+          "node_id": "11013343"
+        },
+        {
+          "category_name": "Software",
+          "node_id": "11013338"
+        },
+        {
+          "category_name": "Printers & Imaging",
+          "node_id": "11013332"
+        },
+        {
+          "category_name": "Networking",
+          "node_id": "11013325"
+        },
+        {
+          "category_name": "Monitors",
+          "node_id": "11013318"
+        },
+        {
+          "category_name": "Laptops",
+          "node_id": "11013305"
+        },
+        {
+          "category_name": "Keyboard & Mice",
+          "node_id": "11013291"
+        },
+        {
+          "category_name": "Desktops",
+          "node_id": "11013285"
+        },
+        {
+          "category_name": "Computer Accessories",
+          "node_id": "11013260"
+        },
+        {
+          "category_name": "Components",
+          "node_id": "11013250"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027827"
+        }
+      ]
+    },
+    {
+      "category_name": "Beauty & Personal Care",
+      "node_id": "11012301",
+      "children": [
+        {
+          "category_name": "Women's Hair Care",
+          "node_id": "11012444"
+        },
+        {
+          "category_name": "Skincare",
+          "node_id": "11012427"
+        },
+        {
+          "category_name": "Oral Care",
+          "node_id": "11012407"
+        },
+        {
+          "category_name": "Nails",
+          "node_id": "11012399"
+        },
+        {
+          "category_name": "Men's Grooming",
+          "node_id": "11012390"
+        },
+        {
+          "category_name": "Makeup",
+          "node_id": "11012375"
+        },
+        {
+          "category_name": "Fragrances",
+          "node_id": "11012351"
+        },
+        {
+          "category_name": "Feminine Care",
+          "node_id": "11012345"
+        },
+        {
+          "category_name": "Beauty Devices & Tools",
+          "node_id": "11012321"
+        },
+        {
+          "category_name": "Bath & Body",
+          "node_id": "11012302"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027578"
+        }
+      ]
+    },
+    {
+      "category_name": "Home Appliances",
+      "node_id": "11027421",
+      "children": [
+        {
+          "category_name": "Housekeeping",
+          "node_id": "11029692"
+        },
+        {
+          "category_name": "TV Accessories",
+          "node_id": "11027485"
+        },
+        {
+          "category_name": "Tools & Small Appliances",
+          "node_id": "11027478"
+        },
+        {
+          "category_name": "Televisions",
+          "node_id": "11027472"
+        },
+        {
+          "category_name": "Small Kitchen Appliances",
+          "node_id": "11027457"
+        },
+        {
+          "category_name": "Large Appliances",
+          "node_id": "11027446"
+        },
+        {
+          "category_name": "Garment Care",
+          "node_id": "11027439"
+        },
+        {
+          "category_name": "Entertainment",
+          "node_id": "11027431"
+        },
+        {
+          "category_name": "Cooling & Heating",
+          "node_id": "11027422"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11029693"
+        }
+      ]
+    },
+    {
+      "category_name": "Health & Wellness",
+      "node_id": "11027491",
+      "children": [
+        {
+          "category_name": "Supplements",
+          "node_id": "11027546"
+        },
+        {
+          "category_name": "Beauty Supplements",
+          "node_id": "11027492"
+        },
+        {
+          "category_name": "Weight Management",
+          "node_id": "11027556"
+        },
+        {
+          "category_name": "Medical Supplies",
+          "node_id": "11027509"
+        },
+        {
+          "category_name": "OTC Medications",
+          "node_id": "11027524"
+        },
+        {
+          "category_name": "Food Nutrition",
+          "node_id": "11027497"
+        },
+        {
+          "category_name": "Senior Care",
+          "node_id": "11027535"
+        },
+        {
+          "category_name": "Sexual Wellness",
+          "node_id": "11027540"
+        },
+        {
+          "category_name": "Family Planning",
+          "node_id": "11027521"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11029695"
+        }
+      ]
+    },
+    {
+      "category_name": "Food & Beverages",
+      "node_id": "11011871",
+      "children": [
+        {
+          "category_name": "Meat & Seafood",
+          "node_id": "11027376"
+        },
+        {
+          "category_name": "Snacks & Sweets",
+          "node_id": "11011998"
+        },
+        {
+          "category_name": "Fruit & Vegetable",
+          "node_id": "11011964"
+        },
+        {
+          "category_name": "Frozen Food",
+          "node_id": "11011956"
+        },
+        {
+          "category_name": "Food Staples",
+          "node_id": "11011936"
+        },
+        {
+          "category_name": "Dairy, Eggs & Chilled Food",
+          "node_id": "11011925"
+        },
+        {
+          "category_name": "Catering",
+          "node_id": "11011906"
+        },
+        {
+          "category_name": "Beverages",
+          "node_id": "11011889"
+        },
+        {
+          "category_name": "Bakery",
+          "node_id": "11011882"
+        },
+        {
+          "category_name": "Alcoholic Beverages",
+          "node_id": "11011872"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027383"
+        }
+      ]
+    },
+    {
+      "category_name": "Toys, Kids & Babies",
+      "node_id": "11011538",
+      "children": [
+        {
+          "category_name": "Toys",
+          "node_id": "11011739"
+        },
+        {
+          "category_name": "Infant Milk Formula",
+          "node_id": "11059285"
+        },
+        {
+          "category_name": "Milk Formula (1 year+)",
+          "node_id": "11011731"
+        },
+        {
+          "category_name": "Maternity Care",
+          "node_id": "11011712"
+        },
+        {
+          "category_name": "Kid's Furniture",
+          "node_id": "11011703"
+        },
+        {
+          "category_name": "Gift Sets",
+          "node_id": "11011658"
+        },
+        {
+          "category_name": "Feeding & Nursing",
+          "node_id": "11011639"
+        },
+        {
+          "category_name": "Diapers & Potties",
+          "node_id": "11011614"
+        },
+        {
+          "category_name": "Bath & Baby Care",
+          "node_id": "11011584"
+        },
+        {
+          "category_name": "Baby Safety",
+          "node_id": "11011569"
+        },
+        {
+          "category_name": "Baby Gear",
+          "node_id": "11011555"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027326"
+        }
+      ]
+    },
+    {
+      "category_name": "Kids Fashion",
+      "node_id": "11012218",
+      "children": [
+        {
+          "category_name": "Baby & Kids Shoes",
+          "node_id": "11027395"
+        },
+        {
+          "category_name": "Kids Bags & Accessories",
+          "node_id": "11012247"
+        },
+        {
+          "category_name": "Kids Apparel",
+          "node_id": "11012230"
+        },
+        {
+          "category_name": "Baby & Toddler Apparel",
+          "node_id": "11012219"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027403"
+        }
+      ]
+    },
+    {
+      "category_name": "Video Games",
+      "node_id": "11013478",
+      "children": [
+        {
+          "category_name": "Xbox",
+          "node_id": "11013528"
+        },
+        {
+          "category_name": "Wii & Wii U",
+          "node_id": "11013524"
+        },
+        {
+          "category_name": "Retro & Microconsoles",
+          "node_id": "11013521"
+        },
+        {
+          "category_name": "PlayStation Vita & Portable",
+          "node_id": "11013517"
+        },
+        {
+          "category_name": "Playstation",
+          "node_id": "11013494"
+        },
+        {
+          "category_name": "PC",
+          "node_id": "11013491"
+        },
+        {
+          "category_name": "Nintendo Switch",
+          "node_id": "11013484"
+        },
+        {
+          "category_name": "Nintendo 3DS & 2DS",
+          "node_id": "11013479"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027856"
+        }
+      ]
+    },
+    {
+      "category_name": "Sports & Outdoors",
+      "node_id": "11012018",
+      "children": [
+        {
+          "category_name": "Yoga Equipment",
+          "node_id": "11012210"
+        },
+        {
+          "category_name": "Women Sports Attire & Shoes",
+          "node_id": "11012190"
+        },
+        {
+          "category_name": "Team Sports Equipment",
+          "node_id": "11012182"
+        },
+        {
+          "category_name": "Swimming & Snorkelling",
+          "node_id": "11012173"
+        },
+        {
+          "category_name": "Sports Nutrition",
+          "node_id": "11012156"
+        },
+        {
+          "category_name": "Sports Bags",
+          "node_id": "11012140"
+        },
+        {
+          "category_name": "Scooters & Hoverboards",
+          "node_id": "11012132"
+        },
+        {
+          "category_name": "Recovery & Protection",
+          "node_id": "11012114"
+        },
+        {
+          "category_name": "Racket Sports Equipment",
+          "node_id": "11012107"
+        },
+        {
+          "category_name": "Outdoor Activities",
+          "node_id": "11012087"
+        },
+        {
+          "category_name": "Men Sports Attire & Shoes",
+          "node_id": "11012066"
+        },
+        {
+          "category_name": "Fitness Equipment",
+          "node_id": "11012050"
+        },
+        {
+          "category_name": "Fishing",
+          "node_id": "11012041"
+        },
+        {
+          "category_name": "Cycling",
+          "node_id": "11012028"
+        },
+        {
+          "category_name": "Boxing & Martial Arts Equipment",
+          "node_id": "11012021"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027392"
+        }
+      ]
+    },
+    {
+      "category_name": "Hobbies & Books",
+      "node_id": "11011760",
+      "children": [
+        {
+          "category_name": "Books",
+          "node_id": "11027338"
+        },
+        {
+          "category_name": "Music, Movies & Games",
+          "node_id": "11011852"
+        },
+        {
+          "category_name": "Music Instruments",
+          "node_id": "11011839"
+        },
+        {
+          "category_name": "Figures & Model Kits",
+          "node_id": "11011822"
+        },
+        {
+          "category_name": "Collectibles",
+          "node_id": "11011808"
+        },
+        {
+          "category_name": "Card & Board Games",
+          "node_id": "11011795"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027373"
+        }
+      ]
+    },
+    {
+      "category_name": "Cameras & Drones",
+      "node_id": "11013548",
+      "children": [
+        {
+          "category_name": "Surveillance Cameras",
+          "node_id": "11013588"
+        },
+        {
+          "category_name": "Instant & Film Cameras",
+          "node_id": "11013579"
+        },
+        {
+          "category_name": "Drones & Accessories",
+          "node_id": "11013575"
+        },
+        {
+          "category_name": "Digital Cameras",
+          "node_id": "11013570"
+        },
+        {
+          "category_name": "Camera Accessories",
+          "node_id": "11013555"
+        },
+        {
+          "category_name": "Action & Video Cameras",
+          "node_id": "11013549"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027858"
+        }
+      ]
+    },
+    {
+      "category_name": "Pet Supplies",
+      "node_id": "11012453",
+      "children": [
+        {
+          "category_name": "Pet Grooming & Hygiene",
+          "node_id": "11027618"
+        },
+        {
+          "category_name": "Pet Food",
+          "node_id": "11027603"
+        },
+        {
+          "category_name": "Pet Accessories",
+          "node_id": "11027588"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027586"
+        },
+        {
+          "category_name": "Pet Healthcare",
+          "node_id": "11012455"
+        }
+      ]
+    },
+    {
+      "category_name": "Women's Bags",
+      "node_id": "11012592",
+      "children": [
+        {
+          "category_name": "Sling Bags",
+          "node_id": "11027654"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027652"
+        },
+        {
+          "category_name": "Clutches & Mini Bags",
+          "node_id": "11027646"
+        },
+        {
+          "category_name": "Wallets & Cardholders",
+          "node_id": "11012649"
+        },
+        {
+          "category_name": "Handbags",
+          "node_id": "11012622"
+        },
+        {
+          "category_name": "Branded Bags",
+          "node_id": "11012613"
+        },
+        {
+          "category_name": "Bag Accessories",
+          "node_id": "11012605"
+        },
+        {
+          "category_name": "Backpacks",
+          "node_id": "11012593"
+        }
+      ]
+    },
+    {
+      "category_name": "Men's Bags",
+      "node_id": "11012659",
+      "children": [
+        {
+          "category_name": "Men's Wallet",
+          "node_id": "11027677"
+        },
+        {
+          "category_name": "Backpacks",
+          "node_id": "11027670"
+        },
+        {
+          "category_name": "Totes",
+          "node_id": "11012687"
+        },
+        {
+          "category_name": "Suit Carriers",
+          "node_id": "11012684"
+        },
+        {
+          "category_name": "Crossbody & Shoulder Bags",
+          "node_id": "11012669"
+        },
+        {
+          "category_name": "Briefcases",
+          "node_id": "11012665"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027691"
+        }
+      ]
+    },
+    {
+      "category_name": "Jewellery & Accessories",
+      "node_id": "11013077",
+      "children": [
+        {
+          "category_name": "Men's Jewellery",
+          "node_id": "11027812"
+        },
+        {
+          "category_name": "Hats & Caps",
+          "node_id": "11027792"
+        },
+        {
+          "category_name": "Belts",
+          "node_id": "11027777"
+        },
+        {
+          "category_name": "Scarves & Gloves",
+          "node_id": "11013196"
+        },
+        {
+          "category_name": "Key Chains",
+          "node_id": "11013171"
+        },
+        {
+          "category_name": "Jewellery Accessories",
+          "node_id": "11013167"
+        },
+        {
+          "category_name": "Hairwear",
+          "node_id": "11013157"
+        },
+        {
+          "category_name": "Gold And Silver Bars",
+          "node_id": "11013155"
+        },
+        {
+          "category_name": "Fine Jewellery",
+          "node_id": "11013142"
+        },
+        {
+          "category_name": "Fashion Jewellery",
+          "node_id": "11013128"
+        },
+        {
+          "category_name": "Eyewear",
+          "node_id": "11013109"
+        },
+        {
+          "category_name": "Accessories",
+          "node_id": "11013080"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027822"
+        }
+      ]
+    },
+    {
+      "category_name": "Watches",
+      "node_id": "11012515",
+      "children": [
+        {
+          "category_name": "Couple Sets",
+          "node_id": "11027637"
+        },
+        {
+          "category_name": "Women's Watches",
+          "node_id": "11012556"
+        },
+        {
+          "category_name": "Watches Accessories",
+          "node_id": "11012550"
+        },
+        {
+          "category_name": "Unisex Watches",
+          "node_id": "11012540"
+        },
+        {
+          "category_name": "Men's Watches",
+          "node_id": "11012527"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027639"
+        }
+      ]
+    },
+    {
+      "category_name": "Women's Shoes",
+      "node_id": "11012698",
+      "children": [
+        {
+          "category_name": "Sneakers",
+          "node_id": "11012747"
+        },
+        {
+          "category_name": "Slippers",
+          "node_id": "11012741"
+        },
+        {
+          "category_name": "Shoe Accessories",
+          "node_id": "11012735"
+        },
+        {
+          "category_name": "Sandals",
+          "node_id": "11012729"
+        },
+        {
+          "category_name": "Heels",
+          "node_id": "11012719"
+        },
+        {
+          "category_name": "Flats",
+          "node_id": "11012710"
+        },
+        {
+          "category_name": "Brogues & Oxford",
+          "node_id": "11012704"
+        },
+        {
+          "category_name": "Boots",
+          "node_id": "11012699"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027693"
+        }
+      ]
+    },
+    {
+      "category_name": "Men's Shoes",
+      "node_id": "11012767",
+      "children": [
+        {
+          "category_name": "Shoe Accessories",
+          "node_id": "11027702"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027700"
+        },
+        {
+          "category_name": "Sneakers",
+          "node_id": "11012800"
+        },
+        {
+          "category_name": "Sandals & Flip-Flops",
+          "node_id": "11012788"
+        },
+        {
+          "category_name": "Loafers",
+          "node_id": "11012778"
+        },
+        {
+          "category_name": "Formal Shoes",
+          "node_id": "11012772"
+        },
+        {
+          "category_name": "Boots",
+          "node_id": "11012768"
+        }
+      ]
+    },
+    {
+      "category_name": "Automotive",
+      "node_id": "11000002",
+      "children": [
+        {
+          "category_name": "Services & Installation",
+          "node_id": "11029682"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027314"
+        },
+        {
+          "category_name": "Motorcycles & Scooters",
+          "node_id": "11011530"
+        },
+        {
+          "category_name": "Car Replacement Parts",
+          "node_id": "11011517"
+        },
+        {
+          "category_name": "Car Oil & Fluids",
+          "node_id": "11011510"
+        },
+        {
+          "category_name": "Car Electronics",
+          "node_id": "11011493"
+        },
+        {
+          "category_name": "Car Care",
+          "node_id": "11011482"
+        },
+        {
+          "category_name": "Car Accessories",
+          "node_id": "11011459"
+        }
+      ]
+    },
+    {
+      "category_name": "ShopeePay Near Me",
+      "node_id": "11080712",
+      "children": []
+    },
+    {
+      "category_name": "Dining, Travel & Services",
+      "node_id": "11012255",
+      "children": [
+        {
+          "category_name": "Dining",
+          "node_id": "11027407"
+        },
+        {
+          "category_name": "Transport & Travel",
+          "node_id": "11012295"
+        },
+        {
+          "category_name": "Services",
+          "node_id": "11012281"
+        },
+        {
+          "category_name": "Activities & Events",
+          "node_id": "11012256"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027414"
+        }
+      ]
+    },
+    {
+      "category_name": "Travel & Luggage",
+      "node_id": "11012566",
+      "children": [
+        {
+          "category_name": "Travel Bags & Backpacks",
+          "node_id": "11012586"
+        },
+        {
+          "category_name": "Travel Accessories",
+          "node_id": "11012579"
+        },
+        {
+          "category_name": "Luggage Accessories",
+          "node_id": "11012572"
+        },
+        {
+          "category_name": "Luggage",
+          "node_id": "11012567"
+        },
+        {
+          "category_name": "Others",
+          "node_id": "11027641"
+        }
+      ]
+    },
+    {
+      "category_name": "Miscellaneous",
+      "node_id": "11029718",
+      "children": [
+        {
+          "category_name": "Adult",
+          "node_id": "11029719"
+        }
+      ]
+    }
+  ]
+}

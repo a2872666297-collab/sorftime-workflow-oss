@@ -1,0 +1,1129 @@
+{
+  "doc": {
+    "title": "Product title.",
+    "photo": "Product main image URL.",
+    "url": "1688 product detail page URL.",
+    "price": "Product selling price (in CNY).",
+    "product_id": "1688 product ID (offer id), used for subsequent detail/variation queries.",
+    "store_name": "Supplier store name.",
+    "service_score": "Overall service score (out of 5).",
+    "service_score_detail": "Array of service score breakdown.",
+    "service_score_detail.title": "Score dimension name (e.g. procurement inquiry, logistics timeliness, dispute resolution, quality experience, return & exchange experience).",
+    "service_score_detail.score": "Score of this dimension (out of 5).",
+    "online_date": "Product listing date (yyyy-MM-dd).",
+    "sales_of_30d": "Sales volume in the last 30 days (units).",
+    "wholesale_price_range": "Array of wholesale tiered prices.",
+    "wholesale_price_range.price": "Unit price of this tier (string, in CNY).",
+    "wholesale_price_range.purchase_quantity": "Purchase quantity condition for this tier (e.g. ≥1, 500~999 units).",
+    "repurchase_rate": "Repurchase rate (percentage value).",
+    "shipping_origin": "Shipping origin location.",
+    "shipping_time": "Shipping/dispatch time (e.g. \"ships within 24 hours\").",
+    "seller_identities": "Array of seller identity tags (e.g. \"super factory\", \"powerful merchant\").",
+    "offer_identities": "Array of offer/product tags (e.g. \"selected\").",
+    "review_count": "Number of reviews.",
+    "score": "Product rating score (out of 5).",
+    "sku_count": "Number of SKUs (variations).",
+    "min_order_quantity": "Minimum order quantity (integer, taken from the first purchase_quantity of wholesale_price_range).",
+    "is_drop_shipping": "Whether one-piece dropshipping is supported (boolean, true means supported).",
+    "stock_count": "Stock count (integer)."
+  },
+  "data": [
+    {
+      "title": "透明亚克力双面胶贴强力泡棉双面胶海绵胶圆形可移摆件纳米无痕胶",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01HrY28j1LS4eMNQV1G_!!3086091297-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/789542752062.html",
+      "price": 0.01,
+      "product_id": "789542752062",
+      "store_name": "东莞市骏创橡塑制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 2.5
+        },
+        {
+          "title": "物流时效",
+          "score": 3.86
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 3
+        },
+        {
+          "title": "退换体验",
+          "score": 3.33
+        }
+      ],
+      "online_date": "2024-04-28",
+      "sales_of_30d": 30020000,
+      "wholesale_price_range": [
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥1000个"
+        }
+      ],
+      "repurchase_rate": 49,
+      "shipping_origin": "东莞市",
+      "shipping_time": "东莞市",
+      "seller_identities": [],
+      "offer_identities": [
+        "超级工厂",
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 142,
+      "score": 4.8,
+      "sku_count": 190,
+      "min_order_quantity": 1000,
+      "is_drop_shipping": false,
+      "stock_count": 970898263
+    },
+    {
+      "title": "彩色拷贝纸60色可选薄页纸雪梨纸手工折叠装袋包装纸tissue paper",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01oMtUqY1iugMIOrsWj_!!996804473-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/547675882392.html",
+      "price": 0.03,
+      "product_id": "547675882392",
+      "store_name": "深圳市神州龙新材有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 2.86
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 3.67
+        }
+      ],
+      "online_date": "2017-03-30",
+      "sales_of_30d": 27489000,
+      "wholesale_price_range": [
+        {
+          "price": "0.03",
+          "purchase_quantity": "5000~499999张"
+        },
+        {
+          "price": "0.02",
+          "purchase_quantity": "≥500000张"
+        }
+      ],
+      "repurchase_rate": 53,
+      "shipping_origin": "东莞市",
+      "shipping_time": "东莞市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 0,
+      "min_order_quantity": 5000,
+      "is_drop_shipping": false,
+      "stock_count": 435426720
+    },
+    {
+      "title": "背心袋定制外卖打包袋超市塑料袋印字四指袋水果店方便袋子服装袋",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN014QDO3z294TA6Zz4XC_!!2220796658014-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/977849109186.html",
+      "price": 0.01,
+      "product_id": "977849109186",
+      "store_name": "桐城市登云包装有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 3
+        },
+        {
+          "title": "物流时效",
+          "score": 3.29
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2025-09-16",
+      "sales_of_30d": 24250000,
+      "wholesale_price_range": [
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥5000个"
+        }
+      ],
+      "repurchase_rate": 36,
+      "shipping_origin": "安庆市",
+      "shipping_time": "安庆市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 1,
+      "min_order_quantity": 5000,
+      "is_drop_shipping": false,
+      "stock_count": 911256270
+    },
+    {
+      "title": "超级工厂定制外卖打包袋食品级塑料袋背心袋手提袋源头厂货",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN013SdXyZ1cIJjyYEkmv_!!2916663577-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/536138127761.html",
+      "price": 0.01,
+      "product_id": "536138127761",
+      "store_name": "安徽华勇塑业有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.14
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4
+        },
+        {
+          "title": "退换体验",
+          "score": 4
+        }
+      ],
+      "online_date": "2016-07-26",
+      "sales_of_30d": 23598000,
+      "wholesale_price_range": [
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥5000个"
+        }
+      ],
+      "repurchase_rate": 44,
+      "shipping_origin": "桐城市",
+      "shipping_time": "桐城市",
+      "seller_identities": [],
+      "offer_identities": [
+        "超级工厂",
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 1,
+      "min_order_quantity": 5000,
+      "is_drop_shipping": false,
+      "stock_count": 999791999
+    },
+    {
+      "title": "现货opp袋服装包装袋透明塑料袋子pe自粘袋不干胶自封袋可印LOGO",
+      "photo": "https://cbu01.alicdn.com/img/ibank/21088433841_817014942.jpg",
+      "url": "https://detail.1688.com/offer/39167865434.html",
+      "price": 0.01,
+      "product_id": "39167865434",
+      "store_name": "义乌市远信包装科技有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4.5
+        },
+        {
+          "title": "物流时效",
+          "score": 3.57
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 4.33
+        },
+        {
+          "title": "退换体验",
+          "score": 4.33
+        }
+      ],
+      "online_date": "2014-05-23",
+      "sales_of_30d": 18190000,
+      "wholesale_price_range": [
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥100个"
+        }
+      ],
+      "repurchase_rate": 60,
+      "shipping_origin": "义乌市",
+      "shipping_time": "义乌市",
+      "seller_identities": [
+        "一件代发"
+      ],
+      "offer_identities": [
+        "超级工厂",
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 116954,
+      "score": 5,
+      "sku_count": 185,
+      "min_order_quantity": 100,
+      "is_drop_shipping": true,
+      "stock_count": 901838086
+    },
+    {
+      "title": "贴纸定制不干胶标签封口贴纸定做透明二维码防水logo圆形贴纸订制",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01qaUUqy1ltig1SunQn_!!2209128784877-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/942818322119.html",
+      "price": 0.02,
+      "product_id": "942818322119",
+      "store_name": "温州市意蕴包装有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.43
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4.33
+        },
+        {
+          "title": "退换体验",
+          "score": 4
+        }
+      ],
+      "online_date": "2025-06-22",
+      "sales_of_30d": 16960000,
+      "wholesale_price_range": [
+        {
+          "price": "0.02",
+          "purchase_quantity": "≥500PCS"
+        }
+      ],
+      "repurchase_rate": 0,
+      "shipping_origin": "温州市",
+      "shipping_time": "温州市",
+      "seller_identities": [],
+      "offer_identities": [
+        "超级工厂",
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 7,
+      "min_order_quantity": 500,
+      "is_drop_shipping": false,
+      "stock_count": 6768086
+    },
+    {
+      "title": "说明书印刷折页定制产品使用宣传画册小册子打印手册单页纸印刷厂",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01kqGXSN1Ve7GeNB9WG_!!2206416422677-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/860398174043.html",
+      "price": 0.01,
+      "product_id": "860398174043",
+      "store_name": "义乌市长胜纸制品有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 3.29
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 3.67
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2024-12-06",
+      "sales_of_30d": 15817000,
+      "wholesale_price_range": [
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥1000张"
+        }
+      ],
+      "repurchase_rate": 42,
+      "shipping_origin": "金华市",
+      "shipping_time": "金华市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 4,
+      "min_order_quantity": 1000,
+      "is_drop_shipping": false,
+      "stock_count": 978587139
+    },
+    {
+      "title": "不干胶标签制定贴纸卷筒标签亚马逊LOGO切张透明包装封口贴设计",
+      "photo": "https://cbu01.alicdn.com/img/ibank/18129520189_1526089831.jpg",
+      "url": "https://detail.1688.com/offer/623250546883.html",
+      "price": 0.02,
+      "product_id": "623250546883",
+      "store_name": "义乌市兴阳包装有限公司",
+      "service_score": 3.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 2
+        },
+        {
+          "title": "物流时效",
+          "score": 2.86
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.33
+        }
+      ],
+      "online_date": "2020-07-13",
+      "sales_of_30d": 14726800,
+      "wholesale_price_range": [
+        {
+          "price": "0.02",
+          "purchase_quantity": "3000~9999PCS"
+        },
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥10000PCS"
+        }
+      ],
+      "repurchase_rate": 65,
+      "shipping_origin": "义乌市",
+      "shipping_time": "义乌市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 1,
+      "min_order_quantity": 3000,
+      "is_drop_shipping": false,
+      "stock_count": 892742407
+    },
+    {
+      "title": "卡片印刷明信片定 制售后卡纸卡腰封感谢卡亚马逊英文卡片折叠卡",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01Z6zCQEYyuXD1chua_!!2520855148-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/537846757595.html",
+      "price": 0.02,
+      "product_id": "537846757595",
+      "store_name": "义乌市博迈印刷包装有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.33
+        }
+      ],
+      "online_date": "2016-08-30",
+      "sales_of_30d": 12687000,
+      "wholesale_price_range": [
+        {
+          "price": "0.02",
+          "purchase_quantity": "≥200张"
+        }
+      ],
+      "repurchase_rate": 55,
+      "shipping_origin": "义乌市",
+      "shipping_time": "义乌市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 0,
+      "score": 4.9,
+      "sku_count": 2,
+      "min_order_quantity": 200,
+      "is_drop_shipping": false,
+      "stock_count": 323799716
+    },
+    {
+      "title": "售后卡片定制明信片订制印刷对折贺卡定做外卖卡感谢卡自印小卡头",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01s1gzOp1p57NBRAhTi_!!3980345308-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/640770180117.html",
+      "price": 0.02,
+      "product_id": "640770180117",
+      "store_name": "杭州合享纸品有限公司",
+      "service_score": 3.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 2.5
+        },
+        {
+          "title": "物流时效",
+          "score": 3.14
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 3
+        },
+        {
+          "title": "退换体验",
+          "score": 3.33
+        }
+      ],
+      "online_date": "2021-03-28",
+      "sales_of_30d": 11880000,
+      "wholesale_price_range": [
+        {
+          "price": "0.02",
+          "purchase_quantity": "500~999PCS"
+        },
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥1000PCS"
+        }
+      ],
+      "repurchase_rate": 0,
+      "shipping_origin": "杭州市",
+      "shipping_time": "杭州市",
+      "seller_identities": [
+        "一件代发"
+      ],
+      "offer_identities": [
+        "超级工厂",
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 0,
+      "score": 4.9,
+      "sku_count": 9,
+      "min_order_quantity": 500,
+      "is_drop_shipping": true,
+      "stock_count": 179748499
+    },
+    {
+      "title": "丁腈三元乙丙氟胶橡胶密封圈 耐水抗老化耐磨耐高压批发o型密封圈",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN019vqE371RTLUyyUVzi_!!2206628132112-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/851169605876.html",
+      "price": 0.01,
+      "product_id": "851169605876",
+      "store_name": "安徽汉采密封件科技有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 5
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2024-11-07",
+      "sales_of_30d": 10335300,
+      "wholesale_price_range": [
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥1"
+        }
+      ],
+      "repurchase_rate": 46,
+      "shipping_origin": "宣城市",
+      "shipping_time": "宣城市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 4,
+      "min_order_quantity": 1,
+      "is_drop_shipping": false,
+      "stock_count": 48564799
+    },
+    {
+      "title": "不干胶标签定 制彩色合成纸透明龙pvc贴纸印刷商标贴铜版纸不干胶",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01dIh4XO1NAmfVKHsJC_!!2211249901530-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/649388960096.html",
+      "price": 0.03,
+      "product_id": "649388960096",
+      "store_name": "广州市谦峰包装制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4.14
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2021-07-06",
+      "sales_of_30d": 10190200,
+      "wholesale_price_range": [
+        {
+          "price": "0.03",
+          "purchase_quantity": "1000~4999PCS"
+        },
+        {
+          "price": "0.02",
+          "purchase_quantity": "5000~9999PCS"
+        },
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥10000PCS"
+        }
+      ],
+      "repurchase_rate": 67,
+      "shipping_origin": "广州市",
+      "shipping_time": "广州市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 1,
+      "min_order_quantity": 1000,
+      "is_drop_shipping": false,
+      "stock_count": 87654160
+    },
+    {
+      "title": "印刷厂定制标签透明logo金属烫金封口贴纸定做不干胶标瓶贴防伪",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01h8cqJP1QrKcpVGMFt_!!2519962029-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/568262163926.html",
+      "price": 0.04,
+      "product_id": "568262163926",
+      "store_name": "广州贝的印刷包装有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 3.5
+        },
+        {
+          "title": "物流时效",
+          "score": 3
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.33
+        }
+      ],
+      "online_date": "2018-04-20",
+      "sales_of_30d": 10160500,
+      "wholesale_price_range": [
+        {
+          "price": "0.04",
+          "purchase_quantity": "500~9999PCS"
+        },
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥10000PCS"
+        }
+      ],
+      "repurchase_rate": 47,
+      "shipping_origin": "广州市",
+      "shipping_time": "广州市",
+      "seller_identities": [
+        "一件代发"
+      ],
+      "offer_identities": [
+        "超级工厂",
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 19,
+      "min_order_quantity": 500,
+      "is_drop_shipping": true,
+      "stock_count": 806290577
+    },
+    {
+      "title": "亚克力圆点胶纳米透明无痕高粘双面胶婚庆手办摆件相框盲盒贴批发",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01Bhsnvy1D8MkVLSzP3_!!2218781580171-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/864693502855.html",
+      "price": 0.01,
+      "product_id": "864693502855",
+      "store_name": "义乌市中力胶粘制品有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4.14
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2024-12-19",
+      "sales_of_30d": 10135000,
+      "wholesale_price_range": [
+        {
+          "price": "0.01",
+          "purchase_quantity": "≥1"
+        }
+      ],
+      "repurchase_rate": 54,
+      "shipping_origin": "金华市",
+      "shipping_time": "金华市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 257,
+      "score": 4.9,
+      "sku_count": 41,
+      "min_order_quantity": 1,
+      "is_drop_shipping": false,
+      "stock_count": 419232049
+    },
+    {
+      "title": "防伪标签 防伪码溯源印刷 二维码防伪标正品一物一码防伪商标厂家",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01tRfqbv1Y9NWaLBMfS_!!1010973016-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/45244755007.html",
+      "price": 0.02,
+      "product_id": "45244755007",
+      "store_name": "广州市至信防伪科技有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4.14
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2015-05-09",
+      "sales_of_30d": 10022000,
+      "wholesale_price_range": [
+        {
+          "price": "0.02",
+          "purchase_quantity": "≥10000个"
+        }
+      ],
+      "repurchase_rate": 0,
+      "shipping_origin": "广州市",
+      "shipping_time": "广州市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 0,
+      "min_order_quantity": 10000,
+      "is_drop_shipping": false,
+      "stock_count": 935630103
+    },
+    {
+      "title": "【顺丰速递】旅行箱静音轮男密码箱登机皮箱行李箱拉杆箱女大容量",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01JoCiba27USQjClH6l_!!2220635537800-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1011127731194.html",
+      "price": 134,
+      "product_id": "1011127731194",
+      "store_name": "佛山市禅城区千隅贸易商行",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 3
+        },
+        {
+          "title": "物流时效",
+          "score": 4.14
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.33
+        }
+      ],
+      "online_date": "2026-01-12",
+      "sales_of_30d": 10000015,
+      "wholesale_price_range": [
+        {
+          "price": "134",
+          "purchase_quantity": "≥1"
+        }
+      ],
+      "repurchase_rate": 0,
+      "shipping_origin": "佛山市",
+      "shipping_time": "佛山市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 30,
+      "min_order_quantity": 1,
+      "is_drop_shipping": false,
+      "stock_count": 23478920
+    },
+    {
+      "title": "【顺丰速运】新品大容量男行李箱女拉杆登机密码箱学生旅行皮箱子",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01KFiiyF27USQiwItIo_!!2220635537800-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1011743846977.html",
+      "price": 156,
+      "product_id": "1011743846977",
+      "store_name": "佛山市禅城区千隅贸易商行",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 3
+        },
+        {
+          "title": "物流时效",
+          "score": 4.14
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.33
+        }
+      ],
+      "online_date": "2026-01-12",
+      "sales_of_30d": 10000009,
+      "wholesale_price_range": [
+        {
+          "price": "156",
+          "purchase_quantity": "≥1"
+        }
+      ],
+      "repurchase_rate": 0,
+      "shipping_origin": "佛山市",
+      "shipping_time": "佛山市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 42,
+      "min_order_quantity": 1,
+      "is_drop_shipping": false,
+      "stock_count": 23532331
+    },
+    {
+      "title": "【顺丰速递】行李箱旅男学生耐用寸皮箱子登机拉杆箱万向轮女铝框",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01Nw4VvI27USR6UnYaM_!!2220635537800-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1021503142970.html",
+      "price": 134,
+      "product_id": "1021503142970",
+      "store_name": "佛山市禅城区千隅贸易商行",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 3
+        },
+        {
+          "title": "物流时效",
+          "score": 4.14
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.33
+        }
+      ],
+      "online_date": "2026-02-13",
+      "sales_of_30d": 10000000,
+      "wholesale_price_range": [
+        {
+          "price": "134",
+          "purchase_quantity": "≥1"
+        }
+      ],
+      "repurchase_rate": 0,
+      "shipping_origin": "佛山市",
+      "shipping_time": "佛山市",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 0,
+      "sku_count": 72,
+      "min_order_quantity": 1,
+      "is_drop_shipping": false,
+      "stock_count": 43839265
+    },
+    {
+      "title": "厂家高低口牛皮防油食品包装爆米花薯条汉堡鸡排炸鸡小吃快餐纸袋",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN012MVXwZ1YT4FmhfaAF_!!2455233059-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/569271676142.html",
+      "price": 0.08,
+      "product_id": "569271676142",
+      "store_name": "温州富迅纸塑制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 5
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2018-05-10",
+      "sales_of_30d": 8960000,
+      "wholesale_price_range": [
+        {
+          "price": "0.08",
+          "purchase_quantity": "10000~29999个"
+        },
+        {
+          "price": "0.05",
+          "purchase_quantity": "30000~49999个"
+        },
+        {
+          "price": "0.03",
+          "purchase_quantity": "≥50000个"
+        }
+      ],
+      "repurchase_rate": 47,
+      "shipping_origin": "苍南县",
+      "shipping_time": "苍南县",
+      "seller_identities": [],
+      "offer_identities": [
+        "诚信通"
+      ],
+      "review_count": 0,
+      "score": 5,
+      "sku_count": 1,
+      "min_order_quantity": 10000,
+      "is_drop_shipping": false,
+      "stock_count": 743370411
+    },
+    {
+      "title": "小白盒现货白卡纸盒子包装盒定制蜡烛香薰精油彩盒定制印刷小批量",
+      "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01LpbcRr2L70QLvCXSt_!!968769644-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1009934621986.html",
+      "price": 0.05,
+      "product_id": "1009934621986",
+      "store_name": "义乌市盒骏包装制品有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4.5
+        },
+        {
+          "title": "物流时效",
+          "score": 3.71
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.33
+        }
+      ],
+      "online_date": "2026-01-05",
+      "sales_of_30d": 8740960,
+      "wholesale_price_range": [
+        {
+          "price": "0.05",
+          "purchase_quantity": "≥100PCS"
+        }
+      ],
+      "repurchase_rate": 62,
+      "shipping_origin": "义乌市",
+      "shipping_time": "义乌市",
+      "seller_identities": [],
+      "offer_identities": [
+        "超级工厂",
+        "诚信通",
+        "深度认证"
+      ],
+      "review_count": 795,
+      "score": 5,
+      "sku_count": 126,
+      "min_order_quantity": 100,
+      "is_drop_shipping": false,
+      "stock_count": 165084873
+    }
+  ]
+}

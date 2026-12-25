@@ -1,0 +1,97 @@
+{
+ "results": {
+  "total_num_results": 236,
+  "total_num_pages": 24,
+  "many_results": false,
+  "num_page": 0,
+  "cluster": [
+   {
+    "result": [
+     {
+      "id": "patent/USD859879S1/en",
+      "rank": 0,
+      "patent": {
+       "title": " Tray for a <b>shower caddy</b>",
+       "snippet": " CLAIM The ornamental design for a tray for a <b>shower caddy</b>, as shown and described.",
+       "priority_date": "2017-08-28",
+       "filing_date": "2017-08-28",
+       "grant_date": "2019-09-17",
+       "publication_date": "2019-09-17",
+       "inventor": "Hakan Karataş",
+       "assignee": "Ansan Metal Ve Plastik Sanayi Ve Ticaret Limited Sirketi",
+       "publication_number": "USD859879S1",
+       "language": "en",
+       "thumbnail": "e4/d3/ab/a90e984b6cfb34/USD0859879-20190917-D00000.png",
+       "pdf": "ae/90/d3/b04323ce7c58d5/USD859879.pdf",
+       "figures": [
+        {
+         "thumbnail": "3b/d8/60/cda14b218127e7/USD0859879-20190917-D00000.png",
+         "full": "4a/75/20/fb22959f69b72d/USD0859879-20190917-D00000.png"
+        },
+        {
+         "thumbnail": "75/cf/bf/ad45a69b46463b/USD0859879-20190917-D00001.png",
+         "full": "3b/0c/f5/0d238c2abb5b93/USD0859879-20190917-D00001.png"
+        }
+       ]
+      }
+     },
+     {
+      "id": "patent/USD972860S1/en",
+      "rank": 1,
+      "patent": {
+       "title": "<b>Shower caddy</b>",
+       "priority_date": null,
+       "filing_date": null,
+       "grant_date": "2022-12-20",
+       "publication_date": "2022-12-20",
+       "inventor": null,
+       "assignee": null,
+       "publication_number": "USD972860S1",
+       "language": "en",
+       "thumbnail": "24/4a/57/9d2e9d84f9b1b9/USD0972860-20221220-D00000.png",
+       "pdf": "24/4a/57/9d2e9d84f9b1b9/USD972860.pdf",
+       "figures": []
+      }
+     },
+     {
+      "id": "patent/USD568658S1/en",
+      "rank": 2,
+      "patent": {
+       "title": "<b>Shower caddy</b>",
+       "priority_date": null,
+       "filing_date": null,
+       "grant_date": "2008-05-13",
+       "publication_date": "2008-05-13",
+       "inventor": null,
+       "assignee": null,
+       "publication_number": "USD568658S1",
+       "language": "en",
+       "thumbnail": "0a/6d/31/2d2f1d0f3a4e91/USD0568658-20080513-D00000.png",
+       "pdf": "0a/6d/31/2d2f1d0f3a4e91/USD568658.pdf",
+       "figures": []
+      }
+     }
+    ]
+   }
+  ],
+  "chem_exhausted": false,
+  "summary": {
+   "assignee": [
+    {
+     "key": "Total",
+     "value": 1000,
+     "frequency": [
+      {
+       "key": "2025-2028",
+       "value": 8
+      },
+      {
+       "key": "2022-2025",
+       "value": 44
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

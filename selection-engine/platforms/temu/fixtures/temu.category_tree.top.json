@@ -1,0 +1,3011 @@
+{
+  "doc": {
+    "category_name": "Category name.",
+    "node_id": "Category NodeID, used as input for subsequent category-scoped product/report/trend/keyword queries.",
+    "children": "Array of child categories; each element contains category_name and node_id.",
+    "children.category_name": "Category name of the child category.",
+    "children.node_id": "NodeID of the child category."
+  },
+  "data": [
+    {
+      "category_name": "Home & Kitchen",
+      "node_id": "36",
+      "children": [
+        {
+          "category_name": "Travel & To-Go Drinkware",
+          "node_id": "2061"
+        },
+        {
+          "category_name": "Bedding",
+          "node_id": "737"
+        },
+        {
+          "category_name": "Air Quality",
+          "node_id": "6841"
+        },
+        {
+          "category_name": "Furniture",
+          "node_id": "757"
+        },
+        {
+          "category_name": "Irons & Steamers",
+          "node_id": "1851"
+        },
+        {
+          "category_name": "Window Treatments & Hardware",
+          "node_id": "1777"
+        },
+        {
+          "category_name": "Coffee, Tea & Espresso",
+          "node_id": "1855"
+        },
+        {
+          "category_name": "Small Appliances & Accessories",
+          "node_id": "1853"
+        },
+        {
+          "category_name": "Cookware",
+          "node_id": "2063"
+        },
+        {
+          "category_name": "Couch & Sofa Decor",
+          "node_id": "1775"
+        },
+        {
+          "category_name": "Lighting & Accessories",
+          "node_id": "773"
+        },
+        {
+          "category_name": "Bakeware",
+          "node_id": "2067"
+        },
+        {
+          "category_name": "Wine Making & Supplies",
+          "node_id": "2065"
+        },
+        {
+          "category_name": "Vacuums & Floor Care",
+          "node_id": "1849"
+        },
+        {
+          "category_name": "Dining & Entertaining",
+          "node_id": "1725"
+        },
+        {
+          "category_name": "Cleaning Supplies",
+          "node_id": "764"
+        },
+        {
+          "category_name": "Closet & Laundry Storage",
+          "node_id": "6926"
+        },
+        {
+          "category_name": "Bath",
+          "node_id": "746"
+        },
+        {
+          "category_name": "Kitchen Storage & Organization",
+          "node_id": "1723"
+        },
+        {
+          "category_name": "Event & Party Supplies",
+          "node_id": "743"
+        },
+        {
+          "category_name": "Fans, Air Conditioners & Heating",
+          "node_id": "768"
+        },
+        {
+          "category_name": "Seasonal Decor",
+          "node_id": "766"
+        },
+        {
+          "category_name": "Home Storage & Organization",
+          "node_id": "759"
+        },
+        {
+          "category_name": "Home Decor Products",
+          "node_id": "751"
+        },
+        {
+          "category_name": "Kitchen Utensils & Supplies",
+          "node_id": "732"
+        },
+        {
+          "category_name": "Kids’ Home Store",
+          "node_id": "770"
+        },
+        {
+          "category_name": "Rugs & Mats",
+          "node_id": "1196"
+        },
+        {
+          "category_name": "Food Service Equipment & Supplies",
+          "node_id": "2069"
+        },
+        {
+          "category_name": "Kitchen & Table Linens",
+          "node_id": "2071"
+        },
+        {
+          "category_name": "Glassware & Drinkware",
+          "node_id": "6908"
+        },
+        {
+          "category_name": "Towels & Shower Curtains",
+          "node_id": "2170"
+        },
+        {
+          "category_name": "Blankets & Throws",
+          "node_id": "6924"
+        },
+        {
+          "category_name": "Wall Art",
+          "node_id": "761"
+        }
+      ]
+    },
+    {
+      "category_name": "Women’s Clothing",
+      "node_id": "28",
+      "children": [
+        {
+          "category_name": "Women’s Jumpsuits",
+          "node_id": "1035"
+        },
+        {
+          "category_name": "Women’s Bodysuits",
+          "node_id": "1038"
+        },
+        {
+          "category_name": "Women’s Blazer",
+          "node_id": "1018"
+        },
+        {
+          "category_name": "Women’s Blouses & Shirts",
+          "node_id": "29"
+        },
+        {
+          "category_name": "Women’s Denim Skirts",
+          "node_id": "1900"
+        },
+        {
+          "category_name": "Women’s Denim Apparel",
+          "node_id": "565"
+        },
+        {
+          "category_name": "Women’s Coat & Jacket",
+          "node_id": "721"
+        },
+        {
+          "category_name": "Women’s Jeans",
+          "node_id": "1364"
+        },
+        {
+          "category_name": "Women’s Wedding Party Wear",
+          "node_id": "1824"
+        },
+        {
+          "category_name": "Women’s Denim Jackets & Coats",
+          "node_id": "6976"
+        },
+        {
+          "category_name": "Women’s Pants",
+          "node_id": "30"
+        },
+        {
+          "category_name": "Women’s Dresses",
+          "node_id": "31"
+        },
+        {
+          "category_name": "Women’s Skirts",
+          "node_id": "1024"
+        },
+        {
+          "category_name": "Women’s Two-piece Outfits",
+          "node_id": "829"
+        },
+        {
+          "category_name": "Women’s Denim Shorts",
+          "node_id": "1899"
+        },
+        {
+          "category_name": "Women’s Tank Tops & Camis",
+          "node_id": "1822"
+        },
+        {
+          "category_name": "Women’s Uniforms, Work & Safety",
+          "node_id": "7030"
+        },
+        {
+          "category_name": "Women’s Shorts",
+          "node_id": "1032"
+        },
+        {
+          "category_name": "Maternity Clothing",
+          "node_id": "7241"
+        },
+        {
+          "category_name": "Women’s Sweaters",
+          "node_id": "840"
+        },
+        {
+          "category_name": "Women’s Skinny-Fit Pants",
+          "node_id": "1889"
+        },
+        {
+          "category_name": "Women’s T-Shirt",
+          "node_id": "1891"
+        },
+        {
+          "category_name": "Women’s Cosplay Costume",
+          "node_id": "1021"
+        },
+        {
+          "category_name": "Women’s Traditional & Cultural Wear",
+          "node_id": "7022"
+        },
+        {
+          "category_name": "Women’s Athleisure",
+          "node_id": "681"
+        },
+        {
+          "category_name": "Women’s Sweatshirts",
+          "node_id": "843"
+        },
+        {
+          "category_name": "Sporty Sweatshirts",
+          "node_id": "6805"
+        },
+        {
+          "category_name": "Women's Swimsuits",
+          "node_id": "533"
+        }
+      ]
+    },
+    {
+      "category_name": "Sports & Outdoors",
+      "node_id": "178",
+      "children": [
+        {
+          "category_name": "Women’s Water Shoes",
+          "node_id": "2889"
+        },
+        {
+          "category_name": "Women’s Sports Supplies",
+          "node_id": "1331"
+        },
+        {
+          "category_name": "Women’s Yoga Apparel",
+          "node_id": "2196"
+        },
+        {
+          "category_name": "Women’s Running Shoes",
+          "node_id": "1648"
+        },
+        {
+          "category_name": "Women’s Dance Shoes",
+          "node_id": "2887"
+        },
+        {
+          "category_name": "Kids’ Sports & Outdoor Shoes",
+          "node_id": "1380"
+        },
+        {
+          "category_name": "Sports Electronics & Gadgets",
+          "node_id": "6819"
+        },
+        {
+          "category_name": "Men’s Water Sports Clothing",
+          "node_id": "2022"
+        },
+        {
+          "category_name": "Men’s Sports & Outdoor Shoes",
+          "node_id": "809"
+        },
+        {
+          "category_name": "Women’s Outdoor Clothing",
+          "node_id": "1709"
+        },
+        {
+          "category_name": "Women’s Rain Boots",
+          "node_id": "6964"
+        },
+        {
+          "category_name": "Women’s Winter Sports Clothing",
+          "node_id": "6807"
+        },
+        {
+          "category_name": "Women’s Sport Sandals",
+          "node_id": "1829"
+        },
+        {
+          "category_name": "Men’s Activewear",
+          "node_id": "180"
+        },
+        {
+          "category_name": "Women’s Skate Shoes",
+          "node_id": "2891"
+        },
+        {
+          "category_name": "Women’s Sports Shoes",
+          "node_id": "706"
+        },
+        {
+          "category_name": "Outdoor Lights",
+          "node_id": "1010"
+        },
+        {
+          "category_name": "Women’s Winter Boots",
+          "node_id": "1431"
+        },
+        {
+          "category_name": "Sports Medicine",
+          "node_id": "6811"
+        },
+        {
+          "category_name": "Kids’ Sports & Outdoor Clothing",
+          "node_id": "2018"
+        },
+        {
+          "category_name": "Outdoor Caps & Headwear",
+          "node_id": "2268"
+        },
+        {
+          "category_name": "Sports & Outdoor Accessories",
+          "node_id": "1626"
+        },
+        {
+          "category_name": "Yoga & Fitness",
+          "node_id": "1108"
+        },
+        {
+          "category_name": "Exercise & Fitness Items",
+          "node_id": "181"
+        },
+        {
+          "category_name": "Women’s Activewear",
+          "node_id": "517"
+        },
+        {
+          "category_name": "Men’s Winter Sports Clothing",
+          "node_id": "2020"
+        },
+        {
+          "category_name": "Sports",
+          "node_id": "1611"
+        },
+        {
+          "category_name": "Cycling",
+          "node_id": "908"
+        },
+        {
+          "category_name": "Swimming, Diving & Water Sports",
+          "node_id": "1603"
+        },
+        {
+          "category_name": "Bags & Backpacks",
+          "node_id": "997"
+        },
+        {
+          "category_name": "Women’s Sportswear Accs",
+          "node_id": "7054"
+        },
+        {
+          "category_name": "Men’s Sports Clothing",
+          "node_id": "2023"
+        },
+        {
+          "category_name": "Men’s Running & Fitness Clothing",
+          "node_id": "2021"
+        },
+        {
+          "category_name": "Men’s Outdoor Clothing",
+          "node_id": "2026"
+        },
+        {
+          "category_name": "Game Room & Backyard",
+          "node_id": "1585"
+        },
+        {
+          "category_name": "Hunting & Tactical Accessories",
+          "node_id": "1596"
+        },
+        {
+          "category_name": "Fishing",
+          "node_id": "933"
+        },
+        {
+          "category_name": "Picnic & Camp Kitchen",
+          "node_id": "1608"
+        },
+        {
+          "category_name": "Golf",
+          "node_id": "2255"
+        },
+        {
+          "category_name": "Camping & Hiking",
+          "node_id": "1628"
+        },
+        {
+          "category_name": "Women’s Outdoor Supplies",
+          "node_id": "7053"
+        },
+        {
+          "category_name": "Winter Sports",
+          "node_id": "1110"
+        },
+        {
+          "category_name": "Boat Items",
+          "node_id": "2220"
+        },
+        {
+          "category_name": "Climbing & Survival Tools",
+          "node_id": "1582"
+        },
+        {
+          "category_name": "Fan Shop",
+          "node_id": "7291"
+        },
+        {
+          "category_name": "Electric Bikes",
+          "node_id": "7314"
+        },
+        {
+          "category_name": "Women's Athletic Shoes",
+          "node_id": "7317"
+        }
+      ]
+    },
+    {
+      "category_name": "Women’s Curve Clothing",
+      "node_id": "589",
+      "children": [
+        {
+          "category_name": "Curve Blouses",
+          "node_id": "6843"
+        },
+        {
+          "category_name": "Curve Jumpsuits & Bodysuits",
+          "node_id": "1514"
+        },
+        {
+          "category_name": "Curve Wedding Party Wear",
+          "node_id": "7049"
+        },
+        {
+          "category_name": "Curve Suits",
+          "node_id": "6850"
+        },
+        {
+          "category_name": "Curve Denim",
+          "node_id": "1398"
+        },
+        {
+          "category_name": "Curve Pants",
+          "node_id": "591"
+        },
+        {
+          "category_name": "Curve Coats & Jackets",
+          "node_id": "1384"
+        },
+        {
+          "category_name": "Curve Dresses",
+          "node_id": "592"
+        },
+        {
+          "category_name": "Curve Underwear",
+          "node_id": "596"
+        },
+        {
+          "category_name": "Curve Skirts",
+          "node_id": "6847"
+        },
+        {
+          "category_name": "Curve Two Pieces Set",
+          "node_id": "1141"
+        },
+        {
+          "category_name": "Curve Sports Jackets",
+          "node_id": "7276"
+        },
+        {
+          "category_name": "Curve Knitwear",
+          "node_id": "1469"
+        },
+        {
+          "category_name": "Curve Cardigans",
+          "node_id": "6849"
+        },
+        {
+          "category_name": "Curve Sexy Lingerie & Costumes",
+          "node_id": "1463"
+        },
+        {
+          "category_name": "Curve Leggings",
+          "node_id": "6846"
+        },
+        {
+          "category_name": "Curve Loungewear & Sleepwear",
+          "node_id": "1517"
+        },
+        {
+          "category_name": "Curve Shorts",
+          "node_id": "6848"
+        },
+        {
+          "category_name": "Curve Cami&Tank Tops",
+          "node_id": "6845"
+        },
+        {
+          "category_name": "Curve Traditional Wear",
+          "node_id": "6851"
+        },
+        {
+          "category_name": "Curve Sports Bottoms",
+          "node_id": "7273"
+        },
+        {
+          "category_name": "Curve Sports Bodysuits",
+          "node_id": "7279"
+        },
+        {
+          "category_name": "Curve Sports Bras",
+          "node_id": "7274"
+        },
+        {
+          "category_name": "Curve Sports Sets",
+          "node_id": "7277"
+        },
+        {
+          "category_name": "Curve T-shirts",
+          "node_id": "590"
+        },
+        {
+          "category_name": "Curve Sports Dress",
+          "node_id": "7278"
+        },
+        {
+          "category_name": "Curve Sweatshirt",
+          "node_id": "1471"
+        },
+        {
+          "category_name": "Curve Sports Tops",
+          "node_id": "7275"
+        },
+        {
+          "category_name": "Curve Activewear",
+          "node_id": "1516"
+        }
+      ]
+    },
+    {
+      "category_name": "Toys & Games",
+      "node_id": "204",
+      "children": [
+        {
+          "category_name": "Drones & Flying Toys",
+          "node_id": "1394"
+        },
+        {
+          "category_name": "Electronic Toys",
+          "node_id": "205"
+        },
+        {
+          "category_name": "Kids’ Musical Instruments",
+          "node_id": "6967"
+        },
+        {
+          "category_name": "Vehicles",
+          "node_id": "1130"
+        },
+        {
+          "category_name": "Baby & Toddler Toys",
+          "node_id": "1808"
+        },
+        {
+          "category_name": "Dolls & Accessories",
+          "node_id": "1254"
+        },
+        {
+          "category_name": "Toy Guns & Accessories",
+          "node_id": "6968"
+        },
+        {
+          "category_name": "Learning & Education",
+          "node_id": "977"
+        },
+        {
+          "category_name": "Building Toys",
+          "node_id": "684"
+        },
+        {
+          "category_name": "Puppets & Puppet Theaters",
+          "node_id": "1790"
+        },
+        {
+          "category_name": "Games & Accessories",
+          "node_id": "1202"
+        },
+        {
+          "category_name": "Toy Figures & Playsets",
+          "node_id": "6969"
+        },
+        {
+          "category_name": "Novelty & Costumes",
+          "node_id": "833"
+        },
+        {
+          "category_name": "Drawing & Painting",
+          "node_id": "1792"
+        },
+        {
+          "category_name": "Novelty & Gag Toys",
+          "node_id": "1784"
+        },
+        {
+          "category_name": "Sports & Outdoor Play",
+          "node_id": "1255"
+        },
+        {
+          "category_name": "Puzzles",
+          "node_id": "1804"
+        },
+        {
+          "category_name": "Dress Up & Pretend Play",
+          "node_id": "979"
+        },
+        {
+          "category_name": "Water Toys",
+          "node_id": "7223"
+        },
+        {
+          "category_name": "Party Supplies",
+          "node_id": "1128"
+        },
+        {
+          "category_name": "Craft Supplies & Stickers",
+          "node_id": "976"
+        },
+        {
+          "category_name": "Stuffed Animals & Plush Toys",
+          "node_id": "978"
+        }
+      ]
+    },
+    {
+      "category_name": "Women’s Shoes",
+      "node_id": "95",
+      "children": [
+        {
+          "category_name": "Women’s Flip Flops",
+          "node_id": "6878"
+        },
+        {
+          "category_name": "Women’s Platform & Wedge Sandals",
+          "node_id": "6876"
+        },
+        {
+          "category_name": "Women’s Fashion Sneakers",
+          "node_id": "787"
+        },
+        {
+          "category_name": "Women’s Heeled Sandals",
+          "node_id": "6877"
+        },
+        {
+          "category_name": "Women’s Over the knee Boots",
+          "node_id": "6873"
+        },
+        {
+          "category_name": "Women’s Flat Sandals",
+          "node_id": "6875"
+        },
+        {
+          "category_name": "Women’s Slide Sandals",
+          "node_id": "6874"
+        },
+        {
+          "category_name": "Women’s Pumps",
+          "node_id": "789"
+        },
+        {
+          "category_name": "Women’s Knee High Boots",
+          "node_id": "6872"
+        },
+        {
+          "category_name": "Women’s Ankle Boots & Booties",
+          "node_id": "6870"
+        },
+        {
+          "category_name": "Women’s Loafers & Slip-Ons",
+          "node_id": "1220"
+        },
+        {
+          "category_name": "Women’s slippers",
+          "node_id": "790"
+        },
+        {
+          "category_name": "Women’s Flats",
+          "node_id": "786"
+        },
+        {
+          "category_name": "Women’s Mid Calf Boots",
+          "node_id": "6871"
+        },
+        {
+          "category_name": "Women’s Oxford Shoes",
+          "node_id": "1382"
+        },
+        {
+          "category_name": "Women’s Work & Safety Shoes",
+          "node_id": "2997"
+        },
+        {
+          "category_name": "Women’s Mules & Clogs",
+          "node_id": "1473"
+        },
+        {
+          "category_name": "Shoe Accessories",
+          "node_id": "954"
+        },
+        {
+          "category_name": "Women’s Canvas Shoes",
+          "node_id": "1258"
+        },
+        {
+          "category_name": "Shoe Decoration Charms",
+          "node_id": "1479"
+        }
+      ]
+    },
+    {
+      "category_name": "Automotive",
+      "node_id": "580",
+      "children": [
+        {
+          "category_name": "Motorcycles",
+          "node_id": "585"
+        },
+        {
+          "category_name": "Car Audio & Video",
+          "node_id": "1333"
+        },
+        {
+          "category_name": "Car Interior Care",
+          "node_id": "1685"
+        },
+        {
+          "category_name": "Lights & Lighting Accessories",
+          "node_id": "964"
+        },
+        {
+          "category_name": "RV Furniture",
+          "node_id": "7211"
+        },
+        {
+          "category_name": "Car Phone Holder",
+          "node_id": "1686"
+        },
+        {
+          "category_name": "Tires & Wheels",
+          "node_id": "6978"
+        },
+        {
+          "category_name": "Tools & Equipment",
+          "node_id": "583"
+        },
+        {
+          "category_name": "RV Parts & Accessories",
+          "node_id": "1800"
+        },
+        {
+          "category_name": "Car Exterior Care",
+          "node_id": "1488"
+        },
+        {
+          "category_name": "Hand Tools",
+          "node_id": "7287"
+        },
+        {
+          "category_name": "Exterior Accessories",
+          "node_id": "2178"
+        },
+        {
+          "category_name": "Car Sunshades",
+          "node_id": "7213"
+        },
+        {
+          "category_name": "Keychains & Key Shells",
+          "node_id": "1101"
+        },
+        {
+          "category_name": "Car Storage & Organizers",
+          "node_id": "1099"
+        },
+        {
+          "category_name": "Replacement Parts",
+          "node_id": "962"
+        },
+        {
+          "category_name": "Interior Accessories",
+          "node_id": "581"
+        },
+        {
+          "category_name": "Covers, Mats & Cushions",
+          "node_id": "1198"
+        },
+        {
+          "category_name": "Car Stickers",
+          "node_id": "7232"
+        },
+        {
+          "category_name": "Car GPS Accessories",
+          "node_id": "7350"
+        }
+      ]
+    },
+    {
+      "category_name": "Women’s Lingerie & Lounge",
+      "node_id": "1107",
+      "children": [
+        {
+          "category_name": "Women’s Corsets&Bustiers",
+          "node_id": "7264"
+        },
+        {
+          "category_name": "Women’s Bras & Bralettes",
+          "node_id": "1115"
+        },
+        {
+          "category_name": "Women’s Shapewear Shorts",
+          "node_id": "7266"
+        },
+        {
+          "category_name": "Women’s Shapewear",
+          "node_id": "1120"
+        },
+        {
+          "category_name": "Women’s Sports Bra",
+          "node_id": "7254"
+        },
+        {
+          "category_name": "Women’s Panties",
+          "node_id": "1732"
+        },
+        {
+          "category_name": "Women’s Lingerie Set",
+          "node_id": "1731"
+        },
+        {
+          "category_name": "Women’s High Waist Panties",
+          "node_id": "7268"
+        },
+        {
+          "category_name": "Women’s Bralette",
+          "node_id": "2907"
+        },
+        {
+          "category_name": "Women’s Sleepwear",
+          "node_id": "1121"
+        },
+        {
+          "category_name": "Women’s Slip Dress&Skirts",
+          "node_id": "7270"
+        },
+        {
+          "category_name": "Women’s Stockings & Hosiery",
+          "node_id": "1733"
+        },
+        {
+          "category_name": "Women’s Lingerie Accessories",
+          "node_id": "1879"
+        },
+        {
+          "category_name": "Women’s Sexy Lingerie",
+          "node_id": "1116"
+        },
+        {
+          "category_name": "Women’s Loungewear",
+          "node_id": "1883"
+        }
+      ]
+    },
+    {
+      "category_name": "Patio, Lawn & Garden",
+      "node_id": "885",
+      "children": [
+        {
+          "category_name": "Outdoor Lighting",
+          "node_id": "1214"
+        },
+        {
+          "category_name": "Generators&Portable Power",
+          "node_id": "2162"
+        },
+        {
+          "category_name": "Outdoor Holiday Lights",
+          "node_id": "6919"
+        },
+        {
+          "category_name": "Pools & Hot Tubs",
+          "node_id": "6839"
+        },
+        {
+          "category_name": "Watering & Irrigation",
+          "node_id": "1767"
+        },
+        {
+          "category_name": "Outdoor Decor",
+          "node_id": "1420"
+        },
+        {
+          "category_name": "Patio Furniture Covers",
+          "node_id": "7001"
+        },
+        {
+          "category_name": "Pest Control",
+          "node_id": "1769"
+        },
+        {
+          "category_name": "Mowers & Outdoor Power Tools",
+          "node_id": "6995"
+        },
+        {
+          "category_name": "Grills & Outdoor Cooking",
+          "node_id": "1438"
+        },
+        {
+          "category_name": "Backyard Livestock & Bee Care",
+          "node_id": "6983"
+        },
+        {
+          "category_name": "Water Gardens & Ponds",
+          "node_id": "7009"
+        },
+        {
+          "category_name": "Greenhouses & Growing Lights",
+          "node_id": "6991"
+        },
+        {
+          "category_name": "Gardening Tools",
+          "node_id": "1753"
+        },
+        {
+          "category_name": "Outdoor Storage",
+          "node_id": "6954"
+        },
+        {
+          "category_name": "Garden Sculptures",
+          "node_id": "2160"
+        },
+        {
+          "category_name": "Decorative Garden Stakes",
+          "node_id": "7011"
+        },
+        {
+          "category_name": "Planters & Containers",
+          "node_id": "7003"
+        },
+        {
+          "category_name": "Bird & Wildlife Care",
+          "node_id": "6985"
+        },
+        {
+          "category_name": "Plant Support & Care",
+          "node_id": "6989"
+        },
+        {
+          "category_name": "Thermometers & Weather Instruments",
+          "node_id": "7007"
+        },
+        {
+          "category_name": "Canopies, Gazebos & Pergolas",
+          "node_id": "6987"
+        },
+        {
+          "category_name": "Outdoor Carts & Picnic",
+          "node_id": "6997"
+        },
+        {
+          "category_name": "Yard Signs & Wall Art",
+          "node_id": "6993"
+        },
+        {
+          "category_name": "Patio Furniture",
+          "node_id": "1459"
+        },
+        {
+          "category_name": "Outdoor Heating & Cooling",
+          "node_id": "6999"
+        },
+        {
+          "category_name": "Snow Removal",
+          "node_id": "7005"
+        },
+        {
+          "category_name": "Plants, Seeds & Bulbs",
+          "node_id": "7248"
+        }
+      ]
+    },
+    {
+      "category_name": "Men’s Clothing",
+      "node_id": "67",
+      "children": [
+        {
+          "category_name": "Men’s Cargo Pants",
+          "node_id": "1644"
+        },
+        {
+          "category_name": "Men’s Jeans",
+          "node_id": "692"
+        },
+        {
+          "category_name": "Men’s Pants",
+          "node_id": "1477"
+        },
+        {
+          "category_name": "Men’s Casual & Dress Shirts",
+          "node_id": "2970"
+        },
+        {
+          "category_name": "Men’s Suits & Separates",
+          "node_id": "1847"
+        },
+        {
+          "category_name": "Men’s Polos",
+          "node_id": "1843"
+        },
+        {
+          "category_name": "Men’s Jackets &Coats",
+          "node_id": "935"
+        },
+        {
+          "category_name": "Men’s Top",
+          "node_id": "68"
+        },
+        {
+          "category_name": "Men’s Sweaters",
+          "node_id": "945"
+        },
+        {
+          "category_name": "Men’s Swimwear",
+          "node_id": "1837"
+        },
+        {
+          "category_name": "Men’s Sets",
+          "node_id": "72"
+        },
+        {
+          "category_name": "Men’s Shorts",
+          "node_id": "1475"
+        },
+        {
+          "category_name": "Men’s Casual Pants",
+          "node_id": "1646"
+        },
+        {
+          "category_name": "Men’s Tank Tops",
+          "node_id": "2180"
+        },
+        {
+          "category_name": "Men’s Hoodies & Sweatshirts",
+          "node_id": "2967"
+        },
+        {
+          "category_name": "Men’s T-Shirts",
+          "node_id": "952"
+        }
+      ]
+    },
+    {
+      "category_name": "Electronics",
+      "node_id": "248",
+      "children": [
+        {
+          "category_name": "Lighting",
+          "node_id": "1182"
+        },
+        {
+          "category_name": "USB Gadgets",
+          "node_id": "2857"
+        },
+        {
+          "category_name": "Audio & Radio",
+          "node_id": "1433"
+        },
+        {
+          "category_name": "Data Storage",
+          "node_id": "1816"
+        },
+        {
+          "category_name": "Power Strips",
+          "node_id": "2860"
+        },
+        {
+          "category_name": "Headphones, Earbuds & Accessories",
+          "node_id": "355"
+        },
+        {
+          "category_name": "Computer Accessories",
+          "node_id": "717"
+        },
+        {
+          "category_name": "Video Games",
+          "node_id": "1378"
+        },
+        {
+          "category_name": "Hubs & Adapters",
+          "node_id": "2884"
+        },
+        {
+          "category_name": "Batteries & Accessories",
+          "node_id": "1105"
+        },
+        {
+          "category_name": "Photos & Optics",
+          "node_id": "1721"
+        },
+        {
+          "category_name": "Keyboards, Mice & Accessories",
+          "node_id": "1814"
+        },
+        {
+          "category_name": "Computer Components",
+          "node_id": "1818"
+        },
+        {
+          "category_name": "Tablets, Laptops & Accessories",
+          "node_id": "2872"
+        },
+        {
+          "category_name": "Laptop & Tablet Stickers",
+          "node_id": "7235"
+        }
+      ]
+    },
+    {
+      "category_name": "Men’s Shoes",
+      "node_id": "1536",
+      "children": [
+        {
+          "category_name": "Men’s Skate Shoes",
+          "node_id": "1580"
+        },
+        {
+          "category_name": "Men’s Casual Shoes",
+          "node_id": "1543"
+        },
+        {
+          "category_name": "Men’s Slippers",
+          "node_id": "1541"
+        },
+        {
+          "category_name": "Men’s Work & Safety Shoes",
+          "node_id": "1537"
+        },
+        {
+          "category_name": "Men’s Sandals",
+          "node_id": "1642"
+        },
+        {
+          "category_name": "Men’s Canvas Shoes",
+          "node_id": "1699"
+        },
+        {
+          "category_name": "Men’s Rain Boots",
+          "node_id": "2172"
+        },
+        {
+          "category_name": "Men’s Loafers & Slip-Ons",
+          "node_id": "1538"
+        },
+        {
+          "category_name": "Men’s Semi-Formal Shoes",
+          "node_id": "1540"
+        },
+        {
+          "category_name": "Men’s Mules & Clogs",
+          "node_id": "1539"
+        },
+        {
+          "category_name": "Men’s Boots",
+          "node_id": "1544"
+        },
+        {
+          "category_name": "Men’s Snow Boots",
+          "node_id": "1542"
+        }
+      ]
+    },
+    {
+      "category_name": "Business, Industry & Science",
+      "node_id": "259",
+      "children": [
+        {
+          "category_name": "Commercial Lighting",
+          "node_id": "263"
+        },
+        {
+          "category_name": "Test, Measure & Inspect",
+          "node_id": "262"
+        },
+        {
+          "category_name": "Power Tools",
+          "node_id": "1412"
+        },
+        {
+          "category_name": "Abrasive & Finishing Products",
+          "node_id": "711"
+        },
+        {
+          "category_name": "Occupational Health & Safety Products",
+          "node_id": "715"
+        },
+        {
+          "category_name": "Cutting Tools",
+          "node_id": "260"
+        },
+        {
+          "category_name": "Professional Dental Supplies",
+          "node_id": "2037"
+        },
+        {
+          "category_name": "Science Education",
+          "node_id": "2039"
+        },
+        {
+          "category_name": "Hand Tools",
+          "node_id": "261"
+        },
+        {
+          "category_name": "Industrial Electronics",
+          "node_id": "1260"
+        },
+        {
+          "category_name": "Adhesives & Sealants",
+          "node_id": "709"
+        },
+        {
+          "category_name": "3D Printers & Accessories",
+          "node_id": "1180"
+        },
+        {
+          "category_name": "Professional Medical Supplies",
+          "node_id": "2036"
+        },
+        {
+          "category_name": "Retail Store Fixtures & Equipment",
+          "node_id": "6833"
+        },
+        {
+          "category_name": "Packaging & Shipping Supplies",
+          "node_id": "1178"
+        },
+        {
+          "category_name": "Fasteners",
+          "node_id": "1718"
+        },
+        {
+          "category_name": "Lab & Scientific Products",
+          "node_id": "2038"
+        },
+        {
+          "category_name": "Hydraulics, Pneumatics & Plumbing",
+          "node_id": "1761"
+        },
+        {
+          "category_name": "Industrial Hardware",
+          "node_id": "1717"
+        },
+        {
+          "category_name": "Commercial Furniture",
+          "node_id": "7231"
+        },
+        {
+          "category_name": "Material Handling",
+          "node_id": "1781"
+        },
+        {
+          "category_name": "Janitorial & Sanitation Supplies",
+          "node_id": "1763"
+        },
+        {
+          "category_name": "Food Service Equipment & Supplies",
+          "node_id": "1765"
+        },
+        {
+          "category_name": "Industrial Materials",
+          "node_id": "707"
+        }
+      ]
+    },
+    {
+      "category_name": "Men’s Big & Tall",
+      "node_id": "1232",
+      "children": [
+        {
+          "category_name": "Men’s Plus Size Jeans",
+          "node_id": "1638"
+        },
+        {
+          "category_name": "Men’s Plus Size Sweaters",
+          "node_id": "1652"
+        },
+        {
+          "category_name": "Men’s Plus Size Jackets & Coats",
+          "node_id": "1835"
+        },
+        {
+          "category_name": "Men’s Plus Size Shirts",
+          "node_id": "1831"
+        },
+        {
+          "category_name": "Men’s Plus Size Cargo Pants",
+          "node_id": "1727"
+        },
+        {
+          "category_name": "Men’s Plus Size Suits & Separates",
+          "node_id": "2973"
+        },
+        {
+          "category_name": "Men’s Plus Size Tracksuits & Sweatsuits",
+          "node_id": "1481"
+        },
+        {
+          "category_name": "Men’s Plus Size Swimwear",
+          "node_id": "2209"
+        },
+        {
+          "category_name": "Men’s Plus Size Polos",
+          "node_id": "1650"
+        },
+        {
+          "category_name": "Men’s Plus Size Pants",
+          "node_id": "1400"
+        },
+        {
+          "category_name": "Men’s Plus Size Tops",
+          "node_id": "1402"
+        },
+        {
+          "category_name": "Men’s Plus Size Hoodies & Sweatshirts",
+          "node_id": "1401"
+        },
+        {
+          "category_name": "Men’s Plus Size Shorts",
+          "node_id": "1729"
+        },
+        {
+          "category_name": "Men’s Plus Size T-Shirts",
+          "node_id": "1522"
+        },
+        {
+          "category_name": "Men’s Plus Size Tank Tops",
+          "node_id": "1844"
+        }
+      ]
+    },
+    {
+      "category_name": "Tools & Home Improvement",
+      "node_id": "893",
+      "children": [
+        {
+          "category_name": "Surveillance Cameras",
+          "node_id": "6933"
+        },
+        {
+          "category_name": "Holiday Lighting",
+          "node_id": "6981"
+        },
+        {
+          "category_name": "Flashlights",
+          "node_id": "6929"
+        },
+        {
+          "category_name": "Power Tools",
+          "node_id": "1216"
+        },
+        {
+          "category_name": "Welding & Soldering",
+          "node_id": "1691"
+        },
+        {
+          "category_name": "Wallpaper",
+          "node_id": "6896"
+        },
+        {
+          "category_name": "Light Bulbs",
+          "node_id": "1372"
+        },
+        {
+          "category_name": "Adhesives & Sealers",
+          "node_id": "6930"
+        },
+        {
+          "category_name": "Measuring & Layout Tools",
+          "node_id": "1416"
+        },
+        {
+          "category_name": "Safety & Security",
+          "node_id": "1218"
+        },
+        {
+          "category_name": "LED Strip Lights",
+          "node_id": "2045"
+        },
+        {
+          "category_name": "Personal Protective Equipment",
+          "node_id": "1414"
+        },
+        {
+          "category_name": "Lighting & Ceiling Fans",
+          "node_id": "895"
+        },
+        {
+          "category_name": "Electrical",
+          "node_id": "898"
+        },
+        {
+          "category_name": "Paint Tool",
+          "node_id": "6903"
+        },
+        {
+          "category_name": "Appliance & Accessories",
+          "node_id": "6823"
+        },
+        {
+          "category_name": "Rough Plumbing",
+          "node_id": "1693"
+        },
+        {
+          "category_name": "Wall Stickers & Murals",
+          "node_id": "6899"
+        },
+        {
+          "category_name": "Kitchen Fixtures",
+          "node_id": "6931"
+        },
+        {
+          "category_name": "Tool Organizers",
+          "node_id": "1697"
+        },
+        {
+          "category_name": "Power Outlets & Accessories",
+          "node_id": "6932"
+        },
+        {
+          "category_name": "Power Tool Parts & Accessories",
+          "node_id": "7036"
+        },
+        {
+          "category_name": "Hand Tools",
+          "node_id": "1695"
+        },
+        {
+          "category_name": "Hardware",
+          "node_id": "896"
+        },
+        {
+          "category_name": "Bath Fixtures",
+          "node_id": "6820"
+        },
+        {
+          "category_name": "Winter Prep",
+          "node_id": "7013"
+        },
+        {
+          "category_name": "Building Supplies",
+          "node_id": "1689"
+        },
+        {
+          "category_name": "Gardening Tools",
+          "node_id": "7035"
+        },
+        {
+          "category_name": "Storage & Home Organization",
+          "node_id": "897"
+        }
+      ]
+    },
+    {
+      "category_name": "Men’s Underwear & Sleepwear",
+      "node_id": "114",
+      "children": [
+        {
+          "category_name": "Men’s Shapewear",
+          "node_id": "1911"
+        },
+        {
+          "category_name": "Men’s Underwear",
+          "node_id": "1058"
+        },
+        {
+          "category_name": "Men’s Loungewear",
+          "node_id": "1052"
+        },
+        {
+          "category_name": "Thermal Underwear",
+          "node_id": "2002"
+        },
+        {
+          "category_name": "Men’s Socks & Hosiery",
+          "node_id": "1068"
+        },
+        {
+          "category_name": "Men’s Novelty Clothing",
+          "node_id": "1504"
+        },
+        {
+          "category_name": "Men’s Exotic Apparel",
+          "node_id": "1506"
+        }
+      ]
+    },
+    {
+      "category_name": "Appliances",
+      "node_id": "990",
+      "children": [
+        {
+          "category_name": "Hair Care",
+          "node_id": "1435"
+        },
+        {
+          "category_name": "Oral Care Electronics",
+          "node_id": "2168"
+        },
+        {
+          "category_name": "Health & Wellness Monitors",
+          "node_id": "2176"
+        },
+        {
+          "category_name": "Juicers & Food Processors",
+          "node_id": "1796"
+        },
+        {
+          "category_name": "Personal Care Electronics",
+          "node_id": "993"
+        },
+        {
+          "category_name": "Ultrasonic Insect & Pest Repellers",
+          "node_id": "1897"
+        },
+        {
+          "category_name": "Laundry Supplies",
+          "node_id": "2049"
+        },
+        {
+          "category_name": "Air Quality",
+          "node_id": "992"
+        },
+        {
+          "category_name": "Kitchen Appliances",
+          "node_id": "1200"
+        },
+        {
+          "category_name": "Coffee & Tea Appliances",
+          "node_id": "1795"
+        },
+        {
+          "category_name": "Vacuums & Floor Care",
+          "node_id": "1794"
+        },
+        {
+          "category_name": "Refrigerators, Freezers & Accessories",
+          "node_id": "7219"
+        },
+        {
+          "category_name": "Home Appliances",
+          "node_id": "991"
+        },
+        {
+          "category_name": "Fans & Air Conditioners",
+          "node_id": "7217"
+        },
+        {
+          "category_name": "Electric Massagers",
+          "node_id": "1396"
+        },
+        {
+          "category_name": "Ice Maker",
+          "node_id": "7215"
+        },
+        {
+          "category_name": "Heating Equipment",
+          "node_id": "1893"
+        }
+      ]
+    },
+    {
+      "category_name": "Jewelry & Accessories",
+      "node_id": "352",
+      "children": [
+        {
+          "category_name": "Women’s Watches",
+          "node_id": "729"
+        },
+        {
+          "category_name": "Men’s Watches",
+          "node_id": "354"
+        },
+        {
+          "category_name": "Women’s Glasses",
+          "node_id": "730"
+        },
+        {
+          "category_name": "Men’s Glasses",
+          "node_id": "801"
+        },
+        {
+          "category_name": "Hand Fans",
+          "node_id": "2186"
+        },
+        {
+          "category_name": "Men’s Belts",
+          "node_id": "1134"
+        },
+        {
+          "category_name": "Women’s Belts",
+          "node_id": "1226"
+        },
+        {
+          "category_name": "Watch Accessories",
+          "node_id": "1906"
+        },
+        {
+          "category_name": "Men’s Suspenders",
+          "node_id": "1530"
+        },
+        {
+          "category_name": "Men’s Gloves & Mittens",
+          "node_id": "1135"
+        },
+        {
+          "category_name": "Men’s Hats & Caps",
+          "node_id": "800"
+        },
+        {
+          "category_name": "Men’s Ties & Accessories",
+          "node_id": "1369"
+        },
+        {
+          "category_name": "Women’s Scarves & Wraps",
+          "node_id": "1230"
+        },
+        {
+          "category_name": "Jewelry Boxes & Organizers",
+          "node_id": "1909"
+        },
+        {
+          "category_name": "Women’s Hats & Caps",
+          "node_id": "813"
+        },
+        {
+          "category_name": "Women’s Glasses Accessories",
+          "node_id": "2720"
+        },
+        {
+          "category_name": "Women’s Wedding Accessories",
+          "node_id": "1705"
+        },
+        {
+          "category_name": "Hair Accessories",
+          "node_id": "436"
+        },
+        {
+          "category_name": "Women’s Faux Collar",
+          "node_id": "1820"
+        },
+        {
+          "category_name": "Women’s Gloves & Mittens",
+          "node_id": "1228"
+        },
+        {
+          "category_name": "Men’s Accessories",
+          "node_id": "356"
+        },
+        {
+          "category_name": "Jewelry Cleaning & Care",
+          "node_id": "2474"
+        },
+        {
+          "category_name": "Women’s Jewelry",
+          "node_id": "426"
+        },
+        {
+          "category_name": "Face covering",
+          "node_id": "2636"
+        },
+        {
+          "category_name": "Women’s Costumes Accessories",
+          "node_id": "6966"
+        },
+        {
+          "category_name": "Men’s Keyrings & Keychains",
+          "node_id": "1905"
+        },
+        {
+          "category_name": "Women’s Earmuffs",
+          "node_id": "6974"
+        },
+        {
+          "category_name": "Men’s Scarves",
+          "node_id": "1368"
+        },
+        {
+          "category_name": "Men’s Jewelry",
+          "node_id": "365"
+        },
+        {
+          "category_name": "Women’s Keyrings & Keychains",
+          "node_id": "1877"
+        },
+        {
+          "category_name": "Women’s Buttons & Pins",
+          "node_id": "2047"
+        },
+        {
+          "category_name": "Jewelry Making Accessories",
+          "node_id": "1485"
+        },
+        {
+          "category_name": "Men’s Wigs",
+          "node_id": "1749"
+        },
+        {
+          "category_name": "Loose Gemstones",
+          "node_id": "1490"
+        },
+        {
+          "category_name": "Applique Patches",
+          "node_id": "3042"
+        },
+        {
+          "category_name": "Men’s Earmuffs",
+          "node_id": "1531"
+        },
+        {
+          "category_name": "Cigarette Cases",
+          "node_id": "1756"
+        },
+        {
+          "category_name": "Handbag Hangers",
+          "node_id": "7301"
+        }
+      ]
+    },
+    {
+      "category_name": "Cell Phones & Accessories",
+      "node_id": "2640",
+      "children": [
+        {
+          "category_name": "Photo Shooting",
+          "node_id": "2650"
+        },
+        {
+          "category_name": "Wireless Chargers",
+          "node_id": "2653"
+        },
+        {
+          "category_name": "Chargers",
+          "node_id": "2646"
+        },
+        {
+          "category_name": "Cables & Adapters",
+          "node_id": "2643"
+        },
+        {
+          "category_name": "Phone Accessories",
+          "node_id": "2649"
+        },
+        {
+          "category_name": "Stands",
+          "node_id": "2652"
+        },
+        {
+          "category_name": "Maintenance, Upkeep & Repairs",
+          "node_id": "2647"
+        },
+        {
+          "category_name": "Cell Phones",
+          "node_id": "2641"
+        },
+        {
+          "category_name": "Decor",
+          "node_id": "2648"
+        },
+        {
+          "category_name": "Cases, Holsters & Sleeves",
+          "node_id": "2642"
+        },
+        {
+          "category_name": "Power Banks",
+          "node_id": "2651"
+        }
+      ]
+    },
+    {
+      "category_name": "Beauty & Health",
+      "node_id": "25",
+      "children": [
+        {
+          "category_name": "Shave & Hair Removal",
+          "node_id": "1224"
+        },
+        {
+          "category_name": "Oral Care",
+          "node_id": "1487"
+        },
+        {
+          "category_name": "Makeup",
+          "node_id": "26"
+        },
+        {
+          "category_name": "Hair Cutting Tools",
+          "node_id": "2199"
+        },
+        {
+          "category_name": "Styling Tools & Appliances",
+          "node_id": "2198"
+        },
+        {
+          "category_name": "Nail Polish",
+          "node_id": "2837"
+        },
+        {
+          "category_name": "Body Makeup",
+          "node_id": "2185"
+        },
+        {
+          "category_name": "Hair Care",
+          "node_id": "33"
+        },
+        {
+          "category_name": "Beauty Tools",
+          "node_id": "32"
+        },
+        {
+          "category_name": "Skin Care",
+          "node_id": "1715"
+        },
+        {
+          "category_name": "Foot, Hand & Nail Care",
+          "node_id": "847"
+        },
+        {
+          "category_name": "Nail Powder",
+          "node_id": "2838"
+        },
+        {
+          "category_name": "Salon & Massage Equipment",
+          "node_id": "2051"
+        },
+        {
+          "category_name": "Facial care",
+          "node_id": "2638"
+        },
+        {
+          "category_name": "False Eyelashes",
+          "node_id": "2184"
+        },
+        {
+          "category_name": "Personal Care",
+          "node_id": "34"
+        },
+        {
+          "category_name": "Bathing Accessories",
+          "node_id": "2190"
+        },
+        {
+          "category_name": "Refillable Containers",
+          "node_id": "2686"
+        },
+        {
+          "category_name": "Hair Styling Accessories",
+          "node_id": "6958"
+        },
+        {
+          "category_name": "Fragrance",
+          "node_id": "1701"
+        },
+        {
+          "category_name": "Wigs & Accessories",
+          "node_id": "848"
+        },
+        {
+          "category_name": "Nail Art Decoration",
+          "node_id": "2836"
+        },
+        {
+          "category_name": "Makeup Mirror",
+          "node_id": "2053"
+        },
+        {
+          "category_name": "Makeup bags & Storage",
+          "node_id": "2052"
+        },
+        {
+          "category_name": "Press on Nails",
+          "node_id": "2835"
+        },
+        {
+          "category_name": "Temporary Tattoos",
+          "node_id": "2194"
+        },
+        {
+          "category_name": "Tattoo Tools",
+          "node_id": "7311"
+        },
+        {
+          "category_name": "Nail Appliances",
+          "node_id": "7303"
+        },
+        {
+          "category_name": "Nail Tools",
+          "node_id": "7305"
+        }
+      ]
+    },
+    {
+      "category_name": "Smart Home",
+      "node_id": "1422",
+      "children": [
+        {
+          "category_name": "Smart Lighting",
+          "node_id": "1426"
+        },
+        {
+          "category_name": "Plugs & Outlets",
+          "node_id": "1759"
+        },
+        {
+          "category_name": "Smartwatch & Accessories",
+          "node_id": "7229"
+        },
+        {
+          "category_name": "Smart Doorbells & Locks",
+          "node_id": "1742"
+        },
+        {
+          "category_name": "Security & Surveillance",
+          "node_id": "1423"
+        },
+        {
+          "category_name": "WIFI & Networking",
+          "node_id": "1741"
+        },
+        {
+          "category_name": "Home Entertainment",
+          "node_id": "1747"
+        },
+        {
+          "category_name": "Smart Devices",
+          "node_id": "1427"
+        },
+        {
+          "category_name": "Smart Travel",
+          "node_id": "7245"
+        }
+      ]
+    },
+    {
+      "category_name": "Kids’ Fashion",
+      "node_id": "218",
+      "children": [
+        {
+          "category_name": "Girls’ Dresses",
+          "node_id": "1084"
+        },
+        {
+          "category_name": "Underwear & Pajamas",
+          "node_id": "1921"
+        },
+        {
+          "category_name": "Baby Dresses",
+          "node_id": "1917"
+        },
+        {
+          "category_name": "Kids’ Watches",
+          "node_id": "3003"
+        },
+        {
+          "category_name": "Baby Bottoms",
+          "node_id": "1914"
+        },
+        {
+          "category_name": "Boys’ Swimwear",
+          "node_id": "1919"
+        },
+        {
+          "category_name": "Boys’ Shirts",
+          "node_id": "1660"
+        },
+        {
+          "category_name": "Boys’ Pants",
+          "node_id": "1662"
+        },
+        {
+          "category_name": "Girls’ Sets",
+          "node_id": "1088"
+        },
+        {
+          "category_name": "Girls’ Shirts",
+          "node_id": "1672"
+        },
+        {
+          "category_name": "Girls’ Pants",
+          "node_id": "1920"
+        },
+        {
+          "category_name": "Girls’ Swimwear",
+          "node_id": "1918"
+        },
+        {
+          "category_name": "Boys’ Sets",
+          "node_id": "1078"
+        },
+        {
+          "category_name": "Baby Sets",
+          "node_id": "1915"
+        },
+        {
+          "category_name": "Kids’ Sunglasses",
+          "node_id": "3008"
+        },
+        {
+          "category_name": "Kid’s underwear & socks",
+          "node_id": "219"
+        },
+        {
+          "category_name": "Kids’ Bags",
+          "node_id": "1751"
+        },
+        {
+          "category_name": "Baby Onesies",
+          "node_id": "1682"
+        },
+        {
+          "category_name": "Ties, Belts, & Accessories",
+          "node_id": "3009"
+        },
+        {
+          "category_name": "Baby Accessories",
+          "node_id": "2999"
+        },
+        {
+          "category_name": "Kids’ Hair Accessories",
+          "node_id": "3000"
+        },
+        {
+          "category_name": "Kids’ Backpacks",
+          "node_id": "1520"
+        },
+        {
+          "category_name": "Kids’ Hats & Caps",
+          "node_id": "3001"
+        },
+        {
+          "category_name": "Costumes & Accessories",
+          "node_id": "1913"
+        },
+        {
+          "category_name": "Boys’ T-shirts",
+          "node_id": "1658"
+        },
+        {
+          "category_name": "Girls’ Tops",
+          "node_id": "1086"
+        },
+        {
+          "category_name": "Baby Tops",
+          "node_id": "1916"
+        },
+        {
+          "category_name": "Kids’ Buttons & Pins",
+          "node_id": "3044"
+        },
+        {
+          "category_name": "Kids’ Gloves & Scarves",
+          "node_id": "3007"
+        },
+        {
+          "category_name": "Girls’ T-shirts",
+          "node_id": "1670"
+        },
+        {
+          "category_name": "Boys’ Tops",
+          "node_id": "1076"
+        },
+        {
+          "category_name": "Kids’ Keyrings & Keychains",
+          "node_id": "6868"
+        },
+        {
+          "category_name": "Kids’ Jewelry",
+          "node_id": "3002"
+        }
+      ]
+    },
+    {
+      "category_name": "Musical Instruments",
+      "node_id": "628",
+      "children": [
+        {
+          "category_name": "Studio Recording & Stage Live",
+          "node_id": "636"
+        },
+        {
+          "category_name": "Instrument Accessories",
+          "node_id": "650"
+        },
+        {
+          "category_name": "Drums & Percussions",
+          "node_id": "634"
+        },
+        {
+          "category_name": "Brass & Woodwinds",
+          "node_id": "1409"
+        },
+        {
+          "category_name": "Stringed Instruments",
+          "node_id": "1408"
+        },
+        {
+          "category_name": "Keyboards & MIDIs",
+          "node_id": "629"
+        },
+        {
+          "category_name": "Guitars",
+          "node_id": "7334"
+        },
+        {
+          "category_name": "Microphones",
+          "node_id": "7338"
+        },
+        {
+          "category_name": "CDs & Vinyl",
+          "node_id": "7336"
+        },
+        {
+          "category_name": "DJ Equipment",
+          "node_id": "7339"
+        }
+      ]
+    },
+    {
+      "category_name": "Kids’ Shoes",
+      "node_id": "1553",
+      "children": [
+        {
+          "category_name": "Boys’ Sneakers",
+          "node_id": "1560"
+        },
+        {
+          "category_name": "Boys’ Athletic",
+          "node_id": "1865"
+        },
+        {
+          "category_name": "Girls’ Sneakers",
+          "node_id": "1568"
+        },
+        {
+          "category_name": "Girls’ Loafers & Slip-Ons",
+          "node_id": "1562"
+        },
+        {
+          "category_name": "Girls’ Athletic",
+          "node_id": "1859"
+        },
+        {
+          "category_name": "Girls’ Sandals & Slippers",
+          "node_id": "1564"
+        },
+        {
+          "category_name": "Boys’ Sandals & Slippers",
+          "node_id": "1556"
+        },
+        {
+          "category_name": "Baby Boy Shoes",
+          "node_id": "1572"
+        },
+        {
+          "category_name": "Girls’ Pumps",
+          "node_id": "1863"
+        },
+        {
+          "category_name": "Boys’ Loafers & Slip-Ons",
+          "node_id": "1554"
+        },
+        {
+          "category_name": "Girls’ Boots",
+          "node_id": "1566"
+        },
+        {
+          "category_name": "Baby Girl Shoes",
+          "node_id": "1570"
+        },
+        {
+          "category_name": "Boys’ Boots",
+          "node_id": "1558"
+        },
+        {
+          "category_name": "Boys’ Mules & Clogs",
+          "node_id": "1867"
+        },
+        {
+          "category_name": "Girls’ Mules & Clogs",
+          "node_id": "1861"
+        }
+      ]
+    },
+    {
+      "category_name": "Baby & Maternity",
+      "node_id": "1167",
+      "children": [
+        {
+          "category_name": "Safety",
+          "node_id": "1175"
+        },
+        {
+          "category_name": "Potty Training",
+          "node_id": "2510"
+        },
+        {
+          "category_name": "Baby Activity & Entertainment",
+          "node_id": "1170"
+        },
+        {
+          "category_name": "Baby & Toddler Toys",
+          "node_id": "1810"
+        },
+        {
+          "category_name": "Baby Care",
+          "node_id": "1171"
+        },
+        {
+          "category_name": "Baby Travel Gear",
+          "node_id": "1445"
+        },
+        {
+          "category_name": "Diapering",
+          "node_id": "1172"
+        },
+        {
+          "category_name": "Feeding",
+          "node_id": "1174"
+        },
+        {
+          "category_name": "Pregnancy & Maternity",
+          "node_id": "2511"
+        },
+        {
+          "category_name": "Strollers & Accessories",
+          "node_id": "1192"
+        },
+        {
+          "category_name": "Baby Storage & Organization",
+          "node_id": "1483"
+        },
+        {
+          "category_name": "Baby Gifts",
+          "node_id": "1447"
+        },
+        {
+          "category_name": "Nursery Decor",
+          "node_id": "2182"
+        },
+        {
+          "category_name": "Baby Stationery",
+          "node_id": "1812"
+        },
+        {
+          "category_name": "Nursery",
+          "node_id": "1173"
+        }
+      ]
+    },
+    {
+      "category_name": "Bags & Luggage",
+      "node_id": "731",
+      "children": [
+        {
+          "category_name": "Briefcases",
+          "node_id": "1525"
+        },
+        {
+          "category_name": "Hiking Daypacks",
+          "node_id": "6859"
+        },
+        {
+          "category_name": "Casual Daypacks & Backpacks",
+          "node_id": "960"
+        },
+        {
+          "category_name": "Umbrellas",
+          "node_id": "1245"
+        },
+        {
+          "category_name": "Women’s Backpacks & Bookbags",
+          "node_id": "742"
+        },
+        {
+          "category_name": "Waist & Chest bags",
+          "node_id": "756"
+        },
+        {
+          "category_name": "Men’s Shoulder Bags",
+          "node_id": "974"
+        },
+        {
+          "category_name": "Women’s Waist & Chest Bags",
+          "node_id": "845"
+        },
+        {
+          "category_name": "Women’s crossbody bags",
+          "node_id": "740"
+        },
+        {
+          "category_name": "Laptop Bags",
+          "node_id": "1524"
+        },
+        {
+          "category_name": "Passport Covers & Wallets",
+          "node_id": "2204"
+        },
+        {
+          "category_name": "Women’s shoulder bags",
+          "node_id": "738"
+        },
+        {
+          "category_name": "Women’s Purse Set",
+          "node_id": "1574"
+        },
+        {
+          "category_name": "Women’s Clutches & Evening Bags",
+          "node_id": "1139"
+        },
+        {
+          "category_name": "Student Backpacks",
+          "node_id": "6863"
+        },
+        {
+          "category_name": "Women’s Satchels",
+          "node_id": "7040"
+        },
+        {
+          "category_name": "Men’s Wallets & Card Cases",
+          "node_id": "798"
+        },
+        {
+          "category_name": "Hobo Bags",
+          "node_id": "7039"
+        },
+        {
+          "category_name": "Women’s Wallets & Card Cases",
+          "node_id": "741"
+        },
+        {
+          "category_name": "Messenger Bags",
+          "node_id": "7019"
+        },
+        {
+          "category_name": "Storage Bag",
+          "node_id": "1374"
+        },
+        {
+          "category_name": "Women’s handbags",
+          "node_id": "735"
+        },
+        {
+          "category_name": "Luggage & Travel Bag Accessories",
+          "node_id": "2206"
+        },
+        {
+          "category_name": "Men’s Handbags",
+          "node_id": "972"
+        },
+        {
+          "category_name": "Luggage & Travel Gear",
+          "node_id": "733"
+        },
+        {
+          "category_name": "Gym Bag",
+          "node_id": "1895"
+        },
+        {
+          "category_name": "Women’s tote bags",
+          "node_id": "736"
+        },
+        {
+          "category_name": "Toiletry Bags",
+          "node_id": "1528"
+        },
+        {
+          "category_name": "Makeup Bag",
+          "node_id": "1376"
+        },
+        {
+          "category_name": "Luggage",
+          "node_id": "1703"
+        }
+      ]
+    },
+    {
+      "category_name": "Arts, Crafts & Sewing",
+      "node_id": "1493",
+      "children": [
+        {
+          "category_name": "Yarn",
+          "node_id": "6921"
+        },
+        {
+          "category_name": "Jewelry Casting Supplies",
+          "node_id": "2684"
+        },
+        {
+          "category_name": "Model & Hobby Building",
+          "node_id": "2188"
+        },
+        {
+          "category_name": "Gift Wrapping Supplies",
+          "node_id": "1497"
+        },
+        {
+          "category_name": "Beading & Jewelry Making",
+          "node_id": "1512"
+        },
+        {
+          "category_name": "Knitting & Crochet Tools",
+          "node_id": "1495"
+        },
+        {
+          "category_name": "Party Decorations & Supplies",
+          "node_id": "1498"
+        },
+        {
+          "category_name": "Fabric",
+          "node_id": "1712"
+        },
+        {
+          "category_name": "Needlework",
+          "node_id": "1711"
+        },
+        {
+          "category_name": "Sewing",
+          "node_id": "1494"
+        },
+        {
+          "category_name": "Organization, Storage & Transport",
+          "node_id": "1738"
+        },
+        {
+          "category_name": "Scrapbooking & Stamping",
+          "node_id": "1496"
+        },
+        {
+          "category_name": "Crafting",
+          "node_id": "1510"
+        },
+        {
+          "category_name": "Painting, Drawing & Art Supplies",
+          "node_id": "1508"
+        },
+        {
+          "category_name": "Beading Storage & Packaging Supplies",
+          "node_id": "7295"
+        },
+        {
+          "category_name": "Jewelry Making Tools & Accessories",
+          "node_id": "7297"
+        }
+      ]
+    },
+    {
+      "category_name": "Office & School Supplies",
+      "node_id": "202",
+      "children": [
+        {
+          "category_name": "Office Electronics",
+          "node_id": "1103"
+        },
+        {
+          "category_name": "Office Lighting",
+          "node_id": "1453"
+        },
+        {
+          "category_name": "Carrying Cases",
+          "node_id": "1788"
+        },
+        {
+          "category_name": "Writing Supplies & Correction Supplies",
+          "node_id": "683"
+        },
+        {
+          "category_name": "Tape, Adhesives & Fasteners",
+          "node_id": "1452"
+        },
+        {
+          "category_name": "Packing & Shipping",
+          "node_id": "7063"
+        },
+        {
+          "category_name": "Storage & Organization",
+          "node_id": "1015"
+        },
+        {
+          "category_name": "Papers, Labels & Indexes",
+          "node_id": "500"
+        },
+        {
+          "category_name": "Gift Wrap & Crafts",
+          "node_id": "1168"
+        },
+        {
+          "category_name": "Desk Accessories",
+          "node_id": "1454"
+        },
+        {
+          "category_name": "Office & School Supplies",
+          "node_id": "499"
+        },
+        {
+          "category_name": "Stationery Stickers",
+          "node_id": "7110"
+        },
+        {
+          "category_name": "Desks & Workstations",
+          "node_id": "7227"
+        },
+        {
+          "category_name": "Office Furniture & Parts",
+          "node_id": "7045"
+        },
+        {
+          "category_name": "Chairs & Sofas",
+          "node_id": "7225"
+        },
+        {
+          "category_name": "Greeting Cards & Postcards",
+          "node_id": "988"
+        },
+        {
+          "category_name": "Classroom Decorations",
+          "node_id": "7111"
+        }
+      ]
+    },
+    {
+      "category_name": "Health & Household",
+      "node_id": "871",
+      "children": [
+        {
+          "category_name": "Oral Care Products",
+          "node_id": "1392"
+        },
+        {
+          "category_name": "Foot Health",
+          "node_id": "6912"
+        },
+        {
+          "category_name": "Personal Care Products",
+          "node_id": "876"
+        },
+        {
+          "category_name": "Health Care Products",
+          "node_id": "872"
+        },
+        {
+          "category_name": "Vision Care",
+          "node_id": "1773"
+        },
+        {
+          "category_name": "Electric Massagers",
+          "node_id": "1771"
+        },
+        {
+          "category_name": "Household & Cleaning Supplies",
+          "node_id": "878"
+        },
+        {
+          "category_name": "Home Use Medical Supplies & Equipment",
+          "node_id": "874"
+        },
+        {
+          "category_name": "Indoor Insect & Pest Control",
+          "node_id": "2059"
+        },
+        {
+          "category_name": "Massage Tools",
+          "node_id": "6910"
+        },
+        {
+          "category_name": "Wellness & Relaxation Products",
+          "node_id": "882"
+        },
+        {
+          "category_name": "Lighters & Utility Tools",
+          "node_id": "1707"
+        },
+        {
+          "category_name": "Stationery & Gift Wrapping Supplies",
+          "node_id": "880"
+        },
+        {
+          "category_name": "Sexual Wellness Products",
+          "node_id": "1388"
+        },
+        {
+          "category_name": "Blood Pressure Monitors",
+          "node_id": "6864"
+        },
+        {
+          "category_name": "Vitamins, Minerals & Supplements",
+          "node_id": "7289"
+        },
+        {
+          "category_name": "Diet & Sports Nutrition",
+          "node_id": "7238"
+        },
+        {
+          "category_name": "Skin Care",
+          "node_id": "7307"
+        },
+        {
+          "category_name": "Tattoo",
+          "node_id": "7309"
+        },
+        {
+          "category_name": "Bathing Accessories",
+          "node_id": "7299"
+        }
+      ]
+    },
+    {
+      "category_name": "Pet Supplies",
+      "node_id": "320",
+      "children": [
+        {
+          "category_name": "Pet Collars, Leashes & Harnesses",
+          "node_id": "1366"
+        },
+        {
+          "category_name": "Pet Apparel & Accessories",
+          "node_id": "1122"
+        },
+        {
+          "category_name": "Pet Grooming",
+          "node_id": "1873"
+        },
+        {
+          "category_name": "Bowls & Feeders",
+          "node_id": "1869"
+        },
+        {
+          "category_name": "Horse Supplies",
+          "node_id": "7058"
+        },
+        {
+          "category_name": "Pet Cleaning",
+          "node_id": "1123"
+        },
+        {
+          "category_name": "Training & Behavior",
+          "node_id": "1871"
+        },
+        {
+          "category_name": "Pet Beds & Bedding",
+          "node_id": "1243"
+        },
+        {
+          "category_name": "Carriers & Travel Products",
+          "node_id": "1857"
+        },
+        {
+          "category_name": "Pet Toys",
+          "node_id": "1252"
+        },
+        {
+          "category_name": "Fish, Reptiles & Amphibians",
+          "node_id": "322"
+        },
+        {
+          "category_name": "Birds",
+          "node_id": "1124"
+        },
+        {
+          "category_name": "Small Animals",
+          "node_id": "324"
+        },
+        {
+          "category_name": "Pet Furniture",
+          "node_id": "7061"
+        },
+        {
+          "category_name": "Pet Memorials & Funerary",
+          "node_id": "6809"
+        },
+        {
+          "category_name": "Pet Food & Treats",
+          "node_id": "6946"
+        },
+        {
+          "category_name": "Other Pet Supplies",
+          "node_id": "321"
+        }
+      ]
+    },
+    {
+      "category_name": "Books",
+      "node_id": "7085",
+      "children": [
+        {
+          "category_name": "Crafts, Hobbies & Home",
+          "node_id": "7100"
+        },
+        {
+          "category_name": "Children’s Books",
+          "node_id": "7089"
+        },
+        {
+          "category_name": "Self-Help",
+          "node_id": "7104"
+        },
+        {
+          "category_name": "Comics & Graphic Novels",
+          "node_id": "7103"
+        },
+        {
+          "category_name": "Cookbooks, Food & Wine",
+          "node_id": "7091"
+        },
+        {
+          "category_name": "Sports & Outdoors",
+          "node_id": "7097"
+        },
+        {
+          "category_name": "Education & Teaching",
+          "node_id": "7109"
+        },
+        {
+          "category_name": "Arts & Photography",
+          "node_id": "7086"
+        },
+        {
+          "category_name": "Health, Fitness & Dieting",
+          "node_id": "7093"
+        },
+        {
+          "category_name": "Teen & Young Adult",
+          "node_id": "7099"
+        },
+        {
+          "category_name": "Humor & Entertainment",
+          "node_id": "7102"
+        },
+        {
+          "category_name": "Literature & Fiction",
+          "node_id": "7094"
+        },
+        {
+          "category_name": "Science & Math",
+          "node_id": "7101"
+        },
+        {
+          "category_name": "Reference",
+          "node_id": "7096"
+        },
+        {
+          "category_name": "Medical Books",
+          "node_id": "7107"
+        },
+        {
+          "category_name": "Parenting & Relationships",
+          "node_id": "7095"
+        },
+        {
+          "category_name": "Engineering & Transportation",
+          "node_id": "7106"
+        },
+        {
+          "category_name": "Politics & Social Sciences",
+          "node_id": "7108"
+        },
+        {
+          "category_name": "Business & Money",
+          "node_id": "7088"
+        },
+        {
+          "category_name": "Computers & Technology",
+          "node_id": "7090"
+        },
+        {
+          "category_name": "Biographies & Memoirs",
+          "node_id": "7087"
+        },
+        {
+          "category_name": "History",
+          "node_id": "7092"
+        },
+        {
+          "category_name": "Travel",
+          "node_id": "7098"
+        },
+        {
+          "category_name": "Law",
+          "node_id": "7105"
+        },
+        {
+          "category_name": "Movies & TV",
+          "node_id": "7342"
+        }
+      ]
+    },
+    {
+      "category_name": "Beachwear",
+      "node_id": "7166",
+      "children": [
+        {
+          "category_name": "Women’s Rash Guard Swimsuit",
+          "node_id": "7181"
+        },
+        {
+          "category_name": "Women‘s Beachwear sets",
+          "node_id": "7183"
+        },
+        {
+          "category_name": "Women’s One-pieces",
+          "node_id": "7171"
+        },
+        {
+          "category_name": "Women’s Bikini Sets",
+          "node_id": "7167"
+        },
+        {
+          "category_name": "Women’s Tankinis",
+          "node_id": "7169"
+        },
+        {
+          "category_name": "Women’s Cover Ups",
+          "node_id": "7177"
+        },
+        {
+          "category_name": "Women’s Beach Shorts",
+          "node_id": "7179"
+        },
+        {
+          "category_name": "Women’s Bikini Bottoms",
+          "node_id": "7175"
+        },
+        {
+          "category_name": "Curve Tankinis",
+          "node_id": "7187"
+        },
+        {
+          "category_name": "Women’s Bikini Tops",
+          "node_id": "7173"
+        },
+        {
+          "category_name": "Curve One-pieces",
+          "node_id": "7189"
+        },
+        {
+          "category_name": "Curve Cover Ups",
+          "node_id": "7195"
+        },
+        {
+          "category_name": "Curve Beachwear Bottoms",
+          "node_id": "7193"
+        },
+        {
+          "category_name": "Curve Bikini Sets",
+          "node_id": "7185"
+        },
+        {
+          "category_name": "Curve Bikini Tops",
+          "node_id": "7191"
+        }
+      ]
+    },
+    {
+      "category_name": "Food & Grocery",
+      "node_id": "7084",
+      "children": [
+        {
+          "category_name": "Breakfast Foods",
+          "node_id": "7164"
+        },
+        {
+          "category_name": "Beverages",
+          "node_id": "7139"
+        },
+        {
+          "category_name": "Food & Beverage Gifts",
+          "node_id": "7160"
+        },
+        {
+          "category_name": "Snacks & Sweets",
+          "node_id": "7158"
+        },
+        {
+          "category_name": "Produce",
+          "node_id": "7140"
+        },
+        {
+          "category_name": "Deli & Prepared Foods",
+          "node_id": "7143"
+        },
+        {
+          "category_name": "Pantry Staples",
+          "node_id": "7157"
+        },
+        {
+          "category_name": "Breads & Bakery",
+          "node_id": "7163"
+        },
+        {
+          "category_name": "Meat Substitutes",
+          "node_id": "7159"
+        },
+        {
+          "category_name": "Fresh Meal Kits",
+          "node_id": "7205"
+        },
+        {
+          "category_name": "Fresh Flowers & Plants",
+          "node_id": "7144"
+        },
+        {
+          "category_name": "Meat & Seafood",
+          "node_id": "7141"
+        },
+        {
+          "category_name": "Dairy, Eggs & Plant-Based Alternatives",
+          "node_id": "7142"
+        },
+        {
+          "category_name": "Home Brewing & Winemaking",
+          "node_id": "7161"
+        },
+        {
+          "category_name": "Baby Foods",
+          "node_id": "7162"
+        }
+      ]
+    },
+    {
+      "category_name": "Furniture",
+      "node_id": "7319",
+      "children": [
+        {
+          "category_name": "Living Room Furniture",
+          "node_id": "7320"
+        },
+        {
+          "category_name": "Bedroom Furniture",
+          "node_id": "7328"
+        },
+        {
+          "category_name": "Patio Furniture",
+          "node_id": "7332"
+        },
+        {
+          "category_name": "Kitchen & Dining Furniture",
+          "node_id": "7322"
+        },
+        {
+          "category_name": "Home Office Furniture",
+          "node_id": "7326"
+        },
+        {
+          "category_name": "Bathroom Furniture",
+          "node_id": "7324"
+        },
+        {
+          "category_name": "Kids' & Baby Furniture",
+          "node_id": "7330"
+        }
+      ]
+    }
+  ]
+}
