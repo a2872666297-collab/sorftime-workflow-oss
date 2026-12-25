@@ -41,7 +41,7 @@
     "@stryker-mutator/core": "^10.1.1",
     "@types/node": "^25.9.13",
     "acorn": "^8.19.2",
-    "dependency-cruiser": "^17.4.3",
+    "dependency-cruiser": "^18.9.1",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-security": "^4.2.1",
