@@ -286,6 +286,18 @@ npm run ci:local             # 按云端顺序把上面检查跑一遍
 
 </details>
 
+## 运行底座与边界
+
+本仓库是**面向跨境选品业务的工作流**，不是通用 Agent 框架或 Agent 运行时。内置的 Harness / Bounded Loop / State / Graph / Eval 五大机制（[`docs/可靠运行框架-五大机制.md`](docs/可靠运行框架-五大机制.md)）是业务管线自己的约束与观测：
+
+- **Harness**：`run_id` / `trace_id` 脱敏追踪、确定性审核员、分层发布闸门；
+- **Bounded Loop**：轮次 / 时长 / 成本 / Token 上限、动作白名单与连续失败熔断；
+- **State**：检查点落盘与恢复、事实溯源合并、画像来源与 TTL；
+- **Graph**：定义期校验的节点/边引擎、`maxSteps` 防死循环、等待批准与 `--resume` 续跑；
+- **Eval**：同时评结果与轨迹，区分阻断发布的回归集与不阻断的能力边界集。
+
+这些机制用于约束本仓库自己的业务流水线，不承诺运行或托管其它 Agent；完整说明与接线现状见 [`docs/可靠运行框架-五大机制.md`](docs/可靠运行框架-五大机制.md)。
+
 ## 文档地图
 
 | 想看什么 | 读哪份 |
@@ -293,6 +305,7 @@ npm run ci:local             # 按云端顺序把上面检查跑一遍
 | 每轮都要生效的铁律、判断口径、工作方式 | [`AGENTS.md`](AGENTS.md) |
 | 卖家一句话怎么进、入口怎么跑 | [`docs/入口-索引.md`](docs/入口-索引.md) |
 | 真实运行案例与数据（实测漏斗、成本、积分、验收） | [`docs/案例-蓝海选品实测.md`](docs/案例-蓝海选品实测.md) |
+| 运行底座：Harness / Bounded Loop / State / Graph / Eval 五大机制与边界 | [`docs/可靠运行框架-五大机制.md`](docs/可靠运行框架-五大机制.md) |
 | 路由：挑工作流编号 | [`docs/工作流总表.md`](docs/工作流总表.md) |
 | 把卖家的话编译成结构化请求 | [`docs/ask-schema.md`](docs/ask-schema.md) |
 | 调接口、写参数、排查问题 | [`docs/接口速查.md`](docs/接口速查.md) |
