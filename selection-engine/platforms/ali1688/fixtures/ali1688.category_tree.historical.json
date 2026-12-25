@@ -1,0 +1,5953 @@
+{
+  "doc": {
+    "category_name": "Category name.",
+    "node_id": "Category NodeID, used as input for subsequent category-scoped product/report/trend/keyword queries.",
+    "children": "Array of child categories; each element contains category_name and node_id.",
+    "children.category_name": "Category name of the child category.",
+    "children.node_id": "NodeID of the child category."
+  },
+  "data": [
+    {
+      "category_name": "运动户外",
+      "node_id": "18",
+      "children": [
+        {
+          "category_name": "山地、野营用品",
+          "node_id": "281904"
+        },
+        {
+          "category_name": "垂钓用品",
+          "node_id": "1044658"
+        },
+        {
+          "category_name": "瑜伽/健身服",
+          "node_id": "127890013"
+        },
+        {
+          "category_name": "健身器材用品",
+          "node_id": "2009"
+        },
+        {
+          "category_name": "瑜伽用品",
+          "node_id": "1044713"
+        },
+        {
+          "category_name": "按摩保健",
+          "node_id": "1608"
+        },
+        {
+          "category_name": "运动护具",
+          "node_id": "2040"
+        },
+        {
+          "category_name": "户外服装",
+          "node_id": "1048070"
+        },
+        {
+          "category_name": "户外鞋",
+          "node_id": "121900002"
+        },
+        {
+          "category_name": "户外眼镜",
+          "node_id": "122648001"
+        },
+        {
+          "category_name": "运动休闲服装",
+          "node_id": "1048069"
+        },
+        {
+          "category_name": "运动鞋",
+          "node_id": "121876002"
+        },
+        {
+          "category_name": "运动户外辅助用品",
+          "node_id": "121898001"
+        },
+        {
+          "category_name": "游泳用品",
+          "node_id": "1048023"
+        },
+        {
+          "category_name": "涉水运动用品",
+          "node_id": "1044740"
+        },
+        {
+          "category_name": "游艺设施",
+          "node_id": "1811"
+        },
+        {
+          "category_name": "场地铺设器材",
+          "node_id": "1044639"
+        },
+        {
+          "category_name": "骑行整车",
+          "node_id": "201564618"
+        },
+        {
+          "category_name": "骑行零件",
+          "node_id": "122098001"
+        },
+        {
+          "category_name": "骑行服配",
+          "node_id": "201564924"
+        },
+        {
+          "category_name": "棋牌、休闲运动",
+          "node_id": "1809"
+        },
+        {
+          "category_name": "运动、武术、球服",
+          "node_id": "1048021"
+        },
+        {
+          "category_name": "裁判、计时、计步用具",
+          "node_id": "1044780"
+        },
+        {
+          "category_name": "舞蹈、戏剧用品",
+          "node_id": "1045017"
+        },
+        {
+          "category_name": "羽毛球、网球用品",
+          "node_id": "1044819"
+        },
+        {
+          "category_name": "乒乓球用品",
+          "node_id": "1044825"
+        },
+        {
+          "category_name": "篮球用品",
+          "node_id": "1044810"
+        },
+        {
+          "category_name": "足球用品",
+          "node_id": "122226003"
+        },
+        {
+          "category_name": "排球用品",
+          "node_id": "122248001"
+        },
+        {
+          "category_name": "高尔夫用品",
+          "node_id": "2005"
+        },
+        {
+          "category_name": "台球用品",
+          "node_id": "1044642"
+        },
+        {
+          "category_name": "保龄球用品",
+          "node_id": "1044730"
+        },
+        {
+          "category_name": "棒垒球、曲棍球用品",
+          "node_id": "1044823"
+        },
+        {
+          "category_name": "橄榄球、壁球、手球",
+          "node_id": "1044824"
+        },
+        {
+          "category_name": "球类配套器材",
+          "node_id": "1044785"
+        },
+        {
+          "category_name": "其他球类用品",
+          "node_id": "1044786"
+        },
+        {
+          "category_name": "拳击、搏击运动",
+          "node_id": "201883906"
+        },
+        {
+          "category_name": "登山、攀岩、攀冰用品",
+          "node_id": "2053"
+        },
+        {
+          "category_name": "极限运动用品",
+          "node_id": "74"
+        },
+        {
+          "category_name": "冰鞋、轮滑、滑板",
+          "node_id": "1044794"
+        },
+        {
+          "category_name": "滑雪用品",
+          "node_id": "2013"
+        },
+        {
+          "category_name": "击剑、武术用品",
+          "node_id": "2027"
+        },
+        {
+          "category_name": "田径用品",
+          "node_id": "1828"
+        },
+        {
+          "category_name": "射击、射箭用品",
+          "node_id": "1821"
+        },
+        {
+          "category_name": "体操用品",
+          "node_id": "1820"
+        },
+        {
+          "category_name": "马术用品",
+          "node_id": "1818"
+        },
+        {
+          "category_name": "运动装备加工定制",
+          "node_id": "127394011"
+        },
+        {
+          "category_name": "库存体育运动产品",
+          "node_id": "10538"
+        },
+        {
+          "category_name": "库存娱乐休闲产品",
+          "node_id": "1033452"
+        },
+        {
+          "category_name": "娱乐休闲产品代理加盟",
+          "node_id": "1033450"
+        },
+        {
+          "category_name": "体育运动产品代理加盟",
+          "node_id": "1031803"
+        },
+        {
+          "category_name": "体育运动项目合作",
+          "node_id": "10539"
+        },
+        {
+          "category_name": "其他运动休闲用品",
+          "node_id": "1814"
+        },
+        {
+          "category_name": "运动服饰加工定制",
+          "node_id": "126508002"
+        }
+      ]
+    },
+    {
+      "category_name": "服饰配件",
+      "node_id": "54",
+      "children": [
+        {
+          "category_name": "帽子/头巾",
+          "node_id": "127464010"
+        },
+        {
+          "category_name": "眼镜及配件",
+          "node_id": "80"
+        },
+        {
+          "category_name": "围巾/丝巾/防晒衣",
+          "node_id": "127508004"
+        },
+        {
+          "category_name": "围巾/帽子/手套 多件套",
+          "node_id": "127496008"
+        },
+        {
+          "category_name": "手套/袖套",
+          "node_id": "127484008"
+        },
+        {
+          "category_name": "腰带/腰链/腰封",
+          "node_id": "127462007"
+        },
+        {
+          "category_name": "儿童帽子/围巾/手套/配件",
+          "node_id": "201564422"
+        },
+        {
+          "category_name": "生活口罩、耳罩",
+          "node_id": "201152912"
+        },
+        {
+          "category_name": "服装展示道具",
+          "node_id": "345"
+        },
+        {
+          "category_name": "领部配件",
+          "node_id": "127462009"
+        },
+        {
+          "category_name": "服饰配件",
+          "node_id": "1045423"
+        },
+        {
+          "category_name": "服饰配件定制",
+          "node_id": "127162001"
+        },
+        {
+          "category_name": "发饰、头饰",
+          "node_id": "1752"
+        },
+        {
+          "category_name": "儿童饰品",
+          "node_id": "201149004"
+        },
+        {
+          "category_name": "手饰",
+          "node_id": "122706003"
+        },
+        {
+          "category_name": "耳饰",
+          "node_id": "122704002"
+        },
+        {
+          "category_name": "项饰",
+          "node_id": "122322005"
+        },
+        {
+          "category_name": "饰品配件",
+          "node_id": "1753"
+        },
+        {
+          "category_name": "天然半宝晶石饰品",
+          "node_id": "201648701"
+        },
+        {
+          "category_name": "珠宝饰品",
+          "node_id": "127290004"
+        },
+        {
+          "category_name": "合成/人工珠宝玉石饰品",
+          "node_id": "201885405"
+        },
+        {
+          "category_name": "古风饰品",
+          "node_id": "201545715"
+        },
+        {
+          "category_name": "饰品挂饰",
+          "node_id": "201308926"
+        },
+        {
+          "category_name": "半成品饰品配件",
+          "node_id": "201233908"
+        },
+        {
+          "category_name": "衣饰",
+          "node_id": "122322004"
+        },
+        {
+          "category_name": "脚饰脐饰及其他饰品",
+          "node_id": "125740007"
+        },
+        {
+          "category_name": "胸饰",
+          "node_id": "201220505"
+        },
+        {
+          "category_name": "背饰",
+          "node_id": "201228407"
+        },
+        {
+          "category_name": "腰部饰品",
+          "node_id": "201221212"
+        },
+        {
+          "category_name": "穿刺饰品",
+          "node_id": "201231105"
+        },
+        {
+          "category_name": "首饰套装",
+          "node_id": "1746"
+        },
+        {
+          "category_name": "饰品展示架",
+          "node_id": "1044138"
+        },
+        {
+          "category_name": "饰品定制",
+          "node_id": "127174002"
+        },
+        {
+          "category_name": "饰品保养鉴定",
+          "node_id": "1033987"
+        },
+        {
+          "category_name": "表",
+          "node_id": "124268003"
+        },
+        {
+          "category_name": "代理加盟",
+          "node_id": "125748005"
+        },
+        {
+          "category_name": "服饰项目合作",
+          "node_id": "1034448"
+        },
+        {
+          "category_name": "佛珠/念珠",
+          "node_id": "201335221"
+        }
+      ]
+    },
+    {
+      "category_name": "收纳清洁",
+      "node_id": "201547901",
+      "children": [
+        {
+          "category_name": "收纳防尘",
+          "node_id": "1548"
+        },
+        {
+          "category_name": "家务清洁用具",
+          "node_id": "1514"
+        },
+        {
+          "category_name": "厨房整理",
+          "node_id": "10295"
+        },
+        {
+          "category_name": "整理用具",
+          "node_id": "122390004"
+        },
+        {
+          "category_name": "衣物晾晒洗护用具",
+          "node_id": "122374002"
+        },
+        {
+          "category_name": "卫浴整理用具",
+          "node_id": "1043151"
+        }
+      ]
+    },
+    {
+      "category_name": "办公文化",
+      "node_id": "67",
+      "children": [
+        {
+          "category_name": "手账",
+          "node_id": "201857705"
+        },
+        {
+          "category_name": "学习文具",
+          "node_id": "2111"
+        },
+        {
+          "category_name": "纸品本册",
+          "node_id": "10336"
+        },
+        {
+          "category_name": "装订、胶粘、桌面用品",
+          "node_id": "2113"
+        },
+        {
+          "category_name": "书写工具",
+          "node_id": "81"
+        },
+        {
+          "category_name": "美术、书法、绘图用品",
+          "node_id": "2127"
+        },
+        {
+          "category_name": "文化用品",
+          "node_id": "125064004"
+        },
+        {
+          "category_name": "办公设备",
+          "node_id": "732"
+        },
+        {
+          "category_name": "学习类电子产品",
+          "node_id": "1045523"
+        },
+        {
+          "category_name": "书籍、出版物",
+          "node_id": "1045647"
+        },
+        {
+          "category_name": "办公用纸",
+          "node_id": "2112"
+        },
+        {
+          "category_name": "办公收纳",
+          "node_id": "2122"
+        },
+        {
+          "category_name": "财务用品",
+          "node_id": "2121"
+        },
+        {
+          "category_name": "行政用品",
+          "node_id": "124904001"
+        },
+        {
+          "category_name": "展示用品",
+          "node_id": "2129"
+        },
+        {
+          "category_name": "乐器",
+          "node_id": "1805"
+        },
+        {
+          "category_name": "MIDI乐器/电脑音乐",
+          "node_id": "201646101"
+        },
+        {
+          "category_name": "耗材",
+          "node_id": "10260"
+        },
+        {
+          "category_name": "西洋乐器",
+          "node_id": "201649001"
+        },
+        {
+          "category_name": "乐器配件",
+          "node_id": "201648502"
+        },
+        {
+          "category_name": "教学模型、器材",
+          "node_id": "2117"
+        },
+        {
+          "category_name": "民族乐器",
+          "node_id": "201649201"
+        },
+        {
+          "category_name": "实验室用品",
+          "node_id": "1045707"
+        },
+        {
+          "category_name": "创意礼品",
+          "node_id": "201305307"
+        },
+        {
+          "category_name": "音像制品",
+          "node_id": "82"
+        },
+        {
+          "category_name": "商务礼品",
+          "node_id": "201229008"
+        },
+        {
+          "category_name": "工艺品",
+          "node_id": "1044181"
+        },
+        {
+          "category_name": "气氛、布置用品",
+          "node_id": "122192001"
+        },
+        {
+          "category_name": "聚会/魔术/演出用品",
+          "node_id": "201304320"
+        },
+        {
+          "category_name": "仿真园艺",
+          "node_id": "201162103"
+        },
+        {
+          "category_name": "节庆用品",
+          "node_id": "1702"
+        },
+        {
+          "category_name": "春节用品",
+          "node_id": "122198001"
+        },
+        {
+          "category_name": "圣诞用品",
+          "node_id": "122196001"
+        },
+        {
+          "category_name": "婚庆用品",
+          "node_id": "122194001"
+        },
+        {
+          "category_name": "工艺摆件",
+          "node_id": "201232601"
+        },
+        {
+          "category_name": "钥匙配饰",
+          "node_id": "125492003"
+        },
+        {
+          "category_name": "动漫/影视/明星周边",
+          "node_id": "201303011"
+        },
+        {
+          "category_name": "古董/古玩/收藏",
+          "node_id": "201345914"
+        },
+        {
+          "category_name": "工艺品配件",
+          "node_id": "201475501"
+        },
+        {
+          "category_name": "邮票/钱币/纪念币",
+          "node_id": "201333016"
+        },
+        {
+          "category_name": "祭祀/殡葬用品",
+          "node_id": "1044217"
+        },
+        {
+          "category_name": "民间工艺品",
+          "node_id": "1725"
+        },
+        {
+          "category_name": "宗教用品",
+          "node_id": "201330711"
+        }
+      ]
+    },
+    {
+      "category_name": "数码",
+      "node_id": "7",
+      "children": [
+        {
+          "category_name": "智能设备",
+          "node_id": "123754001"
+        },
+        {
+          "category_name": "AR / VR 头显设备配件",
+          "node_id": "202047604"
+        },
+        {
+          "category_name": "数码产品",
+          "node_id": "727"
+        },
+        {
+          "category_name": "数码配件",
+          "node_id": "1032228"
+        },
+        {
+          "category_name": "摄影摄像及配件",
+          "node_id": "124776003"
+        },
+        {
+          "category_name": "苹果专用配件",
+          "node_id": "1046693"
+        },
+        {
+          "category_name": "手机通讯",
+          "node_id": "728"
+        },
+        {
+          "category_name": "手机号码/套餐/增值业务",
+          "node_id": "202062910"
+        },
+        {
+          "category_name": "手机配件",
+          "node_id": "50911"
+        },
+        {
+          "category_name": "电脑整机",
+          "node_id": "730"
+        },
+        {
+          "category_name": "网络设备",
+          "node_id": "705"
+        },
+        {
+          "category_name": "电脑外设产品",
+          "node_id": "10262"
+        },
+        {
+          "category_name": "电脑硬件及配件",
+          "node_id": "731"
+        },
+        {
+          "category_name": "平板电脑配件",
+          "node_id": "1046688"
+        },
+        {
+          "category_name": "笔记本电脑配件",
+          "node_id": "729"
+        },
+        {
+          "category_name": "库存/二手电脑",
+          "node_id": "735"
+        },
+        {
+          "category_name": "手机饰品",
+          "node_id": "1044130"
+        },
+        {
+          "category_name": "电脑项目合作",
+          "node_id": "1033238"
+        },
+        {
+          "category_name": "直播设备及配件",
+          "node_id": "201626003"
+        }
+      ]
+    },
+    {
+      "category_name": "餐厨饮具",
+      "node_id": "201547801",
+      "children": [
+        {
+          "category_name": "饮水用具",
+          "node_id": "1046721"
+        },
+        {
+          "category_name": "茶具",
+          "node_id": "121548001"
+        },
+        {
+          "category_name": "酒具",
+          "node_id": "122320004"
+        },
+        {
+          "category_name": "咖啡具",
+          "node_id": "201162703"
+        },
+        {
+          "category_name": "餐具",
+          "node_id": "10287"
+        },
+        {
+          "category_name": "锅、煲",
+          "node_id": "122548001"
+        },
+        {
+          "category_name": "厨房工具",
+          "node_id": "122146001"
+        },
+        {
+          "category_name": "厨用刀剪具",
+          "node_id": "127764003"
+        },
+        {
+          "category_name": "烧烤用具",
+          "node_id": "121546006"
+        },
+        {
+          "category_name": "烘焙用具",
+          "node_id": "10297"
+        }
+      ]
+    },
+    {
+      "category_name": "家用电器",
+      "node_id": "6",
+      "children": [
+        {
+          "category_name": "厨房电器",
+          "node_id": "653"
+        },
+        {
+          "category_name": "影音电器",
+          "node_id": "1047104"
+        },
+        {
+          "category_name": "生活电器",
+          "node_id": "652"
+        },
+        {
+          "category_name": "两季电器",
+          "node_id": "1047981"
+        },
+        {
+          "category_name": "个护电器",
+          "node_id": "123610009"
+        },
+        {
+          "category_name": "家用医疗电器（器械）",
+          "node_id": "201972101"
+        },
+        {
+          "category_name": "保健电器",
+          "node_id": "1047893"
+        },
+        {
+          "category_name": "母婴电器",
+          "node_id": "201571222"
+        },
+        {
+          "category_name": "大家电",
+          "node_id": "1047393"
+        },
+        {
+          "category_name": "家电项目合作",
+          "node_id": "290306"
+        },
+        {
+          "category_name": "家用电器加工",
+          "node_id": "1031833"
+        },
+        {
+          "category_name": "智能家居系统",
+          "node_id": "125012004"
+        }
+      ]
+    },
+    {
+      "category_name": "箱包皮具",
+      "node_id": "1042954",
+      "children": [
+        {
+          "category_name": "女士包袋",
+          "node_id": "124016002"
+        },
+        {
+          "category_name": "时尚口红包",
+          "node_id": "201558112"
+        },
+        {
+          "category_name": "男士包袋",
+          "node_id": "121658001"
+        },
+        {
+          "category_name": "双肩背包",
+          "node_id": "201956604"
+        },
+        {
+          "category_name": "儿童休闲箱包",
+          "node_id": "201556615"
+        },
+        {
+          "category_name": "学生书包",
+          "node_id": "201551616"
+        },
+        {
+          "category_name": "旅行箱",
+          "node_id": "10283"
+        },
+        {
+          "category_name": "旅行包、旅行袋",
+          "node_id": "122216001"
+        },
+        {
+          "category_name": "化妆箱包",
+          "node_id": "125728001"
+        },
+        {
+          "category_name": "运动包",
+          "node_id": "201545602"
+        },
+        {
+          "category_name": "手机包",
+          "node_id": "122218002"
+        },
+        {
+          "category_name": "钱包",
+          "node_id": "122228002"
+        },
+        {
+          "category_name": "电脑包包",
+          "node_id": "201548701"
+        },
+        {
+          "category_name": "功能小包",
+          "node_id": "201997401"
+        },
+        {
+          "category_name": "军迷包具",
+          "node_id": "127406010"
+        },
+        {
+          "category_name": "数码包",
+          "node_id": "127398006"
+        },
+        {
+          "category_name": "艺术类箱包",
+          "node_id": "201548901"
+        },
+        {
+          "category_name": "箱包配件",
+          "node_id": "127278005"
+        },
+        {
+          "category_name": "其他箱",
+          "node_id": "1037344"
+        },
+        {
+          "category_name": "其他包",
+          "node_id": "1037354"
+        },
+        {
+          "category_name": "其他袋",
+          "node_id": "1037365"
+        },
+        {
+          "category_name": "定制箱包皮具",
+          "node_id": "126994084"
+        },
+        {
+          "category_name": "背包床、床中床",
+          "node_id": "201304404"
+        },
+        {
+          "category_name": "月子帽、妈咪包",
+          "node_id": "1043801"
+        }
+      ]
+    },
+    {
+      "category_name": "包装",
+      "node_id": "68",
+      "children": [
+        {
+          "category_name": "物流包装",
+          "node_id": "3168800008004"
+        },
+        {
+          "category_name": "礼品包装",
+          "node_id": "3168800006758"
+        },
+        {
+          "category_name": "智慧包装",
+          "node_id": "201925101"
+        },
+        {
+          "category_name": "胶带",
+          "node_id": "3168800008506"
+        },
+        {
+          "category_name": "食品包装",
+          "node_id": "3168800008254"
+        },
+        {
+          "category_name": "绿色环保包装",
+          "node_id": "201900010"
+        },
+        {
+          "category_name": "酒水饮料包装",
+          "node_id": "126506001"
+        },
+        {
+          "category_name": "鞋服包装",
+          "node_id": "126390002"
+        },
+        {
+          "category_name": "饰品包装",
+          "node_id": "126510002"
+        },
+        {
+          "category_name": "美妆日化包装",
+          "node_id": "3168800008960"
+        },
+        {
+          "category_name": "日用包装",
+          "node_id": "126392001"
+        },
+        {
+          "category_name": "数码家电包装",
+          "node_id": "126512001"
+        },
+        {
+          "category_name": "工业包装",
+          "node_id": "3168800009546"
+        },
+        {
+          "category_name": "塑料包装袋",
+          "node_id": "3168800002517"
+        },
+        {
+          "category_name": "塑料包装",
+          "node_id": "3168800008486"
+        },
+        {
+          "category_name": "塑料膜",
+          "node_id": "1033003"
+        },
+        {
+          "category_name": "纸类包装容器",
+          "node_id": "3168800007994"
+        },
+        {
+          "category_name": "布类包装",
+          "node_id": "3168800008877"
+        },
+        {
+          "category_name": "金属包装容器",
+          "node_id": "10366"
+        },
+        {
+          "category_name": "陶瓷包装容器",
+          "node_id": "121562002"
+        },
+        {
+          "category_name": "木质包装容器",
+          "node_id": "10368"
+        },
+        {
+          "category_name": "玻璃包装",
+          "node_id": "3168800009157"
+        },
+        {
+          "category_name": "农业包装",
+          "node_id": "201368001"
+        },
+        {
+          "category_name": "标签、标牌",
+          "node_id": "3168800008220"
+        },
+        {
+          "category_name": "托盘",
+          "node_id": "10363"
+        },
+        {
+          "category_name": "绳索、扎带",
+          "node_id": "3168800009188"
+        },
+        {
+          "category_name": "复合包装制品",
+          "node_id": "164"
+        },
+        {
+          "category_name": "包装产品代理加盟",
+          "node_id": "1031809"
+        },
+        {
+          "category_name": "复合包装材料",
+          "node_id": "1033000"
+        },
+        {
+          "category_name": "烫金、烫印材料",
+          "node_id": "85"
+        },
+        {
+          "category_name": "包装辅助物",
+          "node_id": "3168800009505"
+        },
+        {
+          "category_name": "图文印刷",
+          "node_id": "121504010"
+        },
+        {
+          "category_name": "包装印刷加工",
+          "node_id": "127134003"
+        },
+        {
+          "category_name": "包装产品定制",
+          "node_id": "127134002"
+        },
+        {
+          "category_name": "包装用纸",
+          "node_id": "10359"
+        },
+        {
+          "category_name": "文化、印刷用纸",
+          "node_id": "10358"
+        },
+        {
+          "category_name": "工业用纸",
+          "node_id": "2318"
+        },
+        {
+          "category_name": "废纸",
+          "node_id": "10240"
+        },
+        {
+          "category_name": "纸浆",
+          "node_id": "83"
+        },
+        {
+          "category_name": "其他用途纸",
+          "node_id": "10360"
+        },
+        {
+          "category_name": "其他纸业",
+          "node_id": "1033299"
+        },
+        {
+          "category_name": "纸及纸品代理加盟",
+          "node_id": "1032932"
+        },
+        {
+          "category_name": "包装项目合作",
+          "node_id": "10543"
+        },
+        {
+          "category_name": "纸及纸品项目合作",
+          "node_id": "1032933"
+        }
+      ]
+    },
+    {
+      "category_name": "汽车用品",
+      "node_id": "122916002",
+      "children": [
+        {
+          "category_name": "影音导航",
+          "node_id": "1212"
+        },
+        {
+          "category_name": "汽车内饰用品",
+          "node_id": "92"
+        },
+        {
+          "category_name": "座垫脚垫",
+          "node_id": "3307"
+        },
+        {
+          "category_name": "车载电器",
+          "node_id": "3312"
+        },
+        {
+          "category_name": "汽车内饰改装",
+          "node_id": "201888805"
+        },
+        {
+          "category_name": "外饰/改装/配件",
+          "node_id": "3308"
+        },
+        {
+          "category_name": "安全/应急/自驾",
+          "node_id": "3311"
+        },
+        {
+          "category_name": "美容养护",
+          "node_id": "79"
+        },
+        {
+          "category_name": "整车",
+          "node_id": "201355911"
+        },
+        {
+          "category_name": "汽车配件",
+          "node_id": "124014003"
+        },
+        {
+          "category_name": "车身及附件",
+          "node_id": "10104"
+        },
+        {
+          "category_name": "电动车",
+          "node_id": "1231"
+        },
+        {
+          "category_name": "摩托车配附件",
+          "node_id": "3304"
+        },
+        {
+          "category_name": "车灯",
+          "node_id": "10108"
+        }
+      ]
+    },
+    {
+      "category_name": "童装",
+      "node_id": "311",
+      "children": [
+        {
+          "category_name": "校园服装",
+          "node_id": "202030801"
+        },
+        {
+          "category_name": "儿童运动/户外服",
+          "node_id": "127420011"
+        },
+        {
+          "category_name": "婴幼儿寝居/服饰",
+          "node_id": "122380006"
+        },
+        {
+          "category_name": "连身衣、爬服",
+          "node_id": "1037003"
+        },
+        {
+          "category_name": "童T恤",
+          "node_id": "1037012"
+        },
+        {
+          "category_name": "儿童POLO衫",
+          "node_id": "201554412"
+        },
+        {
+          "category_name": "童衬衫",
+          "node_id": "1037011"
+        },
+        {
+          "category_name": "童打底衫",
+          "node_id": "127430004"
+        },
+        {
+          "category_name": "童打底裤",
+          "node_id": "127430003"
+        },
+        {
+          "category_name": "童套装",
+          "node_id": "1037192"
+        },
+        {
+          "category_name": "童卫衣",
+          "node_id": "1042840"
+        },
+        {
+          "category_name": "童外套/夹克/大衣",
+          "node_id": "201551614"
+        },
+        {
+          "category_name": "童牛仔服",
+          "node_id": "201387101"
+        },
+        {
+          "category_name": "童裙",
+          "node_id": "201546613"
+        },
+        {
+          "category_name": "童裤",
+          "node_id": "1037004"
+        },
+        {
+          "category_name": "童家居服",
+          "node_id": "201552907"
+        },
+        {
+          "category_name": "亲子装",
+          "node_id": "1037039"
+        },
+        {
+          "category_name": "儿童袜",
+          "node_id": "1043351"
+        },
+        {
+          "category_name": "儿童内衣内裤",
+          "node_id": "127496001"
+        },
+        {
+          "category_name": "婴儿礼盒",
+          "node_id": "122698004"
+        },
+        {
+          "category_name": "童背心/吊带衫",
+          "node_id": "1048174"
+        },
+        {
+          "category_name": "童毛衣",
+          "node_id": "1037010"
+        },
+        {
+          "category_name": "童针织衫",
+          "node_id": "1037009"
+        },
+        {
+          "category_name": "童羽绒服/羽绒内胆",
+          "node_id": "201552814"
+        },
+        {
+          "category_name": "童棉袄/棉服",
+          "node_id": "1037006"
+        },
+        {
+          "category_name": "童马甲",
+          "node_id": "1042841"
+        },
+        {
+          "category_name": "童装杂款包",
+          "node_id": "127164001"
+        },
+        {
+          "category_name": "儿童裙（停用）",
+          "node_id": "1037005"
+        },
+        {
+          "category_name": "儿童外套/夹克/大衣（停用）",
+          "node_id": "1037648"
+        },
+        {
+          "category_name": "儿童家居服（停用）",
+          "node_id": "1042754"
+        },
+        {
+          "category_name": "童皮衣（停用）",
+          "node_id": "124196006"
+        },
+        {
+          "category_name": "儿童羽绒服/羽绒内胆（停用）",
+          "node_id": "1037008"
+        },
+        {
+          "category_name": "童旗袍/唐装/民族服装（停用",
+          "node_id": "122086002"
+        },
+        {
+          "category_name": "童旗袍/唐装/民族服装",
+          "node_id": "201545714"
+        },
+        {
+          "category_name": "童装加工定制",
+          "node_id": "202057212"
+        }
+      ]
+    },
+    {
+      "category_name": "内衣",
+      "node_id": "312",
+      "children": [
+        {
+          "category_name": "背心、裹胸、抹胸、冰丝袖套",
+          "node_id": "122478003"
+        },
+        {
+          "category_name": "女士内裤",
+          "node_id": "122450001"
+        },
+        {
+          "category_name": "男士内裤",
+          "node_id": "201835213"
+        },
+        {
+          "category_name": "丝袜/打底袜",
+          "node_id": "201909602"
+        },
+        {
+          "category_name": "袜子",
+          "node_id": "1043349"
+        },
+        {
+          "category_name": "文胸",
+          "node_id": "124188007"
+        },
+        {
+          "category_name": "睡衣、家居服、睡袍、浴袍",
+          "node_id": "122500001"
+        },
+        {
+          "category_name": "塑身内衣",
+          "node_id": "122484001"
+        },
+        {
+          "category_name": "轻薄材质内衣",
+          "node_id": "122450002"
+        },
+        {
+          "category_name": "性感内衣",
+          "node_id": "202202601"
+        },
+        {
+          "category_name": "内衣礼盒装/套装",
+          "node_id": "202057216"
+        },
+        {
+          "category_name": "胸垫、胸贴、肩带、吊袜带",
+          "node_id": "122528003"
+        },
+        {
+          "category_name": "秋衣秋裤",
+          "node_id": "202053009"
+        },
+        {
+          "category_name": "保暖内衣",
+          "node_id": "122558002"
+        },
+        {
+          "category_name": "其他内衣",
+          "node_id": "1031904"
+        },
+        {
+          "category_name": "内衣加工定制",
+          "node_id": "202053806"
+        }
+      ]
+    },
+    {
+      "category_name": "玩具",
+      "node_id": "1813",
+      "children": [
+        {
+          "category_name": "运动、休闲、传统玩具",
+          "node_id": "1045520"
+        },
+        {
+          "category_name": "益智、科教玩具",
+          "node_id": "181309"
+        },
+        {
+          "category_name": "公仔、玩偶、娃娃",
+          "node_id": "122988002"
+        },
+        {
+          "category_name": "电动/遥控玩具",
+          "node_id": "122962001"
+        },
+        {
+          "category_name": "模型玩具",
+          "node_id": "181302"
+        },
+        {
+          "category_name": "儿童音乐玩具",
+          "node_id": "201565322"
+        },
+        {
+          "category_name": "童车、背带",
+          "node_id": "122962004"
+        },
+        {
+          "category_name": "婴儿玩具",
+          "node_id": "122984013"
+        },
+        {
+          "category_name": "新奇特玩具",
+          "node_id": "122990003"
+        },
+        {
+          "category_name": "过家家玩具",
+          "node_id": "122962011"
+        },
+        {
+          "category_name": "电子/发光玩具",
+          "node_id": "124022002"
+        },
+        {
+          "category_name": "娃娃及娃娃配件",
+          "node_id": "201160102"
+        },
+        {
+          "category_name": "积木拼插类玩具",
+          "node_id": "127002083"
+        },
+        {
+          "category_name": "充气玩具",
+          "node_id": "1048131"
+        },
+        {
+          "category_name": "其他类玩具",
+          "node_id": "1045593"
+        },
+        {
+          "category_name": "毛绒/布艺公仔玩具",
+          "node_id": "201161304"
+        },
+        {
+          "category_name": "玩具加工定制",
+          "node_id": "126482002"
+        },
+        {
+          "category_name": "库存玩具",
+          "node_id": "181312"
+        },
+        {
+          "category_name": "玩具配件",
+          "node_id": "1043076"
+        },
+        {
+          "category_name": "玩具代理加盟",
+          "node_id": "1031795"
+        },
+        {
+          "category_name": "正版动漫形象",
+          "node_id": "124736019"
+        },
+        {
+          "category_name": "玩具项目合作",
+          "node_id": "1031836"
+        }
+      ]
+    },
+    {
+      "category_name": "女装",
+      "node_id": "10166",
+      "children": [
+        {
+          "category_name": "连衣裙",
+          "node_id": "1031910"
+        },
+        {
+          "category_name": "半身裙",
+          "node_id": "1031912"
+        },
+        {
+          "category_name": "女式衬衫",
+          "node_id": "1031918"
+        },
+        {
+          "category_name": "时尚休闲套装",
+          "node_id": "1048256"
+        },
+        {
+          "category_name": "女式职业套装",
+          "node_id": "201548801"
+        },
+        {
+          "category_name": "女士连体裤/衣",
+          "node_id": "201325101"
+        },
+        {
+          "category_name": "蕾丝衫、雪纺衫",
+          "node_id": "1048182"
+        },
+        {
+          "category_name": "女式T恤",
+          "node_id": "1031919"
+        },
+        {
+          "category_name": "女士POLO衫",
+          "node_id": "201322301"
+        },
+        {
+          "category_name": "女式卫衣、绒衫",
+          "node_id": "1037021"
+        },
+        {
+          "category_name": "女式毛衣",
+          "node_id": "125746001"
+        },
+        {
+          "category_name": "女士打底",
+          "node_id": "201723506"
+        },
+        {
+          "category_name": "女式针织衫",
+          "node_id": "127386001"
+        },
+        {
+          "category_name": "女式防晒衣、防晒服",
+          "node_id": "201195601"
+        },
+        {
+          "category_name": "小西装",
+          "node_id": "1037020"
+        },
+        {
+          "category_name": "女士牛仔外套",
+          "node_id": "201560705"
+        },
+        {
+          "category_name": "女式马甲",
+          "node_id": "1036617"
+        },
+        {
+          "category_name": "小背心/吊带/抹胸",
+          "node_id": "1031920"
+        },
+        {
+          "category_name": "女式夹克/棒球服",
+          "node_id": "125750002"
+        },
+        {
+          "category_name": "女式毛呢外套",
+          "node_id": "125420001"
+        },
+        {
+          "category_name": "女式羊绒外套",
+          "node_id": "202057812"
+        },
+        {
+          "category_name": "女式风衣",
+          "node_id": "319"
+        },
+        {
+          "category_name": "女式羽绒服",
+          "node_id": "127360010"
+        },
+        {
+          "category_name": "女式棉衣",
+          "node_id": "127420001"
+        },
+        {
+          "category_name": "女式皮衣",
+          "node_id": "1037019"
+        },
+        {
+          "category_name": "其他短外套",
+          "node_id": "1031917"
+        },
+        {
+          "category_name": "皮草",
+          "node_id": "304"
+        },
+        {
+          "category_name": "女式休闲裤",
+          "node_id": "125748001"
+        },
+        {
+          "category_name": "女士短裤",
+          "node_id": "201585902"
+        },
+        {
+          "category_name": "女士卫裤",
+          "node_id": "201547109"
+        },
+        {
+          "category_name": "女式牛仔裤",
+          "node_id": "1031869"
+        },
+        {
+          "category_name": "女式打底裤",
+          "node_id": "127380008"
+        },
+        {
+          "category_name": "汉服",
+          "node_id": "202041302"
+        },
+        {
+          "category_name": "洛丽塔Lolita",
+          "node_id": "202050901"
+        },
+        {
+          "category_name": "二次元动漫服装/配件",
+          "node_id": "201217707"
+        },
+        {
+          "category_name": "大码女装",
+          "node_id": "127372010"
+        },
+        {
+          "category_name": "中老年女装",
+          "node_id": "202025703"
+        },
+        {
+          "category_name": "婚纱/礼服/旗袍",
+          "node_id": "125740002"
+        },
+        {
+          "category_name": "国际民族服装",
+          "node_id": "201158403"
+        },
+        {
+          "category_name": "女式唐装",
+          "node_id": "202050801"
+        },
+        {
+          "category_name": "JK制服",
+          "node_id": "201548301"
+        },
+        {
+          "category_name": "工作/工装制服",
+          "node_id": "201548401"
+        },
+        {
+          "category_name": "舞台表演服",
+          "node_id": "201548501"
+        },
+        {
+          "category_name": "情侣服装",
+          "node_id": "201548601"
+        },
+        {
+          "category_name": "女装杂款",
+          "node_id": "125750001"
+        },
+        {
+          "category_name": "服装项目合作",
+          "node_id": "290303"
+        },
+        {
+          "category_name": "孕妇装",
+          "node_id": "122196004"
+        },
+        {
+          "category_name": "禅茶服/禅舞服",
+          "node_id": "201159103"
+        },
+        {
+          "category_name": "少数民族服饰",
+          "node_id": "202052806"
+        },
+        {
+          "category_name": "女装加工定制",
+          "node_id": "202056910"
+        }
+      ]
+    },
+    {
+      "category_name": "家装建材",
+      "node_id": "13",
+      "children": [
+        {
+          "category_name": "卧室家具",
+          "node_id": "122930001"
+        },
+        {
+          "category_name": "客厅家具",
+          "node_id": "1043661"
+        },
+        {
+          "category_name": "餐厅家具",
+          "node_id": "123610020"
+        },
+        {
+          "category_name": "成套家具",
+          "node_id": "201345303"
+        },
+        {
+          "category_name": "商业、办公家具",
+          "node_id": "1045579"
+        },
+        {
+          "category_name": "简易家具",
+          "node_id": "122512002"
+        },
+        {
+          "category_name": "休闲、户外家具",
+          "node_id": "122796003"
+        },
+        {
+          "category_name": "儿童家具",
+          "node_id": "122794001"
+        },
+        {
+          "category_name": "定制家具",
+          "node_id": "122380009"
+        },
+        {
+          "category_name": "其他类型家具",
+          "node_id": "1038132"
+        },
+        {
+          "category_name": "书房家具",
+          "node_id": "123608022"
+        },
+        {
+          "category_name": "卫浴洁具",
+          "node_id": "122384004"
+        },
+        {
+          "category_name": "水暖五金",
+          "node_id": "1032416"
+        },
+        {
+          "category_name": "厨卫五金",
+          "node_id": "122374009"
+        },
+        {
+          "category_name": "门窗五金",
+          "node_id": "1032415"
+        },
+        {
+          "category_name": "锁具",
+          "node_id": "3010"
+        },
+        {
+          "category_name": "家具五金、配件",
+          "node_id": "1346"
+        },
+        {
+          "category_name": "装修及工程",
+          "node_id": "201135601"
+        },
+        {
+          "category_name": "景观工程",
+          "node_id": "1046737"
+        },
+        {
+          "category_name": "瓷砖",
+          "node_id": "10405"
+        },
+        {
+          "category_name": "地板",
+          "node_id": "10428"
+        },
+        {
+          "category_name": "背景墙",
+          "node_id": "1038128"
+        },
+        {
+          "category_name": "门、窗",
+          "node_id": "10440"
+        },
+        {
+          "category_name": "建筑用粘合剂",
+          "node_id": "1348"
+        },
+        {
+          "category_name": "木质材料",
+          "node_id": "10422"
+        },
+        {
+          "category_name": "装饰线板",
+          "node_id": "1349"
+        },
+        {
+          "category_name": "功能材料",
+          "node_id": "1038387"
+        },
+        {
+          "category_name": "吊顶材料",
+          "node_id": "1314"
+        },
+        {
+          "category_name": "顶篷材料",
+          "node_id": "1037965"
+        },
+        {
+          "category_name": "梯类",
+          "node_id": "1351"
+        },
+        {
+          "category_name": "管件",
+          "node_id": "10438"
+        },
+        {
+          "category_name": "管道系统",
+          "node_id": "1350"
+        },
+        {
+          "category_name": "其他家装建材",
+          "node_id": "31"
+        },
+        {
+          "category_name": "石材石料",
+          "node_id": "10375"
+        },
+        {
+          "category_name": "建筑项目合作",
+          "node_id": "290313"
+        }
+      ]
+    },
+    {
+      "category_name": "家纺家饰",
+      "node_id": "96",
+      "children": [
+        {
+          "category_name": "毛巾、面巾",
+          "node_id": "127926017"
+        },
+        {
+          "category_name": "居家布艺",
+          "node_id": "127894012"
+        },
+        {
+          "category_name": "套件类",
+          "node_id": "10132"
+        },
+        {
+          "category_name": "地毯地垫",
+          "node_id": "127900016"
+        },
+        {
+          "category_name": "窗帘门帘及配件",
+          "node_id": "124264009"
+        },
+        {
+          "category_name": "创意摆件",
+          "node_id": "127888009"
+        },
+        {
+          "category_name": "装饰画、挂画",
+          "node_id": "127926016"
+        },
+        {
+          "category_name": "壁饰",
+          "node_id": "1043469"
+        },
+        {
+          "category_name": "家居软饰加工定制",
+          "node_id": "127146002"
+        },
+        {
+          "category_name": "窗帘加工定制",
+          "node_id": "127186001"
+        },
+        {
+          "category_name": "贴饰",
+          "node_id": "1704"
+        },
+        {
+          "category_name": "装饰框架",
+          "node_id": "1906"
+        },
+        {
+          "category_name": "家居用品项目合作",
+          "node_id": "290315"
+        },
+        {
+          "category_name": "钟",
+          "node_id": "124282001"
+        },
+        {
+          "category_name": "功能毛巾",
+          "node_id": "127900015"
+        },
+        {
+          "category_name": "一次性巾类",
+          "node_id": "201148907"
+        },
+        {
+          "category_name": "浴巾、浴袍、浴裙、沙滩巾",
+          "node_id": "127874019"
+        },
+        {
+          "category_name": "创意类毛巾",
+          "node_id": "127864016"
+        },
+        {
+          "category_name": "中巾",
+          "node_id": "122254002"
+        },
+        {
+          "category_name": "毛巾、巾类加工定制",
+          "node_id": "127160002"
+        },
+        {
+          "category_name": "毯类",
+          "node_id": "127870016"
+        },
+        {
+          "category_name": "床上用品加工定制",
+          "node_id": "127142003"
+        },
+        {
+          "category_name": "被芯类",
+          "node_id": "123084001"
+        },
+        {
+          "category_name": "枕芯类",
+          "node_id": "123086001"
+        },
+        {
+          "category_name": "夏凉品类",
+          "node_id": "123084002"
+        },
+        {
+          "category_name": "床垫床褥",
+          "node_id": "123088001"
+        },
+        {
+          "category_name": "其他床上用品",
+          "node_id": "10138"
+        },
+        {
+          "category_name": "婚庆家纺",
+          "node_id": "121192034"
+        },
+        {
+          "category_name": "婴童家纺",
+          "node_id": "121188018"
+        },
+        {
+          "category_name": "酒店布草",
+          "node_id": "121186015"
+        }
+      ]
+    },
+    {
+      "category_name": "鞋靴",
+      "node_id": "1038378",
+      "children": [
+        {
+          "category_name": "女鞋",
+          "node_id": "125372002"
+        },
+        {
+          "category_name": "男鞋",
+          "node_id": "126506004"
+        },
+        {
+          "category_name": "童鞋、婴儿鞋",
+          "node_id": "125386001"
+        },
+        {
+          "category_name": "家居鞋",
+          "node_id": "125312003"
+        },
+        {
+          "category_name": "鞋材",
+          "node_id": "201301601"
+        },
+        {
+          "category_name": "鞋配件",
+          "node_id": "125730003"
+        }
+      ]
+    },
+    {
+      "category_name": "五金工具",
+      "node_id": "59",
+      "children": [
+        {
+          "category_name": "电动工具",
+          "node_id": "3168800001361"
+        },
+        {
+          "category_name": "园林五金工具",
+          "node_id": "3168800002760"
+        },
+        {
+          "category_name": "通用五金配件",
+          "node_id": "3168800003374"
+        },
+        {
+          "category_name": "磨具、磨料",
+          "node_id": "3168800002756"
+        },
+        {
+          "category_name": "组合工具",
+          "node_id": "3168800002601"
+        },
+        {
+          "category_name": "仓储设备",
+          "node_id": "3168800002757"
+        },
+        {
+          "category_name": "钳类工具",
+          "node_id": "3168800002751"
+        },
+        {
+          "category_name": "钳工工具",
+          "node_id": "201921406"
+        },
+        {
+          "category_name": "电焊、切割设备",
+          "node_id": "3168800001503"
+        },
+        {
+          "category_name": "运输搬运设备",
+          "node_id": "3168800001492"
+        },
+        {
+          "category_name": "手动扳手",
+          "node_id": "3168800002758"
+        },
+        {
+          "category_name": "工具耗材",
+          "node_id": "3168800002752"
+        },
+        {
+          "category_name": "刀",
+          "node_id": "3168800002761"
+        },
+        {
+          "category_name": "手动螺丝刀",
+          "node_id": "3168800002759"
+        },
+        {
+          "category_name": "索具",
+          "node_id": "3168800002764"
+        },
+        {
+          "category_name": "洗车工具",
+          "node_id": "3168800006066"
+        },
+        {
+          "category_name": "手动工具",
+          "node_id": "202154415"
+        },
+        {
+          "category_name": "锉、刨",
+          "node_id": "202150523"
+        },
+        {
+          "category_name": "农用工具",
+          "node_id": "3168800010813"
+        },
+        {
+          "category_name": "其他钳工工具",
+          "node_id": "10351"
+        },
+        {
+          "category_name": "管道工具",
+          "node_id": "3168800012003"
+        },
+        {
+          "category_name": "量仪",
+          "node_id": "3168800010922"
+        },
+        {
+          "category_name": "量具",
+          "node_id": "3168800002319"
+        },
+        {
+          "category_name": "工程测绘仪器",
+          "node_id": "3168800009398"
+        },
+        {
+          "category_name": "机加工刀具",
+          "node_id": "3168800002762"
+        },
+        {
+          "category_name": "适老工具",
+          "node_id": "202145469"
+        },
+        {
+          "category_name": "工具刷",
+          "node_id": "3168800005626"
+        },
+        {
+          "category_name": "日用五金",
+          "node_id": "3168800011258"
+        },
+        {
+          "category_name": "打气筒",
+          "node_id": "1032399"
+        },
+        {
+          "category_name": "脚轮",
+          "node_id": "3168800008443"
+        },
+        {
+          "category_name": "气动工具",
+          "node_id": "3168800002765"
+        },
+        {
+          "category_name": "维护工具",
+          "node_id": "3168800005640"
+        },
+        {
+          "category_name": "维修设备",
+          "node_id": "3168800012136"
+        },
+        {
+          "category_name": "液压工具",
+          "node_id": "3168800011185"
+        },
+        {
+          "category_name": "焊接、切割器材与配件",
+          "node_id": "3168800009418"
+        },
+        {
+          "category_name": "焊接消耗品与材料",
+          "node_id": "3168800002763"
+        },
+        {
+          "category_name": "电子焊接工具",
+          "node_id": "201924501"
+        },
+        {
+          "category_name": "匠作工具",
+          "node_id": "3168800009343"
+        },
+        {
+          "category_name": "手工锯及配件",
+          "node_id": "3168800009888"
+        },
+        {
+          "category_name": "剪刀",
+          "node_id": "3168800010935"
+        },
+        {
+          "category_name": "工具箱包",
+          "node_id": "3168800008294"
+        },
+        {
+          "category_name": "工具柜",
+          "node_id": "3168800012066"
+        },
+        {
+          "category_name": "防爆工具",
+          "node_id": "3168800011859"
+        },
+        {
+          "category_name": "工艺礼品五金",
+          "node_id": "1036015"
+        },
+        {
+          "category_name": "办公文教五金",
+          "node_id": "1036014"
+        },
+        {
+          "category_name": "服饰箱包五金",
+          "node_id": "1036013"
+        },
+        {
+          "category_name": "船用五金配件",
+          "node_id": "3168800012218"
+        },
+        {
+          "category_name": "其他五金",
+          "node_id": "3168800009905"
+        },
+        {
+          "category_name": "3D打印机",
+          "node_id": "1048205"
+        },
+        {
+          "category_name": "五金工具代理加盟",
+          "node_id": "1035440"
+        },
+        {
+          "category_name": "库存五金、工具",
+          "node_id": "1035442"
+        },
+        {
+          "category_name": "五金工具项目合作",
+          "node_id": "1035441"
+        },
+        {
+          "category_name": "钳工工作台",
+          "node_id": "201921901"
+        },
+        {
+          "category_name": "作业平台",
+          "node_id": "201912704"
+        },
+        {
+          "category_name": "刃具",
+          "node_id": "202146541"
+        },
+        {
+          "category_name": "阀门",
+          "node_id": "3168800001539"
+        },
+        {
+          "category_name": "泵",
+          "node_id": "3168800001067"
+        },
+        {
+          "category_name": "传动件",
+          "node_id": "3168800001829"
+        },
+        {
+          "category_name": "工业输送带?",
+          "node_id": "3168800010304"
+        },
+        {
+          "category_name": "过滤耗材",
+          "node_id": "3168800007422"
+        },
+        {
+          "category_name": "轴承及附属件",
+          "node_id": "3168800000723"
+        },
+        {
+          "category_name": "弹簧",
+          "node_id": "3168800010540"
+        },
+        {
+          "category_name": "紧固件、连接件",
+          "node_id": "3168800000193"
+        },
+        {
+          "category_name": "密封件",
+          "node_id": "3168800009554"
+        },
+        {
+          "category_name": "气动元件",
+          "node_id": "3168800002685"
+        },
+        {
+          "category_name": "减速机、变速机",
+          "node_id": "10356"
+        },
+        {
+          "category_name": "制动器",
+          "node_id": "1460"
+        },
+        {
+          "category_name": "工业管道及配件",
+          "node_id": "3168800011594"
+        },
+        {
+          "category_name": "机床附件",
+          "node_id": "3168800009900"
+        },
+        {
+          "category_name": "机械五金加工",
+          "node_id": "3168800010071"
+        },
+        {
+          "category_name": "塑料加工",
+          "node_id": "1034024"
+        },
+        {
+          "category_name": "模具",
+          "node_id": "3168800012230"
+        },
+        {
+          "category_name": "模具标准件",
+          "node_id": "3168800005524"
+        },
+        {
+          "category_name": "模型、手板",
+          "node_id": "3168800002623"
+        },
+        {
+          "category_name": "离合器",
+          "node_id": "1046868"
+        }
+      ]
+    },
+    {
+      "category_name": "美容护肤",
+      "node_id": "97",
+      "children": [
+        {
+          "category_name": "面部护理",
+          "node_id": "1042634"
+        },
+        {
+          "category_name": "面膜、面膜粉",
+          "node_id": "201308710"
+        },
+        {
+          "category_name": "面部精华",
+          "node_id": "201308310"
+        },
+        {
+          "category_name": "眼部护理",
+          "node_id": "201303117"
+        },
+        {
+          "category_name": "外用液体敷料（医疗器械）",
+          "node_id": "201962701"
+        },
+        {
+          "category_name": "唇部护理",
+          "node_id": "1043498"
+        },
+        {
+          "category_name": "精油芳疗",
+          "node_id": "201309707"
+        },
+        {
+          "category_name": "专业线护肤",
+          "node_id": "123650003"
+        },
+        {
+          "category_name": "男士护肤",
+          "node_id": "121702001"
+        },
+        {
+          "category_name": "面部彩妆",
+          "node_id": "82101"
+        },
+        {
+          "category_name": "唇部彩妆",
+          "node_id": "201304705"
+        },
+        {
+          "category_name": "眼部彩妆",
+          "node_id": "201307604"
+        },
+        {
+          "category_name": "身体彩绘",
+          "node_id": "202138094"
+        },
+        {
+          "category_name": "香水",
+          "node_id": "201303115"
+        },
+        {
+          "category_name": "美妆工具",
+          "node_id": "1043171"
+        },
+        {
+          "category_name": "美容仪器",
+          "node_id": "201307015"
+        },
+        {
+          "category_name": "纹绣用品",
+          "node_id": "202027801"
+        },
+        {
+          "category_name": "美甲产品",
+          "node_id": "1043162"
+        },
+        {
+          "category_name": "美妆日化加工",
+          "node_id": "125070013"
+        },
+        {
+          "category_name": "美容代理加盟",
+          "node_id": "1042950"
+        }
+      ]
+    },
+    {
+      "category_name": "宠物园艺",
+      "node_id": "122916001",
+      "children": [
+        {
+          "category_name": "猫狗用品",
+          "node_id": "121828001"
+        },
+        {
+          "category_name": "宠物活体",
+          "node_id": "121792003"
+        },
+        {
+          "category_name": "宠物服饰、配饰",
+          "node_id": "201305503"
+        },
+        {
+          "category_name": "猫/狗美容清洁用品",
+          "node_id": "121850001"
+        },
+        {
+          "category_name": "宠物医药",
+          "node_id": "125270017"
+        },
+        {
+          "category_name": "宠物保健品",
+          "node_id": "125278008"
+        },
+        {
+          "category_name": "水族世界",
+          "node_id": "121786003"
+        },
+        {
+          "category_name": "小宠及用品",
+          "node_id": "121814002"
+        },
+        {
+          "category_name": "猫/狗主粮",
+          "node_id": "202055518"
+        },
+        {
+          "category_name": "猫/狗零食",
+          "node_id": "202055517"
+        },
+        {
+          "category_name": "宠物智能设备",
+          "node_id": "201232602"
+        },
+        {
+          "category_name": "其他宠物用品",
+          "node_id": "121776006"
+        },
+        {
+          "category_name": "园林植物",
+          "node_id": "124"
+        },
+        {
+          "category_name": "种子、种苗及种球",
+          "node_id": "125484002"
+        },
+        {
+          "category_name": "花盆、花瓶",
+          "node_id": "125496001"
+        },
+        {
+          "category_name": "盆栽、盆景",
+          "node_id": "125492001"
+        },
+        {
+          "category_name": "花卉",
+          "node_id": "125492002"
+        },
+        {
+          "category_name": "园林资材",
+          "node_id": "125"
+        },
+        {
+          "category_name": "林业及园林业副产品",
+          "node_id": "1045486"
+        }
+      ]
+    },
+    {
+      "category_name": "居家日用品",
+      "node_id": "15",
+      "children": [
+        {
+          "category_name": "居家日用",
+          "node_id": "1556"
+        },
+        {
+          "category_name": "酒店用品",
+          "node_id": "1045268"
+        },
+        {
+          "category_name": "秤",
+          "node_id": "124284003"
+        },
+        {
+          "category_name": "打火机及烟具",
+          "node_id": "124272009"
+        },
+        {
+          "category_name": "挡风、遮阳、防雨工具",
+          "node_id": "124016003"
+        },
+        {
+          "category_name": "保暖贴/怀炉/保暖用品",
+          "node_id": "201664803"
+        },
+        {
+          "category_name": "USB新奇特",
+          "node_id": "1045059"
+        }
+      ]
+    },
+    {
+      "category_name": "男装",
+      "node_id": "10165",
+      "children": [
+        {
+          "category_name": "男式T恤",
+          "node_id": "315"
+        },
+        {
+          "category_name": "男式打底衫",
+          "node_id": "202178300"
+        },
+        {
+          "category_name": "男式Polo衫",
+          "node_id": "122232007"
+        },
+        {
+          "category_name": "男式衬衫",
+          "node_id": "314"
+        },
+        {
+          "category_name": "男式毛衫",
+          "node_id": "123650006"
+        },
+        {
+          "category_name": "广告衫",
+          "node_id": "127420010"
+        },
+        {
+          "category_name": "情侣装/情侣服",
+          "node_id": "127442001"
+        },
+        {
+          "category_name": "男式马甲",
+          "node_id": "123682003"
+        },
+        {
+          "category_name": "男式防晒衣、皮肤衣",
+          "node_id": "127422009"
+        },
+        {
+          "category_name": "男式休闲运动套装",
+          "node_id": "122238007"
+        },
+        {
+          "category_name": "男式背心",
+          "node_id": "122196008"
+        },
+        {
+          "category_name": "男式夹克",
+          "node_id": "317"
+        },
+        {
+          "category_name": "男式皮衣",
+          "node_id": "123694002"
+        },
+        {
+          "category_name": "男式西装",
+          "node_id": "123694001"
+        },
+        {
+          "category_name": "男式卫衣",
+          "node_id": "1036995"
+        },
+        {
+          "category_name": "男式西裤",
+          "node_id": "1031889"
+        },
+        {
+          "category_name": "男式风衣",
+          "node_id": "1031897"
+        },
+        {
+          "category_name": "男式大衣",
+          "node_id": "122194006"
+        },
+        {
+          "category_name": "男式羽绒服",
+          "node_id": "1034163"
+        },
+        {
+          "category_name": "男式棉服",
+          "node_id": "1031892"
+        },
+        {
+          "category_name": "动漫二次元服装",
+          "node_id": "201546513"
+        },
+        {
+          "category_name": "男式民族服装",
+          "node_id": "201378222"
+        },
+        {
+          "category_name": "中山装、唐装、民族服装",
+          "node_id": "1042833"
+        },
+        {
+          "category_name": "男式牛仔裤",
+          "node_id": "1031888"
+        },
+        {
+          "category_name": "男式休闲裤",
+          "node_id": "1031890"
+        },
+        {
+          "category_name": "男式短裤",
+          "node_id": "201561908"
+        },
+        {
+          "category_name": "男装杂款包",
+          "node_id": "127160001"
+        },
+        {
+          "category_name": "中老年男装",
+          "node_id": "201473006"
+        },
+        {
+          "category_name": "男式沙滩裤",
+          "node_id": "1036996"
+        },
+        {
+          "category_name": "男式棒球服",
+          "node_id": "123688001"
+        },
+        {
+          "category_name": "男式加绒裤",
+          "node_id": "201559512"
+        },
+        {
+          "category_name": "男式羽绒裤",
+          "node_id": "123698001"
+        },
+        {
+          "category_name": "男式皮裤",
+          "node_id": "127446001"
+        },
+        {
+          "category_name": "男式棉裤",
+          "node_id": "127444001"
+        },
+        {
+          "category_name": "大码男装",
+          "node_id": "201470102"
+        },
+        {
+          "category_name": "男式卫裤",
+          "node_id": "201465302"
+        },
+        {
+          "category_name": "工装、制服",
+          "node_id": "124450001"
+        },
+        {
+          "category_name": "男装加工定制",
+          "node_id": "202056512"
+        }
+      ]
+    },
+    {
+      "category_name": "灯饰照明",
+      "node_id": "58",
+      "children": [
+        {
+          "category_name": "灯具灯饰",
+          "node_id": "10220"
+        },
+        {
+          "category_name": "台灯夜灯",
+          "node_id": "1330"
+        },
+        {
+          "category_name": "无主灯照明",
+          "node_id": "201903201"
+        },
+        {
+          "category_name": "室外照明灯具",
+          "node_id": "10217"
+        },
+        {
+          "category_name": "商业照明",
+          "node_id": "201270263"
+        },
+        {
+          "category_name": "LED灯串",
+          "node_id": "201303723"
+        },
+        {
+          "category_name": "照明电筒",
+          "node_id": "124268005"
+        },
+        {
+          "category_name": "独立光源",
+          "node_id": "121192010"
+        },
+        {
+          "category_name": "气体放电灯",
+          "node_id": "527"
+        },
+        {
+          "category_name": "专门用途灯具",
+          "node_id": "1034964"
+        },
+        {
+          "category_name": "指示灯具",
+          "node_id": "1034967"
+        },
+        {
+          "category_name": "LED广告标识",
+          "node_id": "123618004"
+        },
+        {
+          "category_name": "LED显示屏",
+          "node_id": "123612008"
+        },
+        {
+          "category_name": "冷光源",
+          "node_id": "1035087"
+        },
+        {
+          "category_name": "灯具配附件",
+          "node_id": "10227"
+        },
+        {
+          "category_name": "电光源材料",
+          "node_id": "1035250"
+        },
+        {
+          "category_name": "LED原料与辅料",
+          "node_id": "123620004"
+        },
+        {
+          "category_name": "LED外延及芯片",
+          "node_id": "123616005"
+        },
+        {
+          "category_name": "LED封装器件",
+          "node_id": "123610013"
+        },
+        {
+          "category_name": "LED照明模组",
+          "node_id": "123616020"
+        },
+        {
+          "category_name": "LED驱动与控制",
+          "node_id": "123616010"
+        },
+        {
+          "category_name": "LED背光源",
+          "node_id": "123608008"
+        },
+        {
+          "category_name": "LED生产及检测设备",
+          "node_id": "123620013"
+        },
+        {
+          "category_name": "白炽灯",
+          "node_id": "10219"
+        },
+        {
+          "category_name": "OLED",
+          "node_id": "123612012"
+        },
+        {
+          "category_name": "其他LED",
+          "node_id": "122250002"
+        },
+        {
+          "category_name": "LED配套服务",
+          "node_id": "123616014"
+        },
+        {
+          "category_name": "其他照明工业",
+          "node_id": "1034962"
+        },
+        {
+          "category_name": "照明器材项目合作",
+          "node_id": "1034981"
+        },
+        {
+          "category_name": "库存照明器材",
+          "node_id": "1034980"
+        }
+      ]
+    },
+    {
+      "category_name": "个护家清",
+      "node_id": "130822220",
+      "children": [
+        {
+          "category_name": "衣物清洁护理",
+          "node_id": "122196011"
+        },
+        {
+          "category_name": "成人/女性护理",
+          "node_id": "201231505"
+        },
+        {
+          "category_name": "假发",
+          "node_id": "122338008"
+        },
+        {
+          "category_name": "美发产品",
+          "node_id": "10313"
+        },
+        {
+          "category_name": "身体清洁",
+          "node_id": "1043058"
+        },
+        {
+          "category_name": "口腔清洁护理",
+          "node_id": "122268004"
+        },
+        {
+          "category_name": "厨卫清洁剂",
+          "node_id": "122212003"
+        },
+        {
+          "category_name": "家居清洁护理",
+          "node_id": "122262003"
+        },
+        {
+          "category_name": "纸品湿巾",
+          "node_id": "1513"
+        },
+        {
+          "category_name": "除臭芳香用品",
+          "node_id": "122194007"
+        },
+        {
+          "category_name": "消毒抑菌用品",
+          "node_id": "201303409"
+        },
+        {
+          "category_name": "个护家清加工",
+          "node_id": "201304234"
+        },
+        {
+          "category_name": "男性护理",
+          "node_id": "201358608"
+        },
+        {
+          "category_name": "驱虫防蚊灭鼠杀虫用品",
+          "node_id": "201548001"
+        },
+        {
+          "category_name": "地板清洁护理",
+          "node_id": "122278002"
+        },
+        {
+          "category_name": "身体护理",
+          "node_id": "126182004"
+        }
+      ]
+    },
+    {
+      "category_name": "机械设备",
+      "node_id": "65",
+      "children": [
+        {
+          "category_name": "塑料机械",
+          "node_id": "3168800012099"
+        },
+        {
+          "category_name": "无人机",
+          "node_id": "3168800004969"
+        },
+        {
+          "category_name": "石油设备",
+          "node_id": "10417"
+        },
+        {
+          "category_name": "包装设备",
+          "node_id": "3168800005560"
+        },
+        {
+          "category_name": "包装成型机械",
+          "node_id": "87"
+        },
+        {
+          "category_name": "印刷设备",
+          "node_id": "3403"
+        },
+        {
+          "category_name": "农业机械",
+          "node_id": "3168800006006"
+        },
+        {
+          "category_name": "食品、饮料加工及餐饮行业设备",
+          "node_id": "3168800002750"
+        },
+        {
+          "category_name": "污水处理设备",
+          "node_id": "3168800004338"
+        },
+        {
+          "category_name": "节能设备",
+          "node_id": "1415"
+        },
+        {
+          "category_name": "空气净化设备",
+          "node_id": "3168800004670"
+        },
+        {
+          "category_name": "消音降噪设备",
+          "node_id": "1102"
+        },
+        {
+          "category_name": "纺织设备和器材",
+          "node_id": "10062"
+        },
+        {
+          "category_name": "皮革加工设备",
+          "node_id": "1031718"
+        },
+        {
+          "category_name": "纸加工机械",
+          "node_id": "10370"
+        },
+        {
+          "category_name": "制鞋机械",
+          "node_id": "10179"
+        },
+        {
+          "category_name": "造纸设备及配件",
+          "node_id": "162"
+        },
+        {
+          "category_name": "服装机械设备",
+          "node_id": "3168800010223"
+        },
+        {
+          "category_name": "木工机械",
+          "node_id": "1431"
+        },
+        {
+          "category_name": "工艺礼品加工设备",
+          "node_id": "1735"
+        },
+        {
+          "category_name": "陶瓷生产加工机械",
+          "node_id": "10412"
+        },
+        {
+          "category_name": "电脑产品制造设备",
+          "node_id": "10269"
+        },
+        {
+          "category_name": "家电制造设备",
+          "node_id": "632"
+        },
+        {
+          "category_name": "玩具加工设备",
+          "node_id": "181314"
+        },
+        {
+          "category_name": "其他行业专用设备",
+          "node_id": "10348"
+        },
+        {
+          "category_name": "过滤设备",
+          "node_id": "3168800005871"
+        },
+        {
+          "category_name": "风机、排风设备",
+          "node_id": "3168800002232"
+        },
+        {
+          "category_name": "压缩设备",
+          "node_id": "1423"
+        },
+        {
+          "category_name": "压缩设备配件",
+          "node_id": "1040928"
+        },
+        {
+          "category_name": "内燃机",
+          "node_id": "3168800013136"
+        },
+        {
+          "category_name": "焊接辅机",
+          "node_id": "121494014"
+        },
+        {
+          "category_name": "工程机械、建筑机械",
+          "node_id": "3168800001710"
+        },
+        {
+          "category_name": "开采、选矿设备",
+          "node_id": "915"
+        },
+        {
+          "category_name": "冶炼设备",
+          "node_id": "914"
+        },
+        {
+          "category_name": "金属成型设备",
+          "node_id": "10524"
+        },
+        {
+          "category_name": "电子产品制造设备",
+          "node_id": "3168800010341"
+        },
+        {
+          "category_name": "商业专用设备",
+          "node_id": "3168800004796"
+        },
+        {
+          "category_name": "金融专用设备",
+          "node_id": "510"
+        },
+        {
+          "category_name": "酒店设备",
+          "node_id": "1458"
+        },
+        {
+          "category_name": "换热、制冷空调设备",
+          "node_id": "3168800006816"
+        },
+        {
+          "category_name": "锅、炉及配件",
+          "node_id": "3168800012313"
+        },
+        {
+          "category_name": "车间设备",
+          "node_id": "1459"
+        },
+        {
+          "category_name": "建材生产加工机械",
+          "node_id": "1352"
+        },
+        {
+          "category_name": "铸造及热处理设备",
+          "node_id": "924"
+        },
+        {
+          "category_name": "制冷设备",
+          "node_id": "3168800012250"
+        },
+        {
+          "category_name": "橡胶机械",
+          "node_id": "10410"
+        },
+        {
+          "category_name": "输送设备",
+          "node_id": "3168800009987"
+        },
+        {
+          "category_name": "矿业装卸设备",
+          "node_id": "1032538"
+        },
+        {
+          "category_name": "矿业输送设备",
+          "node_id": "1032539"
+        },
+        {
+          "category_name": "矿山施工设备",
+          "node_id": "922"
+        },
+        {
+          "category_name": "库存化工设备",
+          "node_id": "1034563"
+        },
+        {
+          "category_name": "结晶设备",
+          "node_id": "841"
+        },
+        {
+          "category_name": "混合设备",
+          "node_id": "3168800012073"
+        },
+        {
+          "category_name": "化工实验设备",
+          "node_id": "1031665"
+        },
+        {
+          "category_name": "化工设备配件",
+          "node_id": "1031659"
+        },
+        {
+          "category_name": "化工设备代理加盟",
+          "node_id": "1034564"
+        },
+        {
+          "category_name": "化工成型设备",
+          "node_id": "1031662"
+        },
+        {
+          "category_name": "化工成套设备",
+          "node_id": "1031660"
+        },
+        {
+          "category_name": "干燥设备",
+          "node_id": "3168800010633"
+        },
+        {
+          "category_name": "粉碎设备",
+          "node_id": "3168800010551"
+        },
+        {
+          "category_name": "分离设备",
+          "node_id": "1031670"
+        },
+        {
+          "category_name": "反应设备",
+          "node_id": "10415"
+        },
+        {
+          "category_name": "地矿勘测设备",
+          "node_id": "921"
+        },
+        {
+          "category_name": "传质设备",
+          "node_id": "10413"
+        },
+        {
+          "category_name": "传热设备",
+          "node_id": "1031668"
+        },
+        {
+          "category_name": "储运设备",
+          "node_id": "10414"
+        },
+        {
+          "category_name": "玻璃机械",
+          "node_id": "10411"
+        },
+        {
+          "category_name": "库存设备及工业用品",
+          "node_id": "1449"
+        },
+        {
+          "category_name": "工业制品代理加盟",
+          "node_id": "1031798"
+        },
+        {
+          "category_name": "生产线",
+          "node_id": "201356551"
+        },
+        {
+          "category_name": "整熨洗涤设备",
+          "node_id": "1041693"
+        },
+        {
+          "category_name": "光学加工机械",
+          "node_id": "161"
+        },
+        {
+          "category_name": "液压系统",
+          "node_id": "3168800002755"
+        },
+        {
+          "category_name": "液压机械",
+          "node_id": "123924008"
+        },
+        {
+          "category_name": "食品储运设备",
+          "node_id": "227"
+        },
+        {
+          "category_name": "铆接设备",
+          "node_id": "121190004"
+        },
+        {
+          "category_name": "机械项目合作",
+          "node_id": "290314"
+        },
+        {
+          "category_name": "原水处理设备",
+          "node_id": "3168800004339"
+        },
+        {
+          "category_name": "材料加工设备",
+          "node_id": "201958503"
+        },
+        {
+          "category_name": "激光加工设备",
+          "node_id": "3168800007509"
+        },
+        {
+          "category_name": "起重装卸设备",
+          "node_id": "3168800005625"
+        },
+        {
+          "category_name": "涂装设备",
+          "node_id": "3168800011953"
+        }
+      ]
+    },
+    {
+      "category_name": "电工电气",
+      "node_id": "5",
+      "children": [
+        {
+          "category_name": "开关",
+          "node_id": "3168800002629"
+        },
+        {
+          "category_name": "插座",
+          "node_id": "3168800002210"
+        },
+        {
+          "category_name": "插头",
+          "node_id": "3168800001699"
+        },
+        {
+          "category_name": "电池",
+          "node_id": "3168800001451"
+        },
+        {
+          "category_name": "充电器",
+          "node_id": "3168800002727"
+        },
+        {
+          "category_name": "充电桩",
+          "node_id": "3168800004578"
+        },
+        {
+          "category_name": "电源",
+          "node_id": "3168800002769"
+        },
+        {
+          "category_name": "低压电器",
+          "node_id": "3168800000461"
+        },
+        {
+          "category_name": "高压电器",
+          "node_id": "525"
+        },
+        {
+          "category_name": "电动机",
+          "node_id": "3168800005962"
+        },
+        {
+          "category_name": "发电机、发电机组",
+          "node_id": "1008"
+        },
+        {
+          "category_name": "配电输电设备",
+          "node_id": "526"
+        },
+        {
+          "category_name": "电线、电缆",
+          "node_id": "3168800002891"
+        },
+        {
+          "category_name": "电热设备",
+          "node_id": "3168800011401"
+        },
+        {
+          "category_name": "变阻器",
+          "node_id": "201228337"
+        },
+        {
+          "category_name": "电磁铁",
+          "node_id": "201227527"
+        },
+        {
+          "category_name": "阀用电磁铁（新）",
+          "node_id": "201223340"
+        },
+        {
+          "category_name": "工控系统及装备",
+          "node_id": "504"
+        },
+        {
+          "category_name": "电工电器成套设备",
+          "node_id": "530"
+        },
+        {
+          "category_name": "库存电工电气产品",
+          "node_id": "515"
+        },
+        {
+          "category_name": "电工电气产品代理加盟",
+          "node_id": "1031797"
+        },
+        {
+          "category_name": "绝缘材料",
+          "node_id": "1324"
+        },
+        {
+          "category_name": "变压器",
+          "node_id": "1048230"
+        },
+        {
+          "category_name": "电工电气辅材",
+          "node_id": "125064006"
+        },
+        {
+          "category_name": "中高压电力产品",
+          "node_id": "125278011"
+        },
+        {
+          "category_name": "工业机器人",
+          "node_id": "125276006"
+        },
+        {
+          "category_name": "电力金具",
+          "node_id": "127764004"
+        },
+        {
+          "category_name": "变送器",
+          "node_id": "1036196"
+        },
+        {
+          "category_name": "变频器",
+          "node_id": "127880002"
+        },
+        {
+          "category_name": "电气控制方案",
+          "node_id": "124960005"
+        },
+        {
+          "category_name": "电工电气项目合作",
+          "node_id": "290305"
+        },
+        {
+          "category_name": "主令电器",
+          "node_id": "201605802"
+        },
+        {
+          "category_name": "通信线缆",
+          "node_id": "50918"
+        }
+      ]
+    },
+    {
+      "category_name": "纺织皮革",
+      "node_id": "4",
+      "children": [
+        {
+          "category_name": "面料加工定制",
+          "node_id": "127420003"
+        },
+        {
+          "category_name": "辅料加工定制",
+          "node_id": "127406002"
+        },
+        {
+          "category_name": "纺织原材料加工定制",
+          "node_id": "127422002"
+        },
+        {
+          "category_name": "纱线",
+          "node_id": "3168800009221"
+        },
+        {
+          "category_name": "坯布",
+          "node_id": "10127"
+        },
+        {
+          "category_name": "针织面料",
+          "node_id": "3168800002459"
+        },
+        {
+          "category_name": "棉类面料",
+          "node_id": "3168800001685"
+        },
+        {
+          "category_name": "麻类面料",
+          "node_id": "412"
+        },
+        {
+          "category_name": "化纤面料",
+          "node_id": "3168800001659"
+        },
+        {
+          "category_name": "毛纺面料",
+          "node_id": "410"
+        },
+        {
+          "category_name": "混纺、交织类面料",
+          "node_id": "424"
+        },
+        {
+          "category_name": "丝绸面料",
+          "node_id": "411"
+        },
+        {
+          "category_name": "绣花布",
+          "node_id": "430"
+        },
+        {
+          "category_name": "复合面料",
+          "node_id": "429"
+        },
+        {
+          "category_name": "功能性面料",
+          "node_id": "422"
+        },
+        {
+          "category_name": "色织、提花布",
+          "node_id": "1046659"
+        },
+        {
+          "category_name": "印花、扎染布",
+          "node_id": "10131"
+        },
+        {
+          "category_name": "无纺布",
+          "node_id": "1031700"
+        },
+        {
+          "category_name": "毛毡",
+          "node_id": "3168800006470"
+        },
+        {
+          "category_name": "窗帘面料",
+          "node_id": "121494017"
+        },
+        {
+          "category_name": "纺织辅料",
+          "node_id": "3168800002427"
+        },
+        {
+          "category_name": "皮革",
+          "node_id": "1031715"
+        },
+        {
+          "category_name": "天然纺织原料",
+          "node_id": "415"
+        },
+        {
+          "category_name": "化学纤维",
+          "node_id": "41508"
+        },
+        {
+          "category_name": "纺织废料",
+          "node_id": "10237"
+        },
+        {
+          "category_name": "皮革废料",
+          "node_id": "10238"
+        },
+        {
+          "category_name": "库存纺织品",
+          "node_id": "417"
+        },
+        {
+          "category_name": "库存皮革及制品",
+          "node_id": "10155"
+        },
+        {
+          "category_name": "纺织、皮革制品代理加盟",
+          "node_id": "1031793"
+        },
+        {
+          "category_name": "后整理工艺",
+          "node_id": "3168800006368"
+        },
+        {
+          "category_name": "DIY手工材料",
+          "node_id": "3168800006781"
+        },
+        {
+          "category_name": "纺织皮革相关项目合作",
+          "node_id": "290304"
+        }
+      ]
+    },
+    {
+      "category_name": "安全防护",
+      "node_id": "70",
+      "children": [
+        {
+          "category_name": "安防监控设备",
+          "node_id": "3168800003418"
+        },
+        {
+          "category_name": "监控传输设备",
+          "node_id": "1041269"
+        },
+        {
+          "category_name": "监控记录设备",
+          "node_id": "1041272"
+        },
+        {
+          "category_name": "防盗报警设备",
+          "node_id": "3002"
+        },
+        {
+          "category_name": "楼宇对讲设备",
+          "node_id": "3020"
+        },
+        {
+          "category_name": "门禁考勤器材及系统",
+          "node_id": "1336"
+        },
+        {
+          "category_name": "智能卡",
+          "node_id": "3017"
+        },
+        {
+          "category_name": "消防设备",
+          "node_id": "90"
+        },
+        {
+          "category_name": "安全标识",
+          "node_id": "3168800003664"
+        },
+        {
+          "category_name": "交通安全设施",
+          "node_id": "3168800008824"
+        },
+        {
+          "category_name": "防护栏",
+          "node_id": "3168800008978"
+        },
+        {
+          "category_name": "交通控制管理设备",
+          "node_id": "1041282"
+        },
+        {
+          "category_name": "交通检测设备",
+          "node_id": "1041396"
+        },
+        {
+          "category_name": "安全防护产品项目合作",
+          "node_id": "10541"
+        },
+        {
+          "category_name": "智能交通",
+          "node_id": "1041393"
+        },
+        {
+          "category_name": "家居智能",
+          "node_id": "3168800012450"
+        },
+        {
+          "category_name": "安全检查设备",
+          "node_id": "3001"
+        },
+        {
+          "category_name": "防爆器材",
+          "node_id": "201373126"
+        },
+        {
+          "category_name": "生物识别技术设备",
+          "node_id": "1041385"
+        },
+        {
+          "category_name": "防雷电设备",
+          "node_id": "1041377"
+        },
+        {
+          "category_name": "信息安全产品",
+          "node_id": "1041366"
+        },
+        {
+          "category_name": "自然灾害防护",
+          "node_id": "201330406"
+        },
+        {
+          "category_name": "防身护具",
+          "node_id": "3003"
+        },
+        {
+          "category_name": "救生器材",
+          "node_id": "201373319"
+        },
+        {
+          "category_name": "库存、二手安防产品",
+          "node_id": "1041364"
+        },
+        {
+          "category_name": "其他安全防护设备",
+          "node_id": "3016"
+        },
+        {
+          "category_name": "报警器",
+          "node_id": "124160001"
+        },
+        {
+          "category_name": "工业及商用清洁",
+          "node_id": "3168800003290"
+        },
+        {
+          "category_name": "工业加湿器",
+          "node_id": "3168800005377"
+        },
+        {
+          "category_name": "室内安全检测",
+          "node_id": "126510005"
+        },
+        {
+          "category_name": "气体检测仪",
+          "node_id": "1033898"
+        },
+        {
+          "category_name": "头部防护",
+          "node_id": "124160004"
+        },
+        {
+          "category_name": "呼吸防护",
+          "node_id": "3168800002732"
+        },
+        {
+          "category_name": "面部防护",
+          "node_id": "124022010"
+        },
+        {
+          "category_name": "身体防护",
+          "node_id": "3168800003608"
+        },
+        {
+          "category_name": "洗眼器",
+          "node_id": "1036658"
+        },
+        {
+          "category_name": "软梯、逃生梯",
+          "node_id": "1033207"
+        },
+        {
+          "category_name": "其他作业保护",
+          "node_id": "1033206"
+        },
+        {
+          "category_name": "手部防护",
+          "node_id": "3168800002473"
+        },
+        {
+          "category_name": "眼部防护",
+          "node_id": "124154004"
+        },
+        {
+          "category_name": "足部防护",
+          "node_id": "3168800003057"
+        },
+        {
+          "category_name": "听力防护",
+          "node_id": "124190002"
+        },
+        {
+          "category_name": "坠落防护",
+          "node_id": "3168800005473"
+        },
+        {
+          "category_name": "安全网",
+          "node_id": "3168800011383"
+        },
+        {
+          "category_name": "防静电产品",
+          "node_id": "3019"
+        }
+      ]
+    },
+    {
+      "category_name": "橡塑",
+      "node_id": "55",
+      "children": [
+        {
+          "category_name": "通用塑料",
+          "node_id": "3168800011474"
+        },
+        {
+          "category_name": "工程塑料",
+          "node_id": "3168800011362"
+        },
+        {
+          "category_name": "特种塑料",
+          "node_id": "1034589"
+        },
+        {
+          "category_name": "塑料合金",
+          "node_id": "1048138"
+        },
+        {
+          "category_name": "天然橡胶",
+          "node_id": "10396"
+        },
+        {
+          "category_name": "合成橡胶",
+          "node_id": "1031644"
+        },
+        {
+          "category_name": "热塑性弹性体",
+          "node_id": "1034596"
+        },
+        {
+          "category_name": "再生塑料",
+          "node_id": "1031640"
+        },
+        {
+          "category_name": "废塑料",
+          "node_id": "1042605"
+        },
+        {
+          "category_name": "母料",
+          "node_id": "1044095"
+        },
+        {
+          "category_name": "塑料薄膜",
+          "node_id": "10388"
+        },
+        {
+          "category_name": "塑料板(卷)",
+          "node_id": "3168800010837"
+        },
+        {
+          "category_name": "塑料片",
+          "node_id": "1045948"
+        },
+        {
+          "category_name": "塑料管",
+          "node_id": "3168800008876"
+        },
+        {
+          "category_name": "塑料棒、塑料条",
+          "node_id": "201493901"
+        },
+        {
+          "category_name": "橡胶管",
+          "node_id": "3168800010936"
+        },
+        {
+          "category_name": "橡塑水带",
+          "node_id": "201159803"
+        },
+        {
+          "category_name": "泡沫塑料",
+          "node_id": "201157906"
+        },
+        {
+          "category_name": "3D打印线材",
+          "node_id": "201156305"
+        },
+        {
+          "category_name": "塑料异型材",
+          "node_id": "1045968"
+        },
+        {
+          "category_name": "塑料篷布",
+          "node_id": "1046084"
+        },
+        {
+          "category_name": "塑料焊条",
+          "node_id": "1036888"
+        },
+        {
+          "category_name": "塑料网",
+          "node_id": "201160805"
+        },
+        {
+          "category_name": "塑料丝、塑料绳",
+          "node_id": "1037133"
+        },
+        {
+          "category_name": "汽车用塑胶制品",
+          "node_id": "1046279"
+        },
+        {
+          "category_name": "工农业用塑料制品",
+          "node_id": "10392"
+        },
+        {
+          "category_name": "医用塑胶制品",
+          "node_id": "1031655"
+        },
+        {
+          "category_name": "其他塑料制品",
+          "node_id": "10393"
+        },
+        {
+          "category_name": "橡胶板",
+          "node_id": "1046105"
+        },
+        {
+          "category_name": "橡胶棒",
+          "node_id": "1037254"
+        },
+        {
+          "category_name": "橡胶带",
+          "node_id": "1046165"
+        },
+        {
+          "category_name": "橡胶密封制品",
+          "node_id": "3168800010790"
+        },
+        {
+          "category_name": "轮胎",
+          "node_id": "10113"
+        },
+        {
+          "category_name": "橡胶气囊",
+          "node_id": "1046156"
+        },
+        {
+          "category_name": "橡胶片",
+          "node_id": "1034595"
+        },
+        {
+          "category_name": "塑胶容器",
+          "node_id": "1040298"
+        },
+        {
+          "category_name": "工业用橡胶制品",
+          "node_id": "3168800010887"
+        },
+        {
+          "category_name": "电子用塑胶制品",
+          "node_id": "1047322"
+        },
+        {
+          "category_name": "农业用橡胶制品",
+          "node_id": "10397"
+        },
+        {
+          "category_name": "塑胶零件、配件",
+          "node_id": "3168800010903"
+        },
+        {
+          "category_name": "有机玻璃制品（亚克力）",
+          "node_id": "3168800010812"
+        },
+        {
+          "category_name": "生活日用橡胶制品",
+          "node_id": "3168800010870"
+        },
+        {
+          "category_name": "文教用橡胶制品",
+          "node_id": "10398"
+        },
+        {
+          "category_name": "其他橡胶制品",
+          "node_id": "10399"
+        },
+        {
+          "category_name": "改性塑料",
+          "node_id": "3168800007595"
+        },
+        {
+          "category_name": "其他橡塑",
+          "node_id": "1034556"
+        }
+      ]
+    },
+    {
+      "category_name": "食品酒水",
+      "node_id": "2",
+      "children": [
+        {
+          "category_name": "茶叶",
+          "node_id": "10041"
+        },
+        {
+          "category_name": "传统滋补品",
+          "node_id": "1048224"
+        },
+        {
+          "category_name": "药食同源",
+          "node_id": "201164002"
+        },
+        {
+          "category_name": "咖啡",
+          "node_id": "201330404"
+        },
+        {
+          "category_name": "果干蜜饯",
+          "node_id": "124744016"
+        },
+        {
+          "category_name": "坚果炒货",
+          "node_id": "124734016"
+        },
+        {
+          "category_name": "糕点点心",
+          "node_id": "124736016"
+        },
+        {
+          "category_name": "饼干膨化",
+          "node_id": "124734017"
+        },
+        {
+          "category_name": "糖果",
+          "node_id": "124746011"
+        },
+        {
+          "category_name": "巧克力",
+          "node_id": "1032906"
+        },
+        {
+          "category_name": "肉类零食",
+          "node_id": "124742009"
+        },
+        {
+          "category_name": "水产零食",
+          "node_id": "124742010"
+        },
+        {
+          "category_name": "即食豆制品",
+          "node_id": "124742011"
+        },
+        {
+          "category_name": "果冻布丁",
+          "node_id": "124734018"
+        },
+        {
+          "category_name": "固态乳制品",
+          "node_id": "124744009"
+        },
+        {
+          "category_name": "酒类",
+          "node_id": "10071"
+        },
+        {
+          "category_name": "水、饮料",
+          "node_id": "10077"
+        },
+        {
+          "category_name": "冲调饮品",
+          "node_id": "201164102"
+        },
+        {
+          "category_name": "液体乳",
+          "node_id": "1047204"
+        },
+        {
+          "category_name": "冷饮",
+          "node_id": "1032068"
+        },
+        {
+          "category_name": "蜂产品",
+          "node_id": "124734006"
+        },
+        {
+          "category_name": "普通膳食营养补充剂",
+          "node_id": "124740001"
+        },
+        {
+          "category_name": "特殊用途膳食营养补充剂",
+          "node_id": "201275639"
+        },
+        {
+          "category_name": "保健食品",
+          "node_id": "1048285"
+        },
+        {
+          "category_name": "婴幼儿辅食",
+          "node_id": "124742005"
+        },
+        {
+          "category_name": "婴幼儿零食",
+          "node_id": "124734007"
+        },
+        {
+          "category_name": "婴幼儿配方粉",
+          "node_id": "124746009"
+        },
+        {
+          "category_name": "成人奶粉",
+          "node_id": "124740008"
+        },
+        {
+          "category_name": "其他休闲食品",
+          "node_id": "1032905"
+        },
+        {
+          "category_name": "食品饮料代理加盟",
+          "node_id": "1031791"
+        },
+        {
+          "category_name": "食品饮料项目合作",
+          "node_id": "290302"
+        }
+      ]
+    },
+    {
+      "category_name": "电子元器件",
+      "node_id": "57",
+      "children": [
+        {
+          "category_name": "PCBA/模块",
+          "node_id": "3168800007337"
+        },
+        {
+          "category_name": "电路板/线路板",
+          "node_id": "3168800009988"
+        },
+        {
+          "category_name": "传感器",
+          "node_id": "3168800009666"
+        },
+        {
+          "category_name": "音频器件",
+          "node_id": "3168800007867"
+        },
+        {
+          "category_name": "电阻器",
+          "node_id": "3168800007606"
+        },
+        {
+          "category_name": "电子材料/零部件",
+          "node_id": "3168800008340"
+        },
+        {
+          "category_name": "电感器",
+          "node_id": "3168800007921"
+        },
+        {
+          "category_name": "屏显器件",
+          "node_id": "3168800007615"
+        },
+        {
+          "category_name": "集成电路（IC）",
+          "node_id": "3168800001107"
+        },
+        {
+          "category_name": "连接器",
+          "node_id": "3168800002021"
+        },
+        {
+          "category_name": "电路保护",
+          "node_id": "3168800007612"
+        },
+        {
+          "category_name": "继电器(电子)",
+          "node_id": "3168800008232"
+        },
+        {
+          "category_name": "光电子器件",
+          "node_id": "3168800007607"
+        },
+        {
+          "category_name": "二极管",
+          "node_id": "3168800007605"
+        },
+        {
+          "category_name": "嵌入式系统开发工具",
+          "node_id": "3168800010521"
+        },
+        {
+          "category_name": "电容器",
+          "node_id": "3168800007604"
+        },
+        {
+          "category_name": "开关元件",
+          "node_id": "3168800010276"
+        },
+        {
+          "category_name": "物联网IOT",
+          "node_id": "3168800003647"
+        },
+        {
+          "category_name": "滤波器",
+          "node_id": "3168800002771"
+        },
+        {
+          "category_name": "频率元件",
+          "node_id": "3168800002785"
+        },
+        {
+          "category_name": "工业通讯",
+          "node_id": "3168800003876"
+        },
+        {
+          "category_name": "物联网IOT",
+          "node_id": "3168800003647"
+        },
+        {
+          "category_name": "对讲通信",
+          "node_id": "3168800004483"
+        },
+        {
+          "category_name": "天线",
+          "node_id": "3168800010616"
+        },
+        {
+          "category_name": "接续设备",
+          "node_id": "3168800010376"
+        },
+        {
+          "category_name": "布线产品",
+          "node_id": "3168800009861"
+        },
+        {
+          "category_name": "电源模块",
+          "node_id": "3168800006805"
+        },
+        {
+          "category_name": "传输、交换设备",
+          "node_id": "3168800010522"
+        },
+        {
+          "category_name": "整流器",
+          "node_id": "3168800007609"
+        },
+        {
+          "category_name": "晶体管",
+          "node_id": "3168800007608"
+        },
+        {
+          "category_name": "场效应晶体管（FET）",
+          "node_id": "3168800008195"
+        },
+        {
+          "category_name": "晶闸管(可控硅)",
+          "node_id": "3168800007610"
+        },
+        {
+          "category_name": "声讯系统",
+          "node_id": "50905"
+        },
+        {
+          "category_name": "GPS系统",
+          "node_id": "50910"
+        },
+        {
+          "category_name": "库存电子元器件、材料",
+          "node_id": "1034825"
+        },
+        {
+          "category_name": "电子项目合作",
+          "node_id": "1034824"
+        },
+        {
+          "category_name": "电子代理加盟",
+          "node_id": "1034826"
+        }
+      ]
+    },
+    {
+      "category_name": "仪器仪表",
+      "node_id": "10208",
+      "children": [
+        {
+          "category_name": "气象仪器",
+          "node_id": "1033858"
+        },
+        {
+          "category_name": "色谱仪",
+          "node_id": "1033897"
+        },
+        {
+          "category_name": "橡塑专用仪器仪表",
+          "node_id": "1036229"
+        },
+        {
+          "category_name": "试验箱及气候环境设备",
+          "node_id": "1036179"
+        },
+        {
+          "category_name": "压力仪表",
+          "node_id": "1032397"
+        },
+        {
+          "category_name": "生命科学仪器",
+          "node_id": "1036185"
+        },
+        {
+          "category_name": "流量仪表",
+          "node_id": "3168800002560"
+        },
+        {
+          "category_name": "机械量仪表",
+          "node_id": "1032394"
+        },
+        {
+          "category_name": "实验仪器装置",
+          "node_id": "1032383"
+        },
+        {
+          "category_name": "计量标准器具",
+          "node_id": "1032371"
+        },
+        {
+          "category_name": "物位仪表",
+          "node_id": "1032395"
+        },
+        {
+          "category_name": "显示仪表",
+          "node_id": "1032393"
+        },
+        {
+          "category_name": "环境检测仪器",
+          "node_id": "1036206"
+        },
+        {
+          "category_name": "记录仪",
+          "node_id": "1033814"
+        },
+        {
+          "category_name": "计数器",
+          "node_id": "1033815"
+        },
+        {
+          "category_name": "工业计时器",
+          "node_id": "1033816"
+        },
+        {
+          "category_name": "试验机",
+          "node_id": "10210"
+        },
+        {
+          "category_name": "分析仪器",
+          "node_id": "10211"
+        },
+        {
+          "category_name": "无损检测仪器",
+          "node_id": "1033877"
+        },
+        {
+          "category_name": "电子测量仪器",
+          "node_id": "1032382"
+        },
+        {
+          "category_name": "仪器仪表配附件",
+          "node_id": "1032380"
+        },
+        {
+          "category_name": "库存仪器仪表",
+          "node_id": "1036656"
+        },
+        {
+          "category_name": "包装测试设备",
+          "node_id": "1036167"
+        },
+        {
+          "category_name": "仪器仪表代理加盟",
+          "node_id": "1036548"
+        },
+        {
+          "category_name": "其他仪器仪表",
+          "node_id": "10215"
+        },
+        {
+          "category_name": "自动化仪器设备",
+          "node_id": "121486001"
+        },
+        {
+          "category_name": "温湿度仪表",
+          "node_id": "3168800010571"
+        },
+        {
+          "category_name": "光学仪器",
+          "node_id": "3168800010106"
+        },
+        {
+          "category_name": "专用仪器仪表",
+          "node_id": "10214"
+        },
+        {
+          "category_name": "汽摩检测设备",
+          "node_id": "91"
+        },
+        {
+          "category_name": "衡器",
+          "node_id": "1032372"
+        },
+        {
+          "category_name": "电工仪器仪表",
+          "node_id": "3168800009933"
+        }
+      ]
+    },
+    {
+      "category_name": "成人用品",
+      "node_id": "130823000",
+      "children": [
+        {
+          "category_name": "计生用品",
+          "node_id": "123862005"
+        },
+        {
+          "category_name": "情趣用品",
+          "node_id": "126144003"
+        },
+        {
+          "category_name": "男用器具",
+          "node_id": "126150002"
+        },
+        {
+          "category_name": "女用器具",
+          "node_id": "126178001"
+        }
+      ]
+    },
+    {
+      "category_name": "化工",
+      "node_id": "8",
+      "children": [
+        {
+          "category_name": "化工中间体",
+          "node_id": "844"
+        },
+        {
+          "category_name": "煤焦化产品",
+          "node_id": "843"
+        },
+        {
+          "category_name": "过氧化物",
+          "node_id": "842"
+        },
+        {
+          "category_name": "单质",
+          "node_id": "80205"
+        },
+        {
+          "category_name": "工业气体",
+          "node_id": "80206"
+        },
+        {
+          "category_name": "氧化物",
+          "node_id": "80204"
+        },
+        {
+          "category_name": "无机酸",
+          "node_id": "80201"
+        },
+        {
+          "category_name": "无机碱",
+          "node_id": "80202"
+        },
+        {
+          "category_name": "无机盐",
+          "node_id": "3168800011771"
+        },
+        {
+          "category_name": "烃类",
+          "node_id": "803"
+        },
+        {
+          "category_name": "醇类",
+          "node_id": "80307"
+        },
+        {
+          "category_name": "醌类",
+          "node_id": "80313"
+        },
+        {
+          "category_name": "羧酸",
+          "node_id": "80312"
+        },
+        {
+          "category_name": "羧酸衍生物",
+          "node_id": "836"
+        },
+        {
+          "category_name": "碳水化合物",
+          "node_id": "80305"
+        },
+        {
+          "category_name": "杂环化合物",
+          "node_id": "80317"
+        },
+        {
+          "category_name": "砜",
+          "node_id": "80304"
+        },
+        {
+          "category_name": "胺",
+          "node_id": "80311"
+        },
+        {
+          "category_name": "腈",
+          "node_id": "80320"
+        },
+        {
+          "category_name": "醛",
+          "node_id": "80309"
+        },
+        {
+          "category_name": "酮",
+          "node_id": "80310"
+        },
+        {
+          "category_name": "酚类",
+          "node_id": "80308"
+        },
+        {
+          "category_name": "醚",
+          "node_id": "80316"
+        },
+        {
+          "category_name": "磺酸",
+          "node_id": "837"
+        },
+        {
+          "category_name": "磺酸衍生物",
+          "node_id": "838"
+        },
+        {
+          "category_name": "重氮化合物",
+          "node_id": "840"
+        },
+        {
+          "category_name": "偶氮化合物",
+          "node_id": "839"
+        },
+        {
+          "category_name": "天然树脂",
+          "node_id": "1031680"
+        },
+        {
+          "category_name": "海绵",
+          "node_id": "846"
+        },
+        {
+          "category_name": "合成树脂",
+          "node_id": "1031672"
+        },
+        {
+          "category_name": "乳胶原液",
+          "node_id": "201827202"
+        },
+        {
+          "category_name": "其他聚合物",
+          "node_id": "810"
+        },
+        {
+          "category_name": "无机非金属材料",
+          "node_id": "848"
+        },
+        {
+          "category_name": "玻璃",
+          "node_id": "10402"
+        },
+        {
+          "category_name": "玻璃纤维",
+          "node_id": "847"
+        },
+        {
+          "category_name": "玻璃制品",
+          "node_id": "845"
+        },
+        {
+          "category_name": "实验室器皿",
+          "node_id": "3168800010960"
+        },
+        {
+          "category_name": "火工产品",
+          "node_id": "824"
+        },
+        {
+          "category_name": "化工废料",
+          "node_id": "10239"
+        },
+        {
+          "category_name": "库存化工原料",
+          "node_id": "828"
+        },
+        {
+          "category_name": "化工原料代理加盟",
+          "node_id": "1031799"
+        },
+        {
+          "category_name": "其他未分类",
+          "node_id": "830"
+        },
+        {
+          "category_name": "金属粉末",
+          "node_id": "10522"
+        },
+        {
+          "category_name": "农药原药",
+          "node_id": "10055"
+        },
+        {
+          "category_name": "农药制剂",
+          "node_id": "3168800010782"
+        },
+        {
+          "category_name": "化肥",
+          "node_id": "3168800011245"
+        },
+        {
+          "category_name": "植物生长调节剂",
+          "node_id": "10069"
+        },
+        {
+          "category_name": "天然胶粘剂",
+          "node_id": "1031622"
+        },
+        {
+          "category_name": "无机胶粘剂",
+          "node_id": "1031623"
+        },
+        {
+          "category_name": "合成胶粘剂",
+          "node_id": "3168800008342"
+        },
+        {
+          "category_name": "染料",
+          "node_id": "1031681"
+        },
+        {
+          "category_name": "无机颜料/填料",
+          "node_id": "3168800011095"
+        },
+        {
+          "category_name": "有机颜料",
+          "node_id": "1031630"
+        },
+        {
+          "category_name": "涂料、油漆",
+          "node_id": "3168800007353"
+        },
+        {
+          "category_name": "油墨",
+          "node_id": "813"
+        },
+        {
+          "category_name": "催化剂",
+          "node_id": "1031687"
+        },
+        {
+          "category_name": "表面活性剂",
+          "node_id": "3168800011167"
+        },
+        {
+          "category_name": "吸附剂",
+          "node_id": "3168800006881"
+        },
+        {
+          "category_name": "合成材料助剂",
+          "node_id": "3168800005642"
+        },
+        {
+          "category_name": "皮革化学品",
+          "node_id": "10382"
+        },
+        {
+          "category_name": "纺织染整助剂",
+          "node_id": "10377"
+        },
+        {
+          "category_name": "造纸助剂",
+          "node_id": "10381"
+        },
+        {
+          "category_name": "涂料助剂",
+          "node_id": "10384"
+        },
+        {
+          "category_name": "水处理化学品",
+          "node_id": "3168800011385"
+        },
+        {
+          "category_name": "建筑用精细化学品",
+          "node_id": "1036571"
+        },
+        {
+          "category_name": "选矿药剂及冶炼助剂",
+          "node_id": "1036778"
+        },
+        {
+          "category_name": "电子工业用助剂",
+          "node_id": "10383"
+        },
+        {
+          "category_name": "金属加工助剂",
+          "node_id": "1031656"
+        },
+        {
+          "category_name": "其他助剂",
+          "node_id": "10385"
+        },
+        {
+          "category_name": "石油产品添加剂",
+          "node_id": "1034567"
+        },
+        {
+          "category_name": "信息用化学品",
+          "node_id": "201828801"
+        },
+        {
+          "category_name": "其他精细化学品",
+          "node_id": "1034557"
+        },
+        {
+          "category_name": "化学试剂",
+          "node_id": "817"
+        },
+        {
+          "category_name": "化工项目合作",
+          "node_id": "290308"
+        },
+        {
+          "category_name": "医用基材",
+          "node_id": "202160513"
+        },
+        {
+          "category_name": "工业润滑油",
+          "node_id": "3168800006677"
+        },
+        {
+          "category_name": "工业用清洗剂",
+          "node_id": "201834402"
+        },
+        {
+          "category_name": "库存精细化学品",
+          "node_id": "1034578"
+        },
+        {
+          "category_name": "涂料乳液及成膜物质",
+          "node_id": "1036686"
+        },
+        {
+          "category_name": "生命科学",
+          "node_id": "201332403"
+        },
+        {
+          "category_name": "生物化工",
+          "node_id": "3168800006021"
+        },
+        {
+          "category_name": "石油蜡",
+          "node_id": "100104"
+        },
+        {
+          "category_name": "碳纤维",
+          "node_id": "201836001"
+        },
+        {
+          "category_name": "空气处理化学品",
+          "node_id": "1034240"
+        },
+        {
+          "category_name": "精细化学品代理加盟",
+          "node_id": "1034587"
+        },
+        {
+          "category_name": "精细化工项目合作",
+          "node_id": "1034588"
+        },
+        {
+          "category_name": "车用润滑油",
+          "node_id": "1032190"
+        },
+        {
+          "category_name": "食品添加剂",
+          "node_id": "3168800006712"
+        },
+        {
+          "category_name": "饲料添加剂",
+          "node_id": "3168800011795"
+        },
+        {
+          "category_name": "香料、香精",
+          "node_id": "3168800006632"
+        }
+      ]
+    },
+    {
+      "category_name": "汽摩及配件",
+      "node_id": "71",
+      "children": [
+        {
+          "category_name": "乘用车",
+          "node_id": "151"
+        },
+        {
+          "category_name": "商用车",
+          "node_id": "3317"
+        },
+        {
+          "category_name": "专用汽车",
+          "node_id": "1209"
+        },
+        {
+          "category_name": "发动系统",
+          "node_id": "10110"
+        },
+        {
+          "category_name": "传动系统",
+          "node_id": "10105"
+        },
+        {
+          "category_name": "制动系统",
+          "node_id": "10106"
+        },
+        {
+          "category_name": "转向系统",
+          "node_id": "3316"
+        },
+        {
+          "category_name": "行走系统",
+          "node_id": "3321"
+        },
+        {
+          "category_name": "冷却系统",
+          "node_id": "93"
+        },
+        {
+          "category_name": "电源、点火系统",
+          "node_id": "10107"
+        },
+        {
+          "category_name": "摩托车",
+          "node_id": "78"
+        },
+        {
+          "category_name": "二手汽车",
+          "node_id": "154"
+        },
+        {
+          "category_name": "汽摩产品制造设备",
+          "node_id": "10112"
+        },
+        {
+          "category_name": "停车场设备",
+          "node_id": "1210"
+        },
+        {
+          "category_name": "加油站设备",
+          "node_id": "3318"
+        },
+        {
+          "category_name": "库存汽摩配件",
+          "node_id": "1216"
+        },
+        {
+          "category_name": "汽摩及配件代理加盟",
+          "node_id": "1031806"
+        },
+        {
+          "category_name": "车用仪表",
+          "node_id": "10109"
+        },
+        {
+          "category_name": "电动车控制器",
+          "node_id": "1033588"
+        },
+        {
+          "category_name": "汽车维修设备",
+          "node_id": "124744036"
+        },
+        {
+          "category_name": "电动车配件",
+          "node_id": "125066013"
+        },
+        {
+          "category_name": "汽摩及配件项目合作",
+          "node_id": "1036608"
+        },
+        {
+          "category_name": "LED车灯",
+          "node_id": "123620015"
+        }
+      ]
+    },
+    {
+      "category_name": "医药保养",
+      "node_id": "66",
+      "children": [
+        {
+          "category_name": "个人护理（医疗器械）",
+          "node_id": "202058703"
+        },
+        {
+          "category_name": "医疗护理（器械）",
+          "node_id": "1612"
+        },
+        {
+          "category_name": "三类医疗器械",
+          "node_id": "201876506"
+        },
+        {
+          "category_name": "医用材料",
+          "node_id": "1613"
+        },
+        {
+          "category_name": "矿物原药材",
+          "node_id": "10532"
+        },
+        {
+          "category_name": "消毒防腐药剂",
+          "node_id": "157"
+        },
+        {
+          "category_name": "酶制剂、酵素制剂",
+          "node_id": "1605"
+        },
+        {
+          "category_name": "畜禽用药",
+          "node_id": "1614"
+        },
+        {
+          "category_name": "医疗器具",
+          "node_id": "1611"
+        },
+        {
+          "category_name": "兽用器械",
+          "node_id": "159"
+        },
+        {
+          "category_name": "制药设备",
+          "node_id": "1615"
+        },
+        {
+          "category_name": "制药辅料",
+          "node_id": "10529"
+        },
+        {
+          "category_name": "医疗器械制造设备",
+          "node_id": "10535"
+        },
+        {
+          "category_name": "医疗器械代理加盟",
+          "node_id": "1033302"
+        }
+      ]
+    },
+    {
+      "category_name": "餐饮生鲜",
+      "node_id": "130822002",
+      "children": [
+        {
+          "category_name": "预制菜/半成品菜",
+          "node_id": "201900804"
+        },
+        {
+          "category_name": "方便速食",
+          "node_id": "124000009"
+        },
+        {
+          "category_name": "调味品",
+          "node_id": "10082"
+        },
+        {
+          "category_name": "水果",
+          "node_id": "10037"
+        },
+        {
+          "category_name": "速冻食品",
+          "node_id": "216"
+        },
+        {
+          "category_name": "鲜蛋类",
+          "node_id": "1043006"
+        },
+        {
+          "category_name": "水产海鲜",
+          "node_id": "125068002"
+        },
+        {
+          "category_name": "菌菇干货",
+          "node_id": "106"
+        },
+        {
+          "category_name": "干果原料",
+          "node_id": "104"
+        },
+        {
+          "category_name": "农作物种子种苗",
+          "node_id": "1046204"
+        },
+        {
+          "category_name": "米面淀粉类",
+          "node_id": "228"
+        },
+        {
+          "category_name": "五谷杂粮",
+          "node_id": "10020"
+        },
+        {
+          "category_name": "食用油",
+          "node_id": "206"
+        },
+        {
+          "category_name": "罐头食品",
+          "node_id": "124022008"
+        },
+        {
+          "category_name": "果酱",
+          "node_id": "125390001"
+        },
+        {
+          "category_name": "蛋制品",
+          "node_id": "125062008"
+        },
+        {
+          "category_name": "肉禽类",
+          "node_id": "10086"
+        },
+        {
+          "category_name": "蔬菜",
+          "node_id": "10028"
+        },
+        {
+          "category_name": "豆制品",
+          "node_id": "207"
+        },
+        {
+          "category_name": "烘焙原辅料",
+          "node_id": "1042703"
+        },
+        {
+          "category_name": "植物提取物",
+          "node_id": "118"
+        },
+        {
+          "category_name": "动物提取物",
+          "node_id": "119"
+        },
+        {
+          "category_name": "烘焙半成品/小吃半成品",
+          "node_id": "202010504"
+        }
+      ]
+    },
+    {
+      "category_name": "冶金矿产",
+      "node_id": "9",
+      "children": [
+        {
+          "category_name": "有色金属",
+          "node_id": "935"
+        },
+        {
+          "category_name": "有色金属合金",
+          "node_id": "906"
+        },
+        {
+          "category_name": "有色金属矿产",
+          "node_id": "904"
+        },
+        {
+          "category_name": "黑色金属",
+          "node_id": "936"
+        },
+        {
+          "category_name": "黑色金属矿产",
+          "node_id": "10511"
+        },
+        {
+          "category_name": "金属加工材",
+          "node_id": "10507"
+        },
+        {
+          "category_name": "金属丝、绳",
+          "node_id": "926"
+        },
+        {
+          "category_name": "金属网",
+          "node_id": "903"
+        },
+        {
+          "category_name": "非金属矿物制品",
+          "node_id": "909"
+        },
+        {
+          "category_name": "非金属矿产",
+          "node_id": "908"
+        },
+        {
+          "category_name": "磁性材料",
+          "node_id": "911"
+        },
+        {
+          "category_name": "废金属",
+          "node_id": "912"
+        },
+        {
+          "category_name": "库存金属材料",
+          "node_id": "913"
+        },
+        {
+          "category_name": "金属材料代理加盟",
+          "node_id": "1031810"
+        },
+        {
+          "category_name": "矿物代理加盟",
+          "node_id": "1033365"
+        },
+        {
+          "category_name": "其他冶金矿产",
+          "node_id": "918"
+        },
+        {
+          "category_name": "冶金项目合作",
+          "node_id": "290309"
+        },
+        {
+          "category_name": "矿业项目合作",
+          "node_id": "1033366"
+        }
+      ]
+    },
+    {
+      "category_name": "传媒广电",
+      "node_id": "53",
+      "children": [
+        {
+          "category_name": "广告、展览器材",
+          "node_id": "3168800009283"
+        },
+        {
+          "category_name": "舞台设备",
+          "node_id": "94"
+        },
+        {
+          "category_name": "传媒设备及配件",
+          "node_id": "3168800006582"
+        },
+        {
+          "category_name": "光学摄影器材",
+          "node_id": "3417"
+        },
+        {
+          "category_name": "光学摄像器材",
+          "node_id": "19"
+        },
+        {
+          "category_name": "编辑制作设备",
+          "node_id": "3418"
+        },
+        {
+          "category_name": "播出、前端设备",
+          "node_id": "3419"
+        },
+        {
+          "category_name": "无线微波设备",
+          "node_id": "3421"
+        },
+        {
+          "category_name": "有线光缆设备",
+          "node_id": "503"
+        },
+        {
+          "category_name": "有线线缆设备",
+          "node_id": "3422"
+        },
+        {
+          "category_name": "IP设备",
+          "node_id": "3423"
+        },
+        {
+          "category_name": "公共广播系统",
+          "node_id": "1035620"
+        },
+        {
+          "category_name": "其他传媒、广电设备",
+          "node_id": "10457"
+        },
+        {
+          "category_name": "传媒、广电项目合作",
+          "node_id": "1036607"
+        },
+        {
+          "category_name": "篷房",
+          "node_id": "202178603"
+        }
+      ]
+    },
+    {
+      "category_name": "建材",
+      "node_id": "201346017",
+      "children": [
+        {
+          "category_name": "建筑、建材",
+          "node_id": "3168800005265"
+        },
+        {
+          "category_name": "结构建材",
+          "node_id": "3168800005207"
+        },
+        {
+          "category_name": "市政建材",
+          "node_id": "3168800006095"
+        },
+        {
+          "category_name": "建筑管材",
+          "node_id": "3168800005281"
+        },
+        {
+          "category_name": "装饰建材",
+          "node_id": "3168800005237"
+        },
+        {
+          "category_name": "配件材料专区",
+          "node_id": "3168800005288"
+        }
+      ]
+    },
+    {
+      "category_name": "新能源",
+      "node_id": "202052814",
+      "children": [
+        {
+          "category_name": "光伏产品及核心组件",
+          "node_id": "3168800007274"
+        },
+        {
+          "category_name": "储能系统",
+          "node_id": "202053313"
+        },
+        {
+          "category_name": "光伏零配件",
+          "node_id": "3168800007276"
+        },
+        {
+          "category_name": "光伏配套设备",
+          "node_id": "3168800007283"
+        },
+        {
+          "category_name": "光伏组件原材料",
+          "node_id": "3168800007288"
+        },
+        {
+          "category_name": "太阳能应用",
+          "node_id": "3168800007298"
+        },
+        {
+          "category_name": "风电产品",
+          "node_id": "3168800007306"
+        },
+        {
+          "category_name": "氢能源",
+          "node_id": "3168800007316"
+        },
+        {
+          "category_name": "水力能源",
+          "node_id": "3168800007321"
+        },
+        {
+          "category_name": "太阳能发电系统",
+          "node_id": "127754005"
+        },
+        {
+          "category_name": "太阳能设备",
+          "node_id": "1007"
+        }
+      ]
+    },
+    {
+      "category_name": "加工",
+      "node_id": "2805",
+      "children": [
+        {
+          "category_name": "女装加工",
+          "node_id": "123616019"
+        },
+        {
+          "category_name": "童装加工",
+          "node_id": "124382001"
+        },
+        {
+          "category_name": "内衣加工",
+          "node_id": "124380002"
+        },
+        {
+          "category_name": "运动户外加工",
+          "node_id": "124746021"
+        },
+        {
+          "category_name": "制服表演服加工",
+          "node_id": "124744029"
+        },
+        {
+          "category_name": "情侣装/亲子装加工",
+          "node_id": "124734029"
+        },
+        {
+          "category_name": "家纺家饰加工",
+          "node_id": "124806004"
+        },
+        {
+          "category_name": "印刷加工",
+          "node_id": "1045787"
+        },
+        {
+          "category_name": "箱包皮具加工",
+          "node_id": "124448001"
+        },
+        {
+          "category_name": "饰品加工",
+          "node_id": "1034059"
+        },
+        {
+          "category_name": "服饰配件加工",
+          "node_id": "124776001"
+        },
+        {
+          "category_name": "玩具设计加工",
+          "node_id": "1031824"
+        },
+        {
+          "category_name": "仪器仪表加工",
+          "node_id": "1034062"
+        },
+        {
+          "category_name": "喷涂加工",
+          "node_id": "1034056"
+        },
+        {
+          "category_name": "冶炼加工",
+          "node_id": "280509"
+        },
+        {
+          "category_name": "安全防护加工合作",
+          "node_id": "1041441"
+        },
+        {
+          "category_name": "服装加工旧",
+          "node_id": "280503"
+        },
+        {
+          "category_name": "交通运输产品加工",
+          "node_id": "1031834"
+        },
+        {
+          "category_name": "办公文教用品加工",
+          "node_id": "1031826"
+        },
+        {
+          "category_name": "包装产品加工",
+          "node_id": "280523"
+        },
+        {
+          "category_name": "家居用品加工",
+          "node_id": "10325"
+        },
+        {
+          "category_name": "工艺品加工",
+          "node_id": "1038366"
+        },
+        {
+          "category_name": "数码电脑加工",
+          "node_id": "736"
+        },
+        {
+          "category_name": "服饰加工",
+          "node_id": "1034058"
+        },
+        {
+          "category_name": "汽摩配件加工",
+          "node_id": "1031830"
+        },
+        {
+          "category_name": "照明加工",
+          "node_id": "1036650"
+        },
+        {
+          "category_name": "环保设备加工",
+          "node_id": "1031829"
+        },
+        {
+          "category_name": "纸加工",
+          "node_id": "1034053"
+        },
+        {
+          "category_name": "纸品加工",
+          "node_id": "1032929"
+        },
+        {
+          "category_name": "通讯产品加工",
+          "node_id": "1031831"
+        },
+        {
+          "category_name": "鞋材、鞋件加工",
+          "node_id": "1034392"
+        },
+        {
+          "category_name": "音像制品加工",
+          "node_id": "1034063"
+        },
+        {
+          "category_name": "体育运动产品加工",
+          "node_id": "1031827"
+        },
+        {
+          "category_name": "保健用品加工",
+          "node_id": "1033303"
+        },
+        {
+          "category_name": "农副产品加工",
+          "node_id": "280501"
+        },
+        {
+          "category_name": "化工产品加工",
+          "node_id": "280508"
+        },
+        {
+          "category_name": "医疗器械加工",
+          "node_id": "1034064"
+        },
+        {
+          "category_name": "娱乐休闲产品加工",
+          "node_id": "1033449"
+        },
+        {
+          "category_name": "建材加工",
+          "node_id": "1031823"
+        },
+        {
+          "category_name": "性保健品加工",
+          "node_id": "125062021"
+        },
+        {
+          "category_name": "木材加工",
+          "node_id": "1039449"
+        },
+        {
+          "category_name": "橡胶加工",
+          "node_id": "1034033"
+        },
+        {
+          "category_name": "玻璃加工",
+          "node_id": "1034039"
+        },
+        {
+          "category_name": "电工电气产品加工",
+          "node_id": "280505"
+        },
+        {
+          "category_name": "皮革加工",
+          "node_id": "1034015"
+        },
+        {
+          "category_name": "石材加工",
+          "node_id": "1034055"
+        },
+        {
+          "category_name": "竹木加工",
+          "node_id": "1034054"
+        },
+        {
+          "category_name": "精细化学品加工",
+          "node_id": "1036776"
+        },
+        {
+          "category_name": "纺织加工",
+          "node_id": "1034016"
+        },
+        {
+          "category_name": "纺织品加工",
+          "node_id": "280504"
+        },
+        {
+          "category_name": "能源产品加工",
+          "node_id": "1031835"
+        },
+        {
+          "category_name": "门窗加工",
+          "node_id": "1039450"
+        },
+        {
+          "category_name": "陶瓷加工",
+          "node_id": "1034038"
+        },
+        {
+          "category_name": "食品饮料加工",
+          "node_id": "280502"
+        }
+      ]
+    },
+    {
+      "category_name": "钢铁",
+      "node_id": "123614001",
+      "children": [
+        {
+          "category_name": "锌铝镁",
+          "node_id": "202053805"
+        },
+        {
+          "category_name": "螺纹钢",
+          "node_id": "121012029"
+        },
+        {
+          "category_name": "线材",
+          "node_id": "121012033"
+        },
+        {
+          "category_name": "圆钢",
+          "node_id": "121012014"
+        },
+        {
+          "category_name": "热轧板卷",
+          "node_id": "121012015"
+        },
+        {
+          "category_name": "冷轧板卷",
+          "node_id": "121012021"
+        },
+        {
+          "category_name": "中厚板",
+          "node_id": "121022004"
+        },
+        {
+          "category_name": "带钢",
+          "node_id": "121012006"
+        },
+        {
+          "category_name": "硅钢",
+          "node_id": "121022002"
+        },
+        {
+          "category_name": "涂镀",
+          "node_id": "121012028"
+        },
+        {
+          "category_name": "型材",
+          "node_id": "121022010"
+        },
+        {
+          "category_name": "管材",
+          "node_id": "3168800009486"
+        },
+        {
+          "category_name": "不锈钢板（卷）",
+          "node_id": "123290006"
+        },
+        {
+          "category_name": "不锈钢管",
+          "node_id": "123290007"
+        },
+        {
+          "category_name": "不锈钢棒材",
+          "node_id": "123374001"
+        },
+        {
+          "category_name": "不锈钢线材",
+          "node_id": "123284006"
+        },
+        {
+          "category_name": "不锈钢型材",
+          "node_id": "10518"
+        },
+        {
+          "category_name": "优特钢",
+          "node_id": "927"
+        },
+        {
+          "category_name": "炉料",
+          "node_id": "920"
+        },
+        {
+          "category_name": "铁合金",
+          "node_id": "933"
+        }
+      ]
+    },
+    {
+      "category_name": "交通运输",
+      "node_id": "12",
+      "children": [
+        {
+          "category_name": "非机动车",
+          "node_id": "1222"
+        },
+        {
+          "category_name": "船舶",
+          "node_id": "1207"
+        },
+        {
+          "category_name": "船舶专用配件",
+          "node_id": "1224"
+        },
+        {
+          "category_name": "轨道交通设备器材",
+          "node_id": "153"
+        },
+        {
+          "category_name": "飞机及配件",
+          "node_id": "1218"
+        },
+        {
+          "category_name": "航道设施",
+          "node_id": "1225"
+        },
+        {
+          "category_name": "通用输送设备",
+          "node_id": "1228"
+        },
+        {
+          "category_name": "集装整理设备",
+          "node_id": "1229"
+        },
+        {
+          "category_name": "物流辅助器材",
+          "node_id": "1230"
+        },
+        {
+          "category_name": "二手交通工具",
+          "node_id": "10103"
+        },
+        {
+          "category_name": "交通工具代理加盟",
+          "node_id": "1031814"
+        },
+        {
+          "category_name": "库存交通工具",
+          "node_id": "10115"
+        },
+        {
+          "category_name": "交通工具项目合作",
+          "node_id": "290312"
+        }
+      ]
+    },
+    {
+      "category_name": "农业",
+      "node_id": "1",
+      "children": [
+        {
+          "category_name": "果树",
+          "node_id": "1033742"
+        },
+        {
+          "category_name": "特种养殖动物",
+          "node_id": "1046330"
+        },
+        {
+          "category_name": "畜牧业副产品",
+          "node_id": "1046352"
+        },
+        {
+          "category_name": "畜禽种苗",
+          "node_id": "10015"
+        },
+        {
+          "category_name": "水产种苗",
+          "node_id": "201138101"
+        },
+        {
+          "category_name": "饲料",
+          "node_id": "10048"
+        },
+        {
+          "category_name": "农业用具",
+          "node_id": "128"
+        },
+        {
+          "category_name": "工业用动植物油",
+          "node_id": "136"
+        },
+        {
+          "category_name": "农产品代理加盟",
+          "node_id": "1031790"
+        },
+        {
+          "category_name": "库存农产品",
+          "node_id": "133"
+        },
+        {
+          "category_name": "其他农业",
+          "node_id": "135"
+        },
+        {
+          "category_name": "农林牧渔项目合作",
+          "node_id": "290301"
+        }
+      ]
+    },
+    {
+      "category_name": "印刷",
+      "node_id": "72",
+      "children": [
+        {
+          "category_name": "橡皮布",
+          "node_id": "3405"
+        },
+        {
+          "category_name": "版材",
+          "node_id": "3402"
+        },
+        {
+          "category_name": "印刷耗材",
+          "node_id": "3428"
+        },
+        {
+          "category_name": "印前处理设备",
+          "node_id": "3406"
+        },
+        {
+          "category_name": "印后加工设备",
+          "node_id": "1032524"
+        },
+        {
+          "category_name": "印刷机械专用配件",
+          "node_id": "3407"
+        },
+        {
+          "category_name": "印刷配套设备",
+          "node_id": "3408"
+        },
+        {
+          "category_name": "防伪技术产品",
+          "node_id": "3401"
+        },
+        {
+          "category_name": "色标、色卡",
+          "node_id": "3404"
+        },
+        {
+          "category_name": "印刷耗材代理加盟",
+          "node_id": "1031813"
+        },
+        {
+          "category_name": "其他印刷行业产品",
+          "node_id": "2211"
+        },
+        {
+          "category_name": "印刷项目合作",
+          "node_id": "1034095"
+        }
+      ]
+    },
+    {
+      "category_name": "机床",
+      "node_id": "1426",
+      "children": [
+        {
+          "category_name": "车床",
+          "node_id": "1032497"
+        },
+        {
+          "category_name": "铣床",
+          "node_id": "1032496"
+        },
+        {
+          "category_name": "小型机床",
+          "node_id": "124014011"
+        },
+        {
+          "category_name": "钻床",
+          "node_id": "1032495"
+        },
+        {
+          "category_name": "镗床",
+          "node_id": "1032494"
+        },
+        {
+          "category_name": "磨床",
+          "node_id": "1032493"
+        },
+        {
+          "category_name": "锯床",
+          "node_id": "1032492"
+        },
+        {
+          "category_name": "拉床",
+          "node_id": "1032491"
+        },
+        {
+          "category_name": "冲床",
+          "node_id": "1038374"
+        },
+        {
+          "category_name": "刨床、插床",
+          "node_id": "1032490"
+        },
+        {
+          "category_name": "卷板机床",
+          "node_id": "1032489"
+        },
+        {
+          "category_name": "锻压机床",
+          "node_id": "1032488"
+        },
+        {
+          "category_name": "铸造机床",
+          "node_id": "1032487"
+        },
+        {
+          "category_name": "木工机床",
+          "node_id": "1032486"
+        },
+        {
+          "category_name": "齿轮加工机床",
+          "node_id": "1032485"
+        },
+        {
+          "category_name": "螺纹加工机床",
+          "node_id": "1032484"
+        },
+        {
+          "category_name": "加工中心",
+          "node_id": "1032483"
+        },
+        {
+          "category_name": "数控机床",
+          "node_id": "1032482"
+        },
+        {
+          "category_name": "组合机床",
+          "node_id": "1032481"
+        },
+        {
+          "category_name": "专用机床",
+          "node_id": "1032480"
+        },
+        {
+          "category_name": "剪板、折弯",
+          "node_id": "1032479"
+        },
+        {
+          "category_name": "电火花、线切割",
+          "node_id": "1032478"
+        },
+        {
+          "category_name": "进口机床",
+          "node_id": "1032477"
+        },
+        {
+          "category_name": "其他机床",
+          "node_id": "1032475"
+        }
+      ]
+    },
+    {
+      "category_name": "商务服务",
+      "node_id": "69",
+      "children": [
+        {
+          "category_name": "服务市场",
+          "node_id": "202007201"
+        },
+        {
+          "category_name": "服务商品",
+          "node_id": "202059707"
+        },
+        {
+          "category_name": "设计服务",
+          "node_id": "2828"
+        },
+        {
+          "category_name": "广告服务",
+          "node_id": "24"
+        },
+        {
+          "category_name": "财务服务",
+          "node_id": "76"
+        },
+        {
+          "category_name": "工商服务",
+          "node_id": "1047443"
+        },
+        {
+          "category_name": "物流服务",
+          "node_id": "89"
+        },
+        {
+          "category_name": "检测认证",
+          "node_id": "1047452"
+        },
+        {
+          "category_name": "市场调研",
+          "node_id": "171"
+        },
+        {
+          "category_name": "进出口代理",
+          "node_id": "2701"
+        },
+        {
+          "category_name": "招聘职位",
+          "node_id": "2816"
+        },
+        {
+          "category_name": "教育培训",
+          "node_id": "2815"
+        },
+        {
+          "category_name": "中介服务",
+          "node_id": "2803"
+        },
+        {
+          "category_name": "商旅服务",
+          "node_id": "2840"
+        },
+        {
+          "category_name": "软件开发",
+          "node_id": "280507"
+        },
+        {
+          "category_name": "维修及安装服务",
+          "node_id": "2823"
+        },
+        {
+          "category_name": "企业日常服务",
+          "node_id": "2841"
+        },
+        {
+          "category_name": "摄影摄像服务",
+          "node_id": "2833"
+        },
+        {
+          "category_name": "翻译服务",
+          "node_id": "174"
+        },
+        {
+          "category_name": "展览会信息",
+          "node_id": "75"
+        },
+        {
+          "category_name": "展览服务",
+          "node_id": "2843"
+        },
+        {
+          "category_name": "通讯服务",
+          "node_id": "2845"
+        },
+        {
+          "category_name": "增值服务",
+          "node_id": "201894402"
+        },
+        {
+          "category_name": "其他商务服务",
+          "node_id": "2825"
+        },
+        {
+          "category_name": "软件",
+          "node_id": "734"
+        },
+        {
+          "category_name": "工程承包",
+          "node_id": "1327"
+        },
+        {
+          "category_name": "区域代理加盟",
+          "node_id": "2702"
+        },
+        {
+          "category_name": "其他代理加盟",
+          "node_id": "1031816"
+        },
+        {
+          "category_name": "特许经营",
+          "node_id": "1031817"
+        },
+        {
+          "category_name": "库存产品代理加盟",
+          "node_id": "1031815"
+        },
+        {
+          "category_name": "技术合作",
+          "node_id": "2901"
+        },
+        {
+          "category_name": "租赁服务",
+          "node_id": "88"
+        },
+        {
+          "category_name": "转让",
+          "node_id": "1036079"
+        },
+        {
+          "category_name": "服务项目合作",
+          "node_id": "290328"
+        },
+        {
+          "category_name": "招标、投标",
+          "node_id": "2907"
+        },
+        {
+          "category_name": "信息技术项目合作",
+          "node_id": "290307"
+        },
+        {
+          "category_name": "旅游项目合作",
+          "node_id": "290332"
+        }
+      ]
+    },
+    {
+      "category_name": "通信产品",
+      "node_id": "509",
+      "children": [
+        {
+          "category_name": "固定电话",
+          "node_id": "50902"
+        },
+        {
+          "category_name": "电话机配附件",
+          "node_id": "50915"
+        },
+        {
+          "category_name": "寻呼机",
+          "node_id": "50907"
+        },
+        {
+          "category_name": "接入设备",
+          "node_id": "10344"
+        },
+        {
+          "category_name": "短信系统",
+          "node_id": "50919"
+        },
+        {
+          "category_name": "通讯产品代理加盟",
+          "node_id": "1031807"
+        },
+        {
+          "category_name": "通信器材代理加盟",
+          "node_id": "1033938"
+        },
+        {
+          "category_name": "其他通信产品",
+          "node_id": "50914"
+        },
+        {
+          "category_name": "库存通信器材",
+          "node_id": "1033937"
+        },
+        {
+          "category_name": "库存通讯产品",
+          "node_id": "10345"
+        }
+      ]
+    },
+    {
+      "category_name": "环保",
+      "node_id": "64",
+      "children": [
+        {
+          "category_name": "公共环卫设施",
+          "node_id": "10241"
+        },
+        {
+          "category_name": "无害化处理设备",
+          "node_id": "1043112"
+        },
+        {
+          "category_name": "节能环保材料",
+          "node_id": "1036432"
+        },
+        {
+          "category_name": "危险废物回收",
+          "node_id": "127742004"
+        },
+        {
+          "category_name": "废电子电器",
+          "node_id": "150"
+        },
+        {
+          "category_name": "环保设备代理加盟",
+          "node_id": "1031805"
+        },
+        {
+          "category_name": "其他环保设备",
+          "node_id": "1107"
+        },
+        {
+          "category_name": "环保项目合作",
+          "node_id": "290311"
+        }
+      ]
+    },
+    {
+      "category_name": "能源",
+      "node_id": "10",
+      "children": [
+        {
+          "category_name": "石油燃料",
+          "node_id": "1001"
+        },
+        {
+          "category_name": "石油焦",
+          "node_id": "100107"
+        },
+        {
+          "category_name": "天然气",
+          "node_id": "1003"
+        },
+        {
+          "category_name": "燃气设备",
+          "node_id": "1032533"
+        },
+        {
+          "category_name": "原煤",
+          "node_id": "1002"
+        },
+        {
+          "category_name": "煤制品",
+          "node_id": "1005"
+        },
+        {
+          "category_name": "生物能源",
+          "node_id": "1012"
+        },
+        {
+          "category_name": "沥青",
+          "node_id": "1043036"
+        },
+        {
+          "category_name": "沼气设备",
+          "node_id": "1032357"
+        },
+        {
+          "category_name": "煤矿设备",
+          "node_id": "1014"
+        },
+        {
+          "category_name": "能源产品代理加盟",
+          "node_id": "1031812"
+        },
+        {
+          "category_name": "废油",
+          "node_id": "1013"
+        },
+        {
+          "category_name": "其他能源",
+          "node_id": "1011"
+        },
+        {
+          "category_name": "能源项目合作",
+          "node_id": "290310"
+        }
+      ]
+    }
+  ]
+}

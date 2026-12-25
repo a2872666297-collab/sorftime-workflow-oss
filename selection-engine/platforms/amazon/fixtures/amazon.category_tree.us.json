@@ -1,0 +1,1492 @@
+{
+ "doc": {
+  "category_name": "Category name.",
+  "node_id": "Category NodeID, used as input for subsequent category-scoped product/report/trend/keyword queries.",
+  "children": "Array of child categories; each element contains category_name and node_id.",
+  "children.category_name": "Category name of the child category.",
+  "children.node_id": "NodeID of the child category."
+ },
+ "data": [
+  {
+   "category_name": "Amazon Devices & Accessories",
+   "node_id": "amazon-devices",
+   "children": [
+    {
+     "category_name": "Amazon Device Accessories",
+     "node_id": "370783011"
+    },
+    {
+     "category_name": "Amazon Device Subscriptions",
+     "node_id": "121475272011"
+    },
+    {
+     "category_name": "Amazon Devices",
+     "node_id": "2102313011"
+    }
+   ]
+  },
+  {
+   "category_name": "Amazon Renewed",
+   "node_id": "amazon-renewed",
+   "children": [
+    {
+     "category_name": "Renewed Automotive",
+     "node_id": "24430048011"
+    },
+    {
+     "category_name": "Renewed Camera & Photo",
+     "node_id": "17871145011"
+    },
+    {
+     "category_name": "Renewed Computers & Accessories",
+     "node_id": "17871138011"
+    },
+    {
+     "category_name": "Renewed Headphones",
+     "node_id": "17871147011"
+    },
+    {
+     "category_name": "Renewed Home & Kitchen",
+     "node_id": "17871150011"
+    },
+    {
+     "category_name": "Renewed Home Entertainment",
+     "node_id": "17871148011"
+    },
+    {
+     "category_name": "Renewed Laptops",
+     "node_id": "21614632011"
+    },
+    {
+     "category_name": "Renewed Musical Instruments",
+     "node_id": "17871157011"
+    },
+    {
+     "category_name": "Renewed Office Products",
+     "node_id": "17871156011"
+    },
+    {
+     "category_name": "Renewed Patio, Lawn & Garden",
+     "node_id": "17871155011"
+    },
+    {
+     "category_name": "Renewed Portable Bluetooth Speakers",
+     "node_id": "17871154011"
+    },
+    {
+     "category_name": "Renewed Smartphones",
+     "node_id": "17871142011"
+    },
+    {
+     "category_name": "Renewed Smartwatches",
+     "node_id": "18730483011"
+    },
+    {
+     "category_name": "Renewed Sports & Outdoors",
+     "node_id": "17939807011"
+    },
+    {
+     "category_name": "Renewed Tablets",
+     "node_id": "17871139011"
+    },
+    {
+     "category_name": "Renewed Tools & Home Improvement",
+     "node_id": "17871151011"
+    },
+    {
+     "category_name": "Renewed Video Game Consoles & Accessories",
+     "node_id": "17871146011"
+    }
+   ]
+  },
+  {
+   "category_name": "Appliances",
+   "node_id": "appliances",
+   "children": [
+    {
+     "category_name": "Home Appliance Warranties",
+     "node_id": "2242350011"
+    },
+    {
+     "category_name": "Cooktops",
+     "node_id": "3741261"
+    },
+    {
+     "category_name": "Dishwashers",
+     "node_id": "3741271"
+    },
+    {
+     "category_name": "Freezers",
+     "node_id": "3741331"
+    },
+    {
+     "category_name": "Ice Makers",
+     "node_id": "2399939011"
+    },
+    {
+     "category_name": "Range Hoods",
+     "node_id": "3741441"
+    },
+    {
+     "category_name": "Ranges",
+     "node_id": "3741411"
+    },
+    {
+     "category_name": "Best Sellers",
+     "node_id": "3741361"
+    },
+    {
+     "category_name": "Wall Ovens",
+     "node_id": "3741481"
+    },
+    {
+     "category_name": "Warming Drawers",
+     "node_id": "2399955011"
+    },
+    {
+     "category_name": "Washers & Dryers",
+     "node_id": "2383576011"
+    },
+    {
+     "category_name": "Wine Cellars",
+     "node_id": "3741521"
+    }
+   ]
+  },
+  {
+   "category_name": "Arts, Crafts & Sewing",
+   "node_id": "arts-crafts",
+   "children": [
+    {
+     "category_name": "Beading & Jewelry Making",
+     "node_id": "12896081"
+    },
+    {
+     "category_name": "Craft Supplies & Materials",
+     "node_id": "378733011"
+    },
+    {
+     "category_name": "Craft & Hobby Fabric",
+     "node_id": "12899121"
+    },
+    {
+     "category_name": "Fabric Decorating",
+     "node_id": "12896841"
+    },
+    {
+     "category_name": "Knitting & Crochet Supplies",
+     "node_id": "12897221"
+    },
+    {
+     "category_name": "Needlework Supplies",
+     "node_id": "2237329011"
+    },
+    {
+     "category_name": "Arts, Crafts & Sewing Storage",
+     "node_id": "2237594011"
+    },
+    {
+     "category_name": "Painting, Drawing & Art Supplies",
+     "node_id": "2747968011"
+    },
+    {
+     "category_name": "Scrapbooking Photo Transfer & Coloring",
+     "node_id": "12898411"
+    },
+    {
+     "category_name": "Printmaking Supplies",
+     "node_id": "12898451"
+    },
+    {
+     "category_name": "Scrapbooking & Stamping Supplies",
+     "node_id": "12898821"
+    },
+    {
+     "category_name": "Sewing Products",
+     "node_id": "12899091"
+    },
+    {
+     "category_name": "Sewing Thread & Floss",
+     "node_id": "12897331"
+    },
+    {
+     "category_name": "Yarn",
+     "node_id": "262625011"
+    }
+   ]
+  },
+  {
+   "category_name": "Automotive",
+   "node_id": "automotive",
+   "children": [
+    {
+     "category_name": "Car Care",
+     "node_id": "15718271"
+    },
+    {
+     "category_name": "Automotive Exterior Accessories",
+     "node_id": "15857511"
+    },
+    {
+     "category_name": "Automotive Interior Accessories",
+     "node_id": "15857501"
+    },
+    {
+     "category_name": "Automotive Lights, Bulbs & Indicators",
+     "node_id": "15736321"
+    },
+    {
+     "category_name": "Motorcycle & Powersports",
+     "node_id": "346333011"
+    },
+    {
+     "category_name": "Oils & Fluids",
+     "node_id": "15718791"
+    },
+    {
+     "category_name": "Automotive Paint & Paint Supplies",
+     "node_id": "13591416011"
+    },
+    {
+     "category_name": "Automotive Performance Parts & Accessories",
+     "node_id": "15710351"
+    },
+    {
+     "category_name": "RV Parts & Accessories",
+     "node_id": "2258019011"
+    },
+    {
+     "category_name": "Automotive Replacement Parts",
+     "node_id": "15719731"
+    },
+    {
+     "category_name": "Automotive Tools & Equipment",
+     "node_id": "15706941"
+    },
+    {
+     "category_name": "Automotive Tires & Wheels",
+     "node_id": "15706571"
+    }
+   ]
+  },
+  {
+   "category_name": "Baby",
+   "node_id": "baby-products",
+   "children": [
+    {
+     "category_name": "Baby Activity & Entertainment Products",
+     "node_id": "239225011"
+    },
+    {
+     "category_name": "Baby Care Products",
+     "node_id": "17720255011"
+    },
+    {
+     "category_name": "Child Safety Car Seats & Accessories",
+     "node_id": "166835011"
+    },
+    {
+     "category_name": "Baby Diapering Products",
+     "node_id": "166764011"
+    },
+    {
+     "category_name": "Baby & Toddler Feeding Supplies",
+     "node_id": "166777011"
+    },
+    {
+     "category_name": "Pregnancy & Maternity Products",
+     "node_id": "166804011"
+    },
+    {
+     "category_name": "Baby Gifts",
+     "node_id": "239226011"
+    },
+    {
+     "category_name": "Nursery Furniture, Bedding & Décor",
+     "node_id": "695338011"
+    },
+    {
+     "category_name": "Toilet Training Products",
+     "node_id": "166887011"
+    },
+    {
+     "category_name": "Baby Safety Products",
+     "node_id": "166863011"
+    },
+    {
+     "category_name": "Baby Strollers",
+     "node_id": "166842011"
+    },
+    {
+     "category_name": "Baby Travel Gear",
+     "node_id": "17726796011"
+    }
+   ]
+  },
+  {
+   "category_name": "Beauty & Personal Care",
+   "node_id": "beauty",
+   "children": [
+    {
+     "category_name": "Foot, Hand & Nail Care Products",
+     "node_id": "17242866011"
+    },
+    {
+     "category_name": "Perfumes & Fragrances",
+     "node_id": "11056591"
+    },
+    {
+     "category_name": "Beauty Gift Sets",
+     "node_id": "120225719011"
+    },
+    {
+     "category_name": "Hair Care Products",
+     "node_id": "11057241"
+    },
+    {
+     "category_name": "Makeup",
+     "node_id": "11058281"
+    },
+    {
+     "category_name": "Personal Care Products",
+     "node_id": "3777891"
+    },
+    {
+     "category_name": "Salon & Spa Equipment",
+     "node_id": "15144566011"
+    },
+    {
+     "category_name": "Shaving & Hair Removal Products",
+     "node_id": "3778591"
+    },
+    {
+     "category_name": "Skin Care Products",
+     "node_id": "11060451"
+    },
+    {
+     "category_name": "Beauty Tools & Accessories",
+     "node_id": "11062741"
+    }
+   ]
+  },
+  {
+   "category_name": "Camera & Photo Products",
+   "node_id": "photo",
+   "children": [
+    {
+     "category_name": "Camera & Photo Accessories",
+     "node_id": "172435"
+    },
+    {
+     "category_name": "Camera Bags & Cases",
+     "node_id": "172437"
+    },
+    {
+     "category_name": "Binoculars, Telescopes & Optics",
+     "node_id": "499320"
+    },
+    {
+     "category_name": "Camcorders",
+     "node_id": "172421"
+    },
+    {
+     "category_name": "DSLR Cameras",
+     "node_id": "3017941"
+    },
+    {
+     "category_name": "Digital Picture Frames",
+     "node_id": "525460"
+    },
+    {
+     "category_name": "Camcorder & Camera Lenses",
+     "node_id": "499248"
+    },
+    {
+     "category_name": "Digital Point & Shoot Cameras",
+     "node_id": "330405011"
+    },
+    {
+     "category_name": "Surveillance & Security Cameras",
+     "node_id": "898400"
+    }
+   ]
+  },
+  {
+   "category_name": "Cell Phones & Accessories",
+   "node_id": "wireless",
+   "children": [
+    {
+     "category_name": "Cell Phone Accessories",
+     "node_id": "2407755011"
+    },
+    {
+     "category_name": "Cell Phone Cases & Covers",
+     "node_id": "2407760011"
+    },
+    {
+     "category_name": "Cell Phones",
+     "node_id": "7072561011"
+    },
+    {
+     "category_name": "SIM Cards & Prepaid Minutes",
+     "node_id": "3345523011"
+    }
+   ]
+  },
+  {
+   "category_name": "Clothing, Shoes & Jewelry",
+   "node_id": "fashion",
+   "children": [
+    {
+     "category_name": "Baby Clothing & Shoes",
+     "node_id": "7147444011"
+    },
+    {
+     "category_name": "Boys‘ Fashion",
+     "node_id": "7147443011"
+    },
+    {
+     "category_name": "Costumes & Accessories",
+     "node_id": "7586165011"
+    },
+    {
+     "category_name": "Girls‘ Fashion",
+     "node_id": "7147442011"
+    },
+    {
+     "category_name": "Luggage & Travel Gear",
+     "node_id": "9479199011"
+    },
+    {
+     "category_name": "Men‘s Fashion",
+     "node_id": "7147441011"
+    },
+    {
+     "category_name": "Novelty & More",
+     "node_id": "7147445011"
+    },
+    {
+     "category_name": "Shoe, Jewelry & Watch Accessories",
+     "node_id": "7586146011"
+    },
+    {
+     "category_name": "Sport Specific Clothing",
+     "node_id": "23575629011"
+    },
+    {
+     "category_name": "Uniforms, Work & Safety",
+     "node_id": "7586144011"
+    },
+    {
+     "category_name": "Women‘s Fashion",
+     "node_id": "7147440011"
+    }
+   ]
+  },
+  {
+   "category_name": "Computers & Accessories",
+   "node_id": "pc",
+   "children": [
+    {
+     "category_name": "Computer Accessories & Peripherals",
+     "node_id": "172456"
+    },
+    {
+     "category_name": "Computer Components",
+     "node_id": "193870011"
+    },
+    {
+     "category_name": "Data Storage",
+     "node_id": "1292110011"
+    },
+    {
+     "category_name": "Desktop Computers",
+     "node_id": "565098"
+    },
+    {
+     "category_name": "Computer External Components",
+     "node_id": "3012292011"
+    },
+    {
+     "category_name": "Laptop Accessories",
+     "node_id": "3011391011"
+    },
+    {
+     "category_name": "Laptop Computers",
+     "node_id": "565108"
+    },
+    {
+     "category_name": "Computer Monitors",
+     "node_id": "1292115011"
+    },
+    {
+     "category_name": "Computer Networking",
+     "node_id": "172504"
+    },
+    {
+     "category_name": "Computer Printers",
+     "node_id": "172635"
+    },
+    {
+     "category_name": "Computer Routers",
+     "node_id": "300189"
+    },
+    {
+     "category_name": "Computer Scanners",
+     "node_id": "172584"
+    },
+    {
+     "category_name": "Computer Servers",
+     "node_id": "11036071"
+    },
+    {
+     "category_name": "Tablet Accessories",
+     "node_id": "2348628011"
+    },
+    {
+     "category_name": "Computer Tablets",
+     "node_id": "1232597011"
+    },
+    {
+     "category_name": "Computer Warranties & Services",
+     "node_id": "16285851"
+    }
+   ]
+  },
+  {
+   "category_name": "Electronics",
+   "node_id": "electronics",
+   "children": [
+    {
+     "category_name": "Electronics Accessories & Supplies",
+     "node_id": "281407"
+    },
+    {
+     "category_name": "Camera & Photo Products",
+     "node_id": "502394"
+    },
+    {
+     "category_name": "Car Electronics",
+     "node_id": "1077068"
+    },
+    {
+     "category_name": "Cell Phones & Accessories",
+     "node_id": "2811119011"
+    },
+    {
+     "category_name": "Computers & Accessories",
+     "node_id": "541966"
+    },
+    {
+     "category_name": "GPS, Finders & Accessories",
+     "node_id": "172526"
+    },
+    {
+     "category_name": "Headphones & Earbuds",
+     "node_id": "172541"
+    },
+    {
+     "category_name": "Home Audio & Theater Products",
+     "node_id": "667846011"
+    },
+    {
+     "category_name": "Marine Electronics",
+     "node_id": "319574011"
+    },
+    {
+     "category_name": "Office Electronics Products",
+     "node_id": "172574"
+    },
+    {
+     "category_name": "Portable Audio & Video",
+     "node_id": "172623"
+    },
+    {
+     "category_name": "Security & Surveillance Equipment",
+     "node_id": "524136"
+    },
+    {
+     "category_name": "Computers & Electronics Service Plans",
+     "node_id": "16285901"
+    },
+    {
+     "category_name": "Televisions & Video Products",
+     "node_id": "1266092011"
+    },
+    {
+     "category_name": "Video Game Consoles & Accessories",
+     "node_id": "7926841011"
+    },
+    {
+     "category_name": "Video Projectors",
+     "node_id": "300334"
+    },
+    {
+     "category_name": "Wearable Technology",
+     "node_id": "10048700011"
+    },
+    {
+     "category_name": "eBook Readers & Accessories",
+     "node_id": "2642125011"
+    }
+   ]
+  },
+  {
+   "category_name": "Grocery & Gourmet Food",
+   "node_id": "grocery",
+   "children": [
+    {
+     "category_name": "Alcoholic Beverages",
+     "node_id": "2983371011"
+    },
+    {
+     "category_name": "Baby Foods",
+     "node_id": "16323111"
+    },
+    {
+     "category_name": "Beverages",
+     "node_id": "16310231"
+    },
+    {
+     "category_name": "Breads & Bakery",
+     "node_id": "16318751"
+    },
+    {
+     "category_name": "Breakfast Cereal",
+     "node_id": "118518014011"
+    },
+    {
+     "category_name": "Breakfast Foods",
+     "node_id": "16310251"
+    },
+    {
+     "category_name": "Dairy, Eggs & Plant-Based Alternatives",
+     "node_id": "371460011"
+    },
+    {
+     "category_name": "Deli & Prepared Foods",
+     "node_id": "18773724011"
+    },
+    {
+     "category_name": "Food & Beverage Gifts",
+     "node_id": "2255571011"
+    },
+    {
+     "category_name": "Fresh Flowers & Live Indoor Plants",
+     "node_id": "3745171"
+    },
+    {
+     "category_name": "Fresh Meal Ingredient Kits",
+     "node_id": "15709227011"
+    },
+    {
+     "category_name": "Frozen Foods",
+     "node_id": "6459122011"
+    },
+    {
+     "category_name": "Home Brewing & Winemaking",
+     "node_id": "979861011"
+    },
+    {
+     "category_name": "Meat & Seafood",
+     "node_id": "371469011"
+    },
+    {
+     "category_name": "Meat Substitutes",
+     "node_id": "6518859011"
+    },
+    {
+     "category_name": "Pantry Staples",
+     "node_id": "18787303011"
+    },
+    {
+     "category_name": "Fresh Produce",
+     "node_id": "6506977011"
+    },
+    {
+     "category_name": "Snacks & Sweets",
+     "node_id": "23759921011"
+    }
+   ]
+  },
+  {
+   "category_name": "Handmade Products",
+   "node_id": "handmade",
+   "children": [
+    {
+     "category_name": "Handmade Baby",
+     "node_id": "121190737011"
+    },
+    {
+     "category_name": "Handmade Beauty & Personal Care",
+     "node_id": "121190632011"
+    },
+    {
+     "category_name": "Handmade Clothing & Accessories",
+     "node_id": "121190502011"
+    },
+    {
+     "category_name": "Handmade Home Décor",
+     "node_id": "121190508011"
+    },
+    {
+     "category_name": "Handmade Jewelry",
+     "node_id": "121179460011"
+    },
+    {
+     "category_name": "Handmade Kitchen & Dining",
+     "node_id": "121190509011"
+    },
+    {
+     "category_name": "Handmade Pet Supplies",
+     "node_id": "121190752011"
+    },
+    {
+     "category_name": "Handmade Stationery & Party Supplies",
+     "node_id": "121190727011"
+    },
+    {
+     "category_name": "Handmade Toys & Games",
+     "node_id": "121190630011"
+    }
+   ]
+  },
+  {
+   "category_name": "Health & Household",
+   "node_id": "hpc",
+   "children": [
+    {
+     "category_name": "Baby & Child Care Products",
+     "node_id": "10787321"
+    },
+    {
+     "category_name": "Diet & Sports Nutrition",
+     "node_id": "3764441"
+    },
+    {
+     "category_name": "Health Care Products",
+     "node_id": "3760941"
+    },
+    {
+     "category_name": "Household Supplies",
+     "node_id": "15342811"
+    },
+    {
+     "category_name": "Home Use Medical Supplies & Equipment",
+     "node_id": "3775161"
+    },
+    {
+     "category_name": "Oral Care Products",
+     "node_id": "10079992011"
+    },
+    {
+     "category_name": "Personal Care Products",
+     "node_id": "3777891"
+    },
+    {
+     "category_name": "Sales & Deals",
+     "node_id": "120225718011"
+    },
+    {
+     "category_name": "Sexual Wellness Products",
+     "node_id": "3777371"
+    },
+    {
+     "category_name": "Sports Nutrition Products",
+     "node_id": "6973663011"
+    },
+    {
+     "category_name": "Stationery & Gift Wrapping Supplies",
+     "node_id": "723418011"
+    },
+    {
+     "category_name": "Vision Products",
+     "node_id": "10079994011"
+    },
+    {
+     "category_name": "Vitamins, Minerals & Supplements",
+     "node_id": "23675621011"
+    },
+    {
+     "category_name": "Wellness & Relaxation Products",
+     "node_id": "10079996011"
+    }
+   ]
+  },
+  {
+   "category_name": "Home & Kitchen",
+   "node_id": "home-garden",
+   "children": [
+    {
+     "category_name": "Bath Products",
+     "node_id": "1063236"
+    },
+    {
+     "category_name": "Bedding",
+     "node_id": "1063252"
+    },
+    {
+     "category_name": "Household Cleaning Supplies",
+     "node_id": "10802561"
+    },
+    {
+     "category_name": "Furniture",
+     "node_id": "1063306"
+    },
+    {
+     "category_name": "Heating, Cooling & Air Quality",
+     "node_id": "3206324011"
+    },
+    {
+     "category_name": "Home Décor Products",
+     "node_id": "1063278"
+    },
+    {
+     "category_name": "Ironing Products",
+     "node_id": "510240"
+    },
+    {
+     "category_name": "Kids‘ Home Store",
+     "node_id": "3206325011"
+    },
+    {
+     "category_name": "Kitchen & Dining",
+     "node_id": "284507"
+    },
+    {
+     "category_name": "Event & Party Supplies",
+     "node_id": "901590"
+    },
+    {
+     "category_name": "Seasonal Décor",
+     "node_id": "13679381"
+    },
+    {
+     "category_name": "Home Storage & Organization",
+     "node_id": "3610841"
+    },
+    {
+     "category_name": "Vacuum Cleaners & Floor Care",
+     "node_id": "510106"
+    },
+    {
+     "category_name": "Wall Art",
+     "node_id": "3736081"
+    }
+   ]
+  },
+  {
+   "category_name": "Industrial & Scientific",
+   "node_id": "industrial",
+   "children": [
+    {
+     "category_name": "Abrasive & Finishing Products",
+     "node_id": "256167011"
+    },
+    {
+     "category_name": "Additive Manufacturing Products",
+     "node_id": "6066126011"
+    },
+    {
+     "category_name": "Industrial Adhesives, Sealants & Lubricants",
+     "node_id": "256225011"
+    },
+    {
+     "category_name": "Commercial Door Products",
+     "node_id": "10773802011"
+    },
+    {
+     "category_name": "Commercial Lighting Products",
+     "node_id": "5772192011"
+    },
+    {
+     "category_name": "Cutting Tools",
+     "node_id": "383598011"
+    },
+    {
+     "category_name": "Digital Signage Equipment",
+     "node_id": "18746931011"
+    },
+    {
+     "category_name": "Fasteners",
+     "node_id": "383599011"
+    },
+    {
+     "category_name": "Filtration",
+     "node_id": "3061625011"
+    },
+    {
+     "category_name": "Food Service Equipment & Supplies",
+     "node_id": "6054382011"
+    },
+    {
+     "category_name": "Hydraulics, Pneumatics & Plumbing",
+     "node_id": "3021479011"
+    },
+    {
+     "category_name": "Electronic Components",
+     "node_id": "306506011"
+    },
+    {
+     "category_name": "Industrial Hardware",
+     "node_id": "16412251"
+    },
+    {
+     "category_name": "Janitorial & Sanitation Supplies",
+     "node_id": "317971011"
+    },
+    {
+     "category_name": "Lab & Scientific Products",
+     "node_id": "317970011"
+    },
+    {
+     "category_name": "Material Handling Products",
+     "node_id": "256346011"
+    },
+    {
+     "category_name": "Occupational Health & Safety Products",
+     "node_id": "318135011"
+    },
+    {
+     "category_name": "Packaging & Shipping Supplies",
+     "node_id": "8553197011"
+    },
+    {
+     "category_name": "Industrial Power & Hand Tools",
+     "node_id": "3021459011"
+    },
+    {
+     "category_name": "Power Transmission Products",
+     "node_id": "16310181"
+    },
+    {
+     "category_name": "Professional Dental Supplies",
+     "node_id": "8297371011"
+    },
+    {
+     "category_name": "Professional Medical Supplies",
+     "node_id": "8297370011"
+    },
+    {
+     "category_name": "Industrial Materials",
+     "node_id": "16310191"
+    },
+    {
+     "category_name": "Retail Store Fixtures & Equipment",
+     "node_id": "8615538011"
+    },
+    {
+     "category_name": "Robotics",
+     "node_id": "8498884011"
+    },
+    {
+     "category_name": "Science Education Supplies",
+     "node_id": "393459011"
+    },
+    {
+     "category_name": "Test, Measure & Inspect",
+     "node_id": "256409011"
+    }
+   ]
+  },
+  {
+   "category_name": "Kitchen & Dining",
+   "node_id": "kitchen",
+   "children": [
+    {
+     "category_name": "Bakeware",
+     "node_id": "289668"
+    },
+    {
+     "category_name": "Bar Tools & Drinkware",
+     "node_id": "289728"
+    },
+    {
+     "category_name": "Coffee, Tea & Espresso Appliances",
+     "node_id": "289742"
+    },
+    {
+     "category_name": "Kitchen Cookware",
+     "node_id": "289814"
+    },
+    {
+     "category_name": "Dining & Entertaining",
+     "node_id": "13162311"
+    },
+    {
+     "category_name": "Glassware & Drinkware",
+     "node_id": "13217501"
+    },
+    {
+     "category_name": "Home Brewing & Wine Making",
+     "node_id": "979832011"
+    },
+    {
+     "category_name": "Kitchen & Table Linens",
+     "node_id": "1063916"
+    },
+    {
+     "category_name": "Kitchen Utensils & Gadgets",
+     "node_id": "289754"
+    },
+    {
+     "category_name": "Kitchen Small Appliances",
+     "node_id": "289913"
+    },
+    {
+     "category_name": "Kitchen Storage & Organization",
+     "node_id": "510136"
+    },
+    {
+     "category_name": "Wine Accessories",
+     "node_id": "13299291"
+    }
+   ]
+  },
+  {
+   "category_name": "Musical Instruments",
+   "node_id": "musical-instruments",
+   "children": [
+    {
+     "category_name": "Musical Instrument Amplifiers & Effects",
+     "node_id": "8882494011"
+    },
+    {
+     "category_name": "Band & Orchestra Musical Instruments",
+     "node_id": "405758011"
+    },
+    {
+     "category_name": "Bass Guitars",
+     "node_id": "11971311"
+    },
+    {
+     "category_name": "Electronic Music, DJ & Karaoke",
+     "node_id": "11973881"
+    },
+    {
+     "category_name": "Drums & Percussion",
+     "node_id": "11970241"
+    },
+    {
+     "category_name": "Guitars",
+     "node_id": "11971241"
+    },
+    {
+     "category_name": "Musical Instrument Accessories",
+     "node_id": "11965871"
+    },
+    {
+     "category_name": "Musical Instrument Keyboards & MIDI",
+     "node_id": "11969981"
+    },
+    {
+     "category_name": "Stage & Sound Equipment",
+     "node_id": "405757011"
+    },
+    {
+     "category_name": "Music Recording Equipment",
+     "node_id": "11973111"
+    },
+    {
+     "category_name": "Ukuleles, Mandolins & Banjos",
+     "node_id": "14733114011"
+    }
+   ]
+  },
+  {
+   "category_name": "Office Products",
+   "node_id": "office-products",
+   "children": [
+    {
+     "category_name": "Education Supplies & Craft Supplies",
+     "node_id": "12899801"
+    },
+    {
+     "category_name": "Mail Supplies & Shipping Supplies",
+     "node_id": "1068972"
+    },
+    {
+     "category_name": "Office Electronics Products",
+     "node_id": "172574"
+    },
+    {
+     "category_name": "Office Furniture & Lighting",
+     "node_id": "1069102"
+    },
+    {
+     "category_name": "Office Lighting",
+     "node_id": "1068956"
+    },
+    {
+     "category_name": "Office & School Supplies",
+     "node_id": "1069242"
+    },
+    {
+     "category_name": "Presentation Supplies",
+     "node_id": "1069254"
+    }
+   ]
+  },
+  {
+   "category_name": "Patio, Lawn & Garden",
+   "node_id": "lawn-garden",
+   "children": [
+    {
+     "category_name": "Backyard Birding & Wildlife",
+     "node_id": "553632"
+    },
+    {
+     "category_name": "Farm & Ranch",
+     "node_id": "4619352011"
+    },
+    {
+     "category_name": "Gardening & Lawn Care",
+     "node_id": "3610851"
+    },
+    {
+     "category_name": "Outdoor Generators & Portable Power",
+     "node_id": "552808"
+    },
+    {
+     "category_name": "Outdoor Cooking",
+     "node_id": "553760"
+    },
+    {
+     "category_name": "Outdoor Power & Lawn Equipment",
+     "node_id": "551242"
+    },
+    {
+     "category_name": "Outdoor Décor",
+     "node_id": "553788"
+    },
+    {
+     "category_name": "Outdoor Heating & Cooling",
+     "node_id": "13638732011"
+    },
+    {
+     "category_name": "Outdoor Storage & Housing",
+     "node_id": "13400641"
+    },
+    {
+     "category_name": "Patio Furniture & Accessories",
+     "node_id": "553824"
+    },
+    {
+     "category_name": "Pest Control Products",
+     "node_id": "553844"
+    },
+    {
+     "category_name": "Pools, Hot Tubs & Supplies",
+     "node_id": "1272941011"
+    },
+    {
+     "category_name": "Snow Removal Tools",
+     "node_id": "3043471"
+    }
+   ]
+  },
+  {
+   "category_name": "Pet Supplies",
+   "node_id": "pet-supplies",
+   "children": [
+    {
+     "category_name": "Pet Bird Supplies",
+     "node_id": "2975221011"
+    },
+    {
+     "category_name": "Cat Supplies",
+     "node_id": "2975241011"
+    },
+    {
+     "category_name": "Dog Supplies",
+     "node_id": "2975312011"
+    },
+    {
+     "category_name": "Fish & Aquatic Pets",
+     "node_id": "2975446011"
+    },
+    {
+     "category_name": "Horse Supplies",
+     "node_id": "2975481011"
+    },
+    {
+     "category_name": "Reptiles & Amphibian Supplies",
+     "node_id": "2975504011"
+    },
+    {
+     "category_name": "Small Animal Supplies",
+     "node_id": "2975520011"
+    }
+   ]
+  },
+  {
+   "category_name": "Sports & Outdoors",
+   "node_id": "sporting-goods",
+   "children": [
+    {
+     "category_name": "Sports & Outdoor Recreation Accessories",
+     "node_id": "3394801"
+    },
+    {
+     "category_name": "Exercise & Fitness Equipment",
+     "node_id": "3407731"
+    },
+    {
+     "category_name": "Sports Fan Shop",
+     "node_id": "3386071"
+    },
+    {
+     "category_name": "Hunting & Fishing Products",
+     "node_id": "706813011"
+    },
+    {
+     "category_name": "Memorabilia Display & Storage",
+     "node_id": "2358921011"
+    },
+    {
+     "category_name": "Outdoor Recreation",
+     "node_id": "706814011"
+    },
+    {
+     "category_name": "Sports Apparel & Equipment",
+     "node_id": "10971181011"
+    },
+    {
+     "category_name": "Sports Medicine Products",
+     "node_id": "3422351"
+    }
+   ]
+  },
+  {
+   "category_name": "Tools & Home Improvement",
+   "node_id": "hi",
+   "children": [
+    {
+     "category_name": "Air Powered Tools",
+     "node_id": "120225786011"
+    },
+    {
+     "category_name": "Home Appliances",
+     "node_id": "13397451"
+    },
+    {
+     "category_name": "Building Supplies",
+     "node_id": "551240"
+    },
+    {
+     "category_name": "Electrical Equipment",
+     "node_id": "495266"
+    },
+    {
+     "category_name": "Hardware",
+     "node_id": "511228"
+    },
+    {
+     "category_name": "Kitchen & Bath Fixtures",
+     "node_id": "3754161"
+    },
+    {
+     "category_name": "Lighting & Ceiling Fans",
+     "node_id": "495224"
+    },
+    {
+     "category_name": "Measuring & Layout",
+     "node_id": "553244"
+    },
+    {
+     "category_name": "Paint, Wall Treatments & Supplies",
+     "node_id": "228899"
+    },
+    {
+     "category_name": "Pumps & Plumbing Equipment",
+     "node_id": "13749581"
+    },
+    {
+     "category_name": "Power Tools & Hand Tools",
+     "node_id": "328182011"
+    },
+    {
+     "category_name": "Safety & Security",
+     "node_id": "3180231"
+    },
+    {
+     "category_name": "Home Storage & Organization",
+     "node_id": "13400631"
+    }
+   ]
+  },
+  {
+   "category_name": "Toys & Games",
+   "node_id": "toys-and-games",
+   "children": [
+    {
+     "category_name": "Toy Figures & Playsets",
+     "node_id": "165993011"
+    },
+    {
+     "category_name": "Arts & Crafts Supplies",
+     "node_id": "166057011"
+    },
+    {
+     "category_name": "Baby & Toddler Toys",
+     "node_id": "196601011"
+    },
+    {
+     "category_name": "Tricycles, Scooters & Wagons",
+     "node_id": "256994011"
+    },
+    {
+     "category_name": "Building Toys",
+     "node_id": "166092011"
+    },
+    {
+     "category_name": "Collectible Card Games",
+     "node_id": "166242011"
+    },
+    {
+     "category_name": "Dolls & Accessories",
+     "node_id": "166118011"
+    },
+    {
+     "category_name": "Kids‘ Dress Up & Pretend Play",
+     "node_id": "166316011"
+    },
+    {
+     "category_name": "Kids‘ Electronics",
+     "node_id": "166164011"
+    },
+    {
+     "category_name": "Games & Accessories",
+     "node_id": "166220011"
+    },
+    {
+     "category_name": "Learning & Education Toys",
+     "node_id": "166269011"
+    },
+    {
+     "category_name": "Kids‘ Musical Instruments",
+     "node_id": "166326011"
+    },
+    {
+     "category_name": "Novelty Toys & Amusements",
+     "node_id": "166027011"
+    },
+    {
+     "category_name": "Kids‘ Party Supplies",
+     "node_id": "1266203011"
+    },
+    {
+     "category_name": "Toy Vehicles",
+     "node_id": "23539911011"
+    },
+    {
+     "category_name": "Puppets & Puppet Theaters",
+     "node_id": "166333011"
+    },
+    {
+     "category_name": "Puzzles",
+     "node_id": "166359011"
+    },
+    {
+     "category_name": "Hobby Remote & App Controlled Vehicles & Parts",
+     "node_id": "6925830011"
+    },
+    {
+     "category_name": "Sports & Outdoor Play Toys",
+     "node_id": "166420011"
+    },
+    {
+     "category_name": "Stuffed Animals & Plush Toys",
+     "node_id": "166461011"
+    }
+   ]
+  },
+  {
+   "category_name": "Unique Finds",
+   "node_id": "boost",
+   "children": []
+  },
+  {
+   "category_name": "Video Games",
+   "node_id": "videogames",
+   "children": [
+    {
+     "category_name": "Mac Games & Accessories",
+     "node_id": "229647"
+    },
+    {
+     "category_name": "Microconsoles",
+     "node_id": "19497043011"
+    },
+    {
+     "category_name": "Legacy Systems",
+     "node_id": "294940"
+    },
+    {
+     "category_name": "Nintendo 3DS & 2DS Consoles, Games & Accessories",
+     "node_id": "2622269011"
+    },
+    {
+     "category_name": "Nintendo DS Games, Consoles & Accessories",
+     "node_id": "11075831"
+    },
+    {
+     "category_name": "Nintendo Switch Consoles, Games & Accessories",
+     "node_id": "16227128011"
+    },
+    {
+     "category_name": "Nintendo Switch 2 Consoles, Games & Accessories",
+     "node_id": "206234609011"
+    },
+    {
+     "category_name": "PC Games & Accessories",
+     "node_id": "229575"
+    },
+    {
+     "category_name": "PlayStation 3 Games, Consoles & Accessories",
+     "node_id": "14210751"
+    },
+    {
+     "category_name": "PlayStation 4 Games, Consoles & Accessories",
+     "node_id": "6427814011"
+    },
+    {
+     "category_name": "PlayStation 5 Consoles, Games & Accessories",
+     "node_id": "20972781011"
+    },
+    {
+     "category_name": "PlayStation Vita Games, Consoles & Accessories",
+     "node_id": "3010556011"
+    },
+    {
+     "category_name": "Sony PSP Games, Consoles & Accessories",
+     "node_id": "11075221"
+    },
+    {
+     "category_name": "Virtual Reality Hardware & Accessories",
+     "node_id": "21479453011"
+    },
+    {
+     "category_name": "Wii Games, Consoles & Accessories",
+     "node_id": "14218901"
+    },
+    {
+     "category_name": "Wii U Games, Consoles & Accessories",
+     "node_id": "3075112011"
+    },
+    {
+     "category_name": "Xbox 360 Games, Consoles & Accessories",
+     "node_id": "14220161"
+    },
+    {
+     "category_name": "Xbox One Games, Consoles & Accessories",
+     "node_id": "6469269011"
+    },
+    {
+     "category_name": "Xbox Series X & S Consoles, Games & Accessories",
+     "node_id": "20972798011"
+    }
+   ]
+  }
+ ]
+}

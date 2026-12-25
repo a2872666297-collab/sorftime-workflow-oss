@@ -1,0 +1,14 @@
+{
+ "doc": {
+  "quora_id": "Question ID.",
+  "title": "Question title; Quora posts do not have a separate body field, the title is the main post content.",
+  "published_time": "Question publish time.",
+  "url": "Original Quora post link."
+ },
+ "data": {
+  "QuoraId": "220876952",
+  "Title": "If you could design a \"baby care product\" that specifically helped bridge the gap between childhood bedwetting and adult incontinence, what unique feature would it have?",
+  "PublishedTime": "2025-12-15",
+  "Url": "https://www.quora.com/If-you-could-design-a-baby-care-product-that-specifically-helped-bridge-the-gap-between-childhood-bedwetting-and-adult-incontinence-what-unique-feature-would-it-have"
+ }
+}

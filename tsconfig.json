@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "allowJs": true,
+    "checkJs": false,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node"]
+  },
+  "include": [
+    "scripts/**/*.mjs",
+    "selection-engine/runtime/**/*.mjs",
+    "selection-engine/platforms/core/**/*.mjs",
+    "selection-engine/audit/backup.mjs",
+    "selection-engine/audit/notify.mjs",
+    "selection-engine/audit/ops-health.mjs",
+    "selection-engine/audit/log-retention.mjs",
+    "selection-engine/audit/run-bundle.mjs",
+    "selection-engine/audit/scratch-archive.mjs",
+    "selection-engine/audit/series-commit.mjs",
+    "selection-engine/evals/runner.mjs"
+  ]
+}

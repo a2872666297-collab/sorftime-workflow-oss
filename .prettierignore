@@ -1,0 +1,33 @@
+# 依赖与生成物（node_modules 由 Prettier 自己跳过）
+out/
+demo_raw/
+demo_raw.jsonl
+# 本地工具目录（gitleaks 便携版等），已在 .gitignore
+.tools/
+# 本地 git worktree 目录（并行任务的工作副本），不进版本库也不参与检查
+.worktrees/
+
+# 历史运行产物归档：archive/README.md 写明"原样保留"，不重排
+archive/
+
+# 接口原始回包留样：要和接口返回的字节保持一致，不重排
+**/fixtures/
+# 各系列的跑批数据；series 下的代码（src/scripts/tests）与 package.json、tsconfig.json 仍归 Prettier 管
+series/**/*.json
+!series/**/package.json
+!series/**/tsconfig.json
+# 脚本生成的覆盖率快照
+docs/*.json
+# 脚本写出来的 JSON（写入用 JSON.stringify(x, null, 1)，重算一次就不是 Prettier 的排版）：
+# 词库由 audit/word-bank-build.mjs --write 与 nonamazon-word-bank-build.mjs --write 从留痕现算，
+# 高水位由 audit/rawlog-guard.mjs --bump 抬高。这三份重算之后不该让 format:check 变红。
+selection-engine/programs/select/word-bank.json
+selection-engine/programs/select/nonamazon-word-bank.json
+selection-engine/audit/rawlog-highwater.json
+# npm 自己维护的锁文件
+package-lock.json
+
+# 手工排版的文档（中文表格、编号列表、流程缩进都是手排的，不交给 Prettier 重排）
+*.md
+# 留样的网页
+*.html

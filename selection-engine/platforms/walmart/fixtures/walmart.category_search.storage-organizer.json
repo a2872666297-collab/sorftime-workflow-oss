@@ -1,0 +1,20 @@
+{
+  "doc": {
+    "node_id": "Walmart (US site) category NodeID (numeric string), used as input for walmart_category_report_by_node_id and other category-level queries.",
+    "category_name": "Walmart (US site) category name (English, e.g., \"Power Banks\", \"Cell Phone Portable Power Banks\")."
+  },
+  "data": [
+    {
+      "node_id": "1229749_1086045_3421561",
+      "category_name": "Shop All School Supplies in School Supplies"
+    },
+    {
+      "node_id": "1229749_7431192_3406177",
+      "category_name": "File Organizers in Desk & Workspace Organizers"
+    },
+    {
+      "node_id": "1229749_8412191_3635432_3977500_1739702",
+      "category_name": "Monthly Planners in Shop Classic Planners by Layout"
+    }
+  ]
+}

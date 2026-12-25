@@ -1,0 +1,64 @@
+{
+  "doc": {
+    "product_id": "Product ID.",
+    "product_name": "Product title.",
+    "photo": "Product main image URL.",
+    "store_name": "Store name.",
+    "shop_type": "Shop type, e.g. Gold-star seller.",
+    "seller_id": "Seller ID.",
+    "brand_name": "Brand name; returns an empty string when unavailable.",
+    "monthly_sale_count": "Monthly sales count.",
+    "monthly_sale_amount": "Monthly sales amount, in the site's local currency.",
+    "weekly_sale_count": "Weekly sales count.",
+    "weekly_sale_amount": "Weekly sales amount, in the site's local currency.",
+    "cumulative_sale_count": "Cumulative sales count.",
+    "price": "Product selling price, in the site's local currency.",
+    "author_count": "Number of affiliate creators (US site only).",
+    "video_count": "Number of promo videos (US site only).",
+    "category": "Top-level category of the product, as a JSON object.",
+    "category.Name": "Top-level category name.",
+    "category.NodeId": "Top-level category nodeId.",
+    "sub_category": "Leaf categories of the product, as a JSON array.",
+    "sub_category.Name": "Leaf category name.",
+    "sub_category.NodeId": "Leaf category nodeId.",
+    "star": "Star rating; returns 0 when there are no reviews.",
+    "review_count": "Review count.",
+    "is_free_shipping": "Whether free shipping is offered.",
+    "shipping_fee": "Shipping fee, in the site's local currency.",
+    "location": "Shipping origin; returns an empty string when unavailable.",
+    "exposure_time": "Product first-exposure date, format: yyyy-MM-dd."
+  },
+  "data": {
+    "product_id": "1732432650496873246",
+    "product_name": "Anti-Slip Squat Pad Set - Compact, Foldable Saves Gym Space, Durable Training Mat Tiles, Unisex Home-Gym Fitness Accessories for Gymnastics, All Training Levels Workout Use",
+    "photo": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7a47aaa93bc14e608ed17e48259c5d6f~tplv-fhlh96nyum-crop-webp:1500:1465.webp?dr=12190&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=607f11de&idc=useast5&from=2378011839",
+    "store_name": "Yechi hot orders",
+    "shop_type": "普通商家",
+    "seller_id": "7496012411821329182",
+    "brand_name": "",
+    "monthly_sale_count": 624,
+    "monthly_sale_amount": 11350.56,
+    "weekly_sale_count": 121,
+    "weekly_sale_amount": 0,
+    "cumulative_sale_count": 2102,
+    "price": 18.19,
+    "author_count": 0,
+    "video_count": 49,
+    "category": {
+      "name": "Sports & Outdoor",
+      "node_id": "603014"
+    },
+    "sub_category": [
+      {
+        "name": "Accessories",
+        "node_id": "2154640"
+      }
+    ],
+    "star": 4.8,
+    "review_count": 176,
+    "is_free_shipping": true,
+    "shipping_fee": 0,
+    "location": "本土",
+    "exposure_time": "2026-06-16"
+  }
+}

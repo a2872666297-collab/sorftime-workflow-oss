@@ -1,0 +1,117 @@
+{
+  "doc": {
+    "customer_say": "AI-summarized overview of customer voices.",
+    "details": "Per-topic breakdown of customer voices.",
+    "details.keyword": "Topic keyword (e.g. charging speed / quality / durability).",
+    "details.content": "Customer voice description for this topic.",
+    "details.group": "Customer voice grouping for this topic.",
+    "details.mention": "Total mention count for this topic.",
+    "details.positive": "Positive mention count for this topic.",
+    "details.negative": "Negative mention count for this topic.",
+    "details.update_time": "Update time of this topic, in yyyy-MM-dd format."
+  },
+  "data": {
+    "customer_say": "Customers find these storage bins to be of great quality, durable, and effective for organization, particularly in pantries and bathroom cabinets. They appreciate the size, noting they can fit 6-8 cans of soda comfortably and are perfect for snacks, cookies, and crackers, while also praising their stackability and value for money. However, the lids receive mixed feedback, with customers reporting that they don’t snap in place and tend to fall off easily.",
+    "details": [
+      {
+        "keyword": "quality",
+        "content": "Customers find these storage bins to be of great quality and would recommend them.",
+        "group": "Select to learn more",
+        "mention": 617,
+        "positive": 562,
+        "negative": 55,
+        "update_time": "2026-11-19"
+      },
+      {
+        "keyword": "durability",
+        "content": "Customers find these storage bins durable, noting they are solid containers with lids that haven’t cracked and will last for a very long time.",
+        "group": "Select to learn more",
+        "mention": 330,
+        "positive": 248,
+        "negative": 82,
+        "update_time": "2026-11-19"
+      },
+      {
+        "keyword": "organization",
+        "content": "Customers find these storage bins effective for organizing various spaces, particularly pantries and bathroom cabinets, and one customer mentions they work well for keeping vegetables and fruits fresh.",
+        "group": "Select to learn more",
+        "mention": 253,
+        "positive": 252,
+        "negative": 1,
+        "update_time": "2026-11-19"
+      },
+      {
+        "keyword": "storage capacity",
+        "content": "Customers appreciate the storage capacity of these bins, finding them perfect for pantries, offices, kitchens, and medicine cabinets.",
+        "group": "Select to learn more",
+        "mention": 132,
+        "positive": 131,
+        "negative": 1,
+        "update_time": "2026-11-13"
+      },
+      {
+        "keyword": "size",
+        "content": "Customers like the size of these storage bins, which can comfortably hold 6-8 cans of soda and fit snacks, cookies, and boxes of crackers.",
+        "group": "Select to learn more",
+        "mention": 244,
+        "positive": 190,
+        "negative": 54,
+        "update_time": "2026-11-19"
+      },
+      {
+        "keyword": "stackability",
+        "content": "Customers appreciate that the storage bins stack nicely, particularly noting that the lids make them easy to stack, and one customer mentions being able to see contents when stacking two on a shelf.",
+        "group": "Select to learn more",
+        "mention": 212,
+        "positive": 197,
+        "negative": 15,
+        "update_time": "2026-11-19"
+      },
+      {
+        "keyword": "value for money",
+        "content": "Customers find these storage bins well worth the money, with fair quality for the price. One customer mentions getting six containers with lids at half the cost of store prices.",
+        "group": "Select to learn more",
+        "mention": 211,
+        "positive": 159,
+        "negative": 52,
+        "update_time": "2026-11-19"
+      },
+      {
+        "keyword": "lid stability",
+        "content": "Customers report issues with the storage bins’ lids, noting that they don’t snap in place, fall off easily, and get stuck together.",
+        "group": "Select to learn more",
+        "mention": 150,
+        "positive": 40,
+        "negative": 110,
+        "update_time": "2026-11-19"
+      },
+      {
+        "keyword": "capacity",
+        "content": "Customers appreciate the storage bins’ capacity, as they can stack and store various items, with one customer mentioning they fit 2 rolls of toilet paper and wipes.",
+        "group": "Select to learn more",
+        "mention": 139,
+        "positive": 126,
+        "negative": 13,
+        "update_time": "2026-11-13"
+      },
+      {
+        "keyword": "appearance",
+        "content": "Customers appreciate the appearance of these storage bins, noting that they make their cupboards look organized and clean, with one customer specifically mentioning the ability to see through the clear design.",
+        "group": "Select to learn more",
+        "mention": 121,
+        "positive": 112,
+        "negative": 9,
+        "update_time": "2026-11-13"
+      },
+      {
+        "keyword": "functionality",
+        "content": "Customers find that the storage bins work well, particularly in kitchen, fridge, bathroom, and cabinet spaces.",
+        "group": "Select to learn more",
+        "mention": 140,
+        "positive": 123,
+        "negative": 17,
+        "update_time": "2026-11-20"
+      }
+    ]
+  }
+}

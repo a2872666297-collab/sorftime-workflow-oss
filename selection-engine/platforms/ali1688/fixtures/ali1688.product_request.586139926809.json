@@ -1,0 +1,84 @@
+{
+  "doc": {
+    "title": "Product title.",
+    "photo": "Product main image URL.",
+    "url": "1688 product detail page URL.",
+    "price": "Product selling price (in CNY).",
+    "product_id": "1688 product ID (offer id), used for subsequent detail/variation queries.",
+    "store_name": "Supplier store name.",
+    "service_score": "Overall service score (out of 5).",
+    "service_score_detail": "Array of service score breakdown.",
+    "service_score_detail.title": "Score dimension name (e.g. procurement inquiry, logistics timeliness, dispute resolution, quality experience, return & exchange experience).",
+    "service_score_detail.score": "Score of this dimension (out of 5).",
+    "online_date": "Product listing date (yyyy-MM-dd).",
+    "sales_of_30d": "Sales volume in the last 30 days (units).",
+    "wholesale_price_range": "Array of wholesale tiered prices.",
+    "wholesale_price_range.price": "Unit price of this tier (string, in CNY).",
+    "wholesale_price_range.purchase_quantity": "Purchase quantity condition for this tier (e.g. ≥1, 500~999 units).",
+    "repurchase_rate": "Repurchase rate (percentage value).",
+    "shipping_origin": "Shipping origin location.",
+    "shipping_time": "Shipping/dispatch time (e.g. \"ships within 24 hours\").",
+    "seller_identities": "Array of seller identity tags (e.g. \"super factory\", \"powerful merchant\").",
+    "offer_identities": "Array of offer/product tags (e.g. \"selected\").",
+    "review_count": "Number of reviews.",
+    "score": "Product rating score (out of 5).",
+    "sku_count": "Number of SKUs (variations).",
+    "min_order_quantity": "Minimum order quantity (integer, taken from the first purchase_quantity of wholesale_price_range).",
+    "is_drop_shipping": "Whether one-piece dropshipping is supported (boolean, true means supported).",
+    "stock_count": "Stock count (integer)."
+  },
+  "data": {
+    "title": "代发批发厨房置物架微波炉落地金属收纳家居浴室烤箱多层储物架子",
+    "photo": "https://cbu01.alicdn.com/img/ibank/O1CN01C1A0jv2Bs301UX7FW_!!3357798393-0-cib.jpg",
+    "url": "https://detail.1688.com/offer/586139926809.html",
+    "price": 77,
+    "product_id": "586139926809",
+    "store_name": "深圳市家家双龙家居有限公司",
+    "service_score": 4.5,
+    "service_score_detail": [
+      {
+        "title": "采购咨询",
+        "score": 4
+      },
+      {
+        "title": "物流时效",
+        "score": 4.14
+      },
+      {
+        "title": "纠纷解决",
+        "score": 5
+      },
+      {
+        "title": "品质体验",
+        "score": 3.33
+      },
+      {
+        "title": "退换体验",
+        "score": 3.67
+      }
+    ],
+    "online_date": "2019-01-14",
+    "sales_of_30d": 90,
+    "wholesale_price_range": [
+      {
+        "price": "77",
+        "purchase_quantity": "≥1"
+      }
+    ],
+    "repurchase_rate": 0,
+    "shipping_origin": "深圳市",
+    "shipping_time": "深圳市",
+    "seller_identities": [
+      "一件代发"
+    ],
+    "offer_identities": [
+      "诚信通"
+    ],
+    "review_count": 720,
+    "score": 5,
+    "sku_count": 45,
+    "min_order_quantity": 1,
+    "is_drop_shipping": true,
+    "stock_count": 15518
+  }
+}

@@ -1,0 +1,539 @@
+{
+ "capturedAt": "2026-12-15T02:02:11.567Z",
+ "count": 133,
+ "source": "tools/list",
+ "tools": [
+  {
+   "name": "patent_request",
+   "description": "Get full patent details by patent publication number. Returns patent type, issuing authority, inventor, applicant, LOC/IPC/CPC/GBC classification codes, legal status, application date, publication dat"
+  },
+  {
+   "name": "walmart_product_search_from_name",
+   "description": "Search Walmart products by name, returning up to 20 products per call."
+  },
+  {
+   "name": "product_traffic_terms",
+   "description": "Reverse lookup keywords for a specified Amazon ASIN that appear within the first 3 pages of search results. Returns each keyword's organic traffic share, ad traffic share, exposure traffic share and l"
+  },
+  {
+   "name": "category_tree",
+   "description": "Query the product category structure on the Amazon platform."
+  },
+  {
+   "name": "seller_detail",
+   "description": "Search for Amazon seller details by seller name or seller ID, and return seller name, nationality/region, launch time, total number of products, feedback quantity, province/city/region (only for Chine"
+  },
+  {
+   "name": "category_trend",
+   "description": "Query historical trend data for a specified Amazon category. Based on the Top100 products of the category, returns monthly trend metrics for the past 2 years, including sales volume, brand count, sell"
+  },
+  {
+   "name": "product_content",
+   "description": "Query Amazon product assets by ASIN, returning the main image, five bullet points, attribute table, buyer concern ratings, A+ images, and product information blocks. Used for product feature analysis,"
+  },
+  {
+   "name": "temu_product_search",
+   "description": "Search product data on the Temu e-commerce platform with multi-dimensional filtering, sorted by monthly sales count descending."
+  },
+  {
+   "name": "temu_shop_request",
+   "description": "Query Temu seller (shop) details."
+  },
+  {
+   "name": "product_customers_say",
+   "description": "Query the Amazon \"Customers Say\" content summarized from the product's user reviews."
+  },
+  {
+   "name": "walmart_get_favorite_keyword_dict",
+   "description": "Query the collection list of my Walmart platform keyword library."
+  },
+  {
+   "name": "product_financial_analysis",
+   "description": "Run a financial analysis for an Amazon product: estimate BOM, one-time investment, first-mile and last-mile shipping, platform fees, advertising, returns, unit margin, break-even volume, payback perio"
+  },
+  {
+   "name": "search_categories_broadly",
+   "description": "Broadly search sub-category markets that match multi-dimensional constraints, for multi-dimensional product selection."
+  },
+  {
+   "name": "ali1688_product_search",
+   "description": "Search product information on the 1688 platform across multiple dimensions."
+  },
+  {
+   "name": "tiktok_shop_request",
+   "description": "Query details of a TikTok seller by shop ID."
+  },
+  {
+   "name": "walmart_keyword_list",
+   "description": "Query the real-time hot-search keyword list on the Walmart e-commerce platform, sorted by monthly search volume."
+  },
+  {
+   "name": "shopee_shop_request",
+   "description": "Query Shopee seller (shop) details. Returns basic information and a Top500 snapshot of the shop's products."
+  },
+  {
+   "name": "quora_question_request",
+   "description": "Query the complete content of a specified Quora question."
+  },
+  {
+   "name": "temu_product_search_from_name",
+   "description": "Search Temu products by name, returning 20 products per call."
+  },
+  {
+   "name": "del_favorite_keyword",
+   "description": "Delete a specified favorited keyword from my Amazon platform keyword library."
+  },
+  {
+   "name": "product_trend",
+   "description": "Query Amazon product historical trends by ASIN. Use type to select the trend dimension and \r\nperiod\r\n to select monthly or daily granularity, returning a flat key-value array; \r\nBsrRank\r\n returns an a"
+  },
+  {
+   "name": "shopee_product_search_from_name",
+   "description": "Search related products on Shopee by name, returning up to 20 products each call."
+  },
+  {
+   "name": "shopee_keyword_relation_results",
+   "description": "Search Shopee related products by keyword, returning up to 20 products per page."
+  },
+  {
+   "name": "similar_product_feature",
+   "description": "Query the product features of an Amazon sub-category."
+  },
+  {
+   "name": "ali1688_category_tree",
+   "description": "Query the product category structure on the 1688 platform."
+  },
+  {
+   "name": "shopee_del_favorite_keyword",
+   "description": "Delete a specified keyword from my Shopee keyword favorites."
+  },
+  {
+   "name": "patent_search_from_image",
+   "description": "Search design patents by product image. Supports two retrieval modes: intelligent association and search by this image. Filterable by patent jurisdiction, LOC classification, legal status, product key"
+  },
+  {
+   "name": "temu_product_request",
+   "description": "Query Temu product details."
+  },
+  {
+   "name": "tiktok_shop_search_from_name",
+   "description": "Query TikTok sellers in three ways: by shop name (default), by product name, or by brand. Returns up to 20 sellers per page."
+  },
+  {
+   "name": "shopee_favorite_keyword",
+   "description": "Add a keyword to my Shopee keyword favorites. If the specified dict does not exist, it is created automatically."
+  },
+  {
+   "name": "reddit_comment_request",
+   "description": "Query Best Seller products under a Reddit category market, which can be used for category data analysis."
+  },
+  {
+   "name": "global_consumer_preference_analysis",
+   "description": "Global Consumer Preference Analysis — use it when asked how to sell a product category in global markets , how consumer preferences differ by market, where the product opportunities are, or what the i"
+  },
+  {
+   "name": "tiktok_video_tag_search",
+   "description": "Query TikTok video tag statistics based on videos carrying the tag; can be used to analyze trending videos, new tags, tag-related views, and promoted product counts."
+  },
+  {
+   "name": "keyword_trend",
+   "description": "Query historical trends of Amazon hot keywords, supporting search volume, search rank and CPC bid trends."
+  },
+  {
+   "name": "walmart_category_tree",
+   "description": "Query the product category structure on the Walmart platform."
+  },
+  {
+   "name": "temu_category_tree",
+   "description": "Query the product category structure on the Temu platform."
+  },
+  {
+   "name": "walmart_product_content",
+   "description": "Query single Walmart product content material: full image links, product attributes and variant details."
+  },
+  {
+   "name": "walmart_product_variation_sales_by_product_id",
+   "description": "Query the variation (child item) sales breakdown of a product on the Walmart e-commerce platform."
+  },
+  {
+   "name": "walmart_keyword_extends",
+   "description": "Query the extension keywords of a hot-search keyword on the Walmart e-commerce platform; can be used by sellers to look up related keywords, discover long-tail keywords, or mine personalized needs."
+  },
+  {
+   "name": "product_ranking_trend_by_keyword",
+   "description": "Exposure ranking trend of a product under a given keyword on the Amazon platform, sorted by exposure time in descending order."
+  },
+  {
+   "name": "tiktok_category_search",
+   "description": "Search category data on the TikTok e-commerce platform with multi-dimensional filtering."
+  },
+  {
+   "name": "shopee_category_report",
+   "description": "Query Shopee category market statistical report. Returns statistics such as sales scale, monopoly concentration, average listing days, average review count and average star rating for Top500 products "
+  },
+  {
+   "name": "tiktok_category_tree",
+   "description": "Query the product category structure on the Tiktok platform."
+  },
+  {
+   "name": "reddit_post_search",
+   "description": "Search social media posts related to a specified product or keyword to learn what users really say — complaints, reviews, and usage discussions; returns up to 20 posts per call."
+  },
+  {
+   "name": "temu_category_report",
+   "description": "Query Temu category market statistical report."
+  },
+  {
+   "name": "keyword_search_results",
+   "description": "Query the organic-position product list of a trending keyword's search results on the Amazon platform."
+  },
+  {
+   "name": "category_low_price_products",
+   "description": "Query the product list under the specified category of Amazon low-price store. A maximum of 20 products are returned per call."
+  },
+  {
+   "name": "category_voc_basedata",
+   "description": "Fetch the base data for a category-level VOC analysis on Amazon. Returns the node's top 200 products by monthly sales, in the input contract of the sorftime-voc analysis. Use it together with the `cat"
+  },
+  {
+   "name": "quora_question_search",
+   "description": "Search Quora for questions related to a specified product or keyword, to understand users' real questions, purchase concerns, and usage complaints. By default, only questions published within the past"
+  },
+  {
+   "name": "shopee_change_favorite_keyword",
+   "description": "Move a favorited keyword on the Shopee platform to a specified dict (auto-created if it does not exist)."
+  },
+  {
+   "name": "walmart_get_favorite_keyword",
+   "description": "Query the keywords in my Walmart platform keyword library."
+  },
+  {
+   "name": "ali1688_product_search_from_image",
+   "description": "Search products on the 1688 platform by image."
+  },
+  {
+   "name": "shopee_product_search",
+   "description": "Search product data on the Shopee platform with multi-dimensional filters, sorted by monthly sales volume descending."
+  },
+  {
+   "name": "walmart_del_favorite_keyword",
+   "description": "Delete a specific favorited keyword from my Walmart platform keyword library."
+  },
+  {
+   "name": "product_variations",
+   "description": "Query the variation (child ASIN) details of a product on the Amazon platform."
+  },
+  {
+   "name": "category_search_from_top_node",
+   "description": "Search Amazon sub-category markets under a given top-level category (e.g. automotive, home & kitchen); returns data sorted by sales volume in descending order."
+  },
+  {
+   "name": "walmart_keyword_detail",
+   "description": "Query the details of a hot-search keyword on the Walmart e-commerce platform."
+  },
+  {
+   "name": "common_usage_query",
+   "description": "Query the user's current remaining credit usage. Used by AI agent to check whether the balance is sufficient before calling other tools, or evaluate available quota before batch tasks."
+  },
+  {
+   "name": "walmart_favorite_keyword",
+   "description": "Add a keyword favorite in my Walmart platform keyword library."
+  },
+  {
+   "name": "category_keywords",
+   "description": "Query the list of core keywords for an Amazon subcategory, 20 records per page, including search volume, search/click conversion rates, CPC, Top 3 ASINs/brands/categories, search trends, and ABA keywo"
+  },
+  {
+   "name": "walmart_category_search_from_name",
+   "description": "Search related category markets on Walmart by name. Used to obtain category node IDs and category names."
+  },
+  {
+   "name": "walmart_category_report_by_node_id",
+   "description": "Query the real-time Top 100 best-selling product data report for a specified category on the Walmart e-commerce platform."
+  },
+  {
+   "name": "ali1688_similar_product",
+   "description": "Find sourcing/wholesale suppliers for a product on the 1688 platform. Can be used to analyze the procurement cost price of a product."
+  },
+  {
+   "name": "keyword_detail",
+   "description": "Query Amazon ABA keyword details, returning search volume, CPC, 90-day conversion data, Top 3 brands/categories/sellers, search results page product statistics, and first-page competition structure. P"
+  },
+  {
+   "name": "tiktok_product_search_from_name",
+   "description": "Search related products on TikTok in six ways: by product name (default, fuzzy match), by title keyword, by contained words (all must appear in the title), by seller ID, by brand, or by creator. Retur"
+  },
+  {
+   "name": "change_favorite_keyword",
+   "description": "Move a favorited keyword in my Amazon platform keyword library to a specified folder; if the folder does not exist, it will be created."
+  },
+  {
+   "name": "tiktok_category_request",
+   "description": "Query Best Seller products under a TikTok category market, which can be used for category data analysis."
+  },
+  {
+   "name": "tiktok_video_search_from_name",
+   "description": "Search TikTok promo videos in six ways: by title (default, fuzzy match), by product, by seller, by brand, by creator, or by tag (multiple tags supported). Returns up to 20 videos per page."
+  },
+  {
+   "name": "shopee_product_request",
+   "description": "Query detailed information of a Shopee product."
+  },
+  {
+   "name": "shopee_product_trend",
+   "description": "Supports historical trends across five dimensions: star rating, comment count, price, cumulative sales, and last-30-day sales."
+  },
+  {
+   "name": "shopee_category_search_from_name",
+   "description": "Search related category markets on Shopee by name. Used to obtain category node IDs and category names."
+  },
+  {
+   "name": "walmart_category_report",
+   "description": "Query Walmart category market statistical report, return sales scale, brand and seller monopoly degree, Walmart-owned share, price range, average variation count, average WFS fee and review distributi"
+  },
+  {
+   "name": "product_detail",
+   "description": "Query the basic profile fields of an Amazon product by ASIN, including core information such as product identifier, title, subtitle, brand, price, rating, sales volume, seller, category, and launch da"
+  },
+  {
+   "name": "seller_search_from_name",
+   "description": "Query Amazon sellers, support three query methods: by seller name(default), ASIN, brand name. All are single value query."
+  },
+  {
+   "name": "get_favorite_keyword",
+   "description": "Query the keywords in my Amazon platform keyword library."
+  },
+  {
+   "name": "seller_search",
+   "description": "Multi-dimensional filtering to search Amazon sellers, supporting combination filters by category, product count, brand count, sales volume, price, fulfillment type, listing online time, etc."
+  },
+  {
+   "name": "competitor_product_keywords",
+   "description": "Query the organic exposure positions of a specified ASIN's competitor products under core keywords, counting only organic exposure and excluding ad exposure. Used to analyze a competitor's traffic-cap"
+  },
+  {
+   "name": "category_report",
+   "description": "Query Amazon category market statistics report. Based on the category's Top100 products. For AI agents to evaluate whether the category market is worth entering, whether it is overly monopolized, and "
+  },
+  {
+   "name": "tiktok_category_search_from_name",
+   "description": "Search related categories on the TikTok platform by name."
+  },
+  {
+   "name": "category_name_search",
+   "description": "Query Amazon sub-category markets by name, returning the NodeID and Name of matching sub-categories."
+  },
+  {
+   "name": "shopee_get_favorite_keyword_dict",
+   "description": "Query the list of dicts (folders) in my Shopee keyword favorites."
+  },
+  {
+   "name": "tiktok_category_trend",
+   "description": "Query the historical trend of a TikTok category market across 30+ dimensions such as monthly sales volume, sales amount, average price, and average star rating."
+  },
+  {
+   "name": "shopee_category_trend",
+   "description": "Used to query the historical trend of a Shopee category market. Each call returns one trend dimension; select the trendIndex enum accordingly."
+  },
+  {
+   "name": "shopee_get_favorite_keyword",
+   "description": "Query the favorited keywords in my Shopee keyword favorites. Specify `dict=all` to query every keyword across all dicts."
+  },
+  {
+   "name": "product_search_from_history",
+   "description": "Query monthly historical snapshots of Amazon products (supports up to nearly 2 years retrospective view starting from January 2024). Supports all filter conditions of product_search, locked to the spe"
+  },
+  {
+   "name": "patent_search_from_keyword",
+   "description": "Search patents by keyword. Retrieve by keyword, company name, person name, publication/application number. Filterable by patent type, legal status, jurisdiction, applicant, publication number, applica"
+  },
+  {
+   "name": "keyword_search_from_name",
+   "description": "Natural-language keyword search and batch related-keyword research: search Amazon keywords by natural-language name or category name and return 20 candidate keywords per call, each with search volume,"
+  },
+  {
+   "name": "keyword_list_from_history",
+   "description": "Query the historical-date trending keyword list on the Amazon platform, sorted by weekly search volume. This list is the historical Amazon ABA keyword ranking. "
+  },
+  {
+   "name": "product_search",
+   "description": "Multi-dimensional filtering for Amazon products. Supports combined filtering by similar product (ASIN), category, brand, seller, ABA keywords, attribute terms, peak season months, fulfillment type, pr"
+  },
+  {
+   "name": "tiktok_shop_search",
+   "description": "Search sellers on the TikTok e-commerce platform with multi-dimensional filtering."
+  },
+  {
+   "name": "temu_product_trend",
+   "description": "Query product historical trend data, returning monthly trends for sales count, cumulative sales count, sales amount, average price, comment count, and star rating."
+  },
+  {
+   "name": "walmart_keyword_search_results",
+   "description": "Query the natural-position product list in the last 15 days' search results for a hot-search keyword on the Walmart e-commerce platform."
+  },
+  {
+   "name": "category_search_from_product_name",
+   "description": "Search Amazon sub-category markets related to a given product category name (e.g. air fryer, phone power bank); returns data sorted by sales volume in descending order."
+  },
+  {
+   "name": "category_products",
+   "description": "Query the Amazon category BestSeller Top100 product list. Based on the category's Top100 products. For AI agents to analyze the market pattern of top products in the category, price band distribution "
+  },
+  {
+   "name": "category_low_price_search",
+   "description": "Query statistical data of Amazon low-price market categories. A maximum of 20 category records are returned per call."
+  },
+  {
+   "name": "mercado_product_search_from_keyword",
+   "description": "Search products on MercadoLibre by keyword and return a product list, 20 items per page. Brazil site only (site=401). Data is queried in real time."
+  },
+  {
+   "name": "variation_sales_trend",
+   "description": "Query the historical monthly sales sequence of a specified Amazon ASIN and return the monthly published sales data for this ASIN."
+  },
+  {
+   "name": "shopee_product_content",
+   "description": "Query single Shopee product content material: full image links, shop coupon and shop location."
+  },
+  {
+   "name": "shopee_category_tree",
+   "description": "Query the product category structure on the Shopee platform."
+  },
+  {
+   "name": "category_products_extended",
+   "description": "Amazon category products. This is real-time product data. Returns the product list of a category, for analyzing both the overall category market and its long-tail market."
+  },
+  {
+   "name": "walmart_keyword_search_from_name",
+   "description": "Query a hot-search keyword on the Walmart e-commerce platform by name."
+  },
+  {
+   "name": "get_favorite_keyword_dict",
+   "description": "Query the favorite folder list of my Amazon platform keyword library."
+  },
+  {
+   "name": "keyword_list",
+   "description": "Query the real-time trending keyword list on the Amazon platform, sorted by weekly search volume. This list is Amazon's official ABA keyword ranking, updated weekly."
+  },
+  {
+   "name": "temu_category_search_from_name",
+   "description": "Search Temu platform category markets by name."
+  },
+  {
+   "name": "walmart_product_trend_by_product_id",
+   "description": "Query the historical trend data of a product on the Walmart e-commerce platform, supports multi-dimensional trend analysis such as monthly sales volume / sales amount / price / rank / reviews / star r"
+  },
+  {
+   "name": "reddit_post_request",
+   "description": "Query the complete main post content of a specified Reddit post, including the title, full text of the post body, and attached multimedia (images, videos, etc.)."
+  },
+  {
+   "name": "product_reviews",
+   "description": "Query Amazon product reviews by ASIN, up to 100 per page, with pagination, and support filtering by review time and star rating. Returns the review date, star rating, title, content, variation, review"
+  },
+  {
+   "name": "get_time",
+   "description": "Get the current server time."
+  },
+  {
+   "name": "tiktok_product_search",
+   "description": "Search product data on the TikTok e-commerce platform with multi-dimensional filtering."
+  },
+  {
+   "name": "tiktok_product_trend",
+   "description": "Query product historical trend data on TikTok, returning trends for sales count, cumulative sales count, sales amount, average price, review count, star rating, new promo video count, and new promo au"
+  },
+  {
+   "name": "category_voc",
+   "description": "Analyze buyer voice (VOC) for an Amazon category: identify what buyers discuss, pain points, satisfaction drivers, usage scenarios, and category-level comparisons. Pair it with `category_voc_basedata`"
+  },
+  {
+   "name": "keyword_extends",
+   "description": "Query the extended keywords of a trending keyword on the Amazon platform; useful for sellers to find related keywords, discover long-tail terms, or mine personalized demand."
+  },
+  {
+   "name": "product_sp_ad_structure",
+   "description": "Query the SP (Sponsored Products) ad structure of a competitor's Amazon product by ASIN, so you can reconstruct how they organize their ads. Returns campaigns, ad groups and the keywords in each ad gr"
+  },
+  {
+   "name": "walmart_change_favorite_keyword",
+   "description": "Move a favorited keyword in my Walmart platform keyword library to a specified collection; if the collection does not exist, a new one will be created."
+  },
+  {
+   "name": "tiktok_author_request",
+   "description": "Query TikTok platform author details by author ID, US site only."
+  },
+  {
+   "name": "ali1688_product_variations",
+   "description": "Find the variation (SKU) data of a product on the 1688 platform by product ID."
+  },
+  {
+   "name": "potential_product",
+   "description": "(隐赚指数选品) Search for potential products on the Amazon platform. "
+  },
+  {
+   "name": "tiktok_brand_search_from_name",
+   "description": "Query brands on TikTok in three ways: by product (default, product ID or title keyword, Chinese supported), by brand name (fuzzy match), or by shop ID. Returns up to 20 brands per page."
+  },
+  {
+   "name": "category_products_extended_report",
+   "description": "Amazon category market overview. This is a snapshot, not real-time product data. The snapshot is generated by aggregating the category product pool (Best Sellers Top100 plus all listings with monthly "
+  },
+  {
+   "name": "temu_category_search",
+   "description": "Search category data on the Temu e-commerce platform with multi-dimensional filtering."
+  },
+  {
+   "name": "shopee_keyword_search",
+   "description": "The list of trending keywords on Shopee, sorted by monthly search volume by default."
+  },
+  {
+   "name": "tiktok_category_report",
+   "description": "Query TikTok category market statistical report, return sales scale, monopoly concentration, average review count and average star rating of Top300 products in this category, excluding product ranking"
+  },
+  {
+   "name": "product_search_from_name",
+   "description": "Search Amazon products by name. A maximum of 20 products are returned per call."
+  },
+  {
+   "name": "shopee_category_request",
+   "description": "Query Best Seller products under a Shopee category. Optional queryDate for historical review (only sub-categories supported)."
+  },
+  {
+   "name": "tiktok_video_request",
+   "description": "Query details of a TikTok video, including video data, creator data, and the promoted product ID."
+  },
+  {
+   "name": "walmart_product_traffic_terms",
+   "description": "Reverse-lookup keywords for a product on the Walmart e-commerce platform, returns the keywords the product has been exposed under recently."
+  },
+  {
+   "name": "ali1688_product_request",
+   "description": "Query the product details on the 1688 platform."
+  },
+  {
+   "name": "tiktok_product_request",
+   "description": "Query detailed information of a TikTok product."
+  },
+  {
+   "name": "favorite_keyword",
+   "description": "Add a keyword to my Amazon keyword library, optionally under a folder."
+  },
+  {
+   "name": "temu_category_request",
+   "description": "Query Best Seller products under a Temu category market, which can be used for category data analysis."
+  },
+  {
+   "name": "tiktok_author_search_from_name",
+   "description": "Query TikTok affiliate creators in four ways: by creator name (default, fuzzy match), by product, by brand, or by seller. Returns up to 20 creators per page."
+  },
+  {
+   "name": "walmart_product_detail_by_product_id",
+   "description": "Query the details of a product on the Walmart e-commerce platform."
+  },
+  {
+   "name": "quora_answer_request",
+   "description": "Query the answer list under a specified Quora question, returned in descending order by like count with pagination, each call returns 20 items."
+  }
+ ]
+}

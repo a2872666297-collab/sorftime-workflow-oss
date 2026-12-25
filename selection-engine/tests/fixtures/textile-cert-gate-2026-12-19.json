@@ -1,0 +1,668 @@
+{
+ "fixture": "textile-cert-gate-2026-12-19",
+ "sourceRun": "out/blueocean/2026-12-19-US-1797687728566",
+ "note": "2026-12-19 蓝海最新一轮：被认证门「纺织/服装/家纺」截下的 72 条。标题是原始完整标题（不是 drops.jsonl 里的 90 字截断版）。expect=textile_home 是改后应留下的标签提醒；其余不应再命中任何 textile 线。",
+ "capturedAt": "2026-12-21",
+ "count": 72,
+ "rows": [
+  {
+   "asin": "B09BCL7JFJ",
+   "market": "Hanging Baskets",
+   "title": "TOPZEA 2 Pack Grid Storage Baskets with Hooks, Metal Hanging Wire Basket Kitchen Over the Cabinet Door Organizer Caddy for Cutting Board, Kitchen Wrap, Foil, Cleaning Supplies, Bakeware, Towel",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0CPM6MWC7",
+   "market": "Camping Blankets",
+   "title": "sheelokhwui Waterproof Stadium Blanket with Warm Sherpa Lining, 82“x56“",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": "textile_home"
+  },
+  {
+   "asin": "B0CLLFNY48",
+   "market": "Camping Blankets",
+   "title": "AlphaBeing Waterproof Outdoor Blanket with Merino Wool, Extra Thick Warm ",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": "textile_home"
+  },
+  {
+   "asin": "B0CGDMLGQ1",
+   "market": "Camping Blankets",
+   "title": "Zabiltro Large Outdoor Waterproof Blanket-Quilted Extra Thick Fleece Windproof Warm Includes Stuff Sack Shoulder Strap Machine Washable,55”x78”- Army Green",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": "textile_home"
+  },
+  {
+   "asin": "B09ZL2KVPC",
+   "market": "Camping Blankets",
+   "title": "PUPOPIK Picnic Beach Blanket, Picnic Mat 80 x60in Waterproof Foldable, Family Mat, Portable Large Picnic Blankets for Travel, Hiking, Music Festival",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": "textile_home"
+  },
+  {
+   "asin": "B094689J2Q",
+   "market": "Camping Blankets",
+   "title": "SUN CUBE Waterproof Outdoor Camping Blanket, Fleece Stadium Poncho 80 x60",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": "textile_home"
+  },
+  {
+   "asin": "B0HJNMQP42",
+   "market": "Interactive Toys for Cats",
+   "title": "2 Pieces Upgraded Thickened Cat Water Mat,Interactive Cat Toy for Indoor Cats to Exercise, Hunting,Swatting, Anti-Scratch Leak Proof Foldable Water Sensory Play Mat with Fish for Pet Play",
+   "oldTags": [
+    "儿童产品（12 岁及以下为主要使用者）",
+    "玩具（14 岁以下）",
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0HG53MCK6",
+   "market": "Interactive Toys for Cats",
+   "title": "Cat Puppet Toy, Cat Wrestling Glove, Cat Wrestling Puppet, Cat Play Glove",
+   "oldTags": [
+    "儿童产品（12 岁及以下为主要使用者）",
+    "玩具（14 岁以下）",
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0F8WBV292",
+   "market": "Interactive Toys for Cats",
+   "title": "Coficoee Interactive Cat Toys for Indoor Automatic Cat Balls Hide and Seek in Pouch, with 2 Balls 3 Tails Play Mat, 5 Ways Playing Enrichment Toys",
+   "oldTags": [
+    "儿童产品（12 岁及以下为主要使用者）",
+    "玩具（14 岁以下）",
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0HDKPKPM2",
+   "market": "Robe & Towel Hooks",
+   "title": "Adhesive Wall Hooks, 33LB Heavy Duty, Clear Sticky Hooks, 10 Pack",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0BY6PWQN4",
+   "market": "Robe & Towel Hooks",
+   "title": "JAAWAN (2-Pack) Matte Black Towel Hooks for Bathroom, SUS304 Stainless Steel Heavy Duty Round Hooks Wall Mounted for Holding Towel, Robes, Coats, Clothes, Bags",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B09ZNPZCW5",
+   "market": "Robe & Towel Hooks",
+   "title": "SSTOOHL Over Shower Glass Door Hook, 2 Pack Black Stainless Steel Extended Shower Door Hooks, Bathroom Frameless Drilling-Free Hanger, Double Side Towel Hooks",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0BD54LXFC",
+   "market": "Under-Sink Organizers",
+   "title": "Under Sink Mat Waterproof for 36“ Cabinet, Kitchen Rubber Mat, Holds Over 3.3 Gallons Liquid, Carbon Cabinets Leak Protector, Bathroom Sink Line Drip Tray, Gray 35x22.5 inch",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B09XB4TB62",
+   "market": "Under-Sink Organizers",
+   "title": "3 Pcs Under Sink Drip Tray, 13.8 * 10.8 Inch Plastic Under the Sink Drip Protector Tray Under the Sink Mat Under Sink Drip Catcher for Kitchen Bathroom or Laundry Room",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B00M9VBYWQ",
+   "market": "Pull-Out Home Organizers",
+   "title": "Rev-A-Shelf Chrome Under-Sink Pullout Dish Towel Bar, Min. Opening 6“W",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FGJ5YXQ7",
+   "market": "Cat Beds",
+   "title": "2in1 Cat Bed Cave for Indoor Cats Enclosed Bed with Washable Pillow",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0GV3WK153",
+   "market": "Dish Drying Mats",
+   "title": "Bar Mat,Folding Portable 22“ X 12“ Cocktail Bartending Countertop Mat",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0H3NT1JX2",
+   "market": "Dish Drying Mats",
+   "title": "Bar Mat,22' X 12'Folding Portable Cocktail Barware Tool Bartending Mat",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0H3V17BXF",
+   "market": "Dish Drying Mats",
+   "title": "Bar Mat, 22” x 12” Folding Cocktail Mat Silicone Drying Mat with Cut Board",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0HC3514GF",
+   "market": "Dish Drying Mats",
+   "title": "Large Stone Dish Drying Mat for Kitchen Counter, 24”x16” Collapsible Quick Dry Stone Dishes Mats, Water Absorbent Diatomaceous Earth Mats for Bottles Cups Dishes, Match Any Countertop",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0GW5YSJLL",
+   "market": "Dish Drying Mats",
+   "title": "3-in-1 Foldable Bar Mat with Prep Boards, 18x12 Silicone Dish Drying Mat",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0H5XDQPXK",
+   "market": "Dish Drying Mats",
+   "title": "Stone Dish Drying Mat for Kitchen Counter",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FBNSS8WQ",
+   "market": "Dish Drying Mats",
+   "title": "Kondito Folding Stone Dish Drying Mat for Kitchen Counter 23”x15” - Diatomaceous Earth Quick Dry Mat, Non-Slip, Foldable & Absorbent Stone Drying Pad for Dishes Cups Bottles - Kitchen Bath & Pet Mat",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0F36HK3MD",
+   "market": "Dish Drying Mats",
+   "title": "Pearl White 2PCs Large Drying Stone for Kitchen Counter, Stone Dish Drying Mat for Kitchen Counter, Quick Dry Mat with Non-slip Feet",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0GCF48RW9",
+   "market": "Dish Drying Mats",
+   "title": "Stone Drying Mat for Kitchen Counter, 24'(L)×16'(W), Collapsible Quick Dry Stone Dishes Mats, Absorbent Diatomaceous Earth Mats for Kitchen, Bathroom",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0F7LX8D4J",
+   "market": "Dish Drying Mats",
+   "title": "Stone Dish Drying Mat for Kitchen Counter, Quick Dry Stone Mat Kitchen for Dishes Bottles Cups, Large Foldable Diatomaceous Earth Dish Drying Mats Mat",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FH6MYNXM",
+   "market": "Dish Drying Mats",
+   "title": "Large Stone Drying Mat for Kitchen Counter 24x16 Inch, Premium Diatomaceous Earth Super Absorbent",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0DQXWGQQL",
+   "market": "Dish Drying Mats",
+   "title": "Dish drying mats for kitchen counter,18'×12'Silicone Self-Draining mat",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FHHDW7WG",
+   "market": "Dish Drying Mats",
+   "title": "Stone Dish Drying Mat for Kitchen Counter Diatomaceous Earth Quick Dry",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FGPPPG3Q",
+   "market": "Dish Drying Mats",
+   "title": "GAMYPET Large Dish Drying Stone Mat for Kitchen 24“x16“ Dark Gray",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0D7LQ7JMC",
+   "market": "Dish Drying Mats",
+   "title": "Stone Faucet Mat for Kitchen Sink, 23.6' Diatomite Drying Stone Kitchen Sink Mat Super Absorbent, Kitchen Sink Splash Guard, Sink Stone Quick Dry Around Faucet for Kitchen Bathroom Counter",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0DC6HPWWF",
+   "market": "Dish Drying Mats",
+   "title": "Clinuse 24“x16“ Checkered Dish Drying Mat for Kitchen Counter- Beige White",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0DBGZWSQ3",
+   "market": "Dish Drying Mats",
+   "title": "Armrouns Small Silicone Dish Drying Mat 12 x 6” Thick Non-Slip Silicone Mat",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FMRGQBY1",
+   "market": "Dish Drying Mats",
+   "title": "Stone Drying Mat for Kitchen Counter, 24”x16” Water Absorbing Dish Drying Mat with 24”x4” Faucet Mat for Kitchen Sink, Diatomaceous Earth Quick Dry Stone Mats for Dishes Bottles Cups (Wood Grain)",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0CXWNGVYP",
+   "market": "Dish Drying Mats",
+   "title": "Large Stone Drying Mat for Kitchen Counter, 24' x 16' (Dark Gray)",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0H1DZLNTL",
+   "market": "Dish Drying Mats",
+   "title": "Extra Large Folding Stone Drying Mat for Kitchen Counter",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0BJTDPCF8",
+   "market": "Dish Drying Mats",
+   "title": "Silicone Sink Divider Mat, Large Durable Sink Saddle Pad with No Suction Cup, Kitchen Divided Sink Protector Mat for Glassware Dishes, Easy to Clean and No Smell, 12.8' x 7.8' (Black,1 PACK)",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0B4FL83V2",
+   "market": "Dish Drying Mats",
+   "title": "Large Size Thicker Bar Mat for Countertop,Dish Drying Mat, Coffee Bars, Tea Bar,Under Sink Storage Mat 16X28’’( Black)",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B09Y2GVFF9",
+   "market": "Dish Drying Mats",
+   "title": "BREKX Insulated Multi-Functional Home Bar Mat - Heat/Water Resistant Dish Mat, Rubber Self Drying Mat - 20.5” x 13.5” XL- Insulated Bar Mat for Home Bar - Mimosa Bar Supplies for Kitchen",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0957NQGCJ",
+   "market": "Dish Drying Mats",
+   "title": "4 Pack Bar Mat for Countertop,12' x 6' Non Slip Rubber Bar Service Spill Mat for Bartender, Coffee Bar Mat Drying Mat for Home Bar, Commercial Use",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B07WZLQXZ2",
+   "market": "Dish Drying Mats",
+   "title": "2 Pack Heavy-Duty Bar Mat Pad PVC Rubber Dish Drying Spill Matting for KTV Bar Glass Home (XL:24'x 12')",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B01LQTR1FA",
+   "market": "Dish Drying Mats",
+   "title": "TITO’S BAR MAT",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0CW6J9CV8",
+   "market": "Plant Labels",
+   "title": "Plant Labels,60PCS Yuanling T-Type 11.4“ Large Plastic Plant Tags Waterproof Plant Makers Nursery Garden Labels for Outdoor Indoor Plants Herbs Flowers Vegetable Potted Belt Marker Pen (Yellow)",
+   "oldTags": [
+    "儿童产品（12 岁及以下为主要使用者）",
+    "纺织/服装/家纺",
+    "艺术/手工材料"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0H4GC1DWW",
+   "market": "Bar Coasters",
+   "title": "Crochet Squirrel Coaster, 3D Handmade Animal Cup Mat, Interactive Knit Mug Rug for Coffee Tea Desk Decor, Surface Protection, for Woodland Animal Lovers",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0B3MMNS4X",
+   "market": "Bar Coasters",
+   "title": "AVLA 8 Pack Crystal Drink Coasters, Glass Round Cup Mat, Clear Decorative Wine Bottle Coasters Barware Set for Table Protection of Home Kitchen, Dining Room, Patio, Coffee Shop, 3.75', Carved Design",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0HNMH8B92",
+   "market": "Cat Scratching Pads",
+   "title": "Cat Nail File Scratcher Mat and Interactive Hanging Chirping Bird Cat Toy",
+   "oldTags": [
+    "儿童产品（12 岁及以下为主要使用者）",
+    "玩具（14 岁以下）",
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FLK8TMXG",
+   "market": "Litter Mats",
+   "title": "Large Litter Box Step, Litter Box Ramp 16“x11“ Litter Catcher Mat, Double Layer Anti-Tracking & Easy Clean, Ideal for Kitten & Elderly Cats Ramp",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FS1STL2H",
+   "market": "Litter Mats",
+   "title": "IRRESTRICO Cat Litter Mat, Large 32’’ x 24’’ Silicone Litter Box Mat for Litter Trapping, Waterproof, Non-Slip, Easy to Clean, Purple",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0H9Z242GV",
+   "market": "Litter Mats",
+   "title": "Silicone Cat Litter Mat Large 47'x37', Traps Litte&Easy to Clean，Gray",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FQJGPYWY",
+   "market": "Litter Mats",
+   "title": "Cat Litter Box Mat, 47' x 35' Extra Large Silicone Cat Litter Mat",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0GJSRNWNY",
+   "market": "Litter Mats",
+   "title": "Cat Litter Mats for Floor, 34”x22” Silicone Litter Box Mat with Raised Edges, Highly Effective Litter Trapping Mat for Scatter Control, Non-Slip Waterproof Pad, Easy to Clean & Pet Friendly, Gray",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FD439R63",
+   "market": "Litter Mats",
+   "title": "Purr Mates XL Extra Large Cat Litter Box Trapping Mat with Honeycomb Catcher for Indoor Kitty 36x30 Inch, Waterproof and Washable Easy Clean, Anti Tracking from Paws Mess Free, Heavy-Duty Non Slip",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0HPB72VLD",
+   "market": "Litter Mats",
+   "title": "Small Cat Litter Mat, 23x17In Waterproof Kitty Litter Mat, Dark Grey",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0F5WTJBYF",
+   "market": "Litter Mats",
+   "title": "Cat Litter Mat, Litter Box Mat, Large Double Layer Waterproof Proof Trapping mat, Non-Slip Design, Kitty Litter Rug, Cat Supplies, Easy to Clean, 24x15 Inch, Grey, Pack of 1",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FX4LWLV2",
+   "market": "Litter Mats",
+   "title": "Black Boot Tray Mat, Multi-Purpose Shoe Tray Mat for Plants Pet Food Dog Water Bowls Cat Litter Box, Boot and Shoes Drying Mat for Indoor and Outdoor",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0FVTTP7JG",
+   "market": "Litter Mats",
+   "title": "Automatic Cat Liner Tray Litter Mat Accessory - Scratch Resistant Waterproof Easy Clean Removable Soft Mat 16.54x13.39x1.18 inch",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0HF89L6PX",
+   "market": "Litter Mats",
+   "title": "Extra Large Honeycomb Cat Litter Mat 39“ x 65“ Puzzle Litter Trapping Mat",
+   "oldTags": [
+    "玩具（14 岁以下）",
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B08TPWZTV7",
+   "market": "Litter Mats",
+   "title": "Cat Litter Mat by Americat – 36 x 28 Inches Machine Washable for Easy Clean, Waterproof & Made in USA – X Large Mat Traps Litter Around Cat Litter Box & Protects Floors",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B01KV8E0HO",
+   "market": "Litter Mats",
+   "title": "Van Ness Pets Trackless Cat Litter Mat Traps Litter from Box, Waterproof, White",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B00C6B4OBM",
+   "market": "Shelf Liners",
+   "title": "Con-Tact Waterproof Protective Liner for Under Kitchen Sink, Bathroom, Laundry Room Non-Adhesive Undersink and Vanity Mat, 24' x 48', Clear",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0H4GC9ZM4",
+   "market": "Lint Removers",
+   "title": "Horsehair Felt Hat Brush Kit, Cowboy Hat Cleaning Kit for Fedora Suits",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0GRZWGTQC",
+   "market": "Lint Removers",
+   "title": "Pet Hair Remover for Laundry (6 Pack) – Reusable Dog & Cat Hair Catcher for Washer & Dryer, Collects Pet Hair, Lint, and Loose Fibers from Clothes, Bedding, Blankets",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0HDCP9XGM",
+   "market": "Lint Removers",
+   "title": "12 Pack Pet Hair Remover for Laundry, Laundry Hair Catcher Balls for Washer & Dryer, Dog & Cat Fur Remover for Clothes, Bedding & Blankets, Reusable Laundry Balls with Nylon Loop Design",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0H6SBXYT1",
+   "market": "Lint Removers",
+   "title": "6Pcs Pet Hair Remover for Laundry, Reusable Pet Hair Sponges, Effectively Removes Pet Hair, Lint and Dander from Bedding and Clothing, Suitable for Washing Machines, Dryer",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0F6D6KGR9",
+   "market": "Mouse Pads",
+   "title": "Large Gaming Mouse Pad,Japanese Ukiyoe Anime Dragon Mousepad,Stitched Edges,Non-Slip Rubber Base,Long Extended Desk Mouse Mat(31.5“x12“)",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0DMP58LT6",
+   "market": "Mouse Pads",
+   "title": "Gaming Mouse Pad XL Extended Large Mouse Mat Desk Pad 31.5”x11.8”,Stitched Edges Non Slip Mousepad for Computer,Office,Keyboard and Laptop-Retro Earth Map",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0DK8ZV5X2",
+   "market": "Mouse Pads",
+   "title": "Heated Desk Pad, 31.5 x 13 in Heated Mouse Pad & Desk Mat, Black",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0BKP3LFLC",
+   "market": "Mouse Pads",
+   "title": "Pink Large Gaming Mouse Pad Kawaii Desk Pad XXL Cute Cat Mouse Mat 35x15.7x0.12 inch Desk Accessories (Pink Cat -2)",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B09WLP6N8B",
+   "market": "Mouse Pads",
+   "title": "Large Gaming Mouse Pad Anime Night Sky Space Stars Custom Desk Pad,Mousepad with Non-Slip Rubber Base and Stitched Edges Mouse Mat,Portable Desk Mat for Office,Computer Work,Game,31.5X15.7",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B09L7R48P4",
+   "market": "Mouse Pads",
+   "title": "Wolaile Large Mouse Pad, 36x17 in Gaming Mouse Mat,Waterproof and Non-Slip Desktop Pad for Computer Keyboard,Black,XL",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B08761SNX1",
+   "market": "Mouse Pads",
+   "title": "Mouse Pad 8.0×7.5×0.12 inches Premium-Textured Non-Slip Rubber Base Mouse Mat Mousepad for Office & Home, Black (1 Pack)",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  },
+  {
+   "asin": "B0CLRBP776",
+   "market": "CPAP Accessories",
+   "title": "Replacment Headgear for Full Face Mask, Replace Part Resmed Air, Philips Respironics Nasal Pillow CPAP Ventilator Headband, Includes 1 Pieces Hose Hanger",
+   "oldTags": [
+    "纺织/服装/家纺"
+   ],
+   "expect": null
+  }
+ ]
+}

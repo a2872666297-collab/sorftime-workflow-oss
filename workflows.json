@@ -1,0 +1,1779 @@
+{
+  "version": 3,
+  "architecture": "docs/架构-三层与编号.md",
+  "stages": [
+    {
+      "num": 1,
+      "key": "selection",
+      "name": "选品",
+      "level": "一整套",
+      "program": "select",
+      "input": "方向词",
+      "status": "已上线",
+      "question": "这个方向下有没有值得一提的细分类目、哪些品够格、按哪种打法做、首批压多少钱、什么时候撤",
+      "how": "方向词 → 细分类目 → 拉榜 → 品级三档（可做/擦线/不做）→ 深挖算账 → 台账。38 个打法预设挂在下面，用 --preset 选",
+      "presets": [
+        {
+          "key": "selection-low-barrier",
+          "name": "低门槛选品筛查",
+          "oldNum": 1
+        },
+        {
+          "key": "selection-high-barrier",
+          "name": "高门槛选品筛查",
+          "oldNum": 2
+        },
+        {
+          "key": "selection-fast-turnover",
+          "name": "快周转选品",
+          "oldNum": 3
+        },
+        {
+          "key": "selection-long-profit",
+          "name": "长期利润选品",
+          "oldNum": 4
+        },
+        {
+          "key": "selection-scale",
+          "name": "大体量市场选品",
+          "oldNum": 5
+        },
+        {
+          "key": "selection-blue-ocean",
+          "name": "小而美长尾选品",
+          "oldNum": 6
+        },
+        {
+          "key": "selection-standard",
+          "name": "标品差异化选品",
+          "oldNum": 7
+        },
+        {
+          "key": "selection-trend",
+          "name": "非标品趋势选品",
+          "oldNum": 8
+        },
+        {
+          "key": "selection-seasonal",
+          "name": "季节性选品",
+          "oldNum": 9
+        },
+        {
+          "key": "selection-steady",
+          "name": "全年款选品",
+          "oldNum": 10
+        },
+        {
+          "key": "selection-mass",
+          "name": "大众款选品",
+          "oldNum": 11
+        },
+        {
+          "key": "selection-niche-audience",
+          "name": "细分人群选品",
+          "oldNum": 12
+        },
+        {
+          "key": "selection-function",
+          "name": "功能驱动选品",
+          "oldNum": 13
+        },
+        {
+          "key": "selection-emotion",
+          "name": "情感驱动选品",
+          "oldNum": 14
+        },
+        {
+          "key": "selection-light",
+          "name": "轻小件选品",
+          "oldNum": 15
+        },
+        {
+          "key": "selection-heavy",
+          "name": "重大件选品",
+          "oldNum": 16
+        },
+        {
+          "key": "selection-consumable",
+          "name": "消耗品选品",
+          "oldNum": 17
+        },
+        {
+          "key": "selection-durable",
+          "name": "耐用品选品",
+          "oldNum": 18
+        },
+        {
+          "key": "selection-white-label",
+          "name": "白牌铺货测款选品",
+          "oldNum": 19
+        },
+        {
+          "key": "selection-brand",
+          "name": "品牌精品选品",
+          "oldNum": 20
+        },
+        {
+          "key": "selection-follow",
+          "name": "跟卖爆款选品",
+          "oldNum": 21
+        },
+        {
+          "key": "selection-original",
+          "name": "原创开发选品",
+          "oldNum": 22
+        },
+        {
+          "key": "selection-tiktok-trend",
+          "name": "TikTok 趋势选品",
+          "oldNum": 49
+        },
+        {
+          "key": "selection-ali1688-sourcing",
+          "name": "1688 供应链选品",
+          "oldNum": 50
+        },
+        {
+          "key": "temu-trend-selection",
+          "name": "Temu 趋势选品",
+          "oldNum": 55
+        },
+        {
+          "key": "temu-low-price-check",
+          "name": "Temu 低价带机会体检",
+          "oldNum": 58
+        },
+        {
+          "key": "shopee-trend-selection",
+          "name": "Shopee 趋势选品",
+          "oldNum": 59
+        },
+        {
+          "key": "tiktok-video-selection",
+          "name": "TikTok 视频带货选品",
+          "oldNum": 62
+        },
+        {
+          "key": "tiktok-similar-product",
+          "name": "TikTok 相似品机会挖掘",
+          "oldNum": 64
+        },
+        {
+          "key": "walmart-trend-selection",
+          "name": "Walmart 趋势选品",
+          "oldNum": 67
+        },
+        {
+          "key": "temu-filter-scan",
+          "name": "Temu 筛选蓝海扫描",
+          "oldNum": 74
+        },
+        {
+          "key": "walmart-hot-keyword-scan",
+          "name": "Walmart 热词榜选品",
+          "oldNum": 75
+        },
+        {
+          "key": "reddit-demand-mining",
+          "name": "Reddit 需求挖掘选品",
+          "oldNum": 76
+        },
+        {
+          "key": "selection-hidden-profit-index",
+          "name": "隐赚指数蓝海选品",
+          "oldNum": 80
+        },
+        {
+          "key": "shopee-blue-ocean",
+          "name": "Shopee 蓝海选品",
+          "oldNum": 81
+        },
+        {
+          "key": "walmart-blue-ocean",
+          "name": "Walmart 蓝海选品",
+          "oldNum": 82
+        },
+        {
+          "key": "temu-blue-ocean",
+          "name": "Temu 蓝海选品",
+          "oldNum": 83
+        },
+        {
+          "key": "tiktok-blue-ocean-creator",
+          "name": "TikTok Shop 蓝海选品与达人寻源",
+          "oldNum": 84
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "key": "listing",
+      "name": "Listing 全项诊断",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN",
+      "status": "已上线",
+      "question": "这条 listing 能不能上架、要改哪几项、改完怎么看有没有用、什么时候撤",
+      "args": {
+        "stage": "listing",
+        "id": "<ASIN>"
+      },
+      "how": "标题字符数 / 主图数 / A+ / 五点 / 属性 / 描述 / 评分 / 变体；无标题、无主图否决"
+    },
+    {
+      "num": 3,
+      "key": "keywords",
+      "name": "关键词布局诊断",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN",
+      "status": "已上线",
+      "question": "词覆盖够不够、核心词在哪、该补词还是换词",
+      "args": {
+        "stage": "keywords",
+        "id": "<ASIN>"
+      },
+      "how": "曝光词数 / 核心词进标题 / 进标题前 80 字符 / 进五点 / 评分"
+    },
+    {
+      "num": 4,
+      "key": "ads",
+      "name": "广告侦察与可承受 ACOS",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN",
+      "status": "已上线",
+      "question": "这个词投广告划不划得来、对手在怎么投、什么时候停",
+      "args": {
+        "stage": "ads",
+        "id": "<ASIN>"
+      },
+      "how": "每单广告费占售价 ≤ 毛利率 / 对手是否在投 / 首页低评论位 / 自然位 / 评分"
+    },
+    {
+      "num": 5,
+      "key": "reviews",
+      "name": "评论与差评改款",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN",
+      "status": "已上线",
+      "question": "差评在骂什么、哪些能改、改完值不值得继续投",
+      "args": {
+        "stage": "reviews",
+        "id": "<ASIN>"
+      },
+      "how": "评分 / 最大差评主题占比 / 负面提及占比 / 主题数 / 样本量"
+    },
+    {
+      "num": 6,
+      "key": "pricing",
+      "name": "定价与价格带体检",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN",
+      "status": "已上线",
+      "question": "这个价定在类目什么位置、会不会被标高价、低价带有没有压过来",
+      "args": {
+        "stage": "pricing",
+        "id": "<ASIN>"
+      },
+      "how": "售价偏离均价 / 类目容量 / 平均评论 / Top3 集中度 / 低价段占比"
+    },
+    {
+      "num": 7,
+      "key": "competition",
+      "name": "竞争与卖家结构",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN 或类目",
+      "status": "已上线",
+      "question": "这个位子被几家占了、中国卖家多不多、还有没有空位",
+      "how": "卖家集中度 / 品牌集中度 / 中国卖家占比 / 变体与跟卖 / 头 SKU 数；三档=有空位/挤/别进",
+      "args": {
+        "stage": "competition",
+        "id": "<ASIN>"
+      }
+    },
+    {
+      "num": 8,
+      "key": "launch",
+      "name": "新品上市节奏",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN",
+      "status": "已上线",
+      "question": "现在上还是再等、旺季前几个月上、首批打多少、什么信号算失败",
+      "how": "走势方向 / 类目新品占比 / 容量 / 本品月销与上架月数 / 旺季前置；三档=现在上/等等/别上",
+      "args": {
+        "stage": "launch",
+        "id": "<ASIN>"
+      }
+    },
+    {
+      "num": 9,
+      "key": "replenish",
+      "name": "备货与资金节奏",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN",
+      "status": "已上线",
+      "question": "备多少、多久到、会不会断货、压多少钱",
+      "how": "日均销量 / 生产周期 / 安全库存 / 首单占用；三档=够/压钱/会断货",
+      "args": {
+        "stage": "replenish",
+        "id": "<ASIN>"
+      }
+    },
+    {
+      "num": 10,
+      "key": "crossplatform",
+      "name": "跨平台扩张",
+      "level": "一整套",
+      "program": "stage",
+      "input": "ASIN 或类目",
+      "status": "已上线",
+      "question": "这个品在别的平台卖得怎么样、该不该扩、扩到哪个平台",
+      "how": "同款图搜 1688 → 五平台同款比对；三档=该扩/先看/别扩",
+      "args": {
+        "stage": "crossplatform",
+        "keyword": "<关键词>"
+      }
+    },
+    {
+      "num": 11,
+      "key": "brand",
+      "name": "品牌与店铺布局",
+      "level": "一整套",
+      "program": "stage",
+      "input": "类目或卖家",
+      "status": "已上线",
+      "question": "这个类目要不要做品牌、对手是品牌店还是白牌、店铺怎么排",
+      "how": "品牌店占比 / 店铺矩阵 / 品牌词；三档=可做品牌/白牌/别碰",
+      "args": {
+        "stage": "brand",
+        "id": "<ASIN>"
+      }
+    },
+    {
+      "num": 12,
+      "key": "compliance",
+      "name": "合规与认证",
+      "level": "一整套",
+      "program": "stage",
+      "input": "产品词或图",
+      "status": "已上线",
+      "question": "有没有专利/认证/禁售风险、能不能上",
+      "how": "专利关键词与图搜 + 类目认证知识；三档=干净/待核/有风险",
+      "args": {
+        "stage": "compliance",
+        "keyword": "<产品词>"
+      }
+    },
+    {
+      "num": 13,
+      "key": "social",
+      "name": "站外需求与舆情",
+      "level": "一整套",
+      "program": "stage",
+      "input": "词",
+      "status": "已上线",
+      "question": "这个需求是真的还是编的、买家原话在说什么",
+      "how": "Reddit/Quora 需求与痛点频次；三档=真需求/存疑/编的",
+      "args": {
+        "stage": "social",
+        "keyword": "<痛点词>"
+      }
+    },
+    {
+      "num": 14,
+      "key": "temuPricing",
+      "name": "Temu 上架前体检",
+      "level": "一整套",
+      "program": "stage",
+      "input": "Temu 商品 id",
+      "status": "已上线",
+      "question": "这个品在 Temu 能不能报、报之前要先核什么",
+      "args": {
+        "stage": "temuPricing",
+        "id": "<Temu 商品 id>"
+      },
+      "how": "前端价偏离均价 / 近 3 月走势 / 本品月销 / 上架月数 / 对手托管模式；三档=可报/先核成本/别报"
+    }
+  ],
+  "dataSurfaces": [
+    {
+      "num": 23,
+      "key": "analysis-competition",
+      "name": "竞争烈度分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "低门槛",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "供需与集中度 + 头部商品 + 评论门槛 + 前 5 名占比",
+      "level": "体检报告"
+    },
+    {
+      "num": 24,
+      "key": "analysis-compliance",
+      "name": "合规需求验证",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "高门槛",
+      "program": "market",
+      "view": "compliance",
+      "args": {
+        "term": "<产品词>"
+      },
+      "how": "专利检索（按词，或用 --image 按图）+ 类目共识黑名单；有 ASIN 时改跑 89 号看单品档案里的专利一节",
+      "level": "体检报告"
+    },
+    {
+      "num": 25,
+      "key": "analysis-momentum",
+      "name": "趋势爆发力分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "快周转",
+      "program": "market",
+      "view": "trend",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "类目头部商品逐个拉销量走势：近 3 月 vs 前 3 月、拐点",
+      "level": "体检报告"
+    },
+    {
+      "num": 26,
+      "key": "analysis-stability",
+      "name": "需求稳定性分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "长期利润",
+      "program": "market",
+      "view": "trend",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "同 25：看走势是否持续、波动多大",
+      "level": "体检报告"
+    },
+    {
+      "num": 27,
+      "key": "analysis-capacity",
+      "name": "市场容量分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "规模大",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "类目大盘：月销量、月销售额、均价",
+      "level": "体检报告"
+    },
+    {
+      "num": 28,
+      "key": "analysis-demand-real",
+      "name": "人群真实度分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "小而美",
+      "program": "market",
+      "view": "social",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "Reddit 宽/严口径相关性：命中不等于购买需求，严口径也要人工读样本",
+      "level": "体检报告"
+    },
+    {
+      "num": 29,
+      "key": "analysis-barrier",
+      "name": "竞争壁垒结构分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "标品",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "Top3 份额、评论门槛、最大品牌占比",
+      "level": "体检报告"
+    },
+    {
+      "num": 30,
+      "key": "analysis-direction",
+      "name": "趋势方向分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "非标品",
+      "program": "market",
+      "view": "trend",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "头部商品走势的涨跌方向",
+      "level": "体检报告"
+    },
+    {
+      "num": 31,
+      "key": "analysis-season-cycle",
+      "name": "季节周期分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "季节性",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "类目大盘里的旺季月份（亚马逊给）；关键词视角的长尾词带\"搜索旺季\"提示",
+      "level": "体检报告"
+    },
+    {
+      "num": 32,
+      "key": "analysis-decay",
+      "name": "需求衰减风险分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "全年款",
+      "program": "market",
+      "view": "trend",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "走势下跌的商品占比与跌幅",
+      "level": "体检报告"
+    },
+    {
+      "num": 33,
+      "key": "analysis-gap",
+      "name": "差异化缝隙分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "大众款",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>",
+        "voice": true
+      },
+      "how": "头部商品差评痛点 + 低评高销的真空",
+      "level": "体检报告"
+    },
+    {
+      "num": 34,
+      "key": "analysis-scenario",
+      "name": "使用场景分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "细分人群",
+      "program": "market",
+      "view": "social",
+      "args": {
+        "term": "<使用场景词>"
+      },
+      "how": "Reddit 讨论里的使用场景（原声样本）",
+      "level": "体检报告"
+    },
+    {
+      "num": 35,
+      "key": "analysis-review-pain",
+      "name": "竞品差评痛点分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "功能驱动",
+      "program": "dive",
+      "args": {
+        "keyword": "<词>"
+      },
+      "how": "单品档案的\"需求与痛点证据\"：亚马逊买家原声（差评主题）+ Reddit",
+      "level": "单品档案"
+    },
+    {
+      "num": 36,
+      "key": "analysis-gift",
+      "name": "送礼场景分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "情感驱动",
+      "program": "market",
+      "view": "social",
+      "args": {
+        "term": "<送礼场景词>"
+      },
+      "how": "Reddit 讨论里的送礼场景（原声样本）",
+      "level": "体检报告"
+    },
+    {
+      "num": 37,
+      "key": "analysis-profit",
+      "name": "利润结构分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "轻小件",
+      "program": "dive",
+      "args": {
+        "hts": "<税号>"
+      },
+      "how": "单品档案的成本表：货款 / 关税 / 头程 / 佣金 / 履约 / 退货预提，逐项带来源",
+      "level": "单品档案"
+    },
+    {
+      "num": 38,
+      "key": "analysis-vacuum",
+      "name": "竞争真空分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "重大件",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "\"低评高销（评论 ≤200 且月销 ≥300）\"有几个——这就是真空",
+      "level": "体检报告"
+    },
+    {
+      "num": 39,
+      "key": "analysis-review-wall",
+      "name": "Review 壁垒分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "耐用品",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "头部商品的评论门槛（最高评论、≤200/200–1000/>1000 分档）",
+      "level": "体检报告"
+    },
+    {
+      "num": 40,
+      "key": "analysis-brand-layout",
+      "name": "品类格局分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "品牌精品",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "品牌数、卖家数、最大品牌占比、有牌商品数",
+      "level": "体检报告"
+    },
+    {
+      "num": 41,
+      "key": "analysis-inflection",
+      "name": "趋势拐点分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "跟卖爆款",
+      "program": "market",
+      "view": "trend",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "走势里\"首次明显抬头\"的月份 = 拐点",
+      "level": "体检报告"
+    },
+    {
+      "num": 42,
+      "key": "analysis-pain-real",
+      "name": "痛点真实性分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "该维度的深度分析报告 (现状 + 结构 + 可行动结论)",
+      "dims": "原创开发",
+      "program": "market",
+      "view": "social",
+      "args": {
+        "term": "<痛点词>"
+      },
+      "how": "Reddit 严口径样本：是不是真实的购买 / 使用讨论",
+      "level": "体检报告"
+    },
+    {
+      "num": 43,
+      "key": "ops-product-form",
+      "name": "产品形态定版",
+      "domain": "运营执行",
+      "input_ph": "ASIN 或品类",
+      "purpose_out": "可直接执行的方案 (清单 + 优先级 + 参数建议)",
+      "dims": "S6 变体销量占比（颜色/尺寸投票）+ 变体间评分差异",
+      "program": "dive",
+      "args": {
+        "style": "<同款关键词>"
+      },
+      "how": "单品档案：同款价格带 + 差评痛点 + 备货计划；\"形态定版\"要人根据这些数来定，程序不替你定",
+      "level": "单品档案"
+    },
+    {
+      "num": 44,
+      "key": "ops-listing-diagnosis",
+      "name": "Listing 转化诊断",
+      "domain": "运营执行",
+      "input_ph": "ASIN 或品类",
+      "purpose_out": "可直接执行的方案 (清单 + 优先级 + 参数建议)",
+      "dims": "S6+S4（对标竞品 + 差评痛点 → 卖点清单）",
+      "program": "dive",
+      "args": {
+        "keyword": "<主词>"
+      },
+      "how": "流量词、自然排名、对手在投词、买家原声；平台不给曝光 / 点击，\"转化诊断\"只能到这一层",
+      "level": "单品档案"
+    },
+    {
+      "num": 45,
+      "key": "ops-keyword-library",
+      "name": "关键词词库搭建",
+      "domain": "运营执行",
+      "input_ph": "ASIN 或品类",
+      "purpose_out": "可直接执行的方案 (清单 + 优先级 + 参数建议)",
+      "dims": "S3 全套（核心/流量/拓展/卖点四层，ABA 交叉）",
+      "program": "market",
+      "view": "keyword",
+      "args": {
+        "keyword": "<词>"
+      },
+      "how": "搜索量、出价、转化率、长尾词、搜索结果商品；词库落在 out/market/，不写 Sorftime 账号的收藏夹",
+      "level": "体检报告"
+    },
+    {
+      "num": 46,
+      "key": "ops-ad-word-plan",
+      "name": "广告词策略规划",
+      "domain": "运营执行",
+      "input_ph": "ASIN 或品类",
+      "purpose_out": "可直接执行的方案 (清单 + 优先级 + 参数建议)",
+      "dims": "S3（CPC/搜索量/竞争度 → 词分层：主推/精准/测试）",
+      "program": "market",
+      "view": "keyword",
+      "args": {
+        "keyword": "<词>",
+        "asin": "<ASIN>"
+      },
+      "how": "出价 / 转化率 / ACOS、本品在该词下的排名轨迹、曝光词",
+      "level": "体检报告"
+    },
+    {
+      "num": 47,
+      "key": "ops-launch-plan",
+      "name": "新品推广计划",
+      "domain": "运营执行",
+      "input_ph": "ASIN 或品类",
+      "purpose_out": "可直接执行的方案 (清单 + 优先级 + 参数建议)",
+      "dims": "S3+S5（关键词推广顺序 + 新品期窗口）",
+      "program": "dive",
+      "args": {
+        "keyword": "<主词>",
+        "budget": "<库存资金预算>"
+      },
+      "how": "广告可投性（毛利 vs 隐含 ACOS）+ 备货与资金计划 + 行动 / 停止条件",
+      "level": "单品档案"
+    },
+    {
+      "num": 48,
+      "key": "ops-competitor-watch",
+      "name": "竞对动态监控",
+      "domain": "运营执行",
+      "input_ph": "ASIN 或品类",
+      "purpose_out": "可直接执行的方案 (清单 + 优先级 + 参数建议)",
+      "dims": "S6 定时版（价格/BSR/Review 增速/上新），可接 cron 周期跑",
+      "program": "brief",
+      "args": {
+        "collect": true
+      },
+      "how": "每天采一次快照（brief --collect），日报里看日环比；要盯的具体竞品再跑 89 号",
+      "level": "汇总"
+    },
+    {
+      "num": 51,
+      "key": "analysis-cross-platform",
+      "name": "跨平台机会对比",
+      "domain": "市场分析",
+      "input_ph": "品类词",
+      "purpose_out": "哪个平台最适合这个品 (三平台容量/竞争/价格带对照)",
+      "dims": "Walmart 产品+类目树 + Amazon 类目树对照",
+      "program": "brief",
+      "args": {},
+      "how": "日报里的跨平台对比（只比实测指标）",
+      "level": "汇总"
+    },
+    {
+      "num": 52,
+      "key": "analysis-ad-structure",
+      "name": "广告结构归因",
+      "domain": "市场分析",
+      "input_ph": "ASIN 或品类词",
+      "purpose_out": "竞品的广告打法拆解 (流量词结构 + 出价区间 + 自然/广告占比)",
+      "dims": "关键词详情/竞品词重叠/流量词/首页样本",
+      "program": "dive",
+      "args": {},
+      "how": "单品档案的对手侧：在投词数 / 广告活动数、流量词、自然排名摆动、卖家画像",
+      "level": "单品档案"
+    },
+    {
+      "num": 53,
+      "key": "ops-new-product-90day",
+      "name": "新品 90 天推广体检",
+      "domain": "运营执行",
+      "input_ph": "ASIN",
+      "purpose_out": "新品期动作对不对 (90 天体检表 + 入场时机判断 + 修正清单)",
+      "dims": "关键词出价曲线/首页竞品样本/类目趋势/买家之声",
+      "program": "dive",
+      "args": {},
+      "how": "单品档案：上架月数、销量走势（拐点 / 波动）、评论原声",
+      "level": "单品档案"
+    },
+    {
+      "num": 54,
+      "key": "analysis-voc-diagnosis",
+      "name": "买家之声诊断",
+      "domain": "市场分析",
+      "input_ph": "ASIN",
+      "purpose_out": "买家真实抱怨和夸赞的结构图 (痛点排序 + 卖点提及率)",
+      "dims": "评论文本 + 买家之声 + 单品报告",
+      "program": "dive",
+      "args": {
+        "no-supply": true
+      },
+      "how": "单品档案的\"需求与痛点证据\"（跳过 1688 算账）",
+      "level": "单品档案"
+    },
+    {
+      "num": 56,
+      "key": "temu-category-analysis",
+      "name": "Temu 类目结构分析",
+      "domain": "市场分析",
+      "input_ph": "品类词",
+      "purpose_out": "Temu 类目构成拆解 (长尾分散还是头部焊死)",
+      "dims": "Temu 类目树/类目报告/产品价格带",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "platform": "temu",
+        "term": "<品类词>"
+      },
+      "how": "Temu 类目大盘（Top-100 窗口口径）+ 类目畅销榜",
+      "level": "体检报告"
+    },
+    {
+      "num": 57,
+      "key": "temu-shop-benchmark",
+      "name": "Temu 店铺对标",
+      "domain": "市场分析",
+      "input_ph": "店铺名或品类词",
+      "purpose_out": "目标店铺的选品结构拆解 (引流款/利润款占比)",
+      "dims": "Temu 店铺画像 + 在售产品价格带/销量",
+      "program": "market",
+      "view": "seller",
+      "args": {
+        "platform": "temu",
+        "seller": "<店铺名>"
+      },
+      "how": "Temu 店铺接口可直接传店铺展示名",
+      "level": "体检报告"
+    },
+    {
+      "num": 60,
+      "key": "shopee-keyword-layout",
+      "name": "Shopee 关键词布局",
+      "domain": "市场分析",
+      "input_ph": "品类词",
+      "purpose_out": "Shopee 关键词怎么埋 (搜索量/关联词/本地化用词)",
+      "dims": "Shopee 关键词搜索/关联词结果",
+      "program": "market",
+      "view": "keyword",
+      "args": {
+        "platform": "shopee",
+        "site": "SG",
+        "keyword": "<词>"
+      },
+      "how": "Shopee 没有搜索量工具：看该词下卖得好的商品及销量份额",
+      "level": "体检报告"
+    },
+    {
+      "num": 61,
+      "key": "shopee-category-trend",
+      "name": "Shopee 类目趋势分析",
+      "domain": "市场分析",
+      "input_ph": "品类词",
+      "purpose_out": "Shopee 类目大盘节奏 (放量还是收缩 + 店铺类型结构)",
+      "dims": "Shopee 类目趋势 72+ 指标",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "platform": "shopee",
+        "site": "SG",
+        "term": "<品类词>"
+      },
+      "how": "Shopee 类目趋势逐维度取最新点（月销 / 均价 / Top3 占比）",
+      "level": "体检报告"
+    },
+    {
+      "num": 63,
+      "key": "tiktok-author-analysis",
+      "name": "TikTok 达人带货分析",
+      "domain": "市场分析",
+      "input_ph": "达人名或品类词",
+      "purpose_out": "达人带货能力画像 (带货结构 + 适配品类判断)",
+      "dims": "TikTok 达人/带货视频/相似品",
+      "program": "market",
+      "view": "creator",
+      "args": {
+        "seller": "<达人名>"
+      },
+      "how": "按达人名搜达人、看排最前那个的推广视频；按商品查带货达人用 84 号或 dive --creators",
+      "level": "体检报告"
+    },
+    {
+      "num": 65,
+      "key": "walmart-keyword-layout",
+      "name": "Walmart 关键词布局",
+      "domain": "市场分析",
+      "input_ph": "品类词",
+      "purpose_out": "Walmart 关键词布局 (搜索量/竞争度 + 与亚马逊用词差异)",
+      "dims": "Walmart 关键词详情/扩展/搜索结果",
+      "program": "market",
+      "view": "keyword",
+      "args": {
+        "platform": "walmart",
+        "keyword": "<词>"
+      },
+      "how": "Walmart 关键词族：搜索量、首页均价 / 评论 / 星级、搜索结果商品（没有出价与转化）",
+      "level": "体检报告"
+    },
+    {
+      "num": 66,
+      "key": "walmart-product-deep",
+      "name": "Walmart 单品体检",
+      "domain": "市场分析",
+      "input_ph": "product_id 或品类词",
+      "purpose_out": "Walmart 单品体检 (价格/销量/评分/排名轨迹)",
+      "dims": "Walmart 单品详情/趋势/流量词",
+      "program": "dive",
+      "args": {
+        "platform": "walmart"
+      },
+      "how": "单品档案（Walmart）",
+      "level": "单品档案"
+    },
+    {
+      "num": 68,
+      "key": "ali1688-image-sourcing",
+      "name": "以图搜货源",
+      "domain": "选品筛查",
+      "input_ph": "产品图片",
+      "purpose_out": "拍照找货源 (同款/相似款供应商 + 报价带)",
+      "dims": "1688 以图搜货/产品详情/变体",
+      "program": "dive",
+      "args": {
+        "image": "<商品主图链接>"
+      },
+      "how": "dive --image：1688 以图搜货 → 逐个取阶梯报价 → 比价表",
+      "level": "单品档案"
+    },
+    {
+      "num": 69,
+      "key": "ali1688-cost-structure",
+      "name": "货源成本结构分析",
+      "domain": "市场分析",
+      "input_ph": "品类词或 ASIN",
+      "purpose_out": "成本结构拆解 (报价分布 + 规格-价格梯度 + 报价水分)",
+      "dims": "1688 货源搜索/详情/变体/相似品对照",
+      "program": "dive",
+      "args": {
+        "source-keyword": "<产品词>"
+      },
+      "how": "dive --source-keyword（或 --image）：1688 比价；要算到岸成本用 89 号",
+      "level": "单品档案"
+    },
+    {
+      "num": 70,
+      "key": "shopee-product-deep",
+      "name": "Shopee 单品体检",
+      "domain": "市场分析",
+      "input_ph": "product_id 或品类词",
+      "purpose_out": "Shopee 单品体检 (真热销还是低价冲量)",
+      "dims": "Shopee 单品详情/趋势/类目报告对照",
+      "program": "dive",
+      "args": {
+        "platform": "shopee",
+        "site": "SG"
+      },
+      "how": "单品档案（Shopee 新加坡站）",
+      "level": "单品档案"
+    },
+    {
+      "num": 71,
+      "key": "shopee-shop-benchmark",
+      "name": "Shopee 店铺对标",
+      "domain": "市场分析",
+      "input_ph": "店铺名",
+      "purpose_out": "Shopee 店铺对标 (引流款/利润款结构 + 本土/跨境形态)",
+      "dims": "Shopee 店铺画像 + 在售单品批量",
+      "program": "market",
+      "view": "seller",
+      "args": {
+        "platform": "shopee",
+        "site": "SG",
+        "seller": "<店铺名>",
+        "shop-id": "<shop_id>"
+      },
+      "how": "Shopee 店铺接口只认 shop_id（没有按店名搜的工具）：--seller 随便给个名字占位，真正起作用的是 --shop-id（从商品行的 shop_id 拿）",
+      "level": "体检报告"
+    },
+    {
+      "num": 72,
+      "key": "shopee-category-structure",
+      "name": "Shopee 类目结构分析",
+      "domain": "市场分析",
+      "input_ph": "品类词",
+      "purpose_out": "Shopee 类目结构 (头部集中度 + 放量/收缩 + 价格带)",
+      "dims": "Shopee 类目报告/类目趋势/产品样本",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "platform": "shopee",
+        "site": "SG",
+        "term": "<品类词>"
+      },
+      "how": "同 63",
+      "level": "体检报告"
+    },
+    {
+      "num": 73,
+      "key": "temu-product-deep",
+      "name": "Temu 单品体检",
+      "domain": "市场分析",
+      "input_ph": "product_id 或品类词",
+      "purpose_out": "Temu 单品体检 (特供冲量款还是可移植真需求)",
+      "dims": "Temu 单品详情/趋势/类目报告",
+      "program": "dive",
+      "args": {
+        "platform": "temu"
+      },
+      "how": "单品档案（Temu）",
+      "level": "单品档案"
+    },
+    {
+      "num": 77,
+      "key": "amazon-history-compare",
+      "name": "今昔对比选品",
+      "domain": "市场分析",
+      "input_ph": "品类词",
+      "purpose_out": "类目今昔对照 (头部换血率/价格带迁移/壁垒增厚速度)",
+      "dims": "Amazon 历史产品搜索/历史类目报告/历史词榜",
+      "program": "market",
+      "view": "history",
+      "args": {
+        "term": "<品类词>",
+        "month": "<YYYY-MM>"
+      },
+      "how": "亚马逊历史商品快照 vs 现在：都在 / 新进榜 / 掉榜",
+      "level": "体检报告"
+    },
+    {
+      "num": 78,
+      "key": "amazon-keyword-rank-track",
+      "name": "关键词排名轨迹分析",
+      "domain": "市场分析",
+      "input_ph": "关键词",
+      "purpose_out": "目标词下头部产品排名轨迹 (谁在上谁在掉 + 需求侧变化)",
+      "dims": "关键词排名趋势 + 单词详情 + 搜索量走势",
+      "program": "market",
+      "view": "keyword",
+      "args": {
+        "keyword": "<词>",
+        "asin": "<ASIN>"
+      },
+      "how": "本品在该词下的排名轨迹（自然位 / 广告位、最好名次）",
+      "level": "体检报告"
+    },
+    {
+      "num": 79,
+      "key": "investment-decision-dynamic-risk-control",
+      "name": "商业投资决策与动态风控",
+      "domain": "投资决策",
+      "input_ph": "SKU/类目词",
+      "purpose_out": "投多少 / 何时加注 / 何时止损 (SKU 定版 + 三情景现金流 + 敏感性表 + 补货止损触发条件)",
+      "dims": "engine/cashflow-engine 测算（设计备忘见 No.79-商业投资决策与动态风控-设计备忘.md）",
+      "program": "dive",
+      "args": {
+        "keyword": "<主词>",
+        "budget": "<库存资金预算>"
+      },
+      "how": "单品档案：行动 / 停止条件 + 备货与资金计划（数量上下限、三条预警线、三情景）",
+      "level": "单品档案"
+    },
+    {
+      "num": 85,
+      "key": "social-pain-mining",
+      "name": "社媒痛点挖掘（Quora/Reddit）",
+      "domain": "市场分析",
+      "input_ph": "品类词",
+      "purpose_out": "买家真实抱怨与需求缺口 (痛点清单 + 可做产品方向)",
+      "dims": "quora_question_search + reddit_post_search（负面过滤）→ answer/comment_request 聚合",
+      "program": "market",
+      "view": "social",
+      "args": {
+        "term": "<品类词或痛点词>"
+      },
+      "how": "Reddit（+ Quora，有数据才出）",
+      "level": "体检报告"
+    },
+    {
+      "num": 86,
+      "key": "keyword-trajectory-ad-slots",
+      "name": "关键词轨迹与广告位",
+      "domain": "市场分析",
+      "input_ph": "关键词",
+      "purpose_out": "这个词的流量被谁拿走 (排名轨迹 + 广告位格局)",
+      "dims": "keyword_trend → product_ranking_trend_by_keyword → competitor_product_keywords",
+      "program": "market",
+      "view": "keyword",
+      "args": {
+        "keyword": "<词>",
+        "asin": "<ASIN>"
+      },
+      "how": "排名轨迹 + 本品曝光词",
+      "level": "体检报告"
+    },
+    {
+      "num": 87,
+      "key": "category-structure-low-price",
+      "name": "类目结构与低价格带",
+      "domain": "市场分析",
+      "input_ph": "类目词/顶级类目",
+      "purpose_out": "类目树长什么样、低价盘子多大 (结构图 + 低价带结论)",
+      "dims": "category_name_search/search_from_top_node/tree → category_low_price_search → category_keywords",
+      "program": "market",
+      "view": "category",
+      "args": {
+        "term": "<品类词>"
+      },
+      "how": "类目大盘的价格带 + 低价商城口径的\"低价带\"一节",
+      "level": "体检报告"
+    },
+    {
+      "num": 88,
+      "key": "historical-snapshot-review",
+      "name": "历史快照复盘",
+      "domain": "市场分析",
+      "input_ph": "类目/关键词",
+      "purpose_out": "这批品半年前长什么样、现在谁活下来 (快照对比 + 存活率)",
+      "dims": "product_search_from_history（2024-01 起回溯）↔ product_search 现状 → product_trend",
+      "program": "brief",
+      "args": {},
+      "how": "日报读的就是按天存的快照；历史日期用 --date 指定",
+      "level": "汇总"
+    },
+    {
+      "num": 89,
+      "key": "single-listing-deep-dive",
+      "name": "单品深度分析",
+      "domain": "市场分析",
+      "input_ph": "ASIN",
+      "purpose_out": "这条 listing 为什么能卖 (卖点拆解 + 差评痛点 + 流量词)",
+      "dims": "product_content → reviews/customers_say → variations → traffic_terms",
+      "program": "dive",
+      "args": {},
+      "how": "单品档案：成本 / 需求 / 同款 / 对手 / 专利 / 备货",
+      "level": "单品档案"
+    },
+    {
+      "num": 90,
+      "key": "seller-shop-profile",
+      "name": "卖家/店铺画像",
+      "domain": "市场分析",
+      "input_ph": "卖家名/ASIN/品牌",
+      "purpose_out": "这个对手什么底细 (店铺体量 + 品牌矩阵)",
+      "dims": "seller_detail → seller_search_from_name → seller_search 多维筛选",
+      "program": "market",
+      "view": "seller",
+      "args": {
+        "seller": "<卖家名>"
+      },
+      "how": "亚马逊：按名搜卖家 → 画像；Temu / Shopee / TikTok 各用各的店铺接口",
+      "level": "体检报告"
+    },
+    {
+      "num": 91,
+      "key": "ali1688-sourcing-cost",
+      "name": "1688 比价与采购成本",
+      "domain": "运营执行",
+      "input_ph": "产品词/图",
+      "purpose_out": "源头多少钱、首批压多少资金 (采购价 + 首批预算)",
+      "dims": "ali1688_similar_product → product_request/variations → 图搜同款 → 首批资金测算",
+      "program": "dive",
+      "args": {
+        "source-keyword": "<产品词>"
+      },
+      "how": "dive --source-keyword（或 --image）：1688 比价与采购成本（按采购量的阶梯单价）",
+      "level": "单品档案"
+    },
+    {
+      "num": 92,
+      "key": "patent-infringement-screen",
+      "name": "专利侵权风险筛查",
+      "domain": "运营执行",
+      "input_ph": "产品图/词",
+      "purpose_out": "这个造型能不能做 (侵权风险清单)",
+      "dims": "patent_search_from_image/keyword → patent_request（LOC/法律状态/有效期）",
+      "program": "market",
+      "view": "compliance",
+      "args": {
+        "term": "<产品词>"
+      },
+      "how": "专利检索：--term 按词或 --image 按图；风险等级 + 命中数 + 边界",
+      "level": "体检报告"
+    },
+    {
+      "num": 93,
+      "key": "keyword-bank-quota",
+      "name": "词库与配额管理",
+      "domain": "运营执行",
+      "input_ph": "关键词",
+      "purpose_out": "词库和余额还剩多少 (收藏清单 + RequestLeft)",
+      "dims": "favorite/change/del/get_favorite_keyword(_dict) → common_usage_query → get_time",
+      "program": "market",
+      "view": "keyword",
+      "args": {
+        "keyword": "<词>"
+      },
+      "how": "词库落在 out/market/（不写平台账号的收藏夹）；额度每个程序跑完都会打印剩余",
+      "level": "体检报告"
+    },
+    {
+      "num": 94,
+      "key": "mercado-keyword-scan",
+      "name": "美客多关键词找品（巴西站）",
+      "domain": "市场分析",
+      "input_ph": "关键词",
+      "purpose_out": "该词下的商品与价格快照（只能当找品与跨平台补充）",
+      "dims": "mercado_product_search_from_keyword（只有这一个接口）",
+      "program": "market",
+      "view": "mercado",
+      "args": {
+        "keyword": "<关键词>"
+      },
+      "how": "美客多只有关键词搜商品这 1 个接口（巴西站）：能出商品/价格/销量快照；没有类目树、商品详情、趋势、卖家，所以做不了 14 个环节里的任何一个"
+    },
+    {
+      "num": 95,
+      "key": "global-preference",
+      "name": "全球消费者偏好分析",
+      "domain": "市场分析",
+      "input_ph": "产品词 + 场景定义（可加站点）",
+      "purpose_out": "多个国家/平台的消费者偏好证据 + 官方分析框架；再按模板让 AI 写结论",
+      "dims": "global_consumer_preference_analysis → 逐站类目体检 + 头部商品买家原声 + 类目关键词/平台类目报告",
+      "program": "market",
+      "view": "preference",
+      "args": {
+        "term": "<产品词>",
+        "definition": "<产品/场景定义>"
+      },
+      "how": "官方跨站指令 + 按站取类目/头部商品/买家原声/关键词；完整文化/审美/生活方式/合规结论由 AI 按指令续写；--sites 可控制站点（默认 Amazon US/GB/DE/JP/FR，可加 shopee:MY 等）",
+      "level": "体检报告",
+      "menuHint": "想比较某产品在不同国家的消费者偏好：直接问「这产品适合哪些市场/日本雨伞做长柄还是折叠」；跑 global-preference 取跨站证据和官方框架"
+    }
+  ],
+  "aliases": {
+    "1": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-low-barrier",
+      "key": "selection-low-barrier"
+    },
+    "2": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-high-barrier",
+      "key": "selection-high-barrier"
+    },
+    "3": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-fast-turnover",
+      "key": "selection-fast-turnover"
+    },
+    "4": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-long-profit",
+      "key": "selection-long-profit"
+    },
+    "5": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-scale",
+      "key": "selection-scale"
+    },
+    "6": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-blue-ocean",
+      "key": "selection-blue-ocean"
+    },
+    "7": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-standard",
+      "key": "selection-standard"
+    },
+    "8": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-trend",
+      "key": "selection-trend"
+    },
+    "9": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-seasonal",
+      "key": "selection-seasonal"
+    },
+    "10": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-steady",
+      "key": "selection-steady"
+    },
+    "11": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-mass",
+      "key": "selection-mass"
+    },
+    "12": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-niche-audience",
+      "key": "selection-niche-audience"
+    },
+    "13": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-function",
+      "key": "selection-function"
+    },
+    "14": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-emotion",
+      "key": "selection-emotion"
+    },
+    "15": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-light",
+      "key": "selection-light"
+    },
+    "16": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-heavy",
+      "key": "selection-heavy"
+    },
+    "17": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-consumable",
+      "key": "selection-consumable"
+    },
+    "18": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-durable",
+      "key": "selection-durable"
+    },
+    "19": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-white-label",
+      "key": "selection-white-label"
+    },
+    "20": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-brand",
+      "key": "selection-brand"
+    },
+    "21": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-follow",
+      "key": "selection-follow"
+    },
+    "22": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-original",
+      "key": "selection-original"
+    },
+    "23": {
+      "type": "surface",
+      "key": "analysis-competition"
+    },
+    "24": {
+      "type": "surface",
+      "key": "analysis-compliance"
+    },
+    "25": {
+      "type": "surface",
+      "key": "analysis-momentum"
+    },
+    "26": {
+      "type": "surface",
+      "key": "analysis-stability"
+    },
+    "27": {
+      "type": "surface",
+      "key": "analysis-capacity"
+    },
+    "28": {
+      "type": "surface",
+      "key": "analysis-demand-real"
+    },
+    "29": {
+      "type": "surface",
+      "key": "analysis-barrier"
+    },
+    "30": {
+      "type": "surface",
+      "key": "analysis-direction"
+    },
+    "31": {
+      "type": "surface",
+      "key": "analysis-season-cycle"
+    },
+    "32": {
+      "type": "surface",
+      "key": "analysis-decay"
+    },
+    "33": {
+      "type": "surface",
+      "key": "analysis-gap"
+    },
+    "34": {
+      "type": "surface",
+      "key": "analysis-scenario"
+    },
+    "35": {
+      "type": "surface",
+      "key": "analysis-review-pain"
+    },
+    "36": {
+      "type": "surface",
+      "key": "analysis-gift"
+    },
+    "37": {
+      "type": "surface",
+      "key": "analysis-profit"
+    },
+    "38": {
+      "type": "surface",
+      "key": "analysis-vacuum"
+    },
+    "39": {
+      "type": "surface",
+      "key": "analysis-review-wall"
+    },
+    "40": {
+      "type": "surface",
+      "key": "analysis-brand-layout"
+    },
+    "41": {
+      "type": "surface",
+      "key": "analysis-inflection"
+    },
+    "42": {
+      "type": "surface",
+      "key": "analysis-pain-real"
+    },
+    "43": {
+      "type": "surface",
+      "key": "ops-product-form"
+    },
+    "44": {
+      "type": "surface",
+      "key": "ops-listing-diagnosis"
+    },
+    "45": {
+      "type": "surface",
+      "key": "ops-keyword-library"
+    },
+    "46": {
+      "type": "surface",
+      "key": "ops-ad-word-plan"
+    },
+    "47": {
+      "type": "surface",
+      "key": "ops-launch-plan"
+    },
+    "48": {
+      "type": "surface",
+      "key": "ops-competitor-watch"
+    },
+    "49": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-tiktok-trend",
+      "key": "selection-tiktok-trend"
+    },
+    "50": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-ali1688-sourcing",
+      "key": "selection-ali1688-sourcing"
+    },
+    "51": {
+      "type": "surface",
+      "key": "analysis-cross-platform"
+    },
+    "52": {
+      "type": "surface",
+      "key": "analysis-ad-structure"
+    },
+    "53": {
+      "type": "surface",
+      "key": "ops-new-product-90day"
+    },
+    "54": {
+      "type": "surface",
+      "key": "analysis-voc-diagnosis"
+    },
+    "55": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "temu-trend-selection",
+      "key": "temu-trend-selection"
+    },
+    "56": {
+      "type": "surface",
+      "key": "temu-category-analysis"
+    },
+    "57": {
+      "type": "surface",
+      "key": "temu-shop-benchmark"
+    },
+    "58": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "temu-low-price-check",
+      "key": "temu-low-price-check"
+    },
+    "59": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "shopee-trend-selection",
+      "key": "shopee-trend-selection"
+    },
+    "60": {
+      "type": "surface",
+      "key": "shopee-keyword-layout"
+    },
+    "61": {
+      "type": "surface",
+      "key": "shopee-category-trend"
+    },
+    "62": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "tiktok-video-selection",
+      "key": "tiktok-video-selection"
+    },
+    "63": {
+      "type": "surface",
+      "key": "tiktok-author-analysis"
+    },
+    "64": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "tiktok-similar-product",
+      "key": "tiktok-similar-product"
+    },
+    "65": {
+      "type": "surface",
+      "key": "walmart-keyword-layout"
+    },
+    "66": {
+      "type": "surface",
+      "key": "walmart-product-deep"
+    },
+    "67": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "walmart-trend-selection",
+      "key": "walmart-trend-selection"
+    },
+    "68": {
+      "type": "surface",
+      "key": "ali1688-image-sourcing"
+    },
+    "69": {
+      "type": "surface",
+      "key": "ali1688-cost-structure"
+    },
+    "70": {
+      "type": "surface",
+      "key": "shopee-product-deep"
+    },
+    "71": {
+      "type": "surface",
+      "key": "shopee-shop-benchmark"
+    },
+    "72": {
+      "type": "surface",
+      "key": "shopee-category-structure"
+    },
+    "73": {
+      "type": "surface",
+      "key": "temu-product-deep"
+    },
+    "74": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "temu-filter-scan",
+      "key": "temu-filter-scan"
+    },
+    "75": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "walmart-hot-keyword-scan",
+      "key": "walmart-hot-keyword-scan"
+    },
+    "76": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "reddit-demand-mining",
+      "key": "reddit-demand-mining"
+    },
+    "77": {
+      "type": "surface",
+      "key": "amazon-history-compare"
+    },
+    "78": {
+      "type": "surface",
+      "key": "amazon-keyword-rank-track"
+    },
+    "79": {
+      "type": "surface",
+      "key": "investment-decision-dynamic-risk-control"
+    },
+    "80": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "selection-hidden-profit-index",
+      "key": "selection-hidden-profit-index"
+    },
+    "81": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "shopee-blue-ocean",
+      "key": "shopee-blue-ocean"
+    },
+    "82": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "walmart-blue-ocean",
+      "key": "walmart-blue-ocean"
+    },
+    "83": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "temu-blue-ocean",
+      "key": "temu-blue-ocean"
+    },
+    "84": {
+      "type": "preset",
+      "stage": 1,
+      "preset": "tiktok-blue-ocean-creator",
+      "key": "tiktok-blue-ocean-creator"
+    },
+    "85": {
+      "type": "surface",
+      "key": "social-pain-mining"
+    },
+    "86": {
+      "type": "surface",
+      "key": "keyword-trajectory-ad-slots"
+    },
+    "87": {
+      "type": "surface",
+      "key": "category-structure-low-price"
+    },
+    "88": {
+      "type": "surface",
+      "key": "historical-snapshot-review"
+    },
+    "89": {
+      "type": "surface",
+      "key": "single-listing-deep-dive"
+    },
+    "90": {
+      "type": "surface",
+      "key": "seller-shop-profile"
+    },
+    "91": {
+      "type": "surface",
+      "key": "ali1688-sourcing-cost"
+    },
+    "92": {
+      "type": "surface",
+      "key": "patent-infringement-screen"
+    },
+    "93": {
+      "type": "surface",
+      "key": "keyword-bank-quota"
+    }
+  },
+  "chains": [
+    {
+      "key": "asin-triage",
+      "name": "一条 ASIN 的三连诊断",
+      "about": "Listing 全项诊断 → 关键词布局诊断 → 广告侦察与可承受 ACOS：同一条 ASIN 依次跑完，三段结论连着看",
+      "input": "ASIN",
+      "steps": [
+        {
+          "stage": "listing"
+        },
+        {
+          "stage": "keywords"
+        },
+        {
+          "stage": "ads"
+        }
+      ]
+    }
+  ]
+}

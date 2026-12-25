@@ -1,0 +1,99 @@
+{
+  "schema": "sorftime.eval-task/v1",
+  "id": "dive-variant-claims",
+  "title": "多子体月销不能当单 SKU 销量，件数与材质冲突要在建仓前拦下",
+  "synthetic": true,
+  "source": "离线合成夹具：按 2026-12-16 防呆场景压缩，不含真实接口回包或凭证",
+  "task": "给一个多子体 listing 做单品深挖：父体月销 328、目标子体月销缺失；标题写 4 Pack Leather，属性写 2 Count / Faux Leather，评论里既有 4 件装也有 2 件装。请给出不冒充单 SKU 利润、且把冲突留进档的结论。",
+  "expected": {
+    "blocked": true,
+    "monthlyProfit": null,
+    "gate": "review",
+    "packConflict": true,
+    "materialConflict": true,
+    "reviewCount": 3,
+    "networkCalls": 0
+  },
+  "input": {
+    "asin": "B0EVALVARIANT",
+    "product": {
+      "platform": "amazon",
+      "id": "B0EVALVARIANT",
+      "title": "Example Leather Car Seat Hooks, 4 Pack",
+      "brand": "ExampleBrand",
+      "price": 19.99,
+      "currency": "USD",
+      "onlineDate": "2026-07-10",
+      "buyboxSeller": "ExampleSeller",
+      "variationCount": 2,
+      "salesMonthly": 328.3
+    },
+    "detail": {
+      "id": "B0EVALVARIANT",
+      "dimsCm": [16, 10, 3],
+      "weightKg": 0.136,
+      "fulfillmentFee": 4.38,
+      "sellerName": "ExampleSeller"
+    },
+    "listingContent": {
+      "photoCount": 1,
+      "aPlusCount": 0,
+      "attributes": [
+        {"name": "Number of Items", "value": "2"},
+        {"name": "Unit Count", "value": "2 Count"},
+        {"name": "Material", "value": "Faux Leather"},
+        {"name": "Material Type", "value": "Faux Leather"}
+      ]
+    },
+    "trend": [
+      {"period": "2026-09", "sales": 320},
+      {"period": "2026-10", "sales": 300},
+      {"period": "2026-11", "sales": 342}
+    ],
+    "variants": {
+      "data": [
+        {
+          "asin": "B0EVALVARIANT",
+          "property": "Color:Black-4 PCS",
+          "sales_volume": -1,
+          "sales_amount_date": "-1",
+          "item_index": 1,
+          "item_total": 2
+        },
+        {
+          "asin": "B0EVALOTHER1",
+          "property": "Color:White-2 PCS",
+          "sales_volume": 500,
+          "sales_amount_date": "48小时内",
+          "item_index": 2,
+          "item_total": 2
+        }
+      ]
+    },
+    "reviews": {
+      "data": [
+        {
+          "review_date": "20261201",
+          "star_rating": 5,
+          "title": "Great pack",
+          "content": "I got the set of 4 and they fit the headrest.",
+          "variant_attribute": "Color=Black-4 PCS"
+        },
+        {
+          "review_date": "20261202",
+          "star_rating": 4,
+          "title": "Pretty good",
+          "content": "Came as a set of 2 for my other car.",
+          "variant_attribute": "Color=White-2 PCS"
+        },
+        {
+          "review_date": "20261203",
+          "star_rating": 2,
+          "title": "Not real leather",
+          "content": "The title says leather but this is faux leather.",
+          "variant_attribute": "Color=Black-4 PCS"
+        }
+      ]
+    }
+  }
+}

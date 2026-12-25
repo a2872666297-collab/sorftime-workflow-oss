@@ -1,0 +1,4 @@
+{
+  "description": "依赖漏洞白名单：npm audit 报出的高危 / 严重级漏洞，只有登记在这里的才不阻断。每条必须写 package、reason、addedAt（YYYY-MM-DD）；可选 advisory（GHSA 编号或公告链接，只放行这一条公告）与 expiresAt（到期自动失效、重新阻断）。能升级的优先升级，别往这里加。",
+  "entries": []
+}

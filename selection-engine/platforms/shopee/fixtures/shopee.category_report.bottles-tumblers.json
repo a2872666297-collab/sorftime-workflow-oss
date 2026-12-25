@@ -1,0 +1,48 @@
+{
+ "doc": {
+  "node_id": "Category NodeId.",
+  "category_name": "Category name.",
+  "monthly_sales_volume": "Estimated total monthly sales volume of Top500 products in the category (units).",
+  "monthly_sales_amount": "Estimated total monthly sales amount of Top500 products, in local currency.",
+  "average_ratings_count": "Average review count of Top500 products, 2 decimal places.",
+  "average_star": "Average star rating of Top500 products, 2 decimal places.",
+  "avg_listing_days": "Average listing days of Top500 products.",
+  "average_price": "Average selling price of Top500 products, in local currency.",
+  "top_n_sales_volume_share": "Stat share group for Top3/Top5/Top10/Top20.",
+  "top_n_sales_volume_share.sample_count": "N value: 3,5,10,20.",
+  "top_n_sales_volume_share.product_sales_volume_share": "Monthly sales volume share of top N products (%).",
+  "top_n_sales_volume_share.seller_sales_volume_share": "Monthly sales volume share of top N sellers (%)."
+ },
+ "data": {
+  "node_id": "11011338",
+  "category_name": "Bottles & Tumblers",
+  "monthly_sales_volume": 36019,
+  "monthly_sales_amount": 356832,
+  "average_ratings_count": 1046.1,
+  "average_star": 4.87,
+  "avg_listing_days": 724,
+  "average_price": 10.59,
+  "top_n_sales_volume_share": [
+   {
+    "sample_count": 3,
+    "product_sales_volume_share": 16.59,
+    "seller_sales_volume_share": 25.64
+   },
+   {
+    "sample_count": 5,
+    "product_sales_volume_share": 21.75,
+    "seller_sales_volume_share": 33.52
+   },
+   {
+    "sample_count": 10,
+    "product_sales_volume_share": 28.53,
+    "seller_sales_volume_share": 43.49
+   },
+   {
+    "sample_count": 20,
+    "product_sales_volume_share": 36.77,
+    "seller_sales_volume_share": 53.66
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # 根目录（主程序 selection-engine）
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+  # GitHub Actions 自身用的 action 版本
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5

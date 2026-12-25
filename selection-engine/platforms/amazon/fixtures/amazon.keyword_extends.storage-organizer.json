@@ -1,0 +1,213 @@
+{
+  "doc": {
+    "keyword": "The extended keyword text.",
+    "weekly_search_volume": "Weekly search volume.",
+    "weekly_search_rank": "Weekly search-volume rank.",
+    "monthly_search_volume": "Monthly search volume.",
+    "recommended_cpc_bid": "Recommended CPC bid (string, in USD).",
+    "seasonality": "Seasonality description text, including the peak-season months of search volume.",
+    "keyword_category": "Keyword classification, used to identify the intent expressed in search terms; multiple classifications separated by English commas; returns an empty string when no classification is present. The values and concatenation order are the same as the input parameters in this section.",
+    "theoretical_acos_90d": "Theoretical ACOS (percentage) over the last 90 days, derived from the recommended CPC bid, the 90-day click conversion rate and the average price of the top 3 pages of search results. This is a theoretical value and may vary across products. Only available on the US site; other sites return -1."
+  },
+  "data": [
+    {
+      "keyword": "storage drawers",
+      "weekly_search_volume": 32019,
+      "weekly_search_rank": 8900,
+      "monthly_search_volume": 138717,
+      "recommended_cpc_bid": "0.80",
+      "seasonality": "Peak season of search volume: 8月",
+      "keyword_category": "核心词"
+    },
+    {
+      "keyword": "storage organizer",
+      "weekly_search_volume": 14420,
+      "weekly_search_rank": 38872,
+      "monthly_search_volume": 54543,
+      "recommended_cpc_bid": "0.45",
+      "seasonality": "Peak season of search volume: 1月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "organizer drawers storage",
+      "weekly_search_volume": 4939,
+      "weekly_search_rank": 149394,
+      "monthly_search_volume": 18984,
+      "recommended_cpc_bid": "0.99",
+      "seasonality": "Peak season of search volume: 8月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "storage drawers organizer",
+      "weekly_search_volume": 1750,
+      "weekly_search_rank": 322694,
+      "monthly_search_volume": 7088,
+      "recommended_cpc_bid": "0.35",
+      "seasonality": "Peak season of search volume: 11月, 12月, 1月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "organizer drawers",
+      "weekly_search_volume": 5881,
+      "weekly_search_rank": 117254,
+      "monthly_search_volume": 26504,
+      "recommended_cpc_bid": "0.95",
+      "seasonality": "Peak season of search volume: 均衡",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "drawer storage",
+      "weekly_search_volume": 7105,
+      "weekly_search_rank": 85441,
+      "monthly_search_volume": 28584,
+      "recommended_cpc_bid": "0.77",
+      "seasonality": "Peak season of search volume: 均衡",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "organizer with drawers",
+      "weekly_search_volume": 2866,
+      "weekly_search_rank": 240042,
+      "monthly_search_volume": 12972,
+      "recommended_cpc_bid": "0.47",
+      "seasonality": "Peak season of search volume: 8月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "drawers organizer storage",
+      "weekly_search_volume": 6346,
+      "weekly_search_rank": 101394,
+      "monthly_search_volume": 27037,
+      "recommended_cpc_bid": "0.85",
+      "seasonality": "Peak season of search volume: 8月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "storage bins with drawers",
+      "weekly_search_volume": 5202,
+      "weekly_search_rank": 140417,
+      "monthly_search_volume": 22530,
+      "recommended_cpc_bid": "0.86",
+      "seasonality": "Peak season of search volume: 7月",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "drawer storage organizer",
+      "weekly_search_volume": 2293,
+      "weekly_search_rank": 278966,
+      "monthly_search_volume": 8850,
+      "recommended_cpc_bid": "0.96",
+      "seasonality": "Peak season of search volume: 8月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "organizing drawers",
+      "weekly_search_volume": 2597,
+      "weekly_search_rank": 258350,
+      "monthly_search_volume": 10551,
+      "recommended_cpc_bid": "0.56",
+      "seasonality": "Peak season of search volume: 1月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "storage drawer",
+      "weekly_search_volume": 4844,
+      "weekly_search_rank": 152641,
+      "monthly_search_volume": 18619,
+      "recommended_cpc_bid": "0.80",
+      "seasonality": "Peak season of search volume: 均衡",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "plastic organizer with drawers",
+      "weekly_search_volume": 4166,
+      "weekly_search_rank": 175778,
+      "monthly_search_volume": 16572,
+      "recommended_cpc_bid": "1.08",
+      "seasonality": "Peak season of search volume: 8月",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "organization drawers",
+      "weekly_search_volume": 1738,
+      "weekly_search_rank": 323900,
+      "monthly_search_volume": 8917,
+      "recommended_cpc_bid": "0.94",
+      "seasonality": "Peak season of search volume: 1月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "small storage drawers",
+      "weekly_search_volume": 3458,
+      "weekly_search_rank": 199935,
+      "monthly_search_volume": 15298,
+      "recommended_cpc_bid": "0.37",
+      "seasonality": "Peak season of search volume: 1月",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "organizer drawer",
+      "weekly_search_volume": 874,
+      "weekly_search_rank": 414294,
+      "monthly_search_volume": 2600,
+      "recommended_cpc_bid": "0.95",
+      "seasonality": "Peak season of search volume: 1月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "small drawer storage",
+      "weekly_search_volume": 2147,
+      "weekly_search_rank": 288891,
+      "monthly_search_volume": 9432,
+      "recommended_cpc_bid": "0.55",
+      "seasonality": "Peak season of search volume: 8月",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "plastic drawers organizer",
+      "weekly_search_volume": 1607,
+      "weekly_search_rank": 336652,
+      "monthly_search_volume": 6786,
+      "recommended_cpc_bid": "0.40",
+      "seasonality": "Peak season of search volume: 11月, 1月, 9月, 10月",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "storage containers with drawers",
+      "weekly_search_volume": 3239,
+      "weekly_search_rank": 214725,
+      "monthly_search_volume": 12529,
+      "recommended_cpc_bid": "0.35",
+      "seasonality": "Peak season of search volume: 8月",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "storage bin drawers",
+      "weekly_search_volume": 31,
+      "weekly_search_rank": 1463027,
+      "monthly_search_volume": 95,
+      "recommended_cpc_bid": "1.10",
+      "seasonality": "Peak season of search volume: 7月, 8月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    }
+  ]
+}

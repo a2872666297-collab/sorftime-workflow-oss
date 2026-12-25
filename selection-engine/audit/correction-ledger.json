@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24",
+  "entries": [
+    {
+      "id": "ad-null-as-zero",
+      "date": "2026-12-21",
+      "class": "missing-value-coerced-to-zero",
+      "title": "广告缺数据被写成 $0，估算字段与 reason 自相矛盾",
+      "rootCause": "完整广告账 blendedCostPerAdOrder=null，被 Number(null) 转成 0，写成每单广告 $0、netAfterAd=毛利；adEstimate.estimated=true 却说缺转化率、按主词广告估算。",
+      "reproduction": "主词 large storage bins with lids 的 CPC/转化率都 null，5 个词没有一个同时具备；旧代码把 null 当 0。",
+      "correction": "只认有限正数为估算；null 不能变 0；AD_NOT_ESTIMABLE='完整广告账缺数据，主词也估不出'；NET_AFTER_AD_UNKNOWN 与它同根只记一次；报告按实际状态写。",
+      "regressionTests": [
+        "selection-engine/tests/blueocean-account.test.mjs",
+        "selection-engine/tests/blueocean-grade.test.mjs",
+        "selection-engine/tests/blueocean-ad-audit.test.mjs",
+        "selection-engine/tests/blueocean-report.test.mjs",
+        "selection-engine/tests/blueocean-stage-review.test.mjs"
+      ],
+      "guard": "contradictions",
+      "review": "docs/reviews/2026-12-21-广告估算缺数写零修复.md"
+    },
+    {
+      "id": "taboo-soft-warning-only",
+      "date": "2026-12-21",
+      "class": "prohibited-goods-soft-warning-only",
+      "title": "B097 大麻修剪/筛粉器具只做软提醒，没进硬禁词表",
+      "rootCause": "模型常识闸只提示不删候选；旧关键词硬禁词表只认 herb/weed grinder，漏了 trimming tray / dry sift screen；B097 以 C 级留在候选。",
+      "reproduction": "B0SAMPLE04 标题 Trimming Tray / Dry Sift Screen，模型 vet code=tobacco-vape，但候选仍通过。",
+      "correction": "把 trim/trimming tray/bin、dry sift screen、weed tray、kief、bud/bowl/leaf trimmer 等写进 seller-taboos.mjs 的烟具电子烟硬禁词；标题命中直接淘汰；模型仍只作提示。",
+      "regressionTests": [
+        "selection-engine/tests/seller-taboos.test.mjs",
+        "selection-engine/tests/html-report.test.mjs",
+        "selection-engine/tests/blueocean-consistency.test.mjs",
+        "selection-engine/tests/blueocean-stage-review.test.mjs"
+      ],
+      "guard": "contradictions",
+      "review": "docs/reviews/2026-12-21-涉毒器具漏拦补漏.md"
+    },
+    {
+      "id": "budget-routed-to-default-screen",
+      "date": "2026-12-23",
+      "class": "budget-ignored-by-default-entry",
+      "title": "带预算来问美国站选品被套成默认 $500 初筛档，且预估低报绕审批",
+      "rootCause": "parseCapitalUsd 只认预算词在数字前，认不出「十万块钱人民币的预算」；route 只在点名 --mode 时改走蓝海；estimateCredits 对 blueocean 按 600 次×floor 单价估成约 1200 积分，低于 6000 审批线，蓝海真实硬预算 15000 被低报。",
+      "reproduction": "旧代码 plan('我要在亚马逊美国站选品，我是新手，只有十万块钱人民币的预算，没有任何资源')：capitalMention=null、画像按 $500、步骤 select --preset=selection-white-label、预估约 1200 积分。",
+      "correction": "预算词支持后置并过滤成本项假预算；话里有预算且未点名打法/预设的亚马逊三站选品改走 blueoceanStep，人民币传 budget-cny、美元传 capital-cap；estimateCredits 对 blueocean 按 BLUEO_CREDIT_BUDGET/--credit-budget 计并触发 6000 审批闸；无实时汇率直接报错。",
+      "regressionTests": [
+        "selection-engine/tests/route.test.mjs",
+        "selection-engine/tests/budget-parse.test.mjs",
+        "selection-engine/tests/plan-from-ask.test.mjs"
+      ],
+      "guard": "correction-loop",
+      "review": "docs/reviews/2026-12-23-带预算选品走蓝海主线.md"
+    },
+    {
+      "id": "persist-before-derived-fields",
+      "date": "2026-12-23",
+      "class": "persist-before-derived-fields",
+      "title": "candidates.jsonl 早于派生字段挂载落盘，与 blueocean.json 候选逐字不一致",
+      "rootCause": "blueocean.mjs 先调 writePreCandidateFiles 落 candidates.jsonl，后才挂 qualificationStates 与 salesHistory 再写 blueocean.json，同一候选在 jsonl 与 json 里字段不一致，下一轮 gate 的 contradictions 会报自相矛盾。",
+      "reproduction": "离线夹具按原顺序先 writePreCandidateFiles 再 attachQualificationStates/attachSalesHistory，写 blueocean.json 后跑 blueoceanConsistencyIssues，返回「candidates.jsonl 第 1 条…与 blueocean.json 的 candidates 不一致」（blueocean-sales-history.test.mjs 负面对照用例固化）。",
+      "correction": "attachQualificationStates 与 attachSalesHistory（统一 asOf）移到 writePreCandidateFiles 之前；补源码顺序断言与正/负双向落盘一致性测试（负面对照证明能抓到原顺序错误）。",
+      "regressionTests": ["selection-engine/tests/blueocean-sales-history.test.mjs"],
+      "guard": "correction-loop",
+      "review": "docs/reviews/2026-12-23-阶段2销量窗口与测试基建.md"
+    },
+    {
+      "id": "user-hard-gate-relaxed-in-later-batch",
+      "date": "2026-12-23",
+      "class": "user-hard-rule-relaxed-in-later-batch",
+      "title": "卖家定死的「上架超 2 年硬筛」在 12-20 默认线放宽批次被一并改成软门不限，后续选品与汇报未追溯提示",
+      "rootCause": "12-18 用户明确上架 >24 个月硬淘汰（ageMaxMonths:24）；12-20 默认线放宽批次将上架月数连带改为 null 软门，后续 12-23 恢复月销 ≥100 时未联动核对上架硬门是否被覆盖，且汇报只陈述当前软门未说明它覆盖了卖家更早的硬线。",
+      "reproduction": "默认画像 policyOf.ageMaxMonths=null、entryGateModes.ageMaxMonths=soft；gateProduct 对 12-23 中午候选 B0SAMPLE01（2019-07-12 上架，89 个月）与 B0SAMPLE03（2023-02-19 上架，46 个月）均不因超 2 年淘汰。",
+      "correction": "policyOf.ageMaxMonths 恢复 24 硬门；profileCapabilityCeilings 上架上限锁基线（unlockable=false）；resolveEntryPolicy 写死驳回一切改软与 val>24 提议（新手/老手一致），仅显式 --age-max-months / --mode overrides 可改；同步提示词 Schema、HELP_TEXT、字典 ageMonths.gate=true 与文档注释。",
+      "regressionTests": [
+        "selection-engine/tests/blueocean-age-hard-gate.test.mjs",
+        "selection-engine/tests/blueocean-entry-policy.test.mjs"
+      ],
+      "guard": "correction-loop",
+      "review": "docs/reviews/2026-12-23-上架24个月恢复硬筛.md"
+    },
+    {
+      "id": "supply-offer-rejected-without-trace",
+      "date": "2026-12-23",
+      "class": "quote-deleted-without-human-leads",
+      "title": "1688 同类报价因规格/件数核对被删后链接一并消失，用户无人工核价机会且 B 级缺失原因留空",
+      "rootCause": "quote-detail.mjs 判件数/材质不符时从 matchedOffers 删除并加入 detailRejected，仅写一行 log；b-grade.mjs 因 matchedOffers.size===0 直接跳过且 bGradeSkipReason 保持 null，result.mjs 既没把 bGradeSkipReason 输出成顶层字段，也没把线索 offer 的链接/挂牌价/具体原因带出；accountFromDive 只透传汇总 caveats，导致见过同类的品被直接判 QUOTE_MISSING 后，用户连点链接看一眼的机会都没有。",
+      "reproduction": "2026-12-23 中午 B0SAMPLE06（4 件套候选）留痕回放：一条 1688 报价过初筛后因标题“5分钟”被读成件数 5（商品件数 4，报价件数 5）被删，quote=null、bGradeSkipReason=null，报告只见“没拿到 1688 报价”。",
+      "correction": "不改 QUOTE_MISSING 硬拒与 A/B/C/D 分级、不改月销100/上架24硬门；新增 supply-join/manual-leads.mjs 收集规格/材质剔除、起订量/阶梯价未采用、C/D 级不可信报价及未轮到详情查价的剩余同类线索（每品最多 5 条、去重、严格清洗 1688 URL），补全 bGradeSkipReason 各分支；accountFromDive 透传 bGradeSkipReason 与 supplyLeads；报告末尾（在线/离线 md 与可点击链接 HTML）新增独立小节「1688 人工核价线索（未验证赚钱，仅供人工核价）」。",
+      "regressionTests": ["selection-engine/tests/supply-manual-leads.test.mjs"],
+      "guard": "correction-loop",
+      "review": "docs/reviews/2026-12-23-1688人工核价线索.md"
+    },
+    {
+      "id": "upstream-discovery-filter-blindspots",
+      "date": "2026-12-24",
+      "class": "upstream-discovery-filter-blindspots",
+      "title": "蓝海上游种子词写死、类目闸连坐、隐赚榜服务端筛选没接线——注定被本地硬门淘汰的货先被拉回来并烧掉算账/专利钱",
+      "rootCause": "2026-12-23 诊断：① 方向词默认取 personalize 写死的 20 个手作/收纳辅料词；② 类目闸是整类连坐（同比未过整类不进池），被拦 58 类里有 180 个上架≤24月/月销≥100 的品；③ potential_product 的 price_min/max 默认 0 不传、month_sales_volume_min 完全没接线，1062 个去重品里 684 个上架>24月、420 个月销<100、价格中位 $16.99；④ 重价专利在便宜算账前（复核：主链已是 account→ads→finalize→预算→专利，但专利前没有便宜硬门兜底）。",
+      "reproduction": "2026-12-23 中午 run_20261223043908_fa8dde：实扣 6391 积分（专利约 3900，占约 60%）最终 3 个候选按当前月销≥100/上架≤24 硬门回算 0 合格；同池回放：取消类目连坐后单规格 $25–60 达标从 4→15；blocked 58 类回放 quota=5 可放 5 类 12 条便宜达标行；旧 potential_product 请求体不含 month_sales_volume_min、price_min/max 默认不传。",
+      "correction": "不改用户硬门（月销≥100、上架≤24、无认证能力→需认证品硬淘汰、1688 C/D/无报价硬拒）。① 隐赚榜服务端预筛：price_min/max 跟生效售价带、month_sales_volume_min/max 跟生效月销带，--index-price-* 可覆盖，soft 带不传；实传值写 indexFilters 并进 md/html 报告。② 逆势类目小配额 --contrarian-quota 默认5：只认结构化 trendVerdict code（yoy_below_min/no_sibling_growth）+ why 仅1条+其它类目闸全过；按便宜达标行数排；入口扫描预留名额（main→逆势→main 三阶段），报告单列（逆势配额）并带同比。③ 种子词建议改为词库有战绩（yieldCats>0）词按 topCat 取4组×5词，剔禁忌/停用词，无认证不推 Arts/Crafts/Toys&Games/Baby；profile-preview 同样传词库。④ 花钱顺序：verifyCandidate 已 account→ads→finalize→预算→keyword专利→image专利→grade；进专利前再 cheapGateBeforePatent 核月销带(hard)/上架≤24月（缺数也拦）不合格不查专利。",
+      "regressionTests": [
+        "selection-engine/tests/blueocean-index-quota.test.mjs",
+        "selection-engine/tests/blueocean-spend-order.test.mjs",
+        "selection-engine/tests/blueocean-qualification-e2e.test.mjs"
+      ],
+      "guard": "correction-loop",
+      "review": "docs/reviews/2026-12-24-蓝海上游三处修复.md"
+    },
+    {
+      "id": "auto-patent-deep-left-to-user-pick",
+      "date": "2026-12-24",
+      "class": "patent-deep-review-waits-for-user-pick",
+      "title": "律师 IP 深审藏在手动命令等用户挑档，弱相关在权只看标题未读权利要求就放行",
+      "rootCause": "完整深审只在独立顶层脚本 legal-review.mjs，要求先问用户选深度档位，普通用户不知道就没跑；主流程只对强相关在权发明读权利要求，弱相关在权专利（如 3 号猫砂垫的 2 条活性炭除臭剂在权专利）未读权利要求正文就放行并只贴 PATENT_WEAK；FTO 底稿又写必须取全文逐特征填表，口径与执行脱节。",
+      "reproduction": "blueocean 候选有关键词弱相关在权专利（patentWeakHits>0 且 lookedUp 含 status=blocking 的 utility），keywordPatentScreen 直接返回 pass，patentUtilityClaims 为空、从未调 runUtilityReview；只有用户手动跑 legal-review.mjs 才做深审。",
+      "correction": "在 verifyCandidate 定级前新增自动按需专利深审（auto-patent-deep.mjs，默认开）：有未闭合在权发明权利要求疑点的候选自动抽全部独立权利要求做本地模型对照并映射四选一；缺 PDF 需补 patent_request 时先过 canAffordExact 精确预算检查并走 guardedCall；确认无对应特征才撤 PATENT_WEAK、确认全覆盖 strong 才走原生淘汰，其余未闭合按缺口继续且同根因不重复扣。新增 --auto-patent-deep（off 关）与 --auto-patent-deep-max（默认 8 自定线）。contradictions 增加四选一与当前证据重算一致性及有未排除在权疑点不得写可推进检查。",
+      "regressionTests": ["selection-engine/tests/blueocean-auto-patent-deep.test.mjs"],
+      "guard": "contradictions",
+      "review": "docs/reviews/2026-12-24-自动按需专利深审.md"
+    }
+  ]
+}

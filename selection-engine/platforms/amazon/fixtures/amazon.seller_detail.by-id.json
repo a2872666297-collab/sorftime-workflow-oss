@@ -1,0 +1,24 @@
+{
+  "doc": {
+    "seller_name": "Seller store name.",
+    "seller_nationality": "Seller nationality or region; empty string if unknown.",
+    "seller_online_date": "Seller online register date, format yyyy-MM-dd.",
+    "total_product_count": "Total product quantity of seller.",
+    "feedback_count": "Seller feedback count.",
+    "province": "Province / state of seller, only returns for chinese seller; not returned for non-chinese seller.",
+    "city": "City of seller, only returns for chinese seller; not returned for non-chinese seller.",
+    "business_name": "Seller company name, empty string if no data.",
+    "business_address": "Seller company address, empty string if no data."
+  },
+  "data": {
+    "seller_name": "bestbrandsupply",
+    "seller_nationality": "美国",
+    "seller_online_date": "2017-03-07",
+    "total_product_count": 77560,
+    "feedback_count": 16356,
+    "province": "",
+    "city": "",
+    "business_name": "Prime sale inc",
+    "business_address": "1500 cardinal dr<br/>LITTLE FALLS<br/>NJ<br/>07424<br/>US<br/>"
+  }
+}

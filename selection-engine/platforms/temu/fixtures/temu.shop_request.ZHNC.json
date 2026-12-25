@@ -1,0 +1,59 @@
+{
+  "doc": {
+    "shop_id": "Temu shop ID.",
+    "shop_name": "Shop name.",
+    "shop_photo": "Shop avatar / logo image URL.",
+    "shop_type": "Shop type (e.g. \"Star Seller\").",
+    "shop_star": "Shop overall star rating.",
+    "shop_fans_count": "Shop follower count.",
+    "product_count": "Number of products listed in the shop.",
+    "sale_count": "Shop total sales count (aggregated from Top-500).",
+    "sale_amount": "Shop total sales amount (in USD / the site's local currency, main currency unit; not cents).",
+    "max_sale_category": "Top-selling category.",
+    "max_sale_category.name": "Category name.",
+    "max_sale_category.node_id": "Category node ID.",
+    "max_sale_category.sale_count": "Sales count in this category.",
+    "second_sale_category": "Second-selling category.",
+    "second_sale_category.name": "Category name.",
+    "second_sale_category.node_id": "Category node ID.",
+    "second_sale_category.sale_count": "Sales count in this category.",
+    "third_sale_category": "Third-selling category.",
+    "third_sale_category.name": "Category name.",
+    "third_sale_category.node_id": "Category node ID.",
+    "third_sale_category.sale_count": "Sales count in this category.",
+    "managed_type": "Shop management type (Semi-managed / Fully-managed, etc.).",
+    "fans_count": "Shop follower count (duplicate/alternative field; returns 0 in this sample).",
+    "seller_star": "Seller score (returns 0.0 in this sample).",
+    "top500_products": "Shop Top-500 products list (returns empty array in this sample)."
+  },
+  "data": {
+    "shop_id": "634418215521756",
+    "shop_name": "ZHNC",
+    "shop_photo": "https://img.kwcdn.com/supplier-public-tag/1f135084730/00dc865f-d05a-4557-8c9c-4f82b41d97b9_1368x772.jpeg",
+    "shop_type": "明星卖家",
+    "shop_star": 4.7,
+    "shop_fans_count": 68,
+    "product_count": 1,
+    "sale_count": 90488,
+    "sale_amount": 217171.2,
+    "max_sale_category": {
+      "Name": "Cookware",
+      "NodeId": "2063",
+      "SaleCount": 90488
+    },
+    "second_sale_category": {
+      "Name": "",
+      "NodeId": "",
+      "SaleCount": 0
+    },
+    "third_sale_category": {
+      "Name": "",
+      "NodeId": "",
+      "SaleCount": 0
+    },
+    "managed_type": "全托管",
+    "fans_count": 0,
+    "seller_star": 0,
+    "top500_products": []
+  }
+}

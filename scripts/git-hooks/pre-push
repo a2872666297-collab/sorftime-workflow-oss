@@ -1,0 +1,13 @@
+#!/bin/sh
+# 推送前检查：与云端 test job 对齐——类型检查、测试 + 覆盖率阈值、发布闸门快速档。
+# 注意：完整闸门还要检查本机原始留痕，干净克隆上没有；所以这里用 npm test + gate:fast。
+set -eu
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+
+echo "== 推送前检查：类型检查（npm run typecheck）"
+npm run --silent typecheck
+echo "== 推送前检查：单元测试 + 覆盖率阈值（npm test）"
+npm test
+echo "== 推送前检查：发布闸门快速档（npm run gate:fast）"
+npm run --silent gate:fast

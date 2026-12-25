@@ -1,0 +1,4531 @@
+{
+  "doc": {
+    "category_name": "Category name.",
+    "node_id": "Category NodeID, used as input for subsequent category-scoped product/report/trend/keyword queries.",
+    "children": "Array of child categories; each element contains category_name and node_id.",
+    "children.category_name": "Category name of the child category.",
+    "children.node_id": "NodeID of the child category."
+  },
+  "data": [
+    {
+      "category_name": "Personal Care",
+      "node_id": "1005862",
+      "children": [
+        {
+          "category_name": "Deodorant & Antiperspirant |",
+          "node_id": "1005862_1001487"
+        },
+        {
+          "category_name": "Sun Care",
+          "node_id": "1005862_1001508"
+        },
+        {
+          "category_name": "Hand Soap & Sanitizers",
+          "node_id": "1005862_1001719"
+        },
+        {
+          "category_name": "Hair Care in Personal Care",
+          "node_id": "1005862_1007219"
+        },
+        {
+          "category_name": "Shaving",
+          "node_id": "1005862_1007220"
+        },
+        {
+          "category_name": "Oral Care in Personal Care",
+          "node_id": "1005862_1007221"
+        },
+        {
+          "category_name": "Men‘s Essentials in Personal Care",
+          "node_id": "1005862_1056884"
+        },
+        {
+          "category_name": "All Bath & Body",
+          "node_id": "1005862_1071969"
+        },
+        {
+          "category_name": "Feminine Care in Personal Care",
+          "node_id": "1005862_1091866"
+        },
+        {
+          "category_name": "Incontinence in Personal Care",
+          "node_id": "1005862_1225655"
+        },
+        {
+          "category_name": "Aromatherapy in Personal Care",
+          "node_id": "1005862_1274339"
+        },
+        {
+          "category_name": "Sexual Wellness in Personal Care",
+          "node_id": "1005862_1414629"
+        },
+        {
+          "category_name": "Personal Care Gifts for Him in Personal Care",
+          "node_id": "1005862_1839764"
+        },
+        {
+          "category_name": "Sexual Wellness Top Brands in Personal Care",
+          "node_id": "1005862_1876667"
+        },
+        {
+          "category_name": "First Response Pregnancy Test in Personal Care",
+          "node_id": "1005862_2534031"
+        },
+        {
+          "category_name": "Shop all Personal Care in Personal Care",
+          "node_id": "1005862_2554774"
+        },
+        {
+          "category_name": "Body Lotions in Personal Care",
+          "node_id": "1005862_2566660"
+        },
+        {
+          "category_name": "b. Fresh in Personal Care",
+          "node_id": "1005862_2886538"
+        },
+        {
+          "category_name": "b.tan in Personal Care",
+          "node_id": "1005862_2911236"
+        },
+        {
+          "category_name": "Travel Size Toiletries in Personal Care",
+          "node_id": "1005862_2934243"
+        },
+        {
+          "category_name": "Papatui in Personal Care",
+          "node_id": "1005862_3235945"
+        },
+        {
+          "category_name": "Clear Bags in Personal Care",
+          "node_id": "1005862_3406805"
+        },
+        {
+          "category_name": "Men‘s Fertility in Personal Care",
+          "node_id": "1005862_3514321"
+        },
+        {
+          "category_name": "Billie in Personal Care",
+          "node_id": "1005862_3637654"
+        },
+        {
+          "category_name": "Self-Care in Personal Care",
+          "node_id": "1005862_3651582"
+        },
+        {
+          "category_name": "Personal Care stocking stuffers in Personal Care",
+          "node_id": "1005862_3871466"
+        },
+        {
+          "category_name": "Personal Care Gift Sets in Personal Care",
+          "node_id": "1005862_3938933"
+        },
+        {
+          "category_name": "Plan B in Personal Care",
+          "node_id": "1005862_4128408"
+        },
+        {
+          "category_name": "Restock & Save On Hair Care in Personal Care",
+          "node_id": "1005862_4620135"
+        },
+        {
+          "category_name": "Clearblue Ovulation and Fertility Test in Personal Care",
+          "node_id": "1005862_4827340"
+        },
+        {
+          "category_name": "Manscaped in Personal Care",
+          "node_id": "1005862_4842966"
+        },
+        {
+          "category_name": "Walmart Exclusive in Personal Care",
+          "node_id": "1005862_5068862"
+        },
+        {
+          "category_name": "Every Man Jack in Personal Care",
+          "node_id": "1005862_5079639"
+        },
+        {
+          "category_name": "Duke Cannon in Personal Care",
+          "node_id": "1005862_5108721"
+        },
+        {
+          "category_name": "Personal Care Mindful Living Shop in Personal Care",
+          "node_id": "1005862_5132862"
+        },
+        {
+          "category_name": "Tattoo Aftercare in Personal Care",
+          "node_id": "1005862_5147893"
+        },
+        {
+          "category_name": "Personal Care Gifts for Her in Personal Care",
+          "node_id": "1005862_5162322"
+        },
+        {
+          "category_name": "Curie in Personal Care",
+          "node_id": "1005862_5896676"
+        },
+        {
+          "category_name": "Personal Care Subscriptions in Personal Care",
+          "node_id": "1005862_5954583"
+        },
+        {
+          "category_name": "Sundae Body in Personal Care",
+          "node_id": "1005862_6030780"
+        },
+        {
+          "category_name": "Prideful in Personal Care",
+          "node_id": "1005862_6126161"
+        },
+        {
+          "category_name": "Clearblue Pregnancy Tests in Personal Care",
+          "node_id": "1005862_6254573"
+        },
+        {
+          "category_name": "The Shop in Personal Care",
+          "node_id": "1005862_6755468"
+        },
+        {
+          "category_name": "Guest Ready Toiletries in Personal Care",
+          "node_id": "1005862_7241896"
+        },
+        {
+          "category_name": "Equate Personal Care in Personal Care",
+          "node_id": "1005862_7343763"
+        },
+        {
+          "category_name": "Hand Soap Refill in Personal Care",
+          "node_id": "1005862_7585266"
+        },
+        {
+          "category_name": "Scent Theory in Personal Care",
+          "node_id": "1005862_7850115"
+        },
+        {
+          "category_name": "Dove Men + Care in Personal Care",
+          "node_id": "1005862_7983046"
+        },
+        {
+          "category_name": "Dr. Squatch in Personal Care",
+          "node_id": "1005862_8261256"
+        },
+        {
+          "category_name": "New and Trending in Personal Care in Personal Care",
+          "node_id": "1005862_8274898"
+        },
+        {
+          "category_name": "Cold Weather Skincare in Personal Care",
+          "node_id": "1005862_8664755"
+        },
+        {
+          "category_name": "Bondi Sands in Personal Care",
+          "node_id": "1005862_8747528"
+        },
+        {
+          "category_name": "2-in-1 Hair and Body Care in Personal Care",
+          "node_id": "1005862_8779108"
+        },
+        {
+          "category_name": "Hand Sanitizers",
+          "node_id": "1005862_9011420"
+        },
+        {
+          "category_name": "Bath & Body Works in Personal Care",
+          "node_id": "1005862_9022656"
+        },
+        {
+          "category_name": "Athena Club in Personal Care",
+          "node_id": "1005862_9058887"
+        },
+        {
+          "category_name": "Personal Care by Brand in Personal Care",
+          "node_id": "1005862_9157053"
+        },
+        {
+          "category_name": "Dr. Squatch Deodorant in Personal Care",
+          "node_id": "1005862_9371481"
+        },
+        {
+          "category_name": "Regimens and Routines",
+          "node_id": "1005862_2522653"
+        },
+        {
+          "category_name": "All Lip Care",
+          "node_id": "1005862_8413155"
+        },
+        {
+          "category_name": "Personal Care Fall Scents",
+          "node_id": "1005862_5221961"
+        },
+        {
+          "category_name": "Digital Pregnancy Tests",
+          "node_id": "1005862_7511106"
+        },
+        {
+          "category_name": "Early Detection Pregnancy Tests",
+          "node_id": "1005862_9138571"
+        },
+        {
+          "category_name": "Travel Size Essentials",
+          "node_id": "1005862_8097138"
+        }
+      ]
+    },
+    {
+      "category_name": "Home Improvement",
+      "node_id": "1072864",
+      "children": [
+        {
+          "category_name": "Tools",
+          "node_id": "1072864_1031899"
+        },
+        {
+          "category_name": "Bathroom Renovation in Home Improvement",
+          "node_id": "1072864_1045879"
+        },
+        {
+          "category_name": "Hardware in Home Improvement",
+          "node_id": "1072864_1067612"
+        },
+        {
+          "category_name": "Flooring in Home Improvement",
+          "node_id": "1072864_1067616"
+        },
+        {
+          "category_name": "paint",
+          "node_id": "1072864_1067617"
+        },
+        {
+          "category_name": "Garage Storage Supplies",
+          "node_id": "1072864_1067618"
+        },
+        {
+          "category_name": "Electrical in Home Improvement",
+          "node_id": "1072864_1067619"
+        },
+        {
+          "category_name": "Home Safety in Home Improvement",
+          "node_id": "1072864_1068865"
+        },
+        {
+          "category_name": "Kitchen Renovation in Home Improvement",
+          "node_id": "1072864_1071485"
+        },
+        {
+          "category_name": "Renewable Energy in Home Improvement",
+          "node_id": "1072864_1087352"
+        },
+        {
+          "category_name": "Building Materials in Home Improvement",
+          "node_id": "1072864_1172176"
+        },
+        {
+          "category_name": "Doors and Gates in Home Improvement",
+          "node_id": "1072864_1230758"
+        },
+        {
+          "category_name": "Windows & Window Supplies in Home Improvement",
+          "node_id": "1072864_1230778"
+        },
+        {
+          "category_name": "Ladders and Step Stools in Home Improvement",
+          "node_id": "1072864_1230831"
+        },
+        {
+          "category_name": "Heating, Cooling, & Air Quality",
+          "node_id": "1072864_133032"
+        },
+        {
+          "category_name": "Plumbing in Home Improvement",
+          "node_id": "1072864_1406684"
+        },
+        {
+          "category_name": "Drew Barrymore Flower Home Paint and Wallpaper in Home Improvement",
+          "node_id": "1072864_2637505"
+        },
+        {
+          "category_name": "House Plans in Home Improvement",
+          "node_id": "1072864_3156946"
+        },
+        {
+          "category_name": "Tile in Home Improvement",
+          "node_id": "1072864_5379726"
+        },
+        {
+          "category_name": "Safety Equipment and Gear in Home Improvement",
+          "node_id": "1072864_6095430"
+        },
+        {
+          "category_name": "Home Improvement Shop by Brand in Home Improvement",
+          "node_id": "1072864_6397176"
+        },
+        {
+          "category_name": "Water Purification in Home Improvement",
+          "node_id": "1072864_6610571"
+        },
+        {
+          "category_name": "Weatherproofing in Home Improvement",
+          "node_id": "1072864_7103650"
+        },
+        {
+          "category_name": "Wallpaper, Wall Decals & Wall Coverings in Home Improvement",
+          "node_id": "1072864_7141380"
+        },
+        {
+          "category_name": "Metal Working & Cutting Tools in Home Improvement",
+          "node_id": "1072864_7529461"
+        },
+        {
+          "category_name": "Emergency Prep",
+          "node_id": "1072864_8036850"
+        },
+        {
+          "category_name": "Faucets in Home Improvement",
+          "node_id": "1072864_8892734"
+        },
+        {
+          "category_name": "DIY Projects & Ideas",
+          "node_id": "1072864_1546896"
+        },
+        {
+          "category_name": "More Top Brands",
+          "node_id": "1072864_9813495"
+        },
+        {
+          "category_name": "Resold Home Improvement",
+          "node_id": "1072864_3093031"
+        },
+        {
+          "category_name": "Resold Cooling & Heating",
+          "node_id": "1072864_7744727"
+        },
+        {
+          "category_name": "Resold Tools",
+          "node_id": "1072864_8118545"
+        },
+        {
+          "category_name": "Resold Shark",
+          "node_id": "1072864_1308809"
+        },
+        {
+          "category_name": "Resold Bosch Tools",
+          "node_id": "1072864_6599896"
+        },
+        {
+          "category_name": "Resold Dyson",
+          "node_id": "1072864_9828578"
+        },
+        {
+          "category_name": "Resold Air Conditioners",
+          "node_id": "1072864_7476963"
+        },
+        {
+          "category_name": "Resold Generators & Power Stations",
+          "node_id": "1072864_1801469"
+        },
+        {
+          "category_name": "Resold Drills",
+          "node_id": "1072864_6765569"
+        },
+        {
+          "category_name": "Resold Air Purifiers",
+          "node_id": "1072864_2557211"
+        },
+        {
+          "category_name": "Resold Impact Drivers",
+          "node_id": "1072864_7119596"
+        },
+        {
+          "category_name": "Resold Midea",
+          "node_id": "1072864_8323296"
+        },
+        {
+          "category_name": "Resold Heaters",
+          "node_id": "1072864_4657050"
+        },
+        {
+          "category_name": "Resold Nail & Staple Guns",
+          "node_id": "1072864_7726361"
+        },
+        {
+          "category_name": "Resold EcoFlow",
+          "node_id": "1072864_5735282"
+        },
+        {
+          "category_name": "Bulk Essentials",
+          "node_id": "1072864_8490340"
+        },
+        {
+          "category_name": "Designer Hardware",
+          "node_id": "1072864_9057720"
+        },
+        {
+          "category_name": "Buckets, Pails & Accessories",
+          "node_id": "1072864_7841768"
+        }
+      ]
+    },
+    {
+      "category_name": "Beauty",
+      "node_id": "1085666",
+      "children": [
+        {
+          "category_name": "Skin Care",
+          "node_id": "1085666_1007039"
+        },
+        {
+          "category_name": "Beauty Makeup",
+          "node_id": "1085666_1007040"
+        },
+        {
+          "category_name": "Men‘s Essentials in Beauty",
+          "node_id": "1085666_1056884"
+        },
+        {
+          "category_name": "Top-Rated Beauty in Beauty",
+          "node_id": "1085666_1307057"
+        },
+        {
+          "category_name": "Fragrances",
+          "node_id": "1085666_133225"
+        },
+        {
+          "category_name": "Clearance on Health Beauty Wellness & Personal Care in Beauty",
+          "node_id": "1085666_1368152"
+        },
+        {
+          "category_name": "Darling in Beauty",
+          "node_id": "1085666_1458596"
+        },
+        {
+          "category_name": "Beauty Gift Ideas in Beauty",
+          "node_id": "1085666_1871486"
+        },
+        {
+          "category_name": "Premium Beauty in Beauty",
+          "node_id": "1085666_2026829"
+        },
+        {
+          "category_name": "Crochet in Beauty",
+          "node_id": "1085666_2183656"
+        },
+        {
+          "category_name": "Black Owned Beauty Brands in Beauty",
+          "node_id": "1085666_2444681"
+        },
+        {
+          "category_name": "Beauty Tools & Tech in Beauty",
+          "node_id": "1085666_2446618"
+        },
+        {
+          "category_name": "Wigs in Beauty",
+          "node_id": "1085666_2720221"
+        },
+        {
+          "category_name": "Premium Conditioners in Beauty",
+          "node_id": "1085666_3020074"
+        },
+        {
+          "category_name": "Hair Care in Beauty",
+          "node_id": "1085666_3147628"
+        },
+        {
+          "category_name": "Nail Care in Beauty",
+          "node_id": "1085666_3592123"
+        },
+        {
+          "category_name": "Festival Hair Color in Beauty",
+          "node_id": "1085666_3623651"
+        },
+        {
+          "category_name": "Premium Hair & Scalp Treatments in Beauty",
+          "node_id": "1085666_4180532"
+        },
+        {
+          "category_name": "New Arrivals in Beauty",
+          "node_id": "1085666_4427759"
+        },
+        {
+          "category_name": "Restock & Save On Hair Care in Beauty",
+          "node_id": "1085666_4620135"
+        },
+        {
+          "category_name": "Womens Hair Accessories in Beauty",
+          "node_id": "1085666_4755706"
+        },
+        {
+          "category_name": "Seasonal Beauty in Beauty",
+          "node_id": "1085666_5053208"
+        },
+        {
+          "category_name": "Ponytails in Beauty",
+          "node_id": "1085666_5123924"
+        },
+        {
+          "category_name": "Exclusives in Beauty",
+          "node_id": "1085666_5349205"
+        },
+        {
+          "category_name": "Bath & Body in Beauty",
+          "node_id": "1085666_5589682"
+        },
+        {
+          "category_name": "Halloween Beauty in Beauty",
+          "node_id": "1085666_5605928"
+        },
+        {
+          "category_name": "Bubble Skincare in Beauty",
+          "node_id": "1085666_5799520"
+        },
+        {
+          "category_name": "Curly hair & more store in Beauty",
+          "node_id": "1085666_5859906"
+        },
+        {
+          "category_name": "Locs in Beauty",
+          "node_id": "1085666_6331034"
+        },
+        {
+          "category_name": "Beauty Wellness in Beauty",
+          "node_id": "1085666_6359177"
+        },
+        {
+          "category_name": "Beauty Stock Up in Beauty",
+          "node_id": "1085666_6818441"
+        },
+        {
+          "category_name": "All Hair Extensions in Beauty",
+          "node_id": "1085666_6860591"
+        },
+        {
+          "category_name": "Belle Hair in Beauty",
+          "node_id": "1085666_6999008"
+        },
+        {
+          "category_name": "Here for Every Beauty in Beauty",
+          "node_id": "1085666_7192911"
+        },
+        {
+          "category_name": "Dermatologist Recommended in Beauty",
+          "node_id": "1085666_7242893"
+        },
+        {
+          "category_name": "Sun care in Beauty",
+          "node_id": "1085666_7578469"
+        },
+        {
+          "category_name": "College Beauty & Personal Care in Beauty",
+          "node_id": "1085666_7787101"
+        },
+        {
+          "category_name": "Beauty Best Sellers in Beauty",
+          "node_id": "1085666_7876574"
+        },
+        {
+          "category_name": "Travel Size Essentials in Beauty",
+          "node_id": "1085666_8097138"
+        },
+        {
+          "category_name": "Men‘s Grooming in Beauty",
+          "node_id": "1085666_8845470"
+        },
+        {
+          "category_name": "Communities to Support in Beauty",
+          "node_id": "1085666_9047609"
+        },
+        {
+          "category_name": "Loved by influencers in Beauty",
+          "node_id": "1085666_9347205"
+        },
+        {
+          "category_name": "Beauty Graduation Gifts in Beauty",
+          "node_id": "1085666_9562398"
+        },
+        {
+          "category_name": "Beauty by Top Brands in Beauty",
+          "node_id": "1085666_3316357"
+        },
+        {
+          "category_name": "Hair Type",
+          "node_id": "1085666_3519964"
+        },
+        {
+          "category_name": "Beauty Collabs",
+          "node_id": "1085666_8537482"
+        },
+        {
+          "category_name": "Nail Care CP",
+          "node_id": "1085666_1333655"
+        },
+        {
+          "category_name": "Essence",
+          "node_id": "1085666_7812712"
+        },
+        {
+          "category_name": "Resold Beauty",
+          "node_id": "1085666_7426448"
+        },
+        {
+          "category_name": "Nude by Nature",
+          "node_id": "1085666_9090234"
+        },
+        {
+          "category_name": "Back to school Beauty and Personal Care",
+          "node_id": "1085666_6273541"
+        },
+        {
+          "category_name": "Beauty Messages",
+          "node_id": "1085666_3828790"
+        },
+        {
+          "category_name": "Beauty Trends",
+          "node_id": "1085666_7614150"
+        },
+        {
+          "category_name": "Beauty Solutions",
+          "node_id": "1085666_1729914"
+        },
+        {
+          "category_name": "Shop All Beauty",
+          "node_id": "1085666_7629171"
+        }
+      ]
+    },
+    {
+      "category_name": "Cell Phones, Unlocked & No-Contract Phones, Prepaid Phones |",
+      "node_id": "1105910",
+      "children": [
+        {
+          "category_name": "Unlocked Cell Phones, Apple & Android Unlocked Phones",
+          "node_id": "1105910_1073085"
+        },
+        {
+          "category_name": "SIM Cards in Cell Phones",
+          "node_id": "1105910_1097404"
+        },
+        {
+          "category_name": "Refurbished Phones in Cell Phones",
+          "node_id": "1105910_1159786"
+        },
+        {
+          "category_name": "Mobile Hotspots & Signal Boosters in Cell Phones",
+          "node_id": "1105910_1163447"
+        },
+        {
+          "category_name": "Shop Phones by Operating System in Cell Phones",
+          "node_id": "1105910_1231203"
+        },
+        {
+          "category_name": "Cell Phone Accessories",
+          "node_id": "1105910_133161"
+        },
+        {
+          "category_name": "5G Wireless in Cell Phones",
+          "node_id": "1105910_2899782"
+        },
+        {
+          "category_name": "Shop Phones by Carrier in Cell Phones",
+          "node_id": "1105910_3253219"
+        },
+        {
+          "category_name": "Top Rated Cell Phone Products in Cell Phones",
+          "node_id": "1105910_3253773"
+        },
+        {
+          "category_name": "Flip Phones in Cell Phones",
+          "node_id": "1105910_3692410"
+        },
+        {
+          "category_name": "Folding Phones & Devices in Cell Phones",
+          "node_id": "1105910_4507022"
+        },
+        {
+          "category_name": "Phones With Plans in Cell Phones",
+          "node_id": "1105910_4527935"
+        },
+        {
+          "category_name": "Phone & Data Plans in Cell Phones",
+          "node_id": "1105910_4960552"
+        },
+        {
+          "category_name": "All Cell Phones in Cell Phones",
+          "node_id": "1105910_5296594"
+        },
+        {
+          "category_name": "TEST Wireless Deals in Cell Phones",
+          "node_id": "1105910_5562389"
+        },
+        {
+          "category_name": "Phones by Screen Size in Cell Phones",
+          "node_id": "1105910_6878543"
+        },
+        {
+          "category_name": "Shop Phones by Brand in Cell Phones",
+          "node_id": "1105910_7551331"
+        },
+        {
+          "category_name": "Dumb Phones in Cell Phones",
+          "node_id": "1105910_7916177"
+        },
+        {
+          "category_name": "Flip Phones in Cell Phones",
+          "node_id": "1105910_8248396"
+        },
+        {
+          "category_name": "Home Internet in Cell Phones",
+          "node_id": "1105910_9360007"
+        }
+      ]
+    },
+    {
+      "category_name": "Household Essentials",
+      "node_id": "1115193",
+      "children": [
+        {
+          "category_name": "Air Fresheners",
+          "node_id": "1115193_1025739"
+        },
+        {
+          "category_name": "Pest Control in Household Essentials",
+          "node_id": "1115193_1025745"
+        },
+        {
+          "category_name": "Bathroom Cleaning Supplies in Household Essentials",
+          "node_id": "1115193_1071965"
+        },
+        {
+          "category_name": "Cleaning Supplies",
+          "node_id": "1115193_1071966"
+        },
+        {
+          "category_name": "Laundry in Household Essentials",
+          "node_id": "1115193_1071967"
+        },
+        {
+          "category_name": "Kitchen Cleaning Supplies in Household Essentials",
+          "node_id": "1115193_1071968"
+        },
+        {
+          "category_name": "Household Paper & Plastics",
+          "node_id": "1115193_1073264"
+        },
+        {
+          "category_name": "Batteries",
+          "node_id": "1115193_1076905"
+        },
+        {
+          "category_name": "Household Essentials for School in Household Essentials",
+          "node_id": "1115193_1237314"
+        },
+        {
+          "category_name": "Food Prep, Serve and Store",
+          "node_id": "1115193_3044946"
+        },
+        {
+          "category_name": "Cough & Allergy Supplies in Household Essentials",
+          "node_id": "1115193_3787768"
+        },
+        {
+          "category_name": "Refillable Cleaning Products in Household Essentials",
+          "node_id": "1115193_3804306"
+        },
+        {
+          "category_name": "Household Essentials Stock Up in Household Essentials",
+          "node_id": "1115193_6133729"
+        },
+        {
+          "category_name": "Household Essentials by Room in Household Essentials",
+          "node_id": "1115193_6173477"
+        },
+        {
+          "category_name": "Shoe Care & Repair in Household Essentials",
+          "node_id": "1115193_6668619"
+        },
+        {
+          "category_name": "Lighters in Household Essentials",
+          "node_id": "1115193_7239287"
+        },
+        {
+          "category_name": "Household Essentials by Brand in Household Essentials",
+          "node_id": "1115193_8250903"
+        },
+        {
+          "category_name": "Cleaning Subscription in Household Essentials",
+          "node_id": "1115193_8762738"
+        },
+        {
+          "category_name": "Household Paper from Certified Sources in Household Essentials",
+          "node_id": "1115193_8934693"
+        },
+        {
+          "category_name": "Household Party Essentials",
+          "node_id": "1115193_9085299"
+        }
+      ]
+    },
+    {
+      "category_name": "Office Supplies",
+      "node_id": "1229749",
+      "children": [
+        {
+          "category_name": "Office Technology in Office Supplies",
+          "node_id": "1229749_1070964"
+        },
+        {
+          "category_name": "Typewriters & Supplies in Office Supplies",
+          "node_id": "1229749_1072413"
+        },
+        {
+          "category_name": "School Supplies in Office Supplies",
+          "node_id": "1229749_1086045"
+        },
+        {
+          "category_name": "Office Supplies & School Supplies by Brand in Office Supplies",
+          "node_id": "1229749_1431586"
+        },
+        {
+          "category_name": "Calculators",
+          "node_id": "1229749_1479667"
+        },
+        {
+          "category_name": "Whiteboards & Dry Erase Boards",
+          "node_id": "1229749_1565348"
+        },
+        {
+          "category_name": "Bulletin Boards, Cork Boards & Letter Boards",
+          "node_id": "1229749_1716880"
+        },
+        {
+          "category_name": "Staplers & Hole Punches in Office Supplies",
+          "node_id": "1229749_1966854"
+        },
+        {
+          "category_name": "Pens in Office Supplies",
+          "node_id": "1229749_1988510"
+        },
+        {
+          "category_name": "Paper Shredders",
+          "node_id": "1229749_2155104"
+        },
+        {
+          "category_name": "Presentation Boards & Presentation Easels in Office Supplies",
+          "node_id": "1229749_2408070"
+        },
+        {
+          "category_name": "Retail Essentials in Office Supplies",
+          "node_id": "1229749_2447475"
+        },
+        {
+          "category_name": "Shop All Office Supplies in Office Supplies",
+          "node_id": "1229749_2509573"
+        },
+        {
+          "category_name": "boards easels",
+          "node_id": "1229749_2661079"
+        },
+        {
+          "category_name": "Moving in Office Supplies",
+          "node_id": "1229749_2696828"
+        },
+        {
+          "category_name": "Scissors in Office Supplies",
+          "node_id": "1229749_2752789"
+        },
+        {
+          "category_name": "Rulers, Compasses & Protractors in Office Supplies",
+          "node_id": "1229749_2994760"
+        },
+        {
+          "category_name": "Clips & Fasteners in Office Supplies",
+          "node_id": "1229749_3417460"
+        },
+        {
+          "category_name": "Ink Pads in Office Supplies",
+          "node_id": "1229749_3482196"
+        },
+        {
+          "category_name": "Glues & Glue Removers in Office Supplies",
+          "node_id": "1229749_3486814"
+        },
+        {
+          "category_name": "Paper Trimmers in Office Supplies",
+          "node_id": "1229749_3978738"
+        },
+        {
+          "category_name": "Labels & Label Makers in Office Supplies",
+          "node_id": "1229749_4339346"
+        },
+        {
+          "category_name": "Magnifying Glass with Light in Office Supplies",
+          "node_id": "1229749_4355375"
+        },
+        {
+          "category_name": "Folders in Office Supplies",
+          "node_id": "1229749_4464616"
+        },
+        {
+          "category_name": "Notebooks & Pads in Office Supplies",
+          "node_id": "1229749_4796182"
+        },
+        {
+          "category_name": "Journals & Diaries in Office Supplies",
+          "node_id": "1229749_4922227"
+        },
+        {
+          "category_name": "Laminators & Laminating Supplies in Office Supplies",
+          "node_id": "1229749_4993133"
+        },
+        {
+          "category_name": "Projection Equipment in Office Supplies",
+          "node_id": "1229749_5041772"
+        },
+        {
+          "category_name": "Binders & Accessories in Office Supplies",
+          "node_id": "1229749_5093993"
+        },
+        {
+          "category_name": "Shipping Supplies in Office Supplies",
+          "node_id": "1229749_6012765"
+        },
+        {
+          "category_name": "Time sheets in Office Supplies",
+          "node_id": "1229749_6287694"
+        },
+        {
+          "category_name": "Paper in Office Supplies",
+          "node_id": "1229749_6562796"
+        },
+        {
+          "category_name": "Fingerprint Lock Safe in Office Supplies",
+          "node_id": "1229749_6592941"
+        },
+        {
+          "category_name": "Homemade & DIY Cards in Office Supplies",
+          "node_id": "1229749_6608502"
+        },
+        {
+          "category_name": "Tape in Office Supplies",
+          "node_id": "1229749_7234959"
+        },
+        {
+          "category_name": "Desk Organization in Office Supplies",
+          "node_id": "1229749_7431192"
+        },
+        {
+          "category_name": "Calendars and Planners in Office Supplies",
+          "node_id": "1229749_8412191"
+        },
+        {
+          "category_name": "Small Business Center in Office Supplies",
+          "node_id": "1229749_8511976"
+        },
+        {
+          "category_name": "Pencil Cases in Office Supplies",
+          "node_id": "1229749_8665030"
+        },
+        {
+          "category_name": "Writing Enthusiast in Office Supplies",
+          "node_id": "1229749_8843226"
+        },
+        {
+          "category_name": "Printer Toner in Office Supplies",
+          "node_id": "1229749_8910633"
+        },
+        {
+          "category_name": "Pencils & Pencil Sharpeners in Office Supplies",
+          "node_id": "1229749_9412206"
+        },
+        {
+          "category_name": "Paper Cutters in Office Supplies",
+          "node_id": "1229749_9527170"
+        },
+        {
+          "category_name": "Writing & Legal Pads in Office Supplies",
+          "node_id": "1229749_9607197"
+        },
+        {
+          "category_name": "Office Storage",
+          "node_id": "1229749_1230064"
+        },
+        {
+          "category_name": "Resold Home Office",
+          "node_id": "1229749_8318789"
+        },
+        {
+          "category_name": "Teaching and Classroom Supplies",
+          "node_id": "1229749_3462603"
+        },
+        {
+          "category_name": "Office Basics",
+          "node_id": "1229749_9234438"
+        }
+      ]
+    },
+    {
+      "category_name": "Arts Crafts & Sewing in Home Page",
+      "node_id": "1334134",
+      "children": [
+        {
+          "category_name": "Sewing in Arts Crafts & Sewing",
+          "node_id": "1334134_1094704"
+        },
+        {
+          "category_name": "Easter Crafts in Arts Crafts & Sewing",
+          "node_id": "1334134_1735092"
+        },
+        {
+          "category_name": "Adult Coloring Books in Arts Crafts & Sewing",
+          "node_id": "1334134_1926928"
+        },
+        {
+          "category_name": "Brother in Arts Crafts & Sewing",
+          "node_id": "1334134_2022582"
+        },
+        {
+          "category_name": "Waverly Inspirations in Arts Crafts & Sewing",
+          "node_id": "1334134_2197999"
+        },
+        {
+          "category_name": "Resin in Arts Crafts & Sewing",
+          "node_id": "1334134_2655213"
+        },
+        {
+          "category_name": "Die Cutting in Manualidades y Costura",
+          "node_id": "1334134_3123463"
+        },
+        {
+          "category_name": "Sizzix in Arts Crafts & Sewing",
+          "node_id": "1334134_3359903"
+        },
+        {
+          "category_name": "Pellon in Arts Crafts & Sewing",
+          "node_id": "1334134_3540724"
+        },
+        {
+          "category_name": "Valentine‘s Day Crafts in Arts Crafts & Sewing",
+          "node_id": "1334134_4098120"
+        },
+        {
+          "category_name": "Fabric in Arts Crafts & Sewing",
+          "node_id": "1334134_4232946"
+        },
+        {
+          "category_name": "Beading & Jewelry Making in Arts Crafts & Sewing",
+          "node_id": "1334134_4533160"
+        },
+        {
+          "category_name": "Sewing Machines in Arts Crafts & Sewing",
+          "node_id": "1334134_4770"
+        },
+        {
+          "category_name": "Silhouette in Arts Crafts & Sewing",
+          "node_id": "1334134_5186406"
+        },
+        {
+          "category_name": "Valentine‘s Day Crafts for Kids in Arts Crafts & Sewing",
+          "node_id": "1334134_5200571"
+        },
+        {
+          "category_name": "DIY Wedding in Arts Crafts & Sewing",
+          "node_id": "1334134_5854524"
+        },
+        {
+          "category_name": "Art Supplies in Arts Crafts & Sewing",
+          "node_id": "1334134_5899871"
+        },
+        {
+          "category_name": "Mainstays Arts Crafts & Sewing in Arts Crafts & Sewing",
+          "node_id": "1334134_6107594"
+        },
+        {
+          "category_name": "Crafting in Arts Crafts & Sewing",
+          "node_id": "1334134_6172404"
+        },
+        {
+          "category_name": "Arts & Crafts Furniture and Storage in Arts Crafts & Sewing",
+          "node_id": "1334134_6355365"
+        },
+        {
+          "category_name": "Fairfield in Arts Crafts & Sewing",
+          "node_id": "1334134_6528012"
+        },
+        {
+          "category_name": "David Textiles in Arts Crafts & Sewing",
+          "node_id": "1334134_6829452"
+        },
+        {
+          "category_name": "Singer in Arts Crafts & Sewing",
+          "node_id": "1334134_6868418"
+        },
+        {
+          "category_name": "Scrapbooking in Arts Crafts & Sewing",
+          "node_id": "1334134_8495017"
+        },
+        {
+          "category_name": "Elmer‘s in Arts Crafts & Sewing",
+          "node_id": "1334134_8883644"
+        },
+        {
+          "category_name": "Michael‘s Arts & Crafts in Arts Crafts & Sewing",
+          "node_id": "1334134_9095703"
+        },
+        {
+          "category_name": "Cricut",
+          "node_id": "1334134_9799587"
+        },
+        {
+          "category_name": "St. Patrick‘s Day Crafts",
+          "node_id": "1334134_7979174"
+        },
+        {
+          "category_name": "Stickers",
+          "node_id": "1334134_6111305"
+        },
+        {
+          "category_name": "Craft Technology",
+          "node_id": "1334134_3918451"
+        },
+        {
+          "category_name": "Arts Crafts & Sewing Shop by Brand",
+          "node_id": "1334134_5955603"
+        },
+        {
+          "category_name": "Yarn & Needle Arts",
+          "node_id": "1334134_9951143"
+        },
+        {
+          "category_name": "New Kids Arts & Crafts",
+          "node_id": "1334134_5254568"
+        }
+      ]
+    },
+    {
+      "category_name": "Video Games | Classic and New Release Video Games |",
+      "node_id": "2636",
+      "children": [
+        {
+          "category_name": "Used Video Games - Video Games",
+          "node_id": "2636_1056224"
+        },
+        {
+          "category_name": "PC Gaming in Video Games",
+          "node_id": "2636_1077504"
+        },
+        {
+          "category_name": "Skylanders in Video Games",
+          "node_id": "2636_1093225"
+        },
+        {
+          "category_name": "Gaming Gift Cards in Video Games",
+          "node_id": "2636_1228600"
+        },
+        {
+          "category_name": "Video Game Accessories in Video Games",
+          "node_id": "2636_1229019"
+        },
+        {
+          "category_name": "Xbox in Video Games",
+          "node_id": "2636_1819308"
+        },
+        {
+          "category_name": "Video Game Offers in Video Games",
+          "node_id": "2636_4145317"
+        },
+        {
+          "category_name": "Video Game Collectibles in Video Games",
+          "node_id": "2636_4420895"
+        },
+        {
+          "category_name": "Nintendo Switch",
+          "node_id": "2636_4646529"
+        },
+        {
+          "category_name": "Digital Games in Video Games",
+          "node_id": "2636_4952188"
+        },
+        {
+          "category_name": "PlayStation",
+          "node_id": "2636_5170403"
+        },
+        {
+          "category_name": "Virtual Reality in Video Games",
+          "node_id": "2636_5454301"
+        },
+        {
+          "category_name": "Video Games Strategy Guides in Video Games",
+          "node_id": "2636_582506"
+        },
+        {
+          "category_name": "Video Game Consoles in Video Games",
+          "node_id": "2636_6111926"
+        },
+        {
+          "category_name": "Nintendo in Video Games",
+          "node_id": "2636_7049286"
+        },
+        {
+          "category_name": "Video Game Titles in Video Games",
+          "node_id": "2636_7899038"
+        },
+        {
+          "category_name": "Video Game Software",
+          "node_id": "2636_2307759"
+        }
+      ]
+    },
+    {
+      "category_name": "Party & Occasions",
+      "node_id": "2637",
+      "children": [
+        {
+          "category_name": "Party Supplies in Party & Occasions",
+          "node_id": "2637_1042319"
+        },
+        {
+          "category_name": "Halloween Costumes in Party & Occasions",
+          "node_id": "2637_1088766"
+        },
+        {
+          "category_name": "Judaica in Party & Occasions",
+          "node_id": "2637_1102379"
+        },
+        {
+          "category_name": "Cake, Baking & Pastry Supplies in Party & Occasions",
+          "node_id": "2637_1104398"
+        },
+        {
+          "category_name": "Thanksgiving Party Supplies in Party & Occasions",
+          "node_id": "2637_1111660"
+        },
+        {
+          "category_name": "Wedding Shop in Party & Occasions",
+          "node_id": "2637_112776"
+        },
+        {
+          "category_name": "Party Decorations in Party & Occasions",
+          "node_id": "2637_1212898"
+        },
+        {
+          "category_name": "Fortnite Party Supplies in Party & Occasions",
+          "node_id": "2637_1297679"
+        },
+        {
+          "category_name": "Mermaid Party Supplies in Party & Occasions",
+          "node_id": "2637_1392048"
+        },
+        {
+          "category_name": "Shimmer and Shine Party Supplies in Party & Occasions",
+          "node_id": "2637_1397493"
+        },
+        {
+          "category_name": "Aladdin Party Supplies in Party & Occasions",
+          "node_id": "2637_1420624"
+        },
+        {
+          "category_name": "Tennis Party Supplies in Party & Occasions",
+          "node_id": "2637_1458905"
+        },
+        {
+          "category_name": "Transformers Party Supplies in Party & Occasions",
+          "node_id": "2637_1570523"
+        },
+        {
+          "category_name": "Construction Party Supplies in Party & Occasions",
+          "node_id": "2637_1701969"
+        },
+        {
+          "category_name": "Ghostbusters Party Supplies in Party & Occasions",
+          "node_id": "2637_1734904"
+        },
+        {
+          "category_name": "Sonic Party Supplies in Party & Occasions",
+          "node_id": "2637_1752793"
+        },
+        {
+          "category_name": "Blue‘s Clues Party Supplies in Party & Occasions",
+          "node_id": "2637_1823976"
+        },
+        {
+          "category_name": "St. Patricks Day Costumes in Party & Occasions",
+          "node_id": "2637_1849565"
+        },
+        {
+          "category_name": "Elmo Party Supplies in Party & Occasions",
+          "node_id": "2637_1855198"
+        },
+        {
+          "category_name": "WWE Party Supplies in Party & Occasions",
+          "node_id": "2637_1867184"
+        },
+        {
+          "category_name": "Despicable Me Party Supplies in Party & Occasions",
+          "node_id": "2637_1871100"
+        },
+        {
+          "category_name": "Packed Party Party Supplies in Party & Occasions",
+          "node_id": "2637_2016243"
+        },
+        {
+          "category_name": "The Very Hungry Caterpillar Party Supplies in Party & Occasions",
+          "node_id": "2637_2103473"
+        },
+        {
+          "category_name": "Power Rangers Party Supplies in Party & Occasions",
+          "node_id": "2637_2193714"
+        },
+        {
+          "category_name": "Narwhal Party Supplies in Party & Occasions",
+          "node_id": "2637_2200507"
+        },
+        {
+          "category_name": "DC Super Hero Girls Party Supplies in Party & Occasions",
+          "node_id": "2637_2434942"
+        },
+        {
+          "category_name": "Doc McStuffins Party Supplies in Party & Occasions",
+          "node_id": "2637_2472860"
+        },
+        {
+          "category_name": "Fiesta Supplies in Party & Occasions",
+          "node_id": "2637_2512849"
+        },
+        {
+          "category_name": "Princess Party Supplies in Party & Occasions",
+          "node_id": "2637_2725468"
+        },
+        {
+          "category_name": "The Secret Life of Pets Party Supplies in Party & Occasions",
+          "node_id": "2637_2746211"
+        },
+        {
+          "category_name": "Captain Marvel Party Supplies in Party & Occasions",
+          "node_id": "2637_2768155"
+        },
+        {
+          "category_name": "70s Theme Party in Party & Occasions",
+          "node_id": "2637_2790713"
+        },
+        {
+          "category_name": "Lunar New Year Party Supplies in Party & Occasions",
+          "node_id": "2637_2861142"
+        },
+        {
+          "category_name": "Beauty and the Beast Party Supplies in Party & Occasions",
+          "node_id": "2637_2868432"
+        },
+        {
+          "category_name": "LEGO Birthday in Party & Occasions",
+          "node_id": "2637_2924695"
+        },
+        {
+          "category_name": "X-Men Party Supplies in Party & Occasions",
+          "node_id": "2637_2956479"
+        },
+        {
+          "category_name": "Snow White Party Supplies in Party & Occasions",
+          "node_id": "2637_2961369"
+        },
+        {
+          "category_name": "Golf Party Supplies in Party & Occasions",
+          "node_id": "2637_3018751"
+        },
+        {
+          "category_name": "Super Mario Party Supplies in Party & Occasions",
+          "node_id": "2637_3110343"
+        },
+        {
+          "category_name": "Twinkle Little Star Party Supplies in Party & Occasions",
+          "node_id": "2637_3137452"
+        },
+        {
+          "category_name": "The Powerpuff Girls Party Supplies in Party & Occasions",
+          "node_id": "2637_3160446"
+        },
+        {
+          "category_name": "Hatchimals Party Supplies in Party & Occasions",
+          "node_id": "2637_3175867"
+        },
+        {
+          "category_name": "Five Nights at Freddy‘s Party Supplies in Party & Occasions",
+          "node_id": "2637_3197376"
+        },
+        {
+          "category_name": "Ballerina Party Supplies in Party & Occasions",
+          "node_id": "2637_3204152"
+        },
+        {
+          "category_name": "Black Widow Party Supplies in Party & Occasions",
+          "node_id": "2637_3231143"
+        },
+        {
+          "category_name": "Soccer Party Supplies in Party & Occasions",
+          "node_id": "2637_3293972"
+        },
+        {
+          "category_name": "Black Panther Party Supplies in Party & Occasions",
+          "node_id": "2637_3316000"
+        },
+        {
+          "category_name": "80s Party Supplies in Party & Occasions",
+          "node_id": "2637_3351945"
+        },
+        {
+          "category_name": "Ryan‘s World Party Supplies in Party & Occasions",
+          "node_id": "2637_3366784"
+        },
+        {
+          "category_name": "Jungle Safari Party Supplies in Party & Occasions",
+          "node_id": "2637_3498491"
+        },
+        {
+          "category_name": "Flamingo Party Supplies in Party & Occasions",
+          "node_id": "2637_3605261"
+        },
+        {
+          "category_name": "Paris Party Supplies in Party & Occasions",
+          "node_id": "2637_3626768"
+        },
+        {
+          "category_name": "Bluey Birthday Party Supplies in Party & Occasions",
+          "node_id": "2637_3673153"
+        },
+        {
+          "category_name": "Shop Party Supplies by Brand in Party & Occasions",
+          "node_id": "2637_3719451"
+        },
+        {
+          "category_name": "Wonder Woman Party Supplies in Party & Occasions",
+          "node_id": "2637_3747479"
+        },
+        {
+          "category_name": "Superhero Party Supplies in Party & Occasions",
+          "node_id": "2637_3772617"
+        },
+        {
+          "category_name": "Balloons in Party & Occasions",
+          "node_id": "2637_3956207"
+        },
+        {
+          "category_name": "Daisy Party Supplies in Party & Occasions",
+          "node_id": "2637_4067247"
+        },
+        {
+          "category_name": "My Little Pony Party Supplies in Party & Occasions",
+          "node_id": "2637_4156674"
+        },
+        {
+          "category_name": "PJ Masks Party Supplies in Party & Occasions",
+          "node_id": "2637_4161223"
+        },
+        {
+          "category_name": "Basketball Party Supplies in Party & Occasions",
+          "node_id": "2637_4165966"
+        },
+        {
+          "category_name": "Fall Party Decorations in Party & Occasions",
+          "node_id": "2637_4250079"
+        },
+        {
+          "category_name": "Cinderella Party Supplies in Party & Occasions",
+          "node_id": "2637_4301131"
+        },
+        {
+          "category_name": "Superman Party Supplies in Party & Occasions",
+          "node_id": "2637_4347159"
+        },
+        {
+          "category_name": "Easter Party Supplies in Party & Occasions",
+          "node_id": "2637_4457853"
+        },
+        {
+          "category_name": "Party City in Party & Occasions",
+          "node_id": "2637_4525747"
+        },
+        {
+          "category_name": "Holiday Cards in Party & Occasions",
+          "node_id": "2637_4573819"
+        },
+        {
+          "category_name": "The Nightmare Before Christmas Party Supplies in Party & Occasions",
+          "node_id": "2637_4660131"
+        },
+        {
+          "category_name": "Justice League Party Supplies in Party & Occasions",
+          "node_id": "2637_4664033"
+        },
+        {
+          "category_name": "Retirement Party Supplies in Party & Occasions",
+          "node_id": "2637_4726042"
+        },
+        {
+          "category_name": "Lilo and Stitch Party Supplies in Party & Occasions",
+          "node_id": "2637_4749522"
+        },
+        {
+          "category_name": "Vampirina Party Supplies in Party & Occasions",
+          "node_id": "2637_4880820"
+        },
+        {
+          "category_name": "Party Favors in Party & Occasions",
+          "node_id": "2637_4922655"
+        },
+        {
+          "category_name": "Minecraft Party Supplies in Party & Occasions",
+          "node_id": "2637_5007291"
+        },
+        {
+          "category_name": "Incredibles Party Supplies in Party & Occasions",
+          "node_id": "2637_5060528"
+        },
+        {
+          "category_name": "Overwatch Party Supplies in Party & Occasions",
+          "node_id": "2637_5072748"
+        },
+        {
+          "category_name": "Oktoberfest Party Supplies in Party & Occasions",
+          "node_id": "2637_5114659"
+        },
+        {
+          "category_name": "Dinosaur Party Supplies in Party & Occasions",
+          "node_id": "2637_5177584"
+        },
+        {
+          "category_name": "Elena of Avalor Party Supplies in Party & Occasions",
+          "node_id": "2637_5183696"
+        },
+        {
+          "category_name": "Shark Party Supplies in Party & Occasions",
+          "node_id": "2637_5199317"
+        },
+        {
+          "category_name": "Luau Party Supplies in Party & Occasions",
+          "node_id": "2637_5249422"
+        },
+        {
+          "category_name": "Plaid Party Supplies in Party & Occasions",
+          "node_id": "2637_5384796"
+        },
+        {
+          "category_name": "Hollywood Party Supplies in Party & Occasions",
+          "node_id": "2637_5432104"
+        },
+        {
+          "category_name": "Cars Party Supplies in Party & Occasions",
+          "node_id": "2637_5543364"
+        },
+        {
+          "category_name": "Casino Party Supplies in Party & Occasions",
+          "node_id": "2637_5686126"
+        },
+        {
+          "category_name": "Spirit Riding Free Party Supplies in Party & Occasions",
+          "node_id": "2637_5951653"
+        },
+        {
+          "category_name": "Barbie Party Supplies in Party & Occasions",
+          "node_id": "2637_5992935"
+        },
+        {
+          "category_name": "The Princess and the Frog Party Supplies in Party & Occasions",
+          "node_id": "2637_5998974"
+        },
+        {
+          "category_name": "Candles & Toppers in Party & Occasions",
+          "node_id": "2637_6012572"
+        },
+        {
+          "category_name": "Diwali Party Supplies in Party & Occasions",
+          "node_id": "2637_6015550"
+        },
+        {
+          "category_name": "Premium Party Shop in Party & Occasions",
+          "node_id": "2637_6022189"
+        },
+        {
+          "category_name": "LEGO Party Supplies in Party & Occasions",
+          "node_id": "2637_6050208"
+        },
+        {
+          "category_name": "Day of the Dead Party Supplies in Party & Occasions",
+          "node_id": "2637_6059799"
+        },
+        {
+          "category_name": "Iridescent Party Supplies in Party & Occasions",
+          "node_id": "2637_6151794"
+        },
+        {
+          "category_name": "Halloween in Party & Occasions",
+          "node_id": "2637_615760"
+        },
+        {
+          "category_name": "Sloth Party Supplies in Party & Occasions",
+          "node_id": "2637_6265874"
+        },
+        {
+          "category_name": "Mardi Gras Party Supplies in Party & Occasions",
+          "node_id": "2637_6266057"
+        },
+        {
+          "category_name": "Sesame Street Party Supplies in Party & Occasions",
+          "node_id": "2637_6299643"
+        },
+        {
+          "category_name": "Christmas Trees & Christmas Decor in Party & Occasions",
+          "node_id": "2637_633379"
+        },
+        {
+          "category_name": "Teenage Mutant Ninja Turtles Party Supplies in Party & Occasions",
+          "node_id": "2637_6342302"
+        },
+        {
+          "category_name": "Hanukkah in Party & Occasions",
+          "node_id": "2637_645759"
+        },
+        {
+          "category_name": "Bunny Party Supplies in Party & Occasions",
+          "node_id": "2637_6512492"
+        },
+        {
+          "category_name": "Camouflage Party Supplies in Party & Occasions",
+          "node_id": "2637_6525283"
+        },
+        {
+          "category_name": "Tie Dye Party Supplies in Party & Occasions",
+          "node_id": "2637_6544636"
+        },
+        {
+          "category_name": "Sports Party Supplies in Party & Occasions",
+          "node_id": "2637_6549900"
+        },
+        {
+          "category_name": "SpongeBob Party Supplies in Party & Occasions",
+          "node_id": "2637_6579494"
+        },
+        {
+          "category_name": "The Lion King Party Supplies in Party & Occasions",
+          "node_id": "2637_6749799"
+        },
+        {
+          "category_name": "Marvel Party Supplies in Party & Occasions",
+          "node_id": "2637_6816844"
+        },
+        {
+          "category_name": "Tangled Party Supplies in Party & Occasions",
+          "node_id": "2637_6881000"
+        },
+        {
+          "category_name": "Ramadan Cards in Party & Occasions",
+          "node_id": "2637_6941770"
+        },
+        {
+          "category_name": "Descendants Party Supplies in Party & Occasions",
+          "node_id": "2637_6944990"
+        },
+        {
+          "category_name": "Farmhouse Party Supplies in Party & Occasions",
+          "node_id": "2637_7056938"
+        },
+        {
+          "category_name": "Thor Party Supplies in Party & Occasions",
+          "node_id": "2637_7080475"
+        },
+        {
+          "category_name": "Galaxy Party Supplies in Party & Occasions",
+          "node_id": "2637_7108034"
+        },
+        {
+          "category_name": "Hello Kitty Party Supplies in Party & Occasions",
+          "node_id": "2637_7172252"
+        },
+        {
+          "category_name": "Race Car Party Supplies in Party & Occasions",
+          "node_id": "2637_7176396"
+        },
+        {
+          "category_name": "Rainbow Party Supplies in Party & Occasions",
+          "node_id": "2637_7240986"
+        },
+        {
+          "category_name": "Pokemon Party Supplies in Party & Occasions",
+          "node_id": "2637_7269754"
+        },
+        {
+          "category_name": "School Party Supplies in Party & Occasions",
+          "node_id": "2637_7331427"
+        },
+        {
+          "category_name": "Football Party Supplies in Party & Occasions",
+          "node_id": "2637_7336515"
+        },
+        {
+          "category_name": "Jurassic World Party Supplies in Party & Occasions",
+          "node_id": "2637_7357083"
+        },
+        {
+          "category_name": "Afro Unicorn Party Supplies in Party & Occasions",
+          "node_id": "2637_7376503"
+        },
+        {
+          "category_name": "Cactus Party Supplies in Party & Occasions",
+          "node_id": "2637_7456173"
+        },
+        {
+          "category_name": "Tea Party Party Supplies in Party & Occasions",
+          "node_id": "2637_7470241"
+        },
+        {
+          "category_name": "Winnie the Pooh Party Supplies in Party & Occasions",
+          "node_id": "2637_7598775"
+        },
+        {
+          "category_name": "Prom Party Supplies in Party & Occasions",
+          "node_id": "2637_7633403"
+        },
+        {
+          "category_name": "Unicorn Party Supplies in Party & Occasions",
+          "node_id": "2637_7682103"
+        },
+        {
+          "category_name": "Train Party Supplies in Party & Occasions",
+          "node_id": "2637_7721922"
+        },
+        {
+          "category_name": "Iron Man Party Supplies in Party & Occasions",
+          "node_id": "2637_7725375"
+        },
+        {
+          "category_name": "Baptism Party Supplies in Party & Occasions",
+          "node_id": "2637_7840143"
+        },
+        {
+          "category_name": "Nerf Party Supplies in Party & Occasions",
+          "node_id": "2637_7897120"
+        },
+        {
+          "category_name": "Stranger Things Party Supplies in Party & Occasions",
+          "node_id": "2637_7921652"
+        },
+        {
+          "category_name": "Moana Party Supplies in Party & Occasions",
+          "node_id": "2637_7922826"
+        },
+        {
+          "category_name": "Fairy Party Supplies in Party & Occasions",
+          "node_id": "2637_7932389"
+        },
+        {
+          "category_name": "Monster Jam Party Supplies in Party & Occasions",
+          "node_id": "2637_7975267"
+        },
+        {
+          "category_name": "Panda Party Supplies in Party & Occasions",
+          "node_id": "2637_7979200"
+        },
+        {
+          "category_name": "Ladybug Party Supplies in Party & Occasions",
+          "node_id": "2637_8093138"
+        },
+        {
+          "category_name": "Jasmine Party Supplies in Party & Occasions",
+          "node_id": "2637_8115440"
+        },
+        {
+          "category_name": "90s Party Supplies in Party & Occasions",
+          "node_id": "2637_8186500"
+        },
+        {
+          "category_name": "Character Party Supplies in Party & Occasions",
+          "node_id": "2637_8253261"
+        },
+        {
+          "category_name": "Donut Party Supplies in Party & Occasions",
+          "node_id": "2637_8274881"
+        },
+        {
+          "category_name": "Women‘s History Month Party Supplies in Party & Occasions",
+          "node_id": "2637_8284279"
+        },
+        {
+          "category_name": "Greeting Cards in Party & Occasions",
+          "node_id": "2637_8304047"
+        },
+        {
+          "category_name": "Airplanes Party Supplies in Party & Occasions",
+          "node_id": "2637_8342640"
+        },
+        {
+          "category_name": "CoComelon Party Supplies in Party & Occasions",
+          "node_id": "2637_8348530"
+        },
+        {
+          "category_name": "The Mandalorian Party Supplies in Party & Occasions",
+          "node_id": "2637_8351522"
+        },
+        {
+          "category_name": "Captain America Party Supplies in Party & Occasions",
+          "node_id": "2637_8440008"
+        },
+        {
+          "category_name": "Hot Wheels Party Supplies in Party & Occasions",
+          "node_id": "2637_8447853"
+        },
+        {
+          "category_name": "Baby Shark Party Supplies in Party & Occasions",
+          "node_id": "2637_8780102"
+        },
+        {
+          "category_name": "New Years Eve Party Supplies in Party & Occasions",
+          "node_id": "2637_8854151"
+        },
+        {
+          "category_name": "Llama Party Supplies in Party & Occasions",
+          "node_id": "2637_8869857"
+        },
+        {
+          "category_name": "Hulk Party Supplies in Party & Occasions",
+          "node_id": "2637_8917285"
+        },
+        {
+          "category_name": "Fire Truck Party Supplies in Party & Occasions",
+          "node_id": "2637_8946267"
+        },
+        {
+          "category_name": "Birthday Shop in Party & Occasions",
+          "node_id": "2637_8972913"
+        },
+        {
+          "category_name": "Pirate Party Supplies in Party & Occasions",
+          "node_id": "2637_9062290"
+        },
+        {
+          "category_name": "Gender Reveal Party Supplies in Party & Occasions",
+          "node_id": "2637_9103747"
+        },
+        {
+          "category_name": "Game of Thrones Party in Party & Occasions",
+          "node_id": "2637_9181605"
+        },
+        {
+          "category_name": "Pineapple Party Supplies in Party & Occasions",
+          "node_id": "2637_9291368"
+        },
+        {
+          "category_name": "Gift Wrap Supplies in Party & Occasions",
+          "node_id": "2637_9402292"
+        },
+        {
+          "category_name": "Lumberjack Party Supplies in Party & Occasions",
+          "node_id": "2637_9438123"
+        },
+        {
+          "category_name": "Toy Story Party Supplies in Party & Occasions",
+          "node_id": "2637_9454035"
+        },
+        {
+          "category_name": "LOL Surprise Party Supplies in Party & Occasions",
+          "node_id": "2637_9477372"
+        },
+        {
+          "category_name": "Scooby-Doo Party Supplies in Party & Occasions",
+          "node_id": "2637_9482767"
+        },
+        {
+          "category_name": "Wilton Baking Supplies in Party & Occasions",
+          "node_id": "2637_9489599"
+        },
+        {
+          "category_name": "Video Game Party Supplies in Party & Occasions",
+          "node_id": "2637_9553312"
+        },
+        {
+          "category_name": "Thomas the Train Party Supplies in Party & Occasions",
+          "node_id": "2637_9628283"
+        },
+        {
+          "category_name": "Baseball Party Supplies in Party & Occasions",
+          "node_id": "2637_9696603"
+        },
+        {
+          "category_name": "Pioneer Woman Party Supplies in Party & Occasions",
+          "node_id": "2637_9836328"
+        },
+        {
+          "category_name": "Gabby‘s Dollhouse Party Supplies",
+          "node_id": "2637_5868430"
+        },
+        {
+          "category_name": "Bluey Party Supplies",
+          "node_id": "2637_8568400"
+        },
+        {
+          "category_name": "Teenage Mutant Ninja Turtles Party Supplies",
+          "node_id": "2637_8111843"
+        },
+        {
+          "category_name": "Lunar New Year Party Supplies",
+          "node_id": "2637_4007286"
+        },
+        {
+          "category_name": "Party Tableware",
+          "node_id": "2637_1212904"
+        },
+        {
+          "category_name": "KPop Demon Hunters Party Supplies",
+          "node_id": "2637_4342279"
+        },
+        {
+          "category_name": "Kwanzaa Decor",
+          "node_id": "2637_3358951"
+        }
+      ]
+    },
+    {
+      "category_name": "Jewelry & Watches |",
+      "node_id": "3891",
+      "children": [
+        {
+          "category_name": "Body Jewelry in Jewelry",
+          "node_id": "3891_1030159"
+        },
+        {
+          "category_name": "Gold Jewelry in Jewelry",
+          "node_id": "3891_1249647"
+        },
+        {
+          "category_name": "Mens Jewelry & Watches in Jewelry",
+          "node_id": "3891_1321845"
+        },
+        {
+          "category_name": "Multipack Jewelry in Jewelry",
+          "node_id": "3891_1454919"
+        },
+        {
+          "category_name": "Demi-Fine Jewelry in Jewelry",
+          "node_id": "3891_2377256"
+        },
+        {
+          "category_name": "Diamond Jewelry in Jewelry",
+          "node_id": "3891_2701344"
+        },
+        {
+          "category_name": "Earrings in Jewelry",
+          "node_id": "3891_2704215"
+        },
+        {
+          "category_name": "Gemstone Jewelry in Jewelry",
+          "node_id": "3891_2961818"
+        },
+        {
+          "category_name": "Birthstone Jewelry in Jewelry",
+          "node_id": "3891_3233070"
+        },
+        {
+          "category_name": "Designer Jewelry in Jewelry",
+          "node_id": "3891_3398645"
+        },
+        {
+          "category_name": "Luxury Jewelry in Jewelry",
+          "node_id": "3891_3432376"
+        },
+        {
+          "category_name": "Jewelry & Watches in Jewelry",
+          "node_id": "3891_3661913"
+        },
+        {
+          "category_name": "Pre-Loved Jewelry in Jewelry",
+          "node_id": "3891_3866565"
+        },
+        {
+          "category_name": "Watches",
+          "node_id": "3891_3906"
+        },
+        {
+          "category_name": "Kids Jewelry & Watches in Jewelry",
+          "node_id": "3891_4201804"
+        },
+        {
+          "category_name": "Precious Metals",
+          "node_id": "3891_4718514"
+        },
+        {
+          "category_name": "Fashion Jewelry in Jewelry",
+          "node_id": "3891_4808399"
+        },
+        {
+          "category_name": "Jade Jewelry in Jewelry",
+          "node_id": "3891_4846897"
+        },
+        {
+          "category_name": "Personalized Jewelry",
+          "node_id": "3891_532459"
+        },
+        {
+          "category_name": "The Wedding Ring Shop in Jewelry",
+          "node_id": "3891_540912"
+        },
+        {
+          "category_name": "Lab Grown Diamond Jewelry in Jewelry",
+          "node_id": "3891_5745369"
+        },
+        {
+          "category_name": "Necklaces in Jewelry",
+          "node_id": "3891_5996347"
+        },
+        {
+          "category_name": "Fine Jewelry in Jewelry",
+          "node_id": "3891_6070542"
+        },
+        {
+          "category_name": "Bracelets in Jewelry",
+          "node_id": "3891_6458272"
+        },
+        {
+          "category_name": "Cleaners & Repair in Jewelry",
+          "node_id": "3891_655299"
+        },
+        {
+          "category_name": "Rings in Jewelry",
+          "node_id": "3891_6905999"
+        },
+        {
+          "category_name": "Jewelry Storage and Care in Jewelry",
+          "node_id": "3891_8116178"
+        },
+        {
+          "category_name": "Jewelry in Jewelry",
+          "node_id": "3891_8232467"
+        },
+        {
+          "category_name": "Womens Jewelry & Watches in Jewelry",
+          "node_id": "3891_8709006"
+        },
+        {
+          "category_name": "Pearl Jewelry in Jewelry",
+          "node_id": "3891_8765895"
+        }
+      ]
+    },
+    {
+      "category_name": "Electronics",
+      "node_id": "3944",
+      "children": [
+        {
+          "category_name": "TV & Home Theater in Electronics",
+          "node_id": "3944_1060825"
+        },
+        {
+          "category_name": "iPad & Tablets in Electronics",
+          "node_id": "3944_1078524"
+        },
+        {
+          "category_name": "Electronics Accessories",
+          "node_id": "3944_1086506"
+        },
+        {
+          "category_name": "Laptops",
+          "node_id": "3944_1089430"
+        },
+        {
+          "category_name": "Test Page in Electronics",
+          "node_id": "3944_1094769"
+        },
+        {
+          "category_name": "Apple Brand Shop in Electronics",
+          "node_id": "3944_1229722"
+        },
+        {
+          "category_name": "Wearable Technology in Electronics",
+          "node_id": "3944_1229723"
+        },
+        {
+          "category_name": "Smart Home in Electronics",
+          "node_id": "3944_1229875"
+        },
+        {
+          "category_name": "Audio",
+          "node_id": "3944_133251"
+        },
+        {
+          "category_name": "Cameras & Camcorders",
+          "node_id": "3944_133277"
+        },
+        {
+          "category_name": "Air Hog Drone in Electronics",
+          "node_id": "3944_1569681"
+        },
+        {
+          "category_name": "View in your home - Tech in Electronics",
+          "node_id": "3944_1735063"
+        },
+        {
+          "category_name": "All Garmin Products in Electronics",
+          "node_id": "3944_2441148"
+        },
+        {
+          "category_name": "Smart Entertainment in Electronics",
+          "node_id": "3944_2579569"
+        },
+        {
+          "category_name": "Home Phones in Electronics",
+          "node_id": "3944_2846699"
+        },
+        {
+          "category_name": "Portable Tech in Electronics",
+          "node_id": "3944_2947348"
+        },
+        {
+          "category_name": "Certified Refurbished Electronics in Electronics",
+          "node_id": "3944_3096707"
+        },
+        {
+          "category_name": "Laptops in Electronics",
+          "node_id": "3944_3951"
+        },
+        {
+          "category_name": "Office Phones in Electronics",
+          "node_id": "3944_3977"
+        },
+        {
+          "category_name": "Electronics by Brand in Electronics",
+          "node_id": "3944_4131277"
+        },
+        {
+          "category_name": "Walmart Private Brand Electronics in Electronics",
+          "node_id": "3944_4157978"
+        },
+        {
+          "category_name": "Surveillance Equipment in Electronics",
+          "node_id": "3944_47600"
+        },
+        {
+          "category_name": "Electronics Value Bundles in Electronics",
+          "node_id": "3944_5382995"
+        },
+        {
+          "category_name": "GPS & Navigation in Electronics",
+          "node_id": "3944_538883"
+        },
+        {
+          "category_name": "Cell Phones in Electronics",
+          "node_id": "3944_542371"
+        },
+        {
+          "category_name": "Shop Electronics by Grade in Electronics",
+          "node_id": "3944_5522582"
+        },
+        {
+          "category_name": "Drones in Electronics",
+          "node_id": "3944_5525941"
+        },
+        {
+          "category_name": "Shop Electronics by Brand in Electronics",
+          "node_id": "3944_6007298"
+        },
+        {
+          "category_name": "Resold at Walmart in Electronics",
+          "node_id": "3944_6134748"
+        },
+        {
+          "category_name": "Home Audio & Theater in Electronics",
+          "node_id": "3944_77622"
+        },
+        {
+          "category_name": "Walmart Exclusive Electronics in Electronics",
+          "node_id": "3944_7838866"
+        },
+        {
+          "category_name": "Stunt Drone in Electronics",
+          "node_id": "3944_7868570"
+        },
+        {
+          "category_name": "Premium Tech in Electronics",
+          "node_id": "3944_8641540"
+        },
+        {
+          "category_name": "3D Printing in Electronics",
+          "node_id": "3944_8682507"
+        },
+        {
+          "category_name": "Nano Drones",
+          "node_id": "3944_8713344"
+        },
+        {
+          "category_name": "Walmart Restored in Electronics",
+          "node_id": "3944_9332706"
+        },
+        {
+          "category_name": "Wellness Technology",
+          "node_id": "3944_9207981"
+        },
+        {
+          "category_name": "As low as 0% APR on TVs",
+          "node_id": "3944_9068981"
+        },
+        {
+          "category_name": "Top 100 TV Savings",
+          "node_id": "3944_4502338"
+        }
+      ]
+    },
+    {
+      "category_name": "Shop Home Furnishings at",
+      "node_id": "4044",
+      "children": [
+        {
+          "category_name": "Furniture in Home",
+          "node_id": "4044_103150"
+        },
+        {
+          "category_name": "Kids‘ Rooms in Home",
+          "node_id": "4044_1154295"
+        },
+        {
+          "category_name": "Teens‘ Rooms in Home",
+          "node_id": "4044_1156136"
+        },
+        {
+          "category_name": "Dorm Room Essentials in Home",
+          "node_id": "4044_1225229"
+        },
+        {
+          "category_name": "Featured Shops",
+          "node_id": "4044_1225301"
+        },
+        {
+          "category_name": "Mainstays by Becky G & Alejandra in Home",
+          "node_id": "4044_1311657"
+        },
+        {
+          "category_name": "Home Decor",
+          "node_id": "4044_133012"
+        },
+        {
+          "category_name": "Personalized Gifts in Home",
+          "node_id": "4044_133224"
+        },
+        {
+          "category_name": "Serta in Home",
+          "node_id": "4044_1663649"
+        },
+        {
+          "category_name": "Black+Decker in Home",
+          "node_id": "4044_1672853"
+        },
+        {
+          "category_name": "Home ideas & inspiration in Home",
+          "node_id": "4044_1879527"
+        },
+        {
+          "category_name": "Shop by Brand in Home",
+          "node_id": "4044_1920532"
+        },
+        {
+          "category_name": "Gap Home at Walmart in Home",
+          "node_id": "4044_2033628"
+        },
+        {
+          "category_name": "Allswell in Home",
+          "node_id": "4044_2114296"
+        },
+        {
+          "category_name": "Shop all Mainstays in Home",
+          "node_id": "4044_2188370"
+        },
+        {
+          "category_name": "Mainstays by Becky G & Alejandra Decor in Home",
+          "node_id": "4044_2411956"
+        },
+        {
+          "category_name": "Holiday Decor in Home",
+          "node_id": "4044_2634414"
+        },
+        {
+          "category_name": "Mainstays by Becky G & Alejandra Tabletop in Home",
+          "node_id": "4044_4485747"
+        },
+        {
+          "category_name": "Justice Home in Home",
+          "node_id": "4044_5352394"
+        },
+        {
+          "category_name": "Bath in Home",
+          "node_id": "4044_539095"
+        },
+        {
+          "category_name": "Bedding",
+          "node_id": "4044_539103"
+        },
+        {
+          "category_name": "Mattresses & Accessories in Home",
+          "node_id": "4044_539386"
+        },
+        {
+          "category_name": "Beautiful by Drew Barrymore in Home",
+          "node_id": "4044_6177615"
+        },
+        {
+          "category_name": "Kitchen & Dining in Home",
+          "node_id": "4044_623679"
+        },
+        {
+          "category_name": "Luggage in Home",
+          "node_id": "4044_7333633"
+        },
+        {
+          "category_name": "Jessie James Decker in Home",
+          "node_id": "4044_8255905"
+        },
+        {
+          "category_name": "Yellowstone Home in Home",
+          "node_id": "4044_8341030"
+        },
+        {
+          "category_name": "Home Appliances",
+          "node_id": "4044_90548"
+        },
+        {
+          "category_name": "Storage & Organization in Home",
+          "node_id": "4044_90828"
+        },
+        {
+          "category_name": "Shop by Style in Home",
+          "node_id": "4044_9389313"
+        },
+        {
+          "category_name": "Safavieh in Home",
+          "node_id": "4044_9500718"
+        },
+        {
+          "category_name": "Peppa Pig Home in Home",
+          "node_id": "4044_4931627"
+        }
+      ]
+    },
+    {
+      "category_name": "Sports & Outdoors in FSA/HSA Eligible Baby Health Care",
+      "node_id": "4125",
+      "children": [
+        {
+          "category_name": "Sports Fan Shop in Sports & Outdoors",
+          "node_id": "4125_1063984"
+        },
+        {
+          "category_name": "Bikes",
+          "node_id": "4125_1081404"
+        },
+        {
+          "category_name": "Recreation",
+          "node_id": "4125_1224931"
+        },
+        {
+          "category_name": "Sports & Outdoors Clearance in Sports & Outdoors",
+          "node_id": "4125_1854758"
+        },
+        {
+          "category_name": "Decathlon in Sports & Outdoors",
+          "node_id": "4125_3462289"
+        },
+        {
+          "category_name": "Exercise & Fitness",
+          "node_id": "4125_4134"
+        },
+        {
+          "category_name": "Sports in Sports & Outdoors",
+          "node_id": "4125_4161"
+        },
+        {
+          "category_name": "Tailgating Essentials in Sports & Outdoors",
+          "node_id": "4125_5151478"
+        },
+        {
+          "category_name": "Outdoor Sports",
+          "node_id": "4125_546956"
+        },
+        {
+          "category_name": "Electric Transportation in Sports & Outdoors",
+          "node_id": "4125_8561687"
+        },
+        {
+          "category_name": "All Sport Goggles in Sports & Outdoors",
+          "node_id": "4125_8837935"
+        },
+        {
+          "category_name": "Sports & Outdoors Shop by Brand in Sports & Outdoors",
+          "node_id": "4125_9031704"
+        }
+      ]
+    },
+    {
+      "category_name": "Shop for Toys at",
+      "node_id": "4171",
+      "children": [
+        {
+          "category_name": "Preschool Toys in Toys",
+          "node_id": "4171_1077545"
+        },
+        {
+          "category_name": "Electronics for Kids in Toys",
+          "node_id": "4171_1096069"
+        },
+        {
+          "category_name": "Cars, RC, Drones & Trains in Toys",
+          "node_id": "4171_1111647"
+        },
+        {
+          "category_name": "Toys for Girls in Toys",
+          "node_id": "4171_1228477"
+        },
+        {
+          "category_name": "Toys for Boys in Toys",
+          "node_id": "4171_1228478"
+        },
+        {
+          "category_name": "STEM Toys in Toys",
+          "node_id": "4171_1229858"
+        },
+        {
+          "category_name": "Shop Toys by Price in Toys",
+          "node_id": "4171_1263324"
+        },
+        {
+          "category_name": "Kids‘ Bikes & Riding Toys in Toys",
+          "node_id": "4171_133073"
+        },
+        {
+          "category_name": "Outdoor Toys in Toys",
+          "node_id": "4171_14521"
+        },
+        {
+          "category_name": "@ Manual Shelves - Toys in Toys",
+          "node_id": "4171_1554984"
+        },
+        {
+          "category_name": "New Toys in Toys",
+          "node_id": "4171_1828790"
+        },
+        {
+          "category_name": "80s Toys in Toys",
+          "node_id": "4171_2065565"
+        },
+        {
+          "category_name": "Hobby & Collectible Toys in Toys",
+          "node_id": "4171_2229239"
+        },
+        {
+          "category_name": "Laser Tag in Toys",
+          "node_id": "4171_2279185"
+        },
+        {
+          "category_name": "Stuffed Animals & Plush Toys in Toys",
+          "node_id": "4171_2724815"
+        },
+        {
+          "category_name": "All Toys & Games in Toys",
+          "node_id": "4171_2955741"
+        },
+        {
+          "category_name": "Shop Toys by Age in Toys",
+          "node_id": "4171_3318550"
+        },
+        {
+          "category_name": "Shop Toys by Brand in Toys",
+          "node_id": "4171_3438149"
+        },
+        {
+          "category_name": "Unboxing Toys in Toys",
+          "node_id": "4171_3585963"
+        },
+        {
+          "category_name": "Action Figures - Toys",
+          "node_id": "4171_4172"
+        },
+        {
+          "category_name": "Pretend Play in Toys",
+          "node_id": "4171_4173"
+        },
+        {
+          "category_name": "Building Sets & Blocks in Toys",
+          "node_id": "4171_4186"
+        },
+        {
+          "category_name": "Dolls & Dollhouses in Toys",
+          "node_id": "4171_4187"
+        },
+        {
+          "category_name": "Games & Puzzles in Toys",
+          "node_id": "4171_4191"
+        },
+        {
+          "category_name": "Unicorn Toys in Toys",
+          "node_id": "4171_4209468"
+        },
+        {
+          "category_name": "St. Patrick‘s Day Toys in Toys",
+          "node_id": "4171_4573116"
+        },
+        {
+          "category_name": "Disney Princess Toys in Toys",
+          "node_id": "4171_4768298"
+        },
+        {
+          "category_name": "Novelty Toys in Toys",
+          "node_id": "4171_5178010"
+        },
+        {
+          "category_name": "Learning Toys in Toys",
+          "node_id": "4171_56125"
+        },
+        {
+          "category_name": "Toys for All in Toys",
+          "node_id": "4171_6149532"
+        },
+        {
+          "category_name": "Horse Toys in Toys",
+          "node_id": "4171_6230969"
+        },
+        {
+          "category_name": "Walmart Exclusive Toys in Toys",
+          "node_id": "4171_6331649"
+        },
+        {
+          "category_name": "Top Rated by Kids in Toys",
+          "node_id": "4171_6352450"
+        },
+        {
+          "category_name": "Arts & Crafts for Kids in Toys",
+          "node_id": "4171_645779"
+        },
+        {
+          "category_name": "Disney Toys in Toys",
+          "node_id": "4171_6909449"
+        },
+        {
+          "category_name": "Influencer Toys in Toys",
+          "node_id": "4171_7144110"
+        },
+        {
+          "category_name": "Valentine‘s Day Toys in Toys",
+          "node_id": "4171_7181144"
+        },
+        {
+          "category_name": "Toys Character Shop in Toys",
+          "node_id": "4171_7357538"
+        },
+        {
+          "category_name": "90s Toys in Toys",
+          "node_id": "4171_8039111"
+        },
+        {
+          "category_name": "Vinyl Figures and Bobble Heads in Toys",
+          "node_id": "4171_9400636"
+        },
+        {
+          "category_name": "Toys Advent Calendars in Toys",
+          "node_id": "4171_9636319"
+        },
+        {
+          "category_name": "Lunar New Year Toys in Toys",
+          "node_id": "4171_9835525"
+        },
+        {
+          "category_name": "Toys for Girls and Boys in Toys",
+          "node_id": "4171_9870761"
+        },
+        {
+          "category_name": "All Adult Bikes",
+          "node_id": "4171_7943216"
+        },
+        {
+          "category_name": "Bikes",
+          "node_id": "4171_1081404"
+        },
+        {
+          "category_name": "Electric Transportation",
+          "node_id": "4171_8561687"
+        },
+        {
+          "category_name": "Water Toys",
+          "node_id": "4171_1645479"
+        },
+        {
+          "category_name": "Toy Shop",
+          "node_id": "4171_6290243"
+        }
+      ]
+    },
+    {
+      "category_name": "Baby",
+      "node_id": "5427",
+      "children": [
+        {
+          "category_name": "Baby Bath & Skin Care",
+          "node_id": "5427_1097005"
+        },
+        {
+          "category_name": "Strollers",
+          "node_id": "5427_118134"
+        },
+        {
+          "category_name": "Daycare &  Preschool Essentials in Baby",
+          "node_id": "5427_1224874"
+        },
+        {
+          "category_name": "Paw Patrol in Baby",
+          "node_id": "5427_1324697"
+        },
+        {
+          "category_name": "Baby Health & Safety",
+          "node_id": "5427_132943"
+        },
+        {
+          "category_name": "Baby Feeding",
+          "node_id": "5427_133283"
+        },
+        {
+          "category_name": "Pregnancy and Maternity in Baby",
+          "node_id": "5427_1678731"
+        },
+        {
+          "category_name": "Baby Best Sellers in Baby",
+          "node_id": "5427_2113156"
+        },
+        {
+          "category_name": "Greenguard Baby & Toddler Furniture in Baby",
+          "node_id": "5427_2229459"
+        },
+        {
+          "category_name": "Baby Travel Essentials in Baby",
+          "node_id": "5427_2290042"
+        },
+        {
+          "category_name": "Boon in Baby",
+          "node_id": "5427_2292928"
+        },
+        {
+          "category_name": "Baby Mindful Living Shop in Baby",
+          "node_id": "5427_2557268"
+        },
+        {
+          "category_name": "Infant Soothing in Baby",
+          "node_id": "5427_2982802"
+        },
+        {
+          "category_name": "Little Star Organic Baby in Baby",
+          "node_id": "5427_3075662"
+        },
+        {
+          "category_name": "Baby Gear for Twins in Baby",
+          "node_id": "5427_3095405"
+        },
+        {
+          "category_name": "Babymoov in Baby",
+          "node_id": "5427_3377587"
+        },
+        {
+          "category_name": "Delta Children in Baby",
+          "node_id": "5427_3478515"
+        },
+        {
+          "category_name": "Shop by Baby Brand in Baby",
+          "node_id": "5427_4130138"
+        },
+        {
+          "category_name": "Nursery & Decor",
+          "node_id": "5427_414099"
+        },
+        {
+          "category_name": "Baby New Arrivals in Baby",
+          "node_id": "5427_4446551"
+        },
+        {
+          "category_name": "Tommee Tippee in Baby",
+          "node_id": "5427_4474950"
+        },
+        {
+          "category_name": "Parent‘s Choice Baby Products",
+          "node_id": "5427_4549164"
+        },
+        {
+          "category_name": "Baby Diapering",
+          "node_id": "5427_486190"
+        },
+        {
+          "category_name": "Baby Safety Guide in Baby",
+          "node_id": "5427_4869700"
+        },
+        {
+          "category_name": "Baby Activities and Toddler Activities",
+          "node_id": "5427_491351"
+        },
+        {
+          "category_name": "Toddler room vignette in Baby",
+          "node_id": "5427_5003433"
+        },
+        {
+          "category_name": "Gifts for Baby",
+          "node_id": "5427_538387"
+        },
+        {
+          "category_name": "Early Learning in Baby",
+          "node_id": "5427_5621675"
+        },
+        {
+          "category_name": "A Calming Kid‘s Room in Baby",
+          "node_id": "5427_5894166"
+        },
+        {
+          "category_name": "Mommy Must Haves in Baby",
+          "node_id": "5427_6048863"
+        },
+        {
+          "category_name": "Bath & Potty",
+          "node_id": "5427_6529511"
+        },
+        {
+          "category_name": "Baby Multi-Age in Baby",
+          "node_id": "5427_6582063"
+        },
+        {
+          "category_name": "Life with Baby in Baby",
+          "node_id": "5427_6835963"
+        },
+        {
+          "category_name": "Infant Activity Toys in Baby",
+          "node_id": "5427_6937430"
+        },
+        {
+          "category_name": "The Honest Company in Baby",
+          "node_id": "5427_6958934"
+        },
+        {
+          "category_name": "Fisher-Price in Baby",
+          "node_id": "5427_7079133"
+        },
+        {
+          "category_name": "Shop by Age in Baby",
+          "node_id": "5427_7195565"
+        },
+        {
+          "category_name": "Shop By Price in Baby",
+          "node_id": "5427_7291744"
+        },
+        {
+          "category_name": "Supporting Black Communities in Baby",
+          "node_id": "5427_7324074"
+        },
+        {
+          "category_name": "Graco in Baby",
+          "node_id": "5427_7345514"
+        },
+        {
+          "category_name": "Disney Baby",
+          "node_id": "5427_7459225"
+        },
+        {
+          "category_name": "browse subscription baby in Baby",
+          "node_id": "5427_7977497"
+        },
+        {
+          "category_name": "A Garden Nursery in Baby",
+          "node_id": "5427_8322704"
+        },
+        {
+          "category_name": "Baby Entertainment in Baby",
+          "node_id": "5427_8356093"
+        },
+        {
+          "category_name": "Baby Activities & Gear",
+          "node_id": "5427_86323"
+        },
+        {
+          "category_name": "Baby Gift Ideas in Baby",
+          "node_id": "5427_8636404"
+        },
+        {
+          "category_name": "Beaba in Baby",
+          "node_id": "5427_8753504"
+        },
+        {
+          "category_name": "Baby Clothes in Baby",
+          "node_id": "5427_8775031"
+        },
+        {
+          "category_name": "Baby Essentials Stock Up in Baby",
+          "node_id": "5427_9004775"
+        },
+        {
+          "category_name": "Thinkbaby in Baby",
+          "node_id": "5427_9038150"
+        },
+        {
+          "category_name": "Car Seats",
+          "node_id": "5427_91365"
+        },
+        {
+          "category_name": "Skip Hop in Baby",
+          "node_id": "5427_9657844"
+        },
+        {
+          "category_name": "Baby Stocking Stuffers in Baby",
+          "node_id": "5427_9739061"
+        },
+        {
+          "category_name": "Toddlers‘ Room",
+          "node_id": "5427_978579"
+        },
+        {
+          "category_name": "Premium Baby Brands in Baby",
+          "node_id": "5427_9993698"
+        },
+        {
+          "category_name": "Postpartum Care",
+          "node_id": "5427_3679009"
+        },
+        {
+          "category_name": "The Grinch Baby and Toddler",
+          "node_id": "5427_5003161"
+        },
+        {
+          "category_name": "Baby Travel Gear",
+          "node_id": "5427_2911669"
+        },
+        {
+          "category_name": "Resold Baby",
+          "node_id": "5427_5822105"
+        },
+        {
+          "category_name": "Jeep 85th",
+          "node_id": "5427_6996289"
+        },
+        {
+          "category_name": "Toddler",
+          "node_id": "5427_2853893"
+        }
+      ]
+    },
+    {
+      "category_name": "Patio & Garden",
+      "node_id": "5428",
+      "children": [
+        {
+          "category_name": "Outdoor Power Equipment in Patio & Garden",
+          "node_id": "5428_1102182"
+        },
+        {
+          "category_name": "Patio & Outdoor Decor in Patio & Garden",
+          "node_id": "5428_1102183"
+        },
+        {
+          "category_name": "Patio & Garden Collections in Patio & Garden",
+          "node_id": "5428_1218910"
+        },
+        {
+          "category_name": "Swimming Pools & Spas in Patio & Garden",
+          "node_id": "5428_132873"
+        },
+        {
+          "category_name": "New & Trending - Patio & Garden in Patio & Garden",
+          "node_id": "5428_1600129"
+        },
+        {
+          "category_name": "Saunas in Patio & Garden",
+          "node_id": "5428_2867750"
+        },
+        {
+          "category_name": "DIY Garden Wedding in Patio & Garden",
+          "node_id": "5428_4013970"
+        },
+        {
+          "category_name": "Outdoor Cooking in Patio & Garden",
+          "node_id": "5428_4089"
+        },
+        {
+          "category_name": "Garden Center in Patio & Garden",
+          "node_id": "5428_4091"
+        },
+        {
+          "category_name": "Outdoor Lighting",
+          "node_id": "5428_4423804"
+        },
+        {
+          "category_name": "Clearance Patio & Garden in Patio & Garden",
+          "node_id": "5428_4927139"
+        },
+        {
+          "category_name": "outdoor heating",
+          "node_id": "5428_5026924"
+        },
+        {
+          "category_name": "Pollinator Friendly Plants in Patio & Garden",
+          "node_id": "5428_5125992"
+        },
+        {
+          "category_name": "Outdoor Shade",
+          "node_id": "5428_5593752"
+        },
+        {
+          "category_name": "Live Plants in Patio & Garden",
+          "node_id": "5428_6061364"
+        },
+        {
+          "category_name": "Hot Tubs",
+          "node_id": "5428_7662964"
+        },
+        {
+          "category_name": "sheds outdoor storage",
+          "node_id": "5428_8018905"
+        },
+        {
+          "category_name": "Patio & Garden Shop by Brand in Patio & Garden",
+          "node_id": "5428_8162326"
+        },
+        {
+          "category_name": "Patio Furniture in Patio & Garden",
+          "node_id": "5428_91416"
+        },
+        {
+          "category_name": "Backyard Technology in Patio & Garden",
+          "node_id": "5428_7679090"
+        },
+        {
+          "category_name": "Wild Bird Supplies",
+          "node_id": "5428_5153322"
+        },
+        {
+          "category_name": "Resold Lawn Care",
+          "node_id": "5428_4454088"
+        },
+        {
+          "category_name": "Resold Patio & Garden",
+          "node_id": "5428_2084684"
+        },
+        {
+          "category_name": "Outdoor Style",
+          "node_id": "5428_2290171"
+        },
+        {
+          "category_name": "Decorative Stones",
+          "node_id": "5428_4182467"
+        }
+      ]
+    },
+    {
+      "category_name": "Clothing",
+      "node_id": "5438",
+      "children": [
+        {
+          "category_name": "Bags & Accessories in Clothing",
+          "node_id": "5438_1045799"
+        },
+        {
+          "category_name": "Shoes : Apparel",
+          "node_id": "5438_1045804"
+        },
+        {
+          "category_name": "School Uniforms | Back To School | Boys and Girls",
+          "node_id": "5438_1086304"
+        },
+        {
+          "category_name": "Swimsuit Shop in Clothing",
+          "node_id": "5438_1229269"
+        },
+        {
+          "category_name": "Pre-Loved Fashion in Clothing",
+          "node_id": "5438_1237667"
+        },
+        {
+          "category_name": "Jewelry & Accessories in Clothing",
+          "node_id": "5438_1282109"
+        },
+        {
+          "category_name": "Women‘s Clothes",
+          "node_id": "5438_133162"
+        },
+        {
+          "category_name": "Womens Plus in Clothing",
+          "node_id": "5438_133195"
+        },
+        {
+          "category_name": "Mens Clothing in Clothing",
+          "node_id": "5438_133197"
+        },
+        {
+          "category_name": "Big and Tall in Clothing",
+          "node_id": "5438_133198"
+        },
+        {
+          "category_name": "Junior Clothing",
+          "node_id": "5438_133201"
+        },
+        {
+          "category_name": "Maternity Clothing",
+          "node_id": "5438_133284"
+        },
+        {
+          "category_name": "Tween in Clothing",
+          "node_id": "5438_2149324"
+        },
+        {
+          "category_name": "Only at Walmart Fashion in Clothing",
+          "node_id": "5438_2540226"
+        },
+        {
+          "category_name": "Valentine‘s Day Clothing in Clothing",
+          "node_id": "5438_2669909"
+        },
+        {
+          "category_name": "Womens Petite in Clothing",
+          "node_id": "5438_3117077"
+        },
+        {
+          "category_name": "Fashion Brands in Clothing",
+          "node_id": "5438_3317124"
+        },
+        {
+          "category_name": "Socks in Clothing",
+          "node_id": "5438_3477427"
+        },
+        {
+          "category_name": "fashion gift sets in Clothing",
+          "node_id": "5438_3708452"
+        },
+        {
+          "category_name": "Luxe Loungewear in Clothing",
+          "node_id": "5438_3852442"
+        },
+        {
+          "category_name": "Jewelry in Clothing",
+          "node_id": "5438_3891"
+        },
+        {
+          "category_name": "Family Christmas Pajamas in Clothing",
+          "node_id": "5438_4114611"
+        },
+        {
+          "category_name": "Thermal Underwear for the Family in Clothing",
+          "node_id": "5438_4140105"
+        },
+        {
+          "category_name": "Virtual try-on in Clothing",
+          "node_id": "5438_4879497"
+        },
+        {
+          "category_name": "Graphics Shop in Clothing",
+          "node_id": "5438_4892748"
+        },
+        {
+          "category_name": "Wedding Guest in Clothing",
+          "node_id": "5438_4930674"
+        },
+        {
+          "category_name": "Coats and Jackets in Clothing",
+          "node_id": "5438_5084127"
+        },
+        {
+          "category_name": "Best of Sweaters in Clothing",
+          "node_id": "5438_5131938"
+        },
+        {
+          "category_name": "Romantic Tops in Clothing",
+          "node_id": "5438_5356809"
+        },
+        {
+          "category_name": "Juniors Plus in Clothing",
+          "node_id": "5438_5394749"
+        },
+        {
+          "category_name": "Holiday Dressing Apparel in Clothing",
+          "node_id": "5438_5464234"
+        },
+        {
+          "category_name": "Just Right Jackets in Clothing",
+          "node_id": "5438_5620273"
+        },
+        {
+          "category_name": "Fleece Clothing",
+          "node_id": "5438_5840577"
+        },
+        {
+          "category_name": "Savings in Clothing",
+          "node_id": "5438_5993826"
+        },
+        {
+          "category_name": "Pre-Owned in Clothing",
+          "node_id": "5438_6272369"
+        },
+        {
+          "category_name": "Cold Weather Clothing Shop in Clothing",
+          "node_id": "5438_639019"
+        },
+        {
+          "category_name": "Maternity Plus in Clothing",
+          "node_id": "5438_6770805"
+        },
+        {
+          "category_name": "Family Outfits in Clothing",
+          "node_id": "5438_6826385"
+        },
+        {
+          "category_name": "Premium Fashion in Clothing",
+          "node_id": "5438_7056862"
+        },
+        {
+          "category_name": "Womens Petite Plus in Clothing",
+          "node_id": "5438_7161239"
+        },
+        {
+          "category_name": "Kids Face Masks in Clothing",
+          "node_id": "5438_7366808"
+        },
+        {
+          "category_name": "Puffer Jackets in Clothing",
+          "node_id": "5438_7576220"
+        },
+        {
+          "category_name": "Shop Kids Clothing",
+          "node_id": "5438_7712430"
+        },
+        {
+          "category_name": "Modern Texture in Clothing",
+          "node_id": "5438_8266490"
+        },
+        {
+          "category_name": "Wedding Fashion in Clothing",
+          "node_id": "5438_8364019"
+        },
+        {
+          "category_name": "Seasonal Clothing Shops in Clothing",
+          "node_id": "5438_8412788"
+        },
+        {
+          "category_name": "Young Adult in Clothing",
+          "node_id": "5438_9055522"
+        },
+        {
+          "category_name": "Loungewear in Clothing",
+          "node_id": "5438_9067403"
+        },
+        {
+          "category_name": "Activewear in Clothing",
+          "node_id": "5438_9089633"
+        },
+        {
+          "category_name": "Godzilla x Kong Clothing in Clothing",
+          "node_id": "5438_9313139"
+        },
+        {
+          "category_name": "The Denim Shop in Clothing",
+          "node_id": "5438_9468715"
+        },
+        {
+          "category_name": "Shop All Garfield Clothing in Clothing",
+          "node_id": "5438_9967013"
+        },
+        {
+          "category_name": "Back to School Clothing in Clothing",
+          "node_id": "5438_1432442"
+        },
+        {
+          "category_name": "Rain Gear in Clothing",
+          "node_id": "5438_2646552"
+        },
+        {
+          "category_name": "Heated Apparel",
+          "node_id": "5438_7593805"
+        },
+        {
+          "category_name": "Charms",
+          "node_id": "5438_6295149"
+        },
+        {
+          "category_name": "Total Apparel Workwear",
+          "node_id": "5438_1828021"
+        },
+        {
+          "category_name": "Stadium Goods",
+          "node_id": "5438_4613304"
+        },
+        {
+          "category_name": "Clothing",
+          "node_id": "5438_6125178"
+        },
+        {
+          "category_name": "Halloween Shirts",
+          "node_id": "5438_6467021"
+        }
+      ]
+    },
+    {
+      "category_name": "Pet Supplies",
+      "node_id": "5440",
+      "children": [
+        {
+          "category_name": "Small Animals in Pets",
+          "node_id": "5440_1001299"
+        },
+        {
+          "category_name": "Horses in Pets",
+          "node_id": "5440_1092244"
+        },
+        {
+          "category_name": "Home & Yard Flea & Tick Treatments in Pets",
+          "node_id": "5440_1498803"
+        },
+        {
+          "category_name": "Dogs in Pets",
+          "node_id": "5440_202072"
+        },
+        {
+          "category_name": "Cats in Pets",
+          "node_id": "5440_202073"
+        },
+        {
+          "category_name": "Fish Supplies in Pets",
+          "node_id": "5440_202074"
+        },
+        {
+          "category_name": "Birds in Pets",
+          "node_id": "5440_228734"
+        },
+        {
+          "category_name": "Pets Subscription in Pets",
+          "node_id": "5440_2734845"
+        },
+        {
+          "category_name": "Guinea Pigs in Pets",
+          "node_id": "5440_2765646"
+        },
+        {
+          "category_name": "Chinchilla in Pets",
+          "node_id": "5440_2807459"
+        },
+        {
+          "category_name": "Small Pets in Pets",
+          "node_id": "5440_3014901"
+        },
+        {
+          "category_name": "Vibrant Life Pet Supplies in Pets",
+          "node_id": "5440_3530725"
+        },
+        {
+          "category_name": "Pet Advent Calendars in Pets",
+          "node_id": "5440_3785790"
+        },
+        {
+          "category_name": "Gerbils in Pets",
+          "node_id": "5440_3885453"
+        },
+        {
+          "category_name": "Pet Smart Tech in Pets",
+          "node_id": "5440_3984363"
+        },
+        {
+          "category_name": "Farm Animals in Pets",
+          "node_id": "5440_4024509"
+        },
+        {
+          "category_name": "Rats in Pets",
+          "node_id": "5440_4046206"
+        },
+        {
+          "category_name": "Pets New & Noteworthy in Pets",
+          "node_id": "5440_4762651"
+        },
+        {
+          "category_name": "Rabbits in Pets",
+          "node_id": "5440_5054880"
+        },
+        {
+          "category_name": "Walmart Exclusive Pet Brands in Pets",
+          "node_id": "5440_5185817"
+        },
+        {
+          "category_name": "Pets Shop By Brand in Pets",
+          "node_id": "5440_5285960"
+        },
+        {
+          "category_name": "Emergency prep pets in Pets",
+          "node_id": "5440_5613159"
+        },
+        {
+          "category_name": "Fun with your Pets in Pets",
+          "node_id": "5440_6455987"
+        },
+        {
+          "category_name": "Ferrets in Pets",
+          "node_id": "5440_6716658"
+        },
+        {
+          "category_name": "Reptiles in Pets",
+          "node_id": "5440_6833286"
+        },
+        {
+          "category_name": "Chickens in Pets",
+          "node_id": "5440_7335155"
+        },
+        {
+          "category_name": "Pet Celebrations in Pets",
+          "node_id": "5440_7542952"
+        },
+        {
+          "category_name": "National Pet Month in Pets",
+          "node_id": "5440_7678620"
+        },
+        {
+          "category_name": "Walmart Pet Pharmacy in Pets",
+          "node_id": "5440_8328098"
+        },
+        {
+          "category_name": "Pet Health and Wellness in Pets",
+          "node_id": "5440_8455591"
+        },
+        {
+          "category_name": "New Pet Essentials in Pets",
+          "node_id": "5440_8824262"
+        },
+        {
+          "category_name": "Freeze Dried Pet Food in Pets",
+          "node_id": "5440_8883176"
+        },
+        {
+          "category_name": "Pet Ramps in Pets",
+          "node_id": "5440_9573247"
+        },
+        {
+          "category_name": "Hamsters in Pets",
+          "node_id": "5440_9808177"
+        },
+        {
+          "category_name": "Pet Vitamins and Supplements in Pets",
+          "node_id": "5440_9984259"
+        },
+        {
+          "category_name": "Pet Halloween in Pets",
+          "node_id": "5440_9530304"
+        },
+        {
+          "category_name": "Premium Pet Brands",
+          "node_id": "5440_9351754"
+        },
+        {
+          "category_name": "LocalFinds Pets",
+          "node_id": "5440_3110171"
+        },
+        {
+          "category_name": "Petco",
+          "node_id": "5440_9773676"
+        },
+        {
+          "category_name": "Petco Brand Shop",
+          "node_id": "5440_5243505"
+        }
+      ]
+    },
+    {
+      "category_name": "Collectibles",
+      "node_id": "5967908",
+      "children": [
+        {
+          "category_name": "Comic Books & Graphic Novels in Collectibles",
+          "node_id": "5967908_1095293"
+        },
+        {
+          "category_name": "Models & Car Kits in Collectibles",
+          "node_id": "5967908_1468273"
+        },
+        {
+          "category_name": "Crypto in Collectibles",
+          "node_id": "5967908_1556173"
+        },
+        {
+          "category_name": "Hobby & Collectible Toys in Collectibles",
+          "node_id": "5967908_2229239"
+        },
+        {
+          "category_name": "Squishmallow Collectibles in Collectibles",
+          "node_id": "5967908_2659289"
+        },
+        {
+          "category_name": "Collectible Mystery Boxes in Collectibles",
+          "node_id": "5967908_2860494"
+        },
+        {
+          "category_name": "Die-Cast Collectibles in Collectibles",
+          "node_id": "5967908_3050987"
+        },
+        {
+          "category_name": "Collectibles by Brand in Collectibles",
+          "node_id": "5967908_3185625"
+        },
+        {
+          "category_name": "Loot Boxes in Collectibles",
+          "node_id": "5967908_4376911"
+        },
+        {
+          "category_name": "DC Collectibles in Objetos de colección",
+          "node_id": "5967908_4474918"
+        },
+        {
+          "category_name": "Anime Collectibles in Collectibles",
+          "node_id": "5967908_7230083"
+        },
+        {
+          "category_name": "Shop all Collectibles in Collectibles",
+          "node_id": "5967908_7758798"
+        },
+        {
+          "category_name": "Collectible Plush in Collectibles",
+          "node_id": "5967908_8640284"
+        },
+        {
+          "category_name": "Autographed Memorabilia in Collectibles",
+          "node_id": "5967908_9628217"
+        },
+        {
+          "category_name": "Trading Cards in Collectibles",
+          "node_id": "5967908_9807313"
+        },
+        {
+          "category_name": "Disney Collectibles in Collectibles",
+          "node_id": "5967908_9930969"
+        },
+        {
+          "category_name": "Collectible Ephemera",
+          "node_id": "5967908_4186063"
+        },
+        {
+          "category_name": "Sports Memorabilia",
+          "node_id": "5967908_2066305"
+        },
+        {
+          "category_name": "Collectible Building Sets",
+          "node_id": "5967908_1591245"
+        },
+        {
+          "category_name": "Walmart Exclusive Collectibles",
+          "node_id": "5967908_6838106"
+        }
+      ]
+    },
+    {
+      "category_name": "Industrial & Scientific",
+      "node_id": "6197502",
+      "children": [
+        {
+          "category_name": "Medical & Dental in Industrial & Scientific",
+          "node_id": "6197502_3290676"
+        },
+        {
+          "category_name": "Test, Measure, and Inspect in Industrial & Scientific",
+          "node_id": "6197502_3495604"
+        },
+        {
+          "category_name": "Lab Equipment in Industrial & Scientific",
+          "node_id": "6197502_3603280"
+        },
+        {
+          "category_name": "Professional Safety Shop in Industrial & Scientific",
+          "node_id": "6197502_3803654"
+        },
+        {
+          "category_name": "Telescopes and Microscopes in Industrial & Scientific",
+          "node_id": "6197502_5461022"
+        },
+        {
+          "category_name": "Weather Stations in Industrial & Scientific",
+          "node_id": "6197502_5602287"
+        },
+        {
+          "category_name": "Shop By Business Type in Industrial & Scientific",
+          "node_id": "6197502_5637890"
+        },
+        {
+          "category_name": "Janitorial Sanitation Supplies",
+          "node_id": "6197502_5702707"
+        },
+        {
+          "category_name": "Packaging and Material Handling in Industrial & Scientific",
+          "node_id": "6197502_6663770"
+        },
+        {
+          "category_name": "Store Fixtures & Equipment in Industrial & Scientific",
+          "node_id": "6197502_7168232"
+        },
+        {
+          "category_name": "Science Education in Industrial & Scientific",
+          "node_id": "6197502_7477558"
+        },
+        {
+          "category_name": "Food Service Equipment & Supplies in Industrial & Scientific",
+          "node_id": "6197502_7664396"
+        },
+        {
+          "category_name": "Featured Brands in Industrial & Scientific",
+          "node_id": "6197502_8279031"
+        },
+        {
+          "category_name": "3d printing",
+          "node_id": "6197502_8682507"
+        },
+        {
+          "category_name": "Occupational Health & Safety Products in Industrial & Scientific",
+          "node_id": "6197502_8985048"
+        },
+        {
+          "category_name": "Farm & Ranch in Industrial & Scientific",
+          "node_id": "6197502_9698257"
+        }
+      ]
+    },
+    {
+      "category_name": "Musical Instruments - For Singers, DJ‘s, Bands, and Orchestras",
+      "node_id": "7796869",
+      "children": [
+        {
+          "category_name": "DJ Turntables, Controllers, Mixers, and other DJ Equipment",
+          "node_id": "7796869_1097690"
+        },
+        {
+          "category_name": "Folk & World Instruments in Musical Instruments",
+          "node_id": "7796869_1097866"
+        },
+        {
+          "category_name": "Guitars",
+          "node_id": "7796869_1097870"
+        },
+        {
+          "category_name": "Musical Instruction in Musical Instruments",
+          "node_id": "7796869_1097895"
+        },
+        {
+          "category_name": "Keyboards, Pianos, & MIDI in Musical Instruments",
+          "node_id": "7796869_1128453"
+        },
+        {
+          "category_name": "Megaphones in Musical Instruments",
+          "node_id": "7796869_1133473"
+        },
+        {
+          "category_name": "Microphones in Musical Instruments",
+          "node_id": "7796869_133194"
+        },
+        {
+          "category_name": "Drums in Musical Instruments",
+          "node_id": "7796869_2250639"
+        },
+        {
+          "category_name": "Fretted Instruments & Accessories in Musical Instruments",
+          "node_id": "7796869_2737509"
+        },
+        {
+          "category_name": "PA Speakers & Systems in Musical Instruments",
+          "node_id": "7796869_3240467"
+        },
+        {
+          "category_name": "Pro Audio in Musical Instruments",
+          "node_id": "7796869_3348689"
+        },
+        {
+          "category_name": "Shop Musical Instruments By Brand in Musical Instruments",
+          "node_id": "7796869_3861023"
+        },
+        {
+          "category_name": "Stage Lighting & Stage Effects in Musical Instruments",
+          "node_id": "7796869_3896240"
+        },
+        {
+          "category_name": "Learn To Play Music in Musical Instruments",
+          "node_id": "7796869_3912218"
+        },
+        {
+          "category_name": "School Band and Orchestra Instruments in Musical Instruments",
+          "node_id": "7796869_3983498"
+        },
+        {
+          "category_name": "Sawtooth in Musical Instruments",
+          "node_id": "7796869_5034780"
+        },
+        {
+          "category_name": "Amplifiers & Effects in Musical Instruments",
+          "node_id": "7796869_6137798"
+        },
+        {
+          "category_name": "Instrument Accessories in Musical Instruments",
+          "node_id": "7796869_6171829"
+        },
+        {
+          "category_name": "Other Wind Instruments in Musical Instruments",
+          "node_id": "7796869_6348515"
+        },
+        {
+          "category_name": "Karaoke Machines and Accessories in Musical Instruments",
+          "node_id": "7796869_6745708"
+        },
+        {
+          "category_name": "Shop By Skill Level in Musical Instruments",
+          "node_id": "7796869_6789055"
+        },
+        {
+          "category_name": "Percussion Instruments & Accessories in Musical Instruments",
+          "node_id": "7796869_7773339"
+        },
+        {
+          "category_name": "Woodwind Instruments & Accessories in Musical Instruments",
+          "node_id": "7796869_9087652"
+        },
+        {
+          "category_name": "Premium Musical Instruments",
+          "node_id": "7796869_8993376"
+        },
+        {
+          "category_name": "Musical Instruments",
+          "node_id": "7796869_1858837"
+        }
+      ]
+    },
+    {
+      "category_name": "Premium Beauty",
+      "node_id": "7924299",
+      "children": [
+        {
+          "category_name": "Premium Makeup in Premium Beauty",
+          "node_id": "7924299_1417743"
+        },
+        {
+          "category_name": "Spring Break Beauty in Premium Beauty",
+          "node_id": "7924299_1549512"
+        },
+        {
+          "category_name": "Premium Hair Tools & Accessories in Premium Beauty",
+          "node_id": "7924299_1631422"
+        },
+        {
+          "category_name": "Summer Hair in Premium Beauty",
+          "node_id": "7924299_1654292"
+        },
+        {
+          "category_name": "Premium Makeup in Premium Beauty",
+          "node_id": "7924299_1674459"
+        },
+        {
+          "category_name": "Premium Professional Skin Care in Premium Beauty",
+          "node_id": "7924299_2061347"
+        },
+        {
+          "category_name": "Festival Beauty in Premium Beauty",
+          "node_id": "7924299_2127751"
+        },
+        {
+          "category_name": "Premium Hair Care in Premium Beauty",
+          "node_id": "7924299_3522922"
+        },
+        {
+          "category_name": "Premium Bath & Body in Premium Beauty",
+          "node_id": "7924299_3571844"
+        },
+        {
+          "category_name": "BEAUTYSPACE in Premium Beauty",
+          "node_id": "7924299_3884472"
+        },
+        {
+          "category_name": "Premium Tools & Brushes in Premium Beauty",
+          "node_id": "7924299_4364956"
+        },
+        {
+          "category_name": "Premium Skincare in Premium Beauty",
+          "node_id": "7924299_4945150"
+        },
+        {
+          "category_name": "Premium Beauty Valentines Day Gifting in Premium Beauty",
+          "node_id": "7924299_5414957"
+        },
+        {
+          "category_name": "Premium K-Beauty in Premium Beauty",
+          "node_id": "7924299_5676650"
+        },
+        {
+          "category_name": "Premium Bath & Body in Premium Beauty",
+          "node_id": "7924299_5830650"
+        },
+        {
+          "category_name": "Premium Self Care & Pampering in Premium Beauty",
+          "node_id": "7924299_6211132"
+        },
+        {
+          "category_name": "Premium Men‘s Grooming in Premium Beauty",
+          "node_id": "7924299_6351529"
+        },
+        {
+          "category_name": "Premium Beauty Tech & Skin Devices in Premium Beauty",
+          "node_id": "7924299_6526850"
+        },
+        {
+          "category_name": "Premium Skincare in Premium Beauty",
+          "node_id": "7924299_6754293"
+        },
+        {
+          "category_name": "Premium Hair Tools & Accessories in Premium Beauty",
+          "node_id": "7924299_7125360"
+        },
+        {
+          "category_name": "Turn up the volume in Premium Beauty",
+          "node_id": "7924299_7979262"
+        },
+        {
+          "category_name": "Premium Beauty Top Brands in Premium Beauty",
+          "node_id": "7924299_8195275"
+        },
+        {
+          "category_name": "Premium Hair Care in Premium Beauty",
+          "node_id": "7924299_8655252"
+        },
+        {
+          "category_name": "Premium Hair Care & Hair Tools in Premium Beauty",
+          "node_id": "7924299_8688117"
+        },
+        {
+          "category_name": "Featured Premium Beauty Brands in Premium Beauty",
+          "node_id": "7924299_8798461"
+        },
+        {
+          "category_name": "Water Resistant SPF in Premium Beauty",
+          "node_id": "7924299_8990483"
+        },
+        {
+          "category_name": "Physical SPF in Premium Beauty",
+          "node_id": "7924299_9101114"
+        },
+        {
+          "category_name": "Premium Fragrance in Premium Beauty",
+          "node_id": "7924299_9678309"
+        },
+        {
+          "category_name": "Premium Beauty Tech & Skin Devices",
+          "node_id": "7924299_1452840"
+        },
+        {
+          "category_name": "Premium Makeup Sets",
+          "node_id": "7924299_7081814"
+        }
+      ]
+    },
+    {
+      "category_name": "Automotive Parts and Tires",
+      "node_id": "91083",
+      "children": [
+        {
+          "category_name": "Service Manuals in Auto & Tires",
+          "node_id": "91083_1072090"
+        },
+        {
+          "category_name": "Automotive Replacement Parts in Auto & Tires",
+          "node_id": "91083_1074765"
+        },
+        {
+          "category_name": "Car Safety & Car Security",
+          "node_id": "91083_1074766"
+        },
+        {
+          "category_name": "Auto Body in Auto & Tires",
+          "node_id": "91083_1074767"
+        },
+        {
+          "category_name": "Interior Car Accessories",
+          "node_id": "91083_1074769"
+        },
+        {
+          "category_name": "Exterior Car Accessories",
+          "node_id": "91083_1074784"
+        },
+        {
+          "category_name": "Tires & Accessories in Auto & Tires",
+          "node_id": "91083_1077064"
+        },
+        {
+          "category_name": "Oils and Fluids in Auto & Tires",
+          "node_id": "91083_1104294"
+        },
+        {
+          "category_name": "Car Detailing in Auto & Tires",
+          "node_id": "91083_1212910"
+        },
+        {
+          "category_name": "Automotive Paint in Auto & Tires",
+          "node_id": "91083_1693312"
+        },
+        {
+          "category_name": "Automotive Winter Prep in Auto & Tires",
+          "node_id": "91083_1749920"
+        },
+        {
+          "category_name": "Truck Accessories & Truck Parts in Auto & Tires",
+          "node_id": "91083_1752665"
+        },
+        {
+          "category_name": "Automotive Apparel in Auto & Tires",
+          "node_id": "91083_2786870"
+        },
+        {
+          "category_name": "Advance Auto Parts Shop in Auto & Tires",
+          "node_id": "91083_2962826"
+        },
+        {
+          "category_name": "RV Parts & Accessories",
+          "node_id": "91083_2983678"
+        },
+        {
+          "category_name": "Powersport Parts & Accessories in Auto & Tires",
+          "node_id": "91083_3327816"
+        },
+        {
+          "category_name": "Tractor Parts & Accessories in Auto & Tires",
+          "node_id": "91083_3884597"
+        },
+        {
+          "category_name": "Auto Electronics in Auto & Tires",
+          "node_id": "91083_3947"
+        },
+        {
+          "category_name": "Road Trip Essentials in Auto & Tires",
+          "node_id": "91083_3960162"
+        },
+        {
+          "category_name": "OEM Parts in Auto & Tires",
+          "node_id": "91083_4108114"
+        },
+        {
+          "category_name": "Wheels and Rims",
+          "node_id": "91083_4375198"
+        },
+        {
+          "category_name": "Installation and Services in Auto & Tires",
+          "node_id": "91083_4521893"
+        },
+        {
+          "category_name": "Motorcycle Parts & Accessories in Auto & Tires",
+          "node_id": "91083_4530084"
+        },
+        {
+          "category_name": "Golf Cart Parts & Accessories in Auto & Tires",
+          "node_id": "91083_5137200"
+        },
+        {
+          "category_name": "Vehicles in Auto & Tires",
+          "node_id": "91083_5320758"
+        },
+        {
+          "category_name": "Auto & Tires Shop By Brand in Auto & Tires",
+          "node_id": "91083_5584232"
+        },
+        {
+          "category_name": "Automotive Tools & Equipment in Auto & Tires",
+          "node_id": "91083_5941050"
+        },
+        {
+          "category_name": "Garmin Shop in Auto & Tires",
+          "node_id": "91083_6242850"
+        },
+        {
+          "category_name": "Marine Accessories and Parts in Auto & Tires",
+          "node_id": "91083_6816700"
+        },
+        {
+          "category_name": "Jeep Accessories & Jeep Parts in Auto & Tires",
+          "node_id": "91083_7396760"
+        },
+        {
+          "category_name": "Wheel Accessories in Auto & Tires",
+          "node_id": "91083_7803760"
+        },
+        {
+          "category_name": "Performance Parts in Auto & Tires",
+          "node_id": "91083_7897706"
+        },
+        {
+          "category_name": "Tailgating Accessories in Auto & Tires",
+          "node_id": "91083_8114585"
+        },
+        {
+          "category_name": "EV Parts & Accessories in Auto & Tires",
+          "node_id": "91083_9419530"
+        },
+        {
+          "category_name": "Track Day in Auto & Tires",
+          "node_id": "91083_9453273"
+        },
+        {
+          "category_name": "Professional Metalworking in Auto & Tires",
+          "node_id": "91083_9764320"
+        },
+        {
+          "category_name": "Automotive Emergency Prep in Auto & Tires",
+          "node_id": "91083_4175943"
+        },
+        {
+          "category_name": "Resold Automotive",
+          "node_id": "91083_5108433"
+        },
+        {
+          "category_name": "Automotive Circuit Testers & Probes",
+          "node_id": "91083_3789835"
+        }
+      ]
+    },
+    {
+      "category_name": "Health",
+      "node_id": "976760",
+      "children": [
+        {
+          "category_name": "Weight Loss in Health and Medicine",
+          "node_id": "976760_1005859"
+        },
+        {
+          "category_name": "Home Health Care in Health and Medicine",
+          "node_id": "976760_1005860"
+        },
+        {
+          "category_name": "Vitamins and Supplements in Health and Medicine",
+          "node_id": "976760_1005863"
+        },
+        {
+          "category_name": "Vision Centers in Health and Medicine",
+          "node_id": "976760_1078944"
+        },
+        {
+          "category_name": "Protein in Health and Medicine",
+          "node_id": "976760_1166769"
+        },
+        {
+          "category_name": "Aromatherapy in Health and Medicine",
+          "node_id": "976760_1274339"
+        },
+        {
+          "category_name": "Foot Care in Health and Medicine",
+          "node_id": "976760_1588421"
+        },
+        {
+          "category_name": "Sexual Wellness Top Brands in Health and Medicine",
+          "node_id": "976760_1876667"
+        },
+        {
+          "category_name": "Heating Pads in Health and Medicine",
+          "node_id": "976760_2000371"
+        },
+        {
+          "category_name": "Sleep & Snoring Aids in Health and Medicine",
+          "node_id": "976760_2449239"
+        },
+        {
+          "category_name": "First Aid in Health and Medicine",
+          "node_id": "976760_2571007"
+        },
+        {
+          "category_name": "Ear Care in Health and Medicine",
+          "node_id": "976760_2633640"
+        },
+        {
+          "category_name": "Caregiver in Health and Medicine",
+          "node_id": "976760_2915579"
+        },
+        {
+          "category_name": "Kids Health Shop in Health and Medicine",
+          "node_id": "976760_3460237"
+        },
+        {
+          "category_name": "massage",
+          "node_id": "976760_36290"
+        },
+        {
+          "category_name": "Allergy Medicine in Health and Medicine",
+          "node_id": "976760_3771182"
+        },
+        {
+          "category_name": "Light Therapy in Health and Medicine",
+          "node_id": "976760_4624157"
+        },
+        {
+          "category_name": "Cough Cold and Flu medicine in Health and Medicine",
+          "node_id": "976760_4661388"
+        },
+        {
+          "category_name": "FSA and HSA Store in Health and Medicine",
+          "node_id": "976760_6120851"
+        },
+        {
+          "category_name": "Pain management in Health",
+          "node_id": "976760_6972993"
+        },
+        {
+          "category_name": "Lip Care in Health and Medicine",
+          "node_id": "976760_7010603"
+        },
+        {
+          "category_name": "Sports Medicine & Injury Recovery Solution in Health and Medicine",
+          "node_id": "976760_7207516"
+        },
+        {
+          "category_name": "Smoking Cessation in Health and Medicine",
+          "node_id": "976760_7324011"
+        },
+        {
+          "category_name": "Quit Smoking in Health and Medicine",
+          "node_id": "976760_7931057"
+        },
+        {
+          "category_name": "Bedroom Safety & Aids in Health and Medicine",
+          "node_id": "976760_9785329"
+        },
+        {
+          "category_name": "Equate",
+          "node_id": "976760_9602210"
+        }
+      ]
+    },
+    {
+      "category_name": "Seasonal",
+      "node_id": "1085632",
+      "children": [
+        {
+          "category_name": "Back to School in Seasonal",
+          "node_id": "1085632_1071204"
+        },
+        {
+          "category_name": "Easter in Seasonal",
+          "node_id": "1085632_1102349"
+        },
+        {
+          "category_name": "Gift Sets in Seasonal",
+          "node_id": "1085632_9090726"
+        },
+        {
+          "category_name": "Back to College in Seasonal",
+          "node_id": "1085632_8174172"
+        },
+        {
+          "category_name": "Stock Up Essentials in Seasonal",
+          "node_id": "1085632_9267270"
+        },
+        {
+          "category_name": "Festival & Concert Shop",
+          "node_id": "1085632_9660687"
+        },
+        {
+          "category_name": "In-Store",
+          "node_id": "1085632_9766195"
+        },
+        {
+          "category_name": "Friendsgiving",
+          "node_id": "1085632_1601614"
+        },
+        {
+          "category_name": "Valentine‘s Day",
+          "node_id": "1085632_1091064"
+        },
+        {
+          "category_name": "SNAP Online",
+          "node_id": "1085632_1465096"
+        },
+        {
+          "category_name": "Halloween costumes, candy, decor & more",
+          "node_id": "1085632_615760"
+        },
+        {
+          "category_name": "Outdoor Hosting",
+          "node_id": "1085632_8704122"
+        },
+        {
+          "category_name": "Great American Summer",
+          "node_id": "1085632_5599030"
+        },
+        {
+          "category_name": "St. Patricks Day",
+          "node_id": "1085632_6919662"
+        },
+        {
+          "category_name": "Disney Princess",
+          "node_id": "1085632_668399"
+        },
+        {
+          "category_name": "Game Time",
+          "node_id": "1085632_1091906"
+        },
+        {
+          "category_name": "Cold Weather Tailgating Gear",
+          "node_id": "1085632_9803495"
+        },
+        {
+          "category_name": "Harry Potter",
+          "node_id": "1085632_3437568"
+        },
+        {
+          "category_name": "Teenage Mutant Ninja Turtles",
+          "node_id": "1085632_1225660"
+        },
+        {
+          "category_name": "US Military",
+          "node_id": "1085632_7164281"
+        },
+        {
+          "category_name": "Jurassic World",
+          "node_id": "1085632_1229470"
+        },
+        {
+          "category_name": "Ramadan",
+          "node_id": "1085632_7335103"
+        },
+        {
+          "category_name": "Our brands",
+          "node_id": "1085632_5155445"
+        },
+        {
+          "category_name": "Easter Books, Movies & Music",
+          "node_id": "1085632_1496388"
+        },
+        {
+          "category_name": "Dreamworks Trolls",
+          "node_id": "1085632_3281414"
+        },
+        {
+          "category_name": "Last Minute Deals",
+          "node_id": "1085632_7803702"
+        },
+        {
+          "category_name": "Wellness",
+          "node_id": "1085632_1100706"
+        },
+        {
+          "category_name": "Incredibles 2",
+          "node_id": "1085632_3550166"
+        },
+        {
+          "category_name": "Mother‘s Day Gifts",
+          "node_id": "1085632_1093554"
+        },
+        {
+          "category_name": "Christmas Last Minute Deals",
+          "node_id": "1085632_7330718"
+        },
+        {
+          "category_name": "Toys Feature",
+          "node_id": "1085632_9539625"
+        },
+        {
+          "category_name": "Disney Frozen",
+          "node_id": "1085632_1225661"
+        },
+        {
+          "category_name": "Character Corner",
+          "node_id": "1085632_1098784"
+        },
+        {
+          "category_name": "Plant Based Products",
+          "node_id": "1085632_8856555"
+        },
+        {
+          "category_name": "Minions",
+          "node_id": "1085632_1105934"
+        },
+        {
+          "category_name": "New & Now",
+          "node_id": "1085632_6162286"
+        },
+        {
+          "category_name": "marchmadness",
+          "node_id": "1085632_4067142"
+        },
+        {
+          "category_name": "Healthy Meal Prep",
+          "node_id": "1085632_2515199"
+        },
+        {
+          "category_name": "Diwali",
+          "node_id": "1085632_7013189"
+        },
+        {
+          "category_name": "WWE",
+          "node_id": "1085632_1228561"
+        },
+        {
+          "category_name": "deals price drops",
+          "node_id": "1085632_5056758"
+        },
+        {
+          "category_name": "Fight Hunger",
+          "node_id": "1085632_6811996"
+        },
+        {
+          "category_name": "Women Owned Businesses",
+          "node_id": "1085632_1094926"
+        },
+        {
+          "category_name": "National Donut Day",
+          "node_id": "1085632_9813737"
+        },
+        {
+          "category_name": "Graduation",
+          "node_id": "1085632_4879138"
+        },
+        {
+          "category_name": "Beach Day Gear",
+          "node_id": "1085632_2593741"
+        },
+        {
+          "category_name": "Teen Self Care Top Brands",
+          "node_id": "1085632_4032565"
+        },
+        {
+          "category_name": "Travel Gifts",
+          "node_id": "1085632_8909967"
+        },
+        {
+          "category_name": "Beauty Gifts for Her Top Brands",
+          "node_id": "1085632_7746440"
+        },
+        {
+          "category_name": "Reading Accessories",
+          "node_id": "1085632_5985198"
+        },
+        {
+          "category_name": "Walmart+ Early Access",
+          "node_id": "1085632_9991450"
+        },
+        {
+          "category_name": "Holiday Gifts for $15 & Below",
+          "node_id": "1085632_6078924"
+        }
+      ]
+    },
+    {
+      "category_name": "Feature",
+      "node_id": "14503",
+      "children": [
+        {
+          "category_name": "STEM in Feature",
+          "node_id": "14503_6502732"
+        },
+        {
+          "category_name": "Aisles of Wellness",
+          "node_id": "14503_7293411"
+        },
+        {
+          "category_name": "Fulfillment Options",
+          "node_id": "14503_1987240"
+        },
+        {
+          "category_name": "Mickey Mouse",
+          "node_id": "14503_1725637"
+        },
+        {
+          "category_name": "Work From Home",
+          "node_id": "14503_1743450"
+        },
+        {
+          "category_name": "The 90s Shop",
+          "node_id": "14503_3195517"
+        },
+        {
+          "category_name": "Unicorn Shop",
+          "node_id": "14503_6685911"
+        },
+        {
+          "category_name": "BG Pages",
+          "node_id": "14503_9136263"
+        },
+        {
+          "category_name": "The 80s Shop",
+          "node_id": "14503_4407719"
+        },
+        {
+          "category_name": "clearasil",
+          "node_id": "14503_1097672"
+        },
+        {
+          "category_name": "K-pop",
+          "node_id": "14503_3169224"
+        },
+        {
+          "category_name": "levis signature redirect",
+          "node_id": "14503_1030259"
+        },
+        {
+          "category_name": "Hanukkah",
+          "node_id": "14503_645759"
+        },
+        {
+          "category_name": "Local Ad",
+          "node_id": "14503_542313"
+        },
+        {
+          "category_name": "The New York Times Best Sellers",
+          "node_id": "14503_7164563"
+        },
+        {
+          "category_name": "Thrifty and Proud",
+          "node_id": "14503_4339953"
+        },
+        {
+          "category_name": "The Next Era of Gaming",
+          "node_id": "14503_2592242"
+        },
+        {
+          "category_name": "Beauty Enthusiast",
+          "node_id": "14503_5220207"
+        },
+        {
+          "category_name": "Travel Enthusiast",
+          "node_id": "14503_7072309"
+        },
+        {
+          "category_name": "Pixel Party Starters",
+          "node_id": "14503_3869197"
+        },
+        {
+          "category_name": "Pet Parents",
+          "node_id": "14503_2280971"
+        },
+        {
+          "category_name": "Homesteader",
+          "node_id": "14503_5137796"
+        },
+        {
+          "category_name": "Game Night",
+          "node_id": "14503_4737430"
+        },
+        {
+          "category_name": "Nexxus",
+          "node_id": "14503_1095524"
+        },
+        {
+          "category_name": "Great American Summer",
+          "node_id": "14503_9587314"
+        }
+      ]
+    },
+    {
+      "category_name": "Shop by Brand",
+      "node_id": "3734780",
+      "children": [
+        {
+          "category_name": "Sports & Outdoors in Shop by Brand",
+          "node_id": "3734780_5678070"
+        },
+        {
+          "category_name": "All Departments in Shop by Brand",
+          "node_id": "3734780_6107448"
+        },
+        {
+          "category_name": "Home in Shop by Brand",
+          "node_id": "3734780_8307801"
+        },
+        {
+          "category_name": "Toys by Brand in Shop by Brand",
+          "node_id": "3734780_9703589"
+        },
+        {
+          "category_name": "Baby in Shop by Brand",
+          "node_id": "3734780_8278971"
+        },
+        {
+          "category_name": "Food & Grocery",
+          "node_id": "3734780_7455738"
+        },
+        {
+          "category_name": "Electronics by Brand",
+          "node_id": "3734780_4131277"
+        },
+        {
+          "category_name": "Marvel",
+          "node_id": "3734780_5110962"
+        },
+        {
+          "category_name": "Health, Beauty & Personal Care",
+          "node_id": "3734780_3989171"
+        },
+        {
+          "category_name": "Arts, Crafts & Sewing by Brand",
+          "node_id": "3734780_9312923"
+        },
+        {
+          "category_name": "Netflix",
+          "node_id": "3734780_6920835"
+        },
+        {
+          "category_name": "Household Essentials",
+          "node_id": "3734780_6237133"
+        },
+        {
+          "category_name": "Party Supplies by Brand",
+          "node_id": "3734780_5264551"
+        },
+        {
+          "category_name": "Patio & Garden",
+          "node_id": "3734780_2766070"
+        },
+        {
+          "category_name": "GoPlus",
+          "node_id": "3734780_6908805"
+        },
+        {
+          "category_name": "Clothing, Footwear & Jewlery",
+          "node_id": "3734780_8552699"
+        },
+        {
+          "category_name": "Musical Instruments by Brand",
+          "node_id": "3734780_2464466"
+        },
+        {
+          "category_name": "Home Improvement",
+          "node_id": "3734780_4324967"
+        },
+        {
+          "category_name": "Pet Food & Supplies",
+          "node_id": "3734780_3743185"
+        },
+        {
+          "category_name": "LOL Surprise",
+          "node_id": "3734780_9746323"
+        },
+        {
+          "category_name": "Personal Care",
+          "node_id": "3734780_8325165"
+        },
+        {
+          "category_name": "Taylor Swift",
+          "node_id": "3734780_3463615"
+        },
+        {
+          "category_name": "Shop All Karma‘s World",
+          "node_id": "3734780_7091066"
+        },
+        {
+          "category_name": "Packed Party",
+          "node_id": "3734780_5562546"
+        },
+        {
+          "category_name": "Snoop Dogg",
+          "node_id": "3734780_2925343"
+        },
+        {
+          "category_name": "As Seen on TV",
+          "node_id": "3734780_3513393"
+        },
+        {
+          "category_name": "Universal",
+          "node_id": "3734780_2232799"
+        }
+      ]
+    },
+    {
+      "category_name": "Shop with Purpose",
+      "node_id": "6048744",
+      "children": [
+        {
+          "category_name": "Built for Better",
+          "node_id": "6048744_8747893"
+        },
+        {
+          "category_name": "Earth Day",
+          "node_id": "6048744_8385286"
+        }
+      ]
+    }
+  ]
+}

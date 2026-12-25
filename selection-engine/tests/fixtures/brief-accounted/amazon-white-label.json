@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "platform": "amazon",
+    "platformName": "Amazon US",
+    "preset": "selection-white-label",
+    "currency": "USD",
+    "day": "2026-12-08",
+    "site": "US",
+    "selfcheck": false
+  },
+  "candidates": [
+    {
+      "id": "B0TEST1",
+      "title": "Sink Sponge Holder for Kitchen Inside Sink, Stainless Steel",
+      "market": "Dish Drying Racks",
+      "price": 13.99,
+      "priceUsd": null,
+      "returnRate": 5.1,
+      "trial": { "ready": true },
+      "decision": {
+        "go": ["按主词算，毛利率比隐含 ACOS 高 2.5 个点，广告费付得起"],
+        "stop": [],
+        "check": ["认证：本矩阵没认出品类，需人工核"]
+      },
+      "econ": {
+        "status": "ok",
+        "error": null,
+        "marginPct": 39.84,
+        "impliedAcosPct": 37.3,
+        "breakEvenAcosPct": 37.34,
+        "gapPt": 2.5,
+        "adKey": "adSpace",
+        "adLabel": "广告有空间",
+        "adReason": "隐含 ACOS 37.3% < 盈亏平衡 ACOS 37.34%，每单还有 2.5pt 广告空间",
+        "adCostPerOrder": 4.94,
+        "grossProfit": 5.29,
+        "landedCost": 4.85,
+        "costBasis": "same-offer",
+        "missing": ["targetAcosPct"],
+        "caveats": [
+          "1688 报价是\"相似品挂牌/该 offer 自身报价\"，不等于与目标 ASIN 同款，需拿样比对后才可当确定成本。",
+          "头程单价与汇率来自 config 假设（海运普船，未核实，区间见 freight.rangeUsd），非平台实测。",
+          "关税按税号 3924.10.40 分层相加 15.9%；归类以报关行为准。",
+          "运费按本品实测重量 0.24kg 估算（1688 报价未给包装重量）"
+        ]
+      }
+    },
+    {
+      "id": "B0TEST2",
+      "title": "Adhesive Cork Board Tiles for Wall, 12 inch",
+      "market": "Dry Erase Boards",
+      "price": 18.99,
+      "priceUsd": null,
+      "returnRate": null,
+      "trial": { "ready": false, "reason": "毛利为负（-12.5%）" },
+      "decision": { "go": [], "stop": [], "check": [] },
+      "econ": {
+        "status": "ok",
+        "error": null,
+        "marginPct": -12.5,
+        "impliedAcosPct": 28.1,
+        "breakEvenAcosPct": -8.9,
+        "gapPt": -37,
+        "adKey": "unprofitable",
+        "adLabel": "打不正",
+        "adReason": "隐含 ACOS 28.1% ≥ 盈亏平衡 ACOS -8.9%，缺口 37pt",
+        "adCostPerOrder": 2.1,
+        "grossProfit": -1.6,
+        "landedCost": 12.4,
+        "costBasis": "same-offer",
+        "missing": ["targetAcosPct"],
+        "caveats": [
+          "头程单价与汇率来自 config 假设（海运普船，未核实，区间见 freight.rangeUsd），非平台实测。",
+          "退货率按行业基准共识带上沿 9%（办公文创 常态 4–9%；行业口径，不是平台实测）",
+          "运费按本品实测重量 0.8kg 估算（1688 报价未给包装重量）"
+        ]
+      }
+    },
+    {
+      "id": "B0TEST3",
+      "title": "Magnetic Screen Door with Heavy Duty Mesh Curtain",
+      "market": "Screen Doors",
+      "price": 15.99,
+      "priceUsd": null,
+      "returnRate": null,
+      "trial": { "ready": false, "reason": "没有接货源报价，算不出成本与毛利" },
+      "decision": null,
+      "econ": null
+    },
+    {
+      "id": "B0TEST4",
+      "title": "Refrigerator Door Seal Strip Foam Gasket",
+      "market": "Refrigerator Parts",
+      "price": 21.99,
+      "priceUsd": null,
+      "returnRate": null,
+      "trial": { "ready": false, "reason": "广告可投性判不了" },
+      "decision": { "go": [], "stop": [], "check": ["毛利或广告费缺数据，算不出广告可投性"] },
+      "econ": {
+        "status": "ok",
+        "error": null,
+        "marginPct": 22.0,
+        "impliedAcosPct": null,
+        "breakEvenAcosPct": 18.2,
+        "gapPt": null,
+        "adKey": "undetermined",
+        "adLabel": "不可判定",
+        "adReason": "缺广告费（CPC / 购买转化率 / 售价至少缺一项）",
+        "adCostPerOrder": null,
+        "grossProfit": 3.4,
+        "landedCost": 9.2,
+        "costBasis": "same-offer",
+        "missing": ["targetAcosPct", "cpc", "purchaseCvrPct"],
+        "caveats": [
+          "头程单价与汇率来自 config 假设（海运普船，未核实，区间见 freight.rangeUsd），非平台实测。"
+        ]
+      }
+    }
+  ],
+  "trialPlan": {
+    "main": [{ "id": "B0TEST1" }],
+    "trial": [],
+    "watch": [{ "id": "B0TEST2", "planReason": "余量 -37pt，不到试款线 10pt" }]
+  }
+}

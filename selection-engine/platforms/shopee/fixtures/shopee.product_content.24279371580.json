@@ -1,0 +1,23 @@
+{
+ "doc": {
+  "product_id": "Shopee product ID.",
+  "photo": "Array of product image URLs, the first one is main image.",
+  "coupon_str": "Shop coupon description text, empty string means no coupon.",
+  "shop_location": "Shop location, empty string means not obtained."
+ },
+ "data": {
+  "product_id": "24279371580",
+  "photo": [
+   "https://down-sg.img.susercontent.com/file/sg-11134207-81zwo-mn42uqlr4vlx7d_tn",
+   "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6c-lv2spmfccylm50_tn",
+   "https://down-sg.img.susercontent.com/file/sg-11134201-7rd5d-lv2spmxdmkdo5b_tn",
+   "https://down-sg.img.susercontent.com/file/sg-11134201-7rd3m-lv2spn2neued18_tn",
+   "https://down-sg.img.susercontent.com/file/sg-11134201-7rd6v-lv2spnbj1urj80_tn",
+   "https://down-sg.img.susercontent.com/file/sg-11134201-7rd59-lv2spnhcuqiy62_tn",
+   "https://down-sg.img.susercontent.com/file/sg-11134201-7rd42-lv2spnu4anv760_tn",
+   "https://down-sg.img.susercontent.com/file/sg-11134201-7rd57-lv2spnzy24pa1e_tn"
+  ],
+  "coupon_str": "50% off",
+  "shop_location": ""
+ }
+}

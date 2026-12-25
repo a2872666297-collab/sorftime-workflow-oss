@@ -1,0 +1,551 @@
+{
+  "doc": {
+    "is_sub_category": "Whether it is a leaf category (true=yes, false=no).",
+    "products": "Best Seller product list under the category.",
+    "products.product_id": "Temu product ID.",
+    "products.product_name": "Product title.",
+    "products.photo": "Product main image URL.",
+    "products.store_name": "Store name (may be the store display name or a numeric ShopId).",
+    "products.brand_name": "Brand name.",
+    "products.cumulative_sale_count": "Cumulative sales count of the product.",
+    "products.monthly_sale_count": "Monthly sales count of the product.",
+    "products.monthly_sale_amount": "Monthly sales amount of the product (in USD / the site's local currency, main currency unit; not cents).",
+    "products.monthly_sale_count_growth": "Month-over-month growth of the product's monthly sales count (%).",
+    "products.price": "Product selling price (in USD / the site's local currency, main currency unit; not cents).",
+    "products.managed_type": "Management type (Semi-managed / Fully-managed, etc.).",
+    "products.review_count": "Product review count.",
+    "products.star": "Product star rating.",
+    "products.sale_time": "Product listing date (yyyy-MM-dd).",
+    "products.department": "Department (top-level category) the product belongs to.",
+    "products.department.name": "Department name.",
+    "products.department.node_id": "Department node ID.",
+    "products.bsr_category": "BSR (Best Seller Rank) category array the product ranks in.",
+    "products.bsr_category.name": "BSR category name.",
+    "products.bsr_category.node_id": "BSR category node ID."
+  },
+  "data": {
+    "is_sub_category": true,
+    "products": [
+      {
+        "product_id": "601099599342920",
+        "product_name": "2 件互动猫逗猫玩具 - 带球的几何聚酯扭曲蠕虫，小猫未充电宠物玩具棒 - 彩色仿真毛毛虫套装（不含电池）",
+        "photo": "https://img.kwcdn.com/product/fancy/fbf1448a-5ccb-4ad7-a73b-46be63f26004.jpg",
+        "store_name": "Dingzhen WJ",
+        "brand_name": "PETGRAVITY",
+        "cumulative_sale_count": 133000,
+        "monthly_sale_count": 17403,
+        "monthly_sale_amount": 59170.2,
+        "monthly_sale_count_growth": 0,
+        "price": 3.4,
+        "managed_type": "全托管",
+        "review_count": 3709,
+        "star": 4.7,
+        "sale_time": "2024-11-14",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "606908522037124",
+        "product_name": "1件棕色小熊猫咪弹跳发声球，超耐磨材质），猫咪磨抓球，宠物玩具，放猫咪狗狗天性，可发声宠物解闷磨牙陪伴玩具趣味外观展示，宠物慢速回弹解闷玩具，自嗨解闷神器磨牙逗猫棒猫咪，专用磨爪，猫抓球用品，完美的宠物礼物，不带电。",
+        "photo": "https://img.kwcdn.com/product/fancy/2e4e299d-fa8f-4d30-9247-0b7f57dd3652.jpg",
+        "store_name": "634418227697442",
+        "brand_name": "",
+        "cumulative_sale_count": 35000,
+        "monthly_sale_count": 17262,
+        "monthly_sale_amount": 47470.5,
+        "monthly_sale_count_growth": 0,
+        "price": 2.75,
+        "managed_type": "全托管",
+        "review_count": 255,
+        "star": 4.7,
+        "sale_time": "2026-09-28",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "607423347659824",
+        "product_name": "Upgraded Glow-In-Dark Talking Ball Dog Toy, Easy-To-Clean High Elasticity Chew-Resistant TPR Soft Rubber, Dental Grinding Interactive Entertainment Pet Ball, Random Color, Without Battery",
+        "photo": "https://img.kwcdn.com/product/fancy/f3372a54-edc1-4058-87a6-3c26bfed6da6.jpg",
+        "store_name": "Rainbow Feather Yarn",
+        "brand_name": "",
+        "cumulative_sale_count": 26200,
+        "monthly_sale_count": 17000,
+        "monthly_sale_amount": 68000,
+        "monthly_sale_count_growth": 0,
+        "price": 4,
+        "managed_type": "全托管",
+        "review_count": 281,
+        "star": 4.5,
+        "sale_time": "2026-11-04",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "606781552038333",
+        "product_name": "盘绕式弹簧猫隧道互动玩具，毛绒自嗨逗猫棒搭配羽毛毛球挂饰，可折叠玩耍管道，适配大中小型家猫",
+        "photo": "https://img.kwcdn.com/product/fancy/055bb9cb-22f6-42fd-bf8f-7dc67fb0144d.jpg",
+        "store_name": "634418231031542",
+        "brand_name": "MIAOQUANJI",
+        "cumulative_sale_count": 31000,
+        "monthly_sale_count": 15603,
+        "monthly_sale_amount": 66000.69,
+        "monthly_sale_count_growth": 0,
+        "price": 4.23,
+        "managed_type": "全托管",
+        "review_count": 803,
+        "star": 4.8,
+        "sale_time": "2026-09-10",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "601099635919375",
+        "product_name": "Intelligent Teasing Dog Ball, Interactive Dog Toys, Random Rolling & Jumping, Dazzling Colorful Lights, Long Life 4h, Comes with Charging Cable & Manual! Multi-scene Rolling & Jumping, Suitable for: Wooden Floors, Tile Floors, Lawns, Carpets",
+        "photo": "https://img.kwcdn.com/product/fancy/18e8f60f-b9fb-49fc-aacd-8d5fe4a7ded9.jpg",
+        "store_name": "KIZZ",
+        "brand_name": "PETZYNERGY",
+        "cumulative_sale_count": 215000,
+        "monthly_sale_count": 15000,
+        "monthly_sale_amount": 110700,
+        "monthly_sale_count_growth": 0,
+        "price": 7.38,
+        "managed_type": "全托管",
+        "review_count": 9740,
+        "star": 4.5,
+        "sale_time": "2025-08-15",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "606567709704046",
+        "product_name": "1pc 8-Color Durable Goose-Shaped Squeaky Dog Toy, Soft and Chew-Resistant Fabric, Duck-Quack Pet Toy, Plaid Pattern, Interactive Fun and Oral Health, Suitable for All Dog Breeds, Pet Holiday/Birthday Gift, Dog Toy, Plush Dog Toy, Pet Supplies",
+        "photo": "https://img.kwcdn.com/product/open/e44a79e42a82476c8ce83f03324ed47f-goods.jpeg",
+        "store_name": "634418224819713",
+        "brand_name": "HMVF",
+        "cumulative_sale_count": 28000,
+        "monthly_sale_count": 13051,
+        "monthly_sale_amount": 43198.81,
+        "monthly_sale_count_growth": 0,
+        "price": 3.31,
+        "managed_type": "全托管",
+        "review_count": 98,
+        "star": 4.7,
+        "sale_time": "2026-05-24",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "601099658195815",
+        "product_name": "耐咬胡萝卜形狗玩具带绳结 - 中型犬互动磨牙玩具",
+        "photo": "https://img.kwcdn.com/product/open/2024-09-03/1725360078083-3ae2a59b7d3146619a9908d10331b7d6-goods.jpeg",
+        "store_name": "taoyouping",
+        "brand_name": "CUBIDUPI",
+        "cumulative_sale_count": 184000,
+        "monthly_sale_count": 12387,
+        "monthly_sale_amount": 20934.03,
+        "monthly_sale_count_growth": 0,
+        "price": 1.69,
+        "managed_type": "全托管",
+        "review_count": 1656,
+        "star": 4.8,
+        "sale_time": "2024-12-12",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "601104895732579",
+        "product_name": "耐用的狗咀嚼玩具，适用于小型、中型犬清洁牙齿和训练咀嚼玩具，磨牙咀嚼玩具狗用品，与宠物互动的玩具，陪伴狗狗缓解狗狗无聊自嗨的玩具，花瓣颜色随机",
+        "photo": "https://img.kwcdn.com/product/fancy/1cd6bcd7-2db7-46d4-b56f-2519c09bba3f.jpg",
+        "store_name": "Happy TJJ",
+        "brand_name": "",
+        "cumulative_sale_count": 81000,
+        "monthly_sale_count": 11076,
+        "monthly_sale_amount": 65569.92,
+        "monthly_sale_count_growth": 0,
+        "price": 5.92,
+        "managed_type": "全托管",
+        "review_count": 3265,
+        "star": 4.6,
+        "sale_time": "2026-04-21",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "607340938032023",
+        "product_name": "猫玩具弹。互动解闷自主游戏猫咪逗猫棒，耐咬猫咪娱乐小玩意，宠物用品互动自娱自乐。颜色随机",
+        "photo": "https://img.kwcdn.com/product/fancy/497d2b16-31ba-4126-9220-6eff3d43a4b0.jpg",
+        "store_name": "wu li jian",
+        "brand_name": "",
+        "cumulative_sale_count": 14000,
+        "monthly_sale_count": 10900,
+        "monthly_sale_amount": 18857,
+        "monthly_sale_count_growth": 0,
+        "price": 1.73,
+        "managed_type": "全托管",
+        "review_count": 38,
+        "star": 4.5,
+        "sale_time": "2026-11-04",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "606205925790468",
+        "product_name": "2个装猫玩具 2.36英寸弹性毛绒铃铛球猫互动球 随机颜色，不含电池",
+        "photo": "https://img.kwcdn.com/product/fancy/698de5e7-78f7-44c2-9293-a5e32048b22c.jpg",
+        "store_name": "634418218417489",
+        "brand_name": "",
+        "cumulative_sale_count": 55000,
+        "monthly_sale_count": 10500,
+        "monthly_sale_amount": 16380,
+        "monthly_sale_count_growth": 0,
+        "price": 1.56,
+        "managed_type": "全托管",
+        "review_count": 129,
+        "star": 4.8,
+        "sale_time": "2026-06-26",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "607215041786225",
+        "product_name": "2-Pack Cat Ball Toys - Elastic Bell Balls, Self-Play Teething Toys for Indoor Cats, Kittens, Senior Cats | Random Color, No Battery Required, Interactive Fun for Play, Exercise, Dental Care, Boredom Relief, Mental Stimulation, Hunting Instinct",
+        "photo": "https://img.kwcdn.com/product/fancy/eaf2bf59-34b7-4aed-bfb8-b7061a2fd05d.jpg",
+        "store_name": "Zorvita Shop",
+        "brand_name": "",
+        "cumulative_sale_count": 20000,
+        "monthly_sale_count": 9550,
+        "monthly_sale_amount": 12797,
+        "monthly_sale_count_growth": 0,
+        "price": 1.34,
+        "managed_type": "全托管",
+        "review_count": 66,
+        "star": 4.8,
+        "sale_time": "2026-10-13",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "606694646084196",
+        "product_name": "多功能毛毡猫咪寻宝益智玩具盒，无工具免组装猫迷宫掏球游乐盘，可拆卸顶盖快速清洗不藏猫毛！耐磨防抓加厚毛毡材质，耐猫咪抓咬不易掉屑，圆润光滑无毛刺爪印镂空造型更安全（随机颜色小球）",
+        "photo": "https://img.kwcdn.com/product/fancy/2f77bfd1-c2b0-48c0-ae5a-d500eb511bbe.jpg",
+        "store_name": "634418230791187",
+        "brand_name": "MIAOQUANJI",
+        "cumulative_sale_count": 24170,
+        "monthly_sale_count": 9470,
+        "monthly_sale_amount": 53884.3,
+        "monthly_sale_count_growth": 0,
+        "price": 5.69,
+        "managed_type": "全托管",
+        "review_count": 434,
+        "star": 4.7,
+        "sale_time": "2026-08-25",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "607143805712267",
+        "product_name": "[Without Battery] Cat Toy Elastic Wand Additions, Mesh Tube Pom-Pom with Bell. Interactive Boredom-Relief Self-Play Cat Teaser, Bite-Resistant Cat Entertainment Gadget, Pet Supplies for Interactive Self-Amusement. Random Colors, Without Battery",
+        "photo": "https://img.kwcdn.com/product/fancy/dfb123c4-d8a9-4c83-aa43-87c5f95bbc67.jpg",
+        "store_name": "2467640151584",
+        "brand_name": "",
+        "cumulative_sale_count": 15500,
+        "monthly_sale_count": 8840,
+        "monthly_sale_amount": 12022.4,
+        "monthly_sale_count_growth": 0,
+        "price": 1.36,
+        "managed_type": "全托管",
+        "review_count": 152,
+        "star": 4.6,
+        "sale_time": "2026-10-17",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "601099588360176",
+        "product_name": "Squeaky Plush Monkey Dog Toy - A Durable Chew Toy Suitable for Dogs of All Sizes, Ideal for Indoor Interactive Play, Fetch Games, and Teething Relief",
+        "photo": "https://img.kwcdn.com/product/fancy/52f707fe-0333-4e77-ac49-17b366d070f4.jpg",
+        "store_name": "PEETEEPOE",
+        "brand_name": "MIAOQUANJI",
+        "cumulative_sale_count": 121000,
+        "monthly_sale_count": 8674,
+        "monthly_sale_amount": 19429.76,
+        "monthly_sale_count_growth": 0,
+        "price": 2.24,
+        "managed_type": "全托管",
+        "review_count": 9924,
+        "star": 4.8,
+        "sale_time": "2024-11-14",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "601099535972690",
+        "product_name": "Plush Donkey Shaped Pet Dog Toy, Bite-Resistant and Grinding Teeth, Plush Toy with BB Sound",
+        "photo": "https://img.kwcdn.com/product/fancy/3dce19d0-7b52-42ea-8e3d-e8a83264e786.jpg",
+        "store_name": "4547908437538",
+        "brand_name": "DAORKOW",
+        "cumulative_sale_count": 146000,
+        "monthly_sale_count": 8406,
+        "monthly_sale_amount": 25470.18,
+        "monthly_sale_count_growth": 0,
+        "price": 3.03,
+        "managed_type": "全托管",
+        "review_count": 5231,
+        "star": 4.7,
+        "sale_time": "2024-11-14",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "606583346020603",
+        "product_name": "2027 New Interactive Plush Dog Toys, Soft Fabric Crinkle Puppy Chew Toys for Teething, Cute Dog Toy for Small And Medium Breeds, Ideal for Daily Companionship, Interactive Play, Training Reward Gift, Fun Squeaking Plush Puppy Toy for Dogs",
+        "photo": "https://img.kwcdn.com/product/fancy/f4229c3f-4361-41bb-b624-ee40d169cb8b.jpg",
+        "store_name": "ICELENG",
+        "brand_name": "ICELENG",
+        "cumulative_sale_count": 43000,
+        "monthly_sale_count": 7168,
+        "monthly_sale_amount": 51394.56,
+        "monthly_sale_count_growth": 0,
+        "price": 7.17,
+        "managed_type": "全托管",
+        "review_count": 1416,
+        "star": 4.8,
+        "sale_time": "2026-05-30",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "606041978855413",
+        "product_name": "新款可拆卸宠物慢食漏食玩具 | 零食滚筒 消耗精力解闷神器 中小型猫狗通用 室内户外双场景适用",
+        "photo": "https://img.kwcdn.com/product/fancy/3b441d54-c2a6-4a64-b003-a8ba5befd5f8.jpg",
+        "store_name": "Yulla",
+        "brand_name": "",
+        "cumulative_sale_count": 57000,
+        "monthly_sale_count": 7124,
+        "monthly_sale_amount": 24292.84,
+        "monthly_sale_count_growth": 0,
+        "price": 3.41,
+        "managed_type": "全托管",
+        "review_count": 452,
+        "star": 4.4,
+        "sale_time": "2026-01-08",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "606793363228883",
+        "product_name": "3个装 动感虾猫玩具，适合小猫和猫咪，互动式狩猎捕食，带扭动虾，尼龙可咬玩具，用于挥手训练，宠物草本植物增强，用于玩耍和心理刺激，不含电池",
+        "photo": "https://img.kwcdn.com/product/fancy/500b36e9-430c-4a59-b847-297a3f7ffb75.jpg",
+        "store_name": "634418213752555",
+        "brand_name": "",
+        "cumulative_sale_count": 15160,
+        "monthly_sale_count": 7010,
+        "monthly_sale_amount": 15982.8,
+        "monthly_sale_count_growth": 0,
+        "price": 2.28,
+        "managed_type": "全托管",
+        "review_count": 81,
+        "star": 4.7,
+        "sale_time": "2026-09-30",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "601102476143103",
+        "product_name": "互动猫逗棒带长双杆和强力吸盘底座 - 无需手持的猫玩具，附人造羽毛（红/绿色），无毒聚酯材质，适合狩猎锻炼、小猫及成年猫咪 - 室内外可用，无需电池 - 宠物安全",
+        "photo": "https://img.kwcdn.com/product/fancy/851b3071-36df-4d30-b0cb-6616635484ab.jpg",
+        "store_name": "Duo Duo Pet",
+        "brand_name": "CUBIDUPI",
+        "cumulative_sale_count": 140000,
+        "monthly_sale_count": 7007,
+        "monthly_sale_amount": 29219.19,
+        "monthly_sale_count_growth": 0,
+        "price": 4.17,
+        "managed_type": "全托管",
+        "review_count": 2915,
+        "star": 4.6,
+        "sale_time": "2025-09-29",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      },
+      {
+        "product_id": "605673584712687",
+        "product_name": "Interactive Plush Toy for Cats and Dogs to Relieve Boredom and Provide Comfort, Made of Double-Layer Composite Material That Is Tear-Resistant and Washable, a Squeaky Chew Companion Toy Suitable for All Pet Breeds",
+        "photo": "https://img.kwcdn.com/product/fancy/28efa344-7519-487b-b635-e8b83513b554.jpg",
+        "store_name": "SHYHS Pet Toys",
+        "brand_name": "",
+        "cumulative_sale_count": 45000,
+        "monthly_sale_count": 6605,
+        "monthly_sale_amount": 42404.1,
+        "monthly_sale_count_growth": 0,
+        "price": 6.42,
+        "managed_type": "全托管",
+        "review_count": 1302,
+        "star": 4.8,
+        "sale_time": "2026-06-02",
+        "department": {
+          "name": "Pet Supplies",
+          "node_id": "320"
+        },
+        "bsr_category": [
+          {
+            "name": "Pet Toys",
+            "node_id": "1252"
+          }
+        ]
+      }
+    ]
+  }
+}

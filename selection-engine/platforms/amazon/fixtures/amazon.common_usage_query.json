@@ -1,0 +1,8 @@
+{
+  "doc": {
+    "credit_left": "Integer — Current remaining credit quota. Example:18500"
+  },
+  "data": {
+    "credit_left": 27753
+  }
+}

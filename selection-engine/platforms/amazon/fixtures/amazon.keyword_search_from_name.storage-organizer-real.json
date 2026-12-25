@@ -1,0 +1,1334 @@
+{
+ "doc": {
+  "keyword": "Search keyword.",
+  "keyword_cn_name": "Chinese name of keyword.",
+  "images": "Top 10 product images from search result, only for quick keyword identification.",
+  "images_from_asin": "ASIN corresponding to the product image in images field, order is consistent with images.",
+  "update": "Latest ABA ranking update date of keyword, format yyyyMMdd. Weekly words return last week data; monthly words return empty.",
+  "rank": "Weekly search rank.",
+  "department": "Associated subcategory node id array, from related categories displayed on Amazon front search.",
+  "search_volume": "Search volume in recent 30 days.",
+  "click_of_90d": "Click volume in recent 90 days, US site only; returns -1 if unpublished.",
+  "sales_volume_of_90d": "Sales volume in recent 90 days. US site only; non-US sites return 0 (zero sales and no data are indistinguishable).",
+  "word_count": "Word count of the keyword.",
+  "search_conversion_rate_d90": "90-day search conversion rate, e.g. 18.44 means 18.44%; US site only, returns -1 if unpublished.",
+  "click_conversion_rate_d90": "90-day click conversion rate, e.g. 18.44 means 18.44%; US site only, returns -1 if unpublished.",
+  "conversion_rate": "360-day search conversion rate, e.g. 18.44 means 18.44%. US site only; non-US sites return 0.0 or -1.",
+  "product_count": "Competitor quantity, the competitor count prompted on Amazon keyword search page.",
+  "rank_change_of_weekly": "Week-on-week rank change of keyword, negative value means rank dropped.",
+  "cpc": "Precision CPC bid, unit: CNY.",
+  "cpc_range": "Precision CPC bid range, format <min>,<max>, unit: CNY.",
+  "search_volume_growth_rate_trend": "Compound growth rate of search volume for recent 3 months, 6 months, 12 months in sequence, unit %.",
+  "share_click_rate": "Click share of top 3 products after buyers search this keyword, e.g. 20.00 means 20.00%.",
+  "share_conversion_rate": "Conversion share of top 3 products after buyers search this keyword, e.g. 20.00 means 20.00%.",
+  "top3_asin": "Top 3 ASINs with most clicks, each item format: ASIN,click share,conversion share.",
+  "top3_brand": "Top 3 brands with highest clicks. Valid after 2024-04-28 for weekly words, valid after Apr 2024 for monthly words.",
+  "top3_category": "Top 3 categories with highest clicks. Valid after 2024-04-28 for weekly words, valid after Apr 2024 for monthly words.",
+  "season": "Peak sales months, separated by comma. Example: \"Jan, Feb, Mar, Apr\".",
+  "keyword_category": "Keyword classification, used to identify the intent expressed in search terms; multiple classifications separated by English commas; returns an empty string when no classification is present. The values and concatenation order are the same as the input parameters in this section.",
+  "theoretical_acos_90d": "Theoretical ACOS (percentage) over the last 90 days, derived from the recommended CPC bid, the 90-day click conversion rate and the average price of the top 3 pages of search results. This is a theoretical value and may vary across products. Only available on the US site; other sites return -1."
+ },
+ "data": [
+  {
+   "keyword": "crunchy books for babies",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/81rqt+LrOYL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/715xyZapcXL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81EH9BxGDpL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/91comVK5KlL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/812VGhgoP9L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81x--qiBcZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81rI6iG-kZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81PLBXgfU+L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/714thl31t3L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71EjQ6PQGqL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0B14TWGQY",
+    "B07TXYC6WD",
+    "B00CDJH4XC",
+    "B07NDD2YBQ",
+    "B092J6Q6B5",
+    "B0CT7DJNDP",
+    "B09SPF3R7W",
+    "B0838177ZX",
+    "B0CFVF8P2Q",
+    "B0GLNB953B"
+   ],
+   "update": "20261125",
+   "rank": 1995334,
+   "department": null,
+   "search_volume": 8,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 4,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 582,
+   "rank_change_of_weekly": 4666,
+   "cpc": 0.72,
+   "cpc_range": [
+    0.51,
+    0.87
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 41.47,
+   "share_conversion_rate": 28.58,
+   "top3_asin": [
+    "B07TXYC6WD,19.51%,14.29%",
+    "B0B14TWGQY,12.20%,14.29%",
+    "B07NDD2YBQ,9.76%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "christmas gifts 6 month old girl",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/61c6EVMqg2L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71ikfPr1a+L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/711Zf2UzIQL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71Hvxqkas1L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81rI6iG-kZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71YHwgB21FL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71ZzKSXSrJL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71+9jft4QNL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71VrMv6w6GL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/619jljGjWOL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0CCS95CHF",
+    "B0CJLWD1VM",
+    "B0CFX5H5MJ",
+    "B0D7PZ9P3M",
+    "B09SPF3R7W",
+    "B0C4F2H9TL",
+    "B0148NCN9A",
+    "B0D7949M3H",
+    "B0CJRKHYRJ",
+    "B0CRKG7F4Y"
+   ],
+   "update": "20261125",
+   "rank": 1993061,
+   "department": null,
+   "search_volume": 9,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 6,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 3758,
+   "rank_change_of_weekly": 6939,
+   "cpc": 0,
+   "cpc_range": [
+    0,
+    0
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 19.52,
+   "share_conversion_rate": 0,
+   "top3_asin": [
+    "B09P9HNXTM,7.32%,0.00%",
+    "B0C4F2H9TL,7.32%,0.00%",
+    "1368007252,4.88%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词,受众词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "babydoll toy",
+   "keyword_cn_name": "娃娃玩具",
+   "images": [
+    "https://m.media-amazon.com/images/I/71DUd0hUvhL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/610pjMAPMIL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61TXxjZwD8L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81IQy32W+ZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71qldRFu0UL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81U1zrRoE1L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71t2r4YTZ1L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71qRYIGfqsL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61814YBEPmL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81SUGEcQWUL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0F4JX5XKV",
+    "B09QRYLDK3",
+    "B002APDYV0",
+    "B0CY4X37RD",
+    "B0D7KYTJ7N",
+    "B0FJS6F7PF",
+    "B00OMVPX0K",
+    "B0FNRGRZKQ",
+    "B07GQHCJNH",
+    "B00EWLNMGC"
+   ],
+   "update": "20261125",
+   "rank": 1987364,
+   "department": [
+    "3245219011",
+    "2491296011"
+   ],
+   "search_volume": 40,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 2,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 985,
+   "rank_change_of_weekly": -572861,
+   "cpc": 0.58,
+   "cpc_range": [
+    0.35,
+    0.82
+   ],
+   "search_volume_growth_rate_trend": [
+    0,
+    0,
+    0
+   ],
+   "share_click_rate": 21.96,
+   "share_conversion_rate": 0,
+   "top3_asin": [
+    "B07GQHCJNH,7.32%,0.00%",
+    "B09QRYLDK3,7.32%,0.00%",
+    "B0F5TWR4ZR,7.32%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby toys 0-6",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71NZeGu6kRL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61wDKHokleL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71eJNnl+TQL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71KMivyahiL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71IuzF75Y7L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/610yqieJfUS._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71kS9q-lPnL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71kvVCmfE6L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/719isX0si+L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71lUVLB6YFL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0CDWW374H",
+    "B0CD42KQ3K",
+    "B0B21ZM7LJ",
+    "B0FF59R5T3",
+    "B0F62MWKGD",
+    "B09GKKRZVB",
+    "B0CF1WF832",
+    "B0DCP1ZRS3",
+    "B0DZX456WR",
+    "B09TKCGM5V"
+   ],
+   "update": "20261125",
+   "rank": 1987338,
+   "department": [
+    "166861011",
+    "19431271011",
+    "196604011",
+    "196606011",
+    "196607011",
+    "196609011",
+    "196612011"
+   ],
+   "search_volume": 9,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 3,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 8227,
+   "rank_change_of_weekly": 12662,
+   "cpc": 0.79,
+   "cpc_range": [
+    0.61,
+    1.04
+   ],
+   "search_volume_growth_rate_trend": [
+    0,
+    0,
+    0
+   ],
+   "share_click_rate": 14.64,
+   "share_conversion_rate": 25,
+   "top3_asin": [
+    "B0B21ZM7LJ,4.88%,25.00%",
+    "B07DM86Z43,4.88%,0.00%",
+    "B07HJ89ZL8,4.88%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词,受众词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby toy accessories",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/81OI4yqTVZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81yl5Fr4mqL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61aCe9Ij4UL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71QKe1SfKHL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71GEqKnv-HL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71VRdtmtl7L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61+ATwY+RpL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71k-Upk77LL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71HPAtoh2GL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/91nPcxIka+L._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B07PQBSH8S",
+    "B0H1G64X9J",
+    "B000E9TDY6",
+    "B077NPCFSL",
+    "B0FDQ332YS",
+    "B08SKYD8LL",
+    "B0CKVYCQ2T",
+    "B0DJVXBZJ7",
+    "B0DXF37491",
+    "B07NJCLP9G"
+   ],
+   "update": "20261125",
+   "rank": 1987337,
+   "department": [
+    "166347011",
+    "23564882011",
+    "2491295011",
+    "2491296011",
+    "2491297011",
+    "3245219011"
+   ],
+   "search_volume": 9,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 3,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 40181,
+   "rank_change_of_weekly": 12663,
+   "cpc": 0.61,
+   "cpc_range": [
+    0.35,
+    0.73
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 31.71,
+   "share_conversion_rate": 100,
+   "top3_asin": [
+    "B08SKYD8LL,14.63%,0.00%",
+    "B0H1G64X9J,9.76%,100.00%",
+    "B07PQBSH8S,7.32%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby shower toys",
+   "keyword_cn_name": "婴儿洗澡玩具",
+   "images": [
+    "https://m.media-amazon.com/images/I/61N00JsFzAL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/712j7Gr2UUL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71-2haRKEKL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71ZfjBFdr-L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71TlnfURezL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61sAOlJ-9fL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/613Lg7wO-8L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71z9-lNc8iL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61X0dmuJdxL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/814Gm5OTKPS._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B00I3K25R0",
+    "B0BN7TD9T9",
+    "B0CCMGP843",
+    "B08BXHC57D",
+    "B08546XP9T",
+    "B097B3K46R",
+    "B0FCXL43ZL",
+    "B0CYXGQ6N1",
+    "B08DFNC4JW",
+    "B07W6LVCJH"
+   ],
+   "update": "20261125",
+   "rank": 1987312,
+   "department": [
+    "330390011"
+   ],
+   "search_volume": 72,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 3,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 88345,
+   "rank_change_of_weekly": -761522,
+   "cpc": 1.08,
+   "cpc_range": [
+    0.81,
+    1.35
+   ],
+   "search_volume_growth_rate_trend": [
+    0,
+    0,
+    0
+   ],
+   "share_click_rate": 24.4,
+   "share_conversion_rate": 9.09,
+   "top3_asin": [
+    "B00I3K25R0,9.76%,0.00%",
+    "B0D6YSZ8WM,7.32%,9.09%",
+    "B08BXHC57D,7.32%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "11月, 2月",
+   "keyword_category": "场景词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby doll bottles and food",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71HPAtoh2GL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/813G4GuYb4L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71jw1tP1FiL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61+ATwY+RpL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81OI4yqTVZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/91nPcxIka+L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71fi8c1IiNL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/51vm+anmqtL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61lmQUPHi4L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71d5k5VS0xL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0DXF37491",
+    "B007DN5M6Y",
+    "B0037UP9GU",
+    "B0CKVYCQ2T",
+    "B07PQBSH8S",
+    "B07NJCLP9G",
+    "B0FHQ4867N",
+    "B011SFECRW",
+    "B0BZVPJ5K7",
+    "B0FB8XXGQR"
+   ],
+   "update": "20261125",
+   "rank": 1987210,
+   "department": null,
+   "search_volume": 9,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 5,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 606,
+   "rank_change_of_weekly": 12790,
+   "cpc": 0,
+   "cpc_range": [
+    0,
+    0
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 26.84,
+   "share_conversion_rate": 44.44,
+   "top3_asin": [
+    "B0037UP9GU,9.76%,11.11%",
+    "B007DN5M6Y,9.76%,11.11%",
+    "B0DXF37491,7.32%,22.22%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby cries doll",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/818l3vM6a6L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81zgyVMnnaL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71fYgeadbJL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81VaG+epoOL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81ZIifpPpbL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81EtwJgegiL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71hpB3aonwL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81-OGbHJfuL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71FvC5HgSQL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81o6k+lVgnL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B004YIW3OA",
+    "B0F1XFH7R8",
+    "B0FH25J9J7",
+    "B0CR769N8Z",
+    "B0DNG721SB",
+    "B0CPHX17V8",
+    "B0CQNV5J9K",
+    "B0DFM7CXL1",
+    "B0DSKWDY9L",
+    "B004YAB9CA"
+   ],
+   "update": "20261125",
+   "rank": 1987204,
+   "department": null,
+   "search_volume": 9,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 3,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 746,
+   "rank_change_of_weekly": 12796,
+   "cpc": 0,
+   "cpc_range": [
+    0,
+    0
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 53.66,
+   "share_conversion_rate": 40,
+   "top3_asin": [
+    "B004YIW3OA,26.83%,20.00%",
+    "B0F1XFH7R8,17.07%,20.00%",
+    "B0F5TWR4ZR,9.76%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby box toy",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/813FAvde9tL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/717vRaKdzCL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81FqlaJMUpL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71cJhtmLz3L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71ikfPr1a+L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71x1HW7IeUL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71tPNeamIfL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71RnCW-4pqL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/912RuWzi8eL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61K+Kw7-LTL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B071LQQHPZ",
+    "B0C2PGJ543",
+    "B0CDWW9Y6L",
+    "B0DB454GQM",
+    "B0CJLWD1VM",
+    "B0F2F6YPCV",
+    "B0CZDRP748",
+    "B0CQX5X21Y",
+    "B00OC5FU8Q",
+    "B01NCUSC7V"
+   ],
+   "update": "20261125",
+   "rank": 1987176,
+   "department": [
+    "166861011",
+    "19431271011",
+    "196612011",
+    "21490696011"
+   ],
+   "search_volume": 9,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 3,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 24915,
+   "rank_change_of_weekly": 12824,
+   "cpc": 0.95,
+   "cpc_range": [
+    0.72,
+    1.24
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 63.42,
+   "share_conversion_rate": 75,
+   "top3_asin": [
+    "B071LQQHPZ,34.15%,75.00%",
+    "B00OC5FU8Q,19.51%,0.00%",
+    "B0C2PGJ543,9.76%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "4 month old stocking stuffers",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71eJNnl+TQL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71VbWD173wL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71gcnBUg2-L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61cDTudWRIL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61VSvQNXCJL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/719VS2FT3iL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/611MkHabnxL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/814XD-HddlL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/41goNgQg56L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71HUtLlc19L._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0B21ZM7LJ",
+    "B008J1QP7Y",
+    "B08GJJ4JWG",
+    "B09BVXG63Z",
+    "B0GGRP6B9D",
+    "B094DSB19L",
+    "B01LYHTATF",
+    "1368007252",
+    "B0DLJ5637X",
+    "B0GD77Q573"
+   ],
+   "update": "20261125",
+   "rank": 1984462,
+   "department": [
+    "166861011",
+    "196612011"
+   ],
+   "search_volume": 9,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 5,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 817,
+   "rank_change_of_weekly": 15538,
+   "cpc": 0.77,
+   "cpc_range": [
+    0.58,
+    0.96
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 19.52,
+   "share_conversion_rate": 0,
+   "top3_asin": [
+    "B008J1QP7Y,9.76%,0.00%",
+    "B0BYNDL3SW,4.88%,0.00%",
+    "B0CMQPT4JL,4.88%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词,受众词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "tummy time gym",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/81uQmTEJRAL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/813fGhiHKNL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81myxdpB+wL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71yUonk3MDL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71vISPo4jGL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71Zv+QEsVkL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81O8Qd9bkSL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81luMU87x2L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71T7IDI3ilL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71TqS7cA5BL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B07MPCCDM7",
+    "B0GTVSQP7W",
+    "B09VB142KQ",
+    "B0D544GF95",
+    "B0F2YRB2Y5",
+    "B0D9WSF1RR",
+    "B0DY8YCFYH",
+    "B0CBQRXNVW",
+    "B0CJRVV1GG",
+    "B0GCH4YWQN"
+   ],
+   "update": "20261125",
+   "rank": 1979049,
+   "department": [
+    "196609011"
+   ],
+   "search_volume": 55,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 3,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 4621,
+   "rank_change_of_weekly": -833901,
+   "cpc": 0.53,
+   "cpc_range": [
+    0.4,
+    0.66
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 30.95,
+   "share_conversion_rate": 33.33,
+   "top3_asin": [
+    "B07MPCCDM7,19.05%,33.33%",
+    "B09VB142KQ,7.14%,0.00%",
+    "B075R8BXXC,4.76%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "toddler girl baby doll set",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71fYgeadbJL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81BN2Px2NZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71Sl2OWXVML._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71rNvepsJHL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71dKO6-SYoL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71s8mv3ZigL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71GEqKnv-HL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81rNmqsxPvL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71QKe1SfKHL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71h5MdAt42L._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0FH25J9J7",
+    "B0D93YXZFH",
+    "B0GVN4432N",
+    "B0FJDGBD2H",
+    "B0CRKTH7BB",
+    "B0F6WB4369",
+    "B0FDQ332YS",
+    "B0CG1CL78R",
+    "B077NPCFSL",
+    "B0FJDSGC41"
+   ],
+   "update": "20261125",
+   "rank": 1978201,
+   "department": null,
+   "search_volume": 9,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 5,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 6810,
+   "rank_change_of_weekly": 21799,
+   "cpc": 0.61,
+   "cpc_range": [
+    0.46,
+    0.76
+   ],
+   "search_volume_growth_rate_trend": [
+    0,
+    0,
+    0
+   ],
+   "share_click_rate": 23.8,
+   "share_conversion_rate": 50,
+   "top3_asin": [
+    "B0FDQ332YS,11.90%,0.00%",
+    "B0GVN4432N,7.14%,50.00%",
+    "B07PQBSH8S,4.76%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词,受众词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "rattle teether",
+   "keyword_cn_name": "婴儿摇铃牙胶",
+   "images": [
+    "https://m.media-amazon.com/images/I/719VS2FT3iL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61wDKHokleL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71McxDyTz-L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71cp9maOURL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/51uu9n186eL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/51JifZMCorL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61yfsjEHGFL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71PSxf5n7aL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71VbWD173wL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71yIV998oBL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B094DSB19L",
+    "B0CD42KQ3K",
+    "B088FGHDQ8",
+    "B0F6C98ZJ3",
+    "B0DMVQDMVC",
+    "B0F1CTCTB7",
+    "B0CTN1VFXC",
+    "B0FHKN2RXJ",
+    "B008J1QP7Y",
+    "B0B32R6CGB"
+   ],
+   "update": "20261125",
+   "rank": 1970904,
+   "department": [
+    "196612011",
+    "166861011"
+   ],
+   "search_volume": 81,
+   "click_of_90d": 543,
+   "sales_volume_of_90d": 53,
+   "word_count": 2,
+   "search_conversion_rate_d90": 2.87,
+   "click_conversion_rate_d90": 9.58,
+   "conversion_rate": 3.48,
+   "product_count": 4000,
+   "rank_change_of_weekly": -481860,
+   "cpc": 0.92,
+   "cpc_range": [
+    0.68,
+    1.03
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 26.18,
+   "share_conversion_rate": 0,
+   "top3_asin": [
+    "B0CD42KQ3K,9.52%,0.00%",
+    "B0F1CTCTB7,9.52%,0.00%",
+    "B088FGHDQ8,7.14%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": 87.3
+  },
+  {
+   "keyword": "pretend play baby doll accessories",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71VRdtmtl7L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71QKe1SfKHL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81OI4yqTVZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71ub-0+pUYL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61+ATwY+RpL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71fi8c1IiNL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61s5CHdH6uL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71MMvzQyEOL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61cA3MVA0BL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71HPAtoh2GL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B08SKYD8LL",
+    "B077NPCFSL",
+    "B07PQBSH8S",
+    "B07Q15PQYQ",
+    "B0CKVYCQ2T",
+    "B0FHQ4867N",
+    "B0FDWBTN43",
+    "B0859JZTQS",
+    "B08NXX3PHL",
+    "B0DXF37491"
+   ],
+   "update": "20261125",
+   "rank": 1970002,
+   "department": [
+    "23564880011",
+    "23564882011",
+    "2491295011",
+    "2491296011",
+    "2491297011",
+    "3245219011"
+   ],
+   "search_volume": 10,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 5,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 5006,
+   "rank_change_of_weekly": 29998,
+   "cpc": 0.49,
+   "cpc_range": [
+    0.32,
+    0.67
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 26.19,
+   "share_conversion_rate": 0,
+   "top3_asin": [
+    "B07JB9J966,14.29%,0.00%",
+    "B08SKYD8LL,7.14%,0.00%",
+    "B01EYKXD28,4.76%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "infant classroom must haves",
+   "keyword_cn_name": "婴幼儿教室必备品",
+   "images": [
+    "https://m.media-amazon.com/images/I/714WWDJEueL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81+79e7+3dL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71iVgNbG4uL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71V0lr7zMYL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81-b-0qroRL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71Te6jiGOAL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81txzveWX4L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61PjqzlEM+L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71gOicp2KBL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/717vRaKdzCL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B00005C5H4",
+    "B09YXNF6S5",
+    "B0D9H2DK3X",
+    "B0BY4QB5Y2",
+    "B0DHH7LGZT",
+    "B08JWCL49F",
+    "B09XHGG4B8",
+    "B0CLY66P3X",
+    "B0DTH8SWX3",
+    "B0C2PGJ543"
+   ],
+   "update": "20261125",
+   "rank": 1958441,
+   "department": [
+    "6650971011"
+   ],
+   "search_volume": 89,
+   "click_of_90d": 1109,
+   "sales_volume_of_90d": 30,
+   "word_count": 4,
+   "search_conversion_rate_d90": 0.29,
+   "click_conversion_rate_d90": 2.61,
+   "conversion_rate": 0.23,
+   "product_count": 1259,
+   "rank_change_of_weekly": -659249,
+   "cpc": 0,
+   "cpc_range": [
+    0,
+    0
+   ],
+   "search_volume_growth_rate_trend": [
+    0,
+    0,
+    0
+   ],
+   "share_click_rate": 19.04,
+   "share_conversion_rate": 0,
+   "top3_asin": [
+    "B09YXNF6S5,9.52%,0.00%",
+    "B07TKFGP1M,4.76%,0.00%",
+    "B0BYK11LTD,4.76%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词,受众词",
+   "theoretical_acos_90d": -196.38
+  },
+  {
+   "keyword": "christmas gifts for infants",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71+9jft4QNL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71eJNnl+TQL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81txzveWX4L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/711Zf2UzIQL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/814XD-HddlL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71lUVLB6YFL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81rI6iG-kZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61c6EVMqg2L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71NZeGu6kRL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71xjglXLK0L._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0D7949M3H",
+    "B0B21ZM7LJ",
+    "B09XHGG4B8",
+    "B0CFX5H5MJ",
+    "1368007252",
+    "B09TKCGM5V",
+    "B09SPF3R7W",
+    "B0CCS95CHF",
+    "B0CDWW374H",
+    "B0FF4W53QG"
+   ],
+   "update": "20261125",
+   "rank": 1947152,
+   "department": [
+    "166861011",
+    "196607011",
+    "196612011"
+   ],
+   "search_volume": 50,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 4,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 55326,
+   "rank_change_of_weekly": -582076,
+   "cpc": 1.34,
+   "cpc_range": [
+    1.19,
+    1.99
+   ],
+   "search_volume_growth_rate_trend": [
+    0,
+    0,
+    0
+   ],
+   "share_click_rate": 19.04,
+   "share_conversion_rate": 12.5,
+   "top3_asin": [
+    "B09TKCGM5V,7.14%,12.50%",
+    "B09XHGG4B8,7.14%,0.00%",
+    "1464223823,4.76%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词,受众词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "christmas gift for 3 month old girl",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71r0zQD2Q7L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71Eb0LJXM3L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71j31VrlBeL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71tiVyIFG4L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61c6EVMqg2L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71aoleg56NL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71+9jft4QNL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71eJNnl+TQL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71YHwgB21FL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71wRg8s2n6L._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B0DBLJTTV6",
+    "B09GM41D3W",
+    "B0FZR168FZ",
+    "B00MYWGTGQ",
+    "B0CCS95CHF",
+    "B0D9NHL9PM",
+    "B0D7949M3H",
+    "B0B21ZM7LJ",
+    "B0C4F2H9TL",
+    "B0H151K19V"
+   ],
+   "update": "20261125",
+   "rank": 1947140,
+   "department": [
+    "196607011",
+    "196612011"
+   ],
+   "search_volume": 11,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 7,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 2397,
+   "rank_change_of_weekly": 52860,
+   "cpc": 1.01,
+   "cpc_range": [
+    0.84,
+    1.32
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 19.04,
+   "share_conversion_rate": 33.33,
+   "top3_asin": [
+    "B0CW8LC7HT,7.14%,0.00%",
+    "B0DBLJTTV6,7.14%,0.00%",
+    "B0CCS95CHF,4.76%,33.33%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "场景词,受众词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby toy balls",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71QK66VasAL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71BFqKPjRBL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71A2Jd1GGQL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81I7htieidL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61vFOa-ZpWL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71QK66VasAL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81cb5qjqdZL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/61PQHP4G7TL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81jcI5+ialL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71qbRJ-4QGL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B07SRSJZSL",
+    "B00ZRD99C0",
+    "B0CZP3KG2C",
+    "B0GZMB1BN7",
+    "B0BYM8322S",
+    "B07SVYD7RV",
+    "B0B2TZLZ3P",
+    "B0B2P5GK1Y",
+    "B0C5W2ZXDR",
+    "B0B1L63SNQ"
+   ],
+   "update": "20261125",
+   "rank": 1941640,
+   "department": [
+    "166861011",
+    "19431271011",
+    "196612011",
+    "23549343011",
+    "2522032011",
+    "3395061"
+   ],
+   "search_volume": 11,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 3,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 12807,
+   "rank_change_of_weekly": 58360,
+   "cpc": 1.07,
+   "cpc_range": [
+    0.7,
+    1.29
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 26.18,
+   "share_conversion_rate": 9.09,
+   "top3_asin": [
+    "B07SVYD7RV,9.52%,0.00%",
+    "B0C5W2ZXDR,9.52%,0.00%",
+    "B07HJ89ZL8,7.14%,9.09%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby jumping activity center",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/613lGFZ93xL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71h-7o2kNoL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71G+RSUqBXL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/716TqRfiakL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71cEe9LPf1L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71BjQ9BJ8fL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/618q2yZ7WKL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81PBiFteMAL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/718Kee34XRL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/616mgz8LHrL._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B01EUNA0WK",
+    "B0HGGHT332",
+    "B07ZHWF2NW",
+    "B0FN4R61J6",
+    "B08D8RSLXW",
+    "B01J94K9OY",
+    "B0CV9DNPZ1",
+    "B0DV7KZZ8Y",
+    "B0BDTSXZP2",
+    "B08398QPDM"
+   ],
+   "update": "20261125",
+   "rank": 1941579,
+   "department": null,
+   "search_volume": 11,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 4,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 1248,
+   "rank_change_of_weekly": 58421,
+   "cpc": 1.31,
+   "cpc_range": [
+    0.71,
+    1.53
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 38.09,
+   "share_conversion_rate": 33.33,
+   "top3_asin": [
+    "B01EUNA0WK,19.05%,0.00%",
+    "B07ZHWF2NW,11.90%,33.33%",
+    "B08398QPDM,7.14%,0.00%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": -1
+  },
+  {
+   "keyword": "baby doll with clothes set",
+   "keyword_cn_name": "",
+   "images": [
+    "https://m.media-amazon.com/images/I/71vHEViWvNL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71qRYIGfqsL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71kpKchxfeL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81458MIYMEL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81o-jo6HDUL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/81bTwrFyAwL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71yEvr0BV0L._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/610pjMAPMIL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/614pcvZl1sL._AC_UL320_.jpg",
+    "https://m.media-amazon.com/images/I/71t2r4YTZ1L._AC_UL320_.jpg"
+   ],
+   "images_from_asin": [
+    "B075NGGP73",
+    "B0FNRGRZKQ",
+    "B0CTGRLB8Z",
+    "B0DBCC16D7",
+    "B0D4XX8PS5",
+    "B0BNW4DWPG",
+    "B0D7ZS7QLM",
+    "B09QRYLDK3",
+    "B0CYCQC55L",
+    "B00OMVPX0K"
+   ],
+   "update": "20261125",
+   "rank": 1941530,
+   "department": [
+    "23564880011",
+    "23564882011",
+    "2491296011",
+    "3245219011"
+   ],
+   "search_volume": 11,
+   "click_of_90d": -1,
+   "sales_volume_of_90d": 0,
+   "word_count": 5,
+   "search_conversion_rate_d90": -1,
+   "click_conversion_rate_d90": -1,
+   "conversion_rate": -1,
+   "product_count": 9431,
+   "rank_change_of_weekly": 58470,
+   "cpc": 0,
+   "cpc_range": [
+    0,
+    0
+   ],
+   "search_volume_growth_rate_trend": [
+    -9999,
+    -9999,
+    -9999
+   ],
+   "share_click_rate": 47.62,
+   "share_conversion_rate": 33.33,
+   "top3_asin": [
+    "B075NGGP73,21.43%,22.22%",
+    "B0CTGRLB8Z,14.29%,0.00%",
+    "B0D4XX8PS5,11.90%,11.11%"
+   ],
+   "top3_brand": null,
+   "top3_category": null,
+   "season": "均衡",
+   "keyword_category": "核心词",
+   "theoretical_acos_90d": -1
+  }
+ ]
+}

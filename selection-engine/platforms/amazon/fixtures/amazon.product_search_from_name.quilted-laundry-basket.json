@@ -1,0 +1,809 @@
+{
+ "doc": {
+  "asin": "Product ASIN.",
+  "parent_asin": "Parent ASIN.",
+  "main_image": "Main image URL. (Single URL string)",
+  "title": "Product title.",
+  "sub_title": "Product subtitle. The subtitle displayed below the product title on the Amazon product detail page; returns null when not collected.",
+  "brand": "Brand.",
+  "price": "Selling price at the historical time point (US). 0.0 if no value. (USD).Value -1: no data for that period.",
+  "monthly_sales_amount": "Monthly sales amount (US). (USD).Value -1: no data for that period.",
+  "monthly_sale_volume": "Monthly sales volume (units).Value -1: no data for that period.",
+  "star_rating": "Star rating (out of 5).",
+  "review_count": "Number of reviews.",
+  "delivery_type": "Fulfillment method. One of FBA (seller-shipped via Amazon FBA), AmzFBA (third-party seller, e.g. 1688, shipping via Amazon FBA), or FBM (seller-fulfilled).",
+  "potential_index": "Sorftime-defined potential index. -99 indicates not evaluated.",
+  "online_date": "Listing date (yyyy-MM-dd).",
+  "package_size": "Package size tier number. (String Array, elements are comma-separated numeric strings)",
+  "weight": "Weight (lb).",
+  "fba_fee": "FBA fee (US). (USD).Value -1: no data for that period.",
+  "top_category": "Top-level category and its rank. (Array: [category name, node_id])",
+  "subcategory": "Subcategory and its sales-volume rank. (2D array: [[category name, node_id, rank, date yyyyMMdd]])",
+  "seller_country": "Seller's country / region.",
+  "a_plus": "Whether the product has A+ content.",
+  "badges": "Amazon badges displayed on the product, e.g. [\"Best Seller\", \"Amazon's Choice\", \"New Release\", \"Deal\", \"Lowest price\"]. Empty array if the product has no badge.",
+  "coupon": "Coupon.Value -1: no data for that period."
+ },
+ "data": [
+  {
+   "asin": "B0D5CCYKLZ",
+   "parent_asin": "B0H7X6BRMW",
+   "main_image": "https://m.media-amazon.com/images/I/712w8VbXPML.jpg",
+   "title": "Lifewit 80L Large Laundry Baskets, Laundry Hampers Bags, 2 Pack, Beige",
+   "sub_title": "Freestanding, Waterproof, Collapsible Clothes Hamper with Reinforced Handles for Dorm, Laundry Room, Bedroom, Bathroom",
+   "brand": "Lifewit",
+   "price": 16.13,
+   "monthly_sales_amount": 551887.95,
+   "monthly_sale_volume": 34215,
+   "star_rating": 4.4,
+   "review_count": 39265,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2024-09-26",
+   "package_size": [
+    "30.81,25.20,3.40"
+   ],
+   "weight": 721,
+   "fba_fee": 6.06,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Hampers",
+     "695489011",
+     1,
+     "20261126"
+    ]
+   ],
+   "seller_country": "US",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0FCRJ7949",
+   "parent_asin": "B0FTZ4B4DB",
+   "main_image": "https://m.media-amazon.com/images/I/61bLPMh-mdL.jpg",
+   "title": "Lifewit Slim Laundry Basket with Lid and Removable Bag, 65L, Black",
+   "sub_title": "Collapsible Narrow Laundry Hamper, Skinny Washing Basket with Plastic Frame, Dirty Clothes Organiser for Laundry, RV, Dorm",
+   "brand": "Lifewit",
+   "price": 18.99,
+   "monthly_sales_amount": 88037.64,
+   "monthly_sale_volume": 4636,
+   "star_rating": 4.5,
+   "review_count": 1088,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2025-10-07",
+   "package_size": [
+    "42.80,24.99,4.09"
+   ],
+   "weight": 980,
+   "fba_fee": 6.36,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Hampers",
+     "695489011",
+     28,
+     "20261126"
+    ]
+   ],
+   "seller_country": "US",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0CGRDFT2X",
+   "parent_asin": "B0CL61C46C",
+   "main_image": "https://m.media-amazon.com/images/I/81-2dl-ooZL._AC_SL1500_.jpg",
+   "title": "Goodpick 75L Laundry Basket with Wheels & Removable Wash Bag for Dorm",
+   "sub_title": "Rolling Laundry Basket with Handles for Dirty Clothes, Fodable Hamper for Laundry Room, Dorm Room Essentials, Grey",
+   "brand": "Goodpick",
+   "price": 19.67,
+   "monthly_sales_amount": 82141.92,
+   "monthly_sale_volume": 4176,
+   "star_rating": 4.5,
+   "review_count": 3858,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2023-10-06",
+   "package_size": [
+    "41.00,30.30,6.50"
+   ],
+   "weight": 1311,
+   "fba_fee": 8.38,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Hampers",
+     "695489011",
+     17,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0H4HVSZC3",
+   "parent_asin": "B0H4HVSZC3",
+   "main_image": "https://images-na.ssl-images-amazon.com/images/I/61i3jt7okwL._AC_UL600_SR600,400_.jpg",
+   "title": "Large Plastic Laundry Basket, 70L, White, Ventilated, with Grip Handles, Rectangular Cloths Hamper for Home, Dorm, Bathroom",
+   "sub_title": "",
+   "brand": "Generic",
+   "price": 0,
+   "monthly_sales_amount": 0,
+   "monthly_sale_volume": 1958,
+   "star_rating": 4.7,
+   "review_count": 71,
+   "delivery_type": "--",
+   "potential_index": -9999,
+   "online_date": "2026-06-12",
+   "package_size": [
+    "67.95,48.26,30.48"
+   ],
+   "weight": 1270,
+   "fba_fee": 31.16,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Baskets",
+     "3744381",
+     8,
+     "20261119"
+    ]
+   ],
+   "seller_country": "UNKNOWN",
+   "a_plus": false,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0DCBYDPHK",
+   "parent_asin": "B0D53TM7BK",
+   "main_image": "https://m.media-amazon.com/images/I/71FXEWFJvnL.jpg",
+   "title": "Herture Laundry Hamper with Shelf, Laundry Basket 5 Section, Laundry Sorter with Pull-Out Removable Large 5 Color Bags and Movable Wheels, Metal Frame, 5 x 15.87 Gallons (60L), Rustic Brown PF08XLN",
+   "sub_title": "",
+   "brand": "Herture",
+   "price": 89.1,
+   "monthly_sales_amount": 155657.7,
+   "monthly_sale_volume": 1747,
+   "star_rating": 4.5,
+   "review_count": 1423,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2024-11-02",
+   "package_size": [
+    "88.01,46.00,16.00"
+   ],
+   "weight": 15572,
+   "fba_fee": 26.77,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Hampers",
+     "695489011",
+     33,
+     "20261126"
+    ]
+   ],
+   "seller_country": "HK",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0C6M3QVMD",
+   "parent_asin": "B0CH84V3GN",
+   "main_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81MdtHy-8lL._AC_SL1500_.jpg",
+   "title": "100L Tall Woven Rope Laundry Hamper, Leather Handles, White & Brown",
+   "sub_title": "Large Wicker Laundry Basket for Dirty Clothes, Blanket, Toy, Towel, Yoga Mat, Storage Bin in Nursery, Bedroom, Living Room",
+   "brand": "VIPOSCO",
+   "price": 37.99,
+   "monthly_sales_amount": 59340.38,
+   "monthly_sale_volume": 1562,
+   "star_rating": 4.4,
+   "review_count": 1225,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2023-07-05",
+   "package_size": [
+    "36.60,31.90,11.99"
+   ],
+   "weight": 2472,
+   "fba_fee": 9.69,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Baskets",
+     "3744381",
+     18,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B079187HTH",
+   "parent_asin": "B094R5C7VX",
+   "main_image": "https://m.media-amazon.com/images/I/31WPeKjriXL.jpg",
+   "title": "SAMMART 41L (10.8 gallon) Collapsible Plastic Laundry Basket-Foldable Pop Up Storage Container/Organizer-Portable Washing Tub-Space Saving Hamper, Water capacity: 32L (8.4 gallon) (Rectangular, Grey)",
+   "sub_title": "",
+   "brand": "SAMMART",
+   "price": 34.7,
+   "monthly_sales_amount": 38690.5,
+   "monthly_sale_volume": 1115,
+   "star_rating": 4.6,
+   "review_count": 18343,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2018-01-29",
+   "package_size": [
+    "58.70,45.69,8.99"
+   ],
+   "weight": 1338,
+   "fba_fee": 15.64,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Pop-Up Laundry Hampers",
+     "3744361",
+     15,
+     "20261126"
+    ]
+   ],
+   "seller_country": "US",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0GZVBFMXP",
+   "parent_asin": "B0F32MPL3P",
+   "main_image": "https://m.media-amazon.com/images/I/91ZhvzIa5JL.jpg",
+   "title": "Stylave Pantry Baskets for Organizing,Wicker Storage Organizers,3Pack,Black",
+   "sub_title": "Handwoven Large Baskets for Shelves,Labeled Baskets with Handles - Waterproof Plastic Bins, Boho Decorative",
+   "brand": "Stylave",
+   "price": 42.99,
+   "monthly_sales_amount": 38648.01,
+   "monthly_sale_volume": 899,
+   "star_rating": 5,
+   "review_count": 1,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "1970-01-01",
+   "package_size": [
+    "41.91,26.92,18.80"
+   ],
+   "weight": 1043,
+   "fba_fee": 11.34,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Shelf Baskets",
+     "3744621",
+     44,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": false,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0C9QC64HV",
+   "parent_asin": "B0DR73HX2Z",
+   "main_image": "https://images-na.ssl-images-amazon.com/images/I/71AwK2HQ+ML._AC_UL600_SR600,400_.jpg",
+   "title": "HOOBRO Laundry Sorter 3 Section, Laundry Hamper with Wheels, 3 × 11.5 Gal (43.5 L), Rolling Laundry Basket, Pull-Out and Removable Oxford Fabric Laundry Bags, Rustic Brown and Black BF76XY01",
+   "sub_title": "",
+   "brand": "HOOBRO",
+   "price": 44.64,
+   "monthly_sales_amount": 32140.8,
+   "monthly_sale_volume": 720,
+   "star_rating": 4.3,
+   "review_count": 894,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2023-10-27",
+   "package_size": [
+    "44.78,33.40,16.89"
+   ],
+   "weight": 7072,
+   "fba_fee": 13.68,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Sorters",
+     "3744401",
+     8,
+     "20261126"
+    ]
+   ],
+   "seller_country": "US",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0FV8KXCC4",
+   "parent_asin": "B0HKN22XL5",
+   "main_image": "https://m.media-amazon.com/images/I/61wXT+4SPqL.jpg",
+   "title": "DOFASAYI Laundry Hamper - Large Laundry Basket with Leather Handles, Decorative Storage Basket for Blankets - Clothes Hamper for Living Room, Bedroom，85L, Black & White",
+   "sub_title": "",
+   "brand": "DOFASAYI",
+   "price": 23.99,
+   "monthly_sales_amount": 16864.97,
+   "monthly_sale_volume": 703,
+   "star_rating": 4.5,
+   "review_count": 931,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2025-10-22",
+   "package_size": [
+    "40.41,31.19,13.21"
+   ],
+   "weight": 2082,
+   "fba_fee": 10.31,
+   "top_category": [
+    "Baby",
+    "baby-products"
+   ],
+   "subcategory": [
+    [
+     "Laundry Baskets",
+     "3744381",
+     749,
+     "20261124"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B086YLC757",
+   "parent_asin": "B0GWTS5Q5G",
+   "main_image": "https://m.media-amazon.com/images/I/31RU4NzE0yL.jpg",
+   "title": "Gracious Living Laundry Basket, Easy Carry Flex Collapsible Hamper, 87.5L",
+   "sub_title": "Large Plastic Clothes Storage Organizer for Home, Bathroom, and Bedroom, White",
+   "brand": "Gracious Living",
+   "price": 33.99,
+   "monthly_sales_amount": 23793,
+   "monthly_sale_volume": 700,
+   "star_rating": 4.6,
+   "review_count": 800,
+   "delivery_type": "FBM",
+   "potential_index": -99,
+   "online_date": "2020-05-09",
+   "package_size": [
+    "66.04,43.18,26.67"
+   ],
+   "weight": 1542,
+   "fba_fee": 26.95,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Hampers",
+     "695489011",
+     143,
+     "20261126"
+    ]
+   ],
+   "seller_country": "US",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0D1NJP7P3",
+   "parent_asin": "B0HJ2D41TN",
+   "main_image": "https://m.media-amazon.com/images/I/61v3hxWmDoL._AC_SL1500_.jpg",
+   "title": "1-Pack Large Laundry Basket, Waterproof, Freestanding Laundry Hamper, Collapsible Tall Clothes Hamper with Handles for Clothes Toys in the Dorm & Family Closet Storage and Organizer (Blue)",
+   "sub_title": "",
+   "brand": "YUELAN",
+   "price": 19.54,
+   "monthly_sales_amount": 13521.68,
+   "monthly_sale_volume": 692,
+   "star_rating": 4.3,
+   "review_count": 1277,
+   "delivery_type": "AmzFBA",
+   "potential_index": -99,
+   "online_date": "2024-04-14",
+   "package_size": [
+    "41.61,27.79,8.71"
+   ],
+   "weight": 1628,
+   "fba_fee": 8.79,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Hampers",
+     "695489011",
+     108,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0FW4BBW49",
+   "parent_asin": "B0FW48QMQZ",
+   "main_image": "https://m.media-amazon.com/images/I/51bvMpZwh7L.jpg",
+   "title": "vctops 2 Pack Boho Fabric Quilted Storage Baskets for Organizing, Basket Organizer Gift Basket with Handles, Storage Bins for Toys, Books, Towels, and Clothes, Collapsible Fabric(Floral A)",
+   "sub_title": "",
+   "brand": "vctops",
+   "price": 20.99,
+   "monthly_sales_amount": 14273.2,
+   "monthly_sale_volume": 680,
+   "star_rating": 4.3,
+   "review_count": 80,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2025-11-02",
+   "package_size": [
+    "33.40,29.21,6.91"
+   ],
+   "weight": 281,
+   "fba_fee": 7.6,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Open Home Storage Bins",
+     "2422435011",
+     107,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": false,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0C1ZB2JK9",
+   "parent_asin": "B0GK7P8JB6",
+   "main_image": "https://m.media-amazon.com/images/I/51apA0a6YyL.jpg",
+   "title": "Laundry Hamper 96L Extra Large Laundry Basket, Woven Blanket Basket",
+   "sub_title": "Cotton Woven Storage Hamper with Handles for Living Room, Large Baskets for Pillows, Blankets, Clothes-Gradient Yellow",
+   "brand": "SIXDOVE",
+   "price": 29.99,
+   "monthly_sales_amount": 18053.98,
+   "monthly_sale_volume": 602,
+   "star_rating": 4.7,
+   "review_count": 642,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2023-06-27",
+   "package_size": [
+    "36.50,32.41,15.29"
+   ],
+   "weight": 2191,
+   "fba_fee": 10.59,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Baskets",
+     "3744381",
+     81,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0DMZQNRQ1",
+   "parent_asin": "B0DMZ9GMF2",
+   "main_image": "https://m.media-amazon.com/images/I/81TOTdOdpjL._AC_SL1500_.jpg",
+   "title": "Collapsible Laundry Baskets with Easy Carry Handles, 95L Clothes Hamper for Storage, Foldable Laundry Basket Tear-proof, Large Pop Up Hampers for Laundry, Bedroom, Bathroom, Dorm Grey",
+   "sub_title": "",
+   "brand": "Bemkoo",
+   "price": 12.74,
+   "monthly_sales_amount": 6803.16,
+   "monthly_sale_volume": 534,
+   "star_rating": 4.4,
+   "review_count": 247,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2024-12-31",
+   "package_size": [
+    "24.69,23.01,4.90"
+   ],
+   "weight": 308,
+   "fba_fee": 5.53,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Pop-Up Laundry Hampers",
+     "3744361",
+     14,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0H71FQB8L",
+   "parent_asin": "B0HM7T3KV1",
+   "main_image": "https://m.media-amazon.com/images/I/61IH7EOJTRL._AC_SL1500_.jpg",
+   "title": "30L (8Gallon) Collapsible Laundry Basket Plastic (Grey, 1 Pack)",
+   "sub_title": "Pop Up Laundry hamper/Storage Container, Samll Foldable Laundry Basket,Sturdy,Space Saver",
+   "brand": "OOAMBB",
+   "price": 26.59,
+   "monthly_sales_amount": 14145.88,
+   "monthly_sale_volume": 532,
+   "star_rating": 4.5,
+   "review_count": 80,
+   "delivery_type": "AmzFBA",
+   "potential_index": -9999,
+   "online_date": "2026-09-22",
+   "package_size": [
+    "53.34,38.1,7.37"
+   ],
+   "weight": 957,
+   "fba_fee": 13.67,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Pop-Up Laundry Hampers",
+     "3744361",
+     29,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0F5HCK88M",
+   "parent_asin": "B0F5HFFHXR",
+   "main_image": "https://m.media-amazon.com/images/I/51QkHzdzBDL.jpg",
+   "title": "Boho Fabric Storage Basket, Large Capacity Laundry Basket, 12.2’’ x 10.23’’ x 10.23’’ Collapsible Laundry Hamper with Easy Carry Handles (Blue, L)",
+   "sub_title": "",
+   "brand": "Kajoeiae",
+   "price": 20.98,
+   "monthly_sales_amount": 10972.54,
+   "monthly_sale_volume": 523,
+   "star_rating": 4.4,
+   "review_count": 151,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2025-04-24",
+   "package_size": [
+    "32.11,27.61,3.99"
+   ],
+   "weight": 200,
+   "fba_fee": 6.14,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Baskets",
+     "3744381",
+     76,
+     "20261126"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B07N9HNRKZ",
+   "parent_asin": "B0FNDSFTMP",
+   "main_image": "https://m.media-amazon.com/images/I/71mHSaaBMwL._AC_SL1500_.jpg",
+   "title": "Mind Reader 40L Laundry Basket, Clothes Hamper, Premium Wicker Design, Plastic, Ivory",
+   "sub_title": "",
+   "brand": "Mind Reader",
+   "price": 19.99,
+   "monthly_sales_amount": 9935.03,
+   "monthly_sale_volume": 497,
+   "star_rating": 4.2,
+   "review_count": 3842,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2019-02-04",
+   "package_size": [
+    "58.72,38.00,26.67"
+   ],
+   "weight": 662,
+   "fba_fee": 21.71,
+   "top_category": [
+    "Home & Kitchen",
+    "home-garden"
+   ],
+   "subcategory": [
+    [
+     "Laundry Baskets",
+     "3744381",
+     101,
+     "20261126"
+    ]
+   ],
+   "seller_country": "US",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B08GBYYSRF",
+   "parent_asin": "B0DR8NKS73",
+   "main_image": "https://images-na.ssl-images-amazon.com/images/I/71yo4K97X2L._AC_UL600_SR600,400_.jpg",
+   "title": "COMSE XXXLarge Woven Blanket & Laundry Basket, 87L, White & Blue ",
+   "sub_title": "21.7'' x 13.8'', Cotton Rope, Nursery Hamper for Storage of Toys Clothes Towels, Ideal for Living Room Bedroom Bathroom",
+   "brand": "COMSE",
+   "price": 23.96,
+   "monthly_sales_amount": 11884.16,
+   "monthly_sale_volume": 496,
+   "star_rating": 4.8,
+   "review_count": 2192,
+   "delivery_type": "AmzFBA",
+   "potential_index": -99,
+   "online_date": "2020-10-17",
+   "package_size": [
+    "37.80,30.51,12.60"
+   ],
+   "weight": 1728,
+   "fba_fee": 9.81,
+   "top_category": [
+    "Baby",
+    "baby-products"
+   ],
+   "subcategory": [
+    [
+     "Nursery Baskets & Liners",
+     "355619011",
+     24,
+     "20261124"
+    ]
+   ],
+   "seller_country": "CN",
+   "a_plus": true,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  },
+  {
+   "asin": "B0F5MH65NF",
+   "parent_asin": "B0F5M8M6RC",
+   "main_image": "https://images-na.ssl-images-amazon.com/images/I/71Z0caoAmDL._AC_UL600_SR600,400_.jpg",
+   "title": "Quilted Fabric Storage Basket with Handles – Boho Foldable Floral Organizer Bin for Home, Picnic, Shopping, Travel 13“x11“x10“ (Olive Floral)",
+   "sub_title": "",
+   "brand": "Sylet",
+   "price": 20.29,
+   "monthly_sales_amount": 9942.1,
+   "monthly_sale_volume": 490,
+   "star_rating": 4.4,
+   "review_count": 159,
+   "delivery_type": "FBA",
+   "potential_index": -99,
+   "online_date": "2025-04-22",
+   "package_size": [
+    "34.39,28.70,8.10"
+   ],
+   "weight": 209,
+   "fba_fee": 8.38,
+   "top_category": [
+    "Patio, Lawn & Garden",
+    "lawn-garden"
+   ],
+   "subcategory": [
+    [
+     "Picnic Baskets",
+     "13789661",
+     14,
+     "20261126"
+    ]
+   ],
+   "seller_country": "US",
+   "a_plus": false,
+   "badges": [
+    "Amazon Choice"
+   ],
+   "coupon": 0
+  }
+ ]
+}

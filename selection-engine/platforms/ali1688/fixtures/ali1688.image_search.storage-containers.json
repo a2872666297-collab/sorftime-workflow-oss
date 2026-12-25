@@ -1,0 +1,941 @@
+{
+  "doc": {
+    "title": "Product title.",
+    "photo": "Product main image URL.",
+    "url": "1688 product detail page URL.",
+    "price": "Product selling price (Decimal, in CNY).",
+    "product_id": "1688 product ID (offer id).",
+    "store_name": "Supplier store name.",
+    "service_score": "Overall service star rating (out of 5).",
+    "service_score_detail": "Service score breakdown (JSON format, an array, each item has a score dimension and its value).",
+    "service_score_detail.title": "Score dimension name (e.g. purchase consultation, logistics timeliness, dispute resolution, quality experience, return & exchange experience).",
+    "service_score_detail.score": "Score of this dimension (out of 5).",
+    "online_date": "Product listing date (format yyyy-MM-dd).",
+    "sales_of_30d": "Sales quantity in the last 30 days.",
+    "repurchase_rate": "Repurchase rate (unit: %).",
+    "shipping_origin": "Shipping origin location.",
+    "shipping_time": "Shipping/dispatch time (e.g. \"ships within 24 hours\").",
+    "seller_identities": "Array of seller identity tags (e.g. \"super factory\", \"powerful merchant\").",
+    "offer_identities": "Array of offer/product tags (e.g. \"selected\").",
+    "min_order_quantity": "Minimum order quantity (integer).",
+    "is_drop_shipping": "Whether one-piece dropshipping is supported (boolean, true means supported)."
+  },
+  "data": [
+    {
+      "title": "亚马逊冰箱收纳盒带手柄透明抽屉式果蔬饮料方形11英寸整理储物盒",
+      "photo": "https://cbu01.alicdn.com/O1CN01dVJp7M25rhJ5TGRgl_!!2208210317580-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1033749680215.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDU2WSUJ5HEEWSHLE2EIQKNKJJEOVSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFGTSKKFDUCM2UJVGVGN2QJY3FCPJ5HVDQ1111",
+      "price": 10.73,
+      "product_id": "1033749680215",
+      "store_name": "东莞市弘来泰塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 2.6
+        }
+      ],
+      "online_date": "2026-03-17 17:39:43",
+      "sales_of_30d": 0,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "跨境爆款透明收纳盒玩具收纳箱零食储物盒冰箱收纳塑料手提整理箱",
+      "photo": "https://cbu01.alicdn.com/O1CN01e7ippR1O9FIagobRg_!!2214415801662-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/893004607203.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CLJDU2WKEIFHEEV2HIEZVIRKNIJKEYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 7.5,
+      "product_id": "893004607203",
+      "store_name": "东莞市弘来创塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.2
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 4.3
+        },
+        {
+          "title": "退换体验",
+          "score": 3.6
+        }
+      ],
+      "online_date": "2025-02-28 17:37:15",
+      "sales_of_30d": 1,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "垃圾袋收纳盒带盖防水抽取式杂物收纳整理盒厨房储物架亚马逊爆款",
+      "photo": "https://cbu01.alicdn.com/O1CN01qkbvhT1O9FOPXYkpZ_!!2214415801662-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1039428497178.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDU2NCUJFGVEWKHKE2FIT2NJJMEQQSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFGTSKKFDUCM2UJVGVGN2QJY3FCPJ5HVDQ1111",
+      "price": 12.68,
+      "product_id": "1039428497178",
+      "store_name": "东莞市弘来创塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.2
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 4.3
+        },
+        {
+          "title": "退换体验",
+          "score": 3.6
+        }
+      ],
+      "online_date": "2026-04-01 16:26:35",
+      "sales_of_30d": 19,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "桌面亚克力透明化妆品面膜收纳整理盒浴室卫生间加大号提手收纳筐",
+      "photo": "https://cbu01.alicdn.com/O1CN01HvIuCP2GHw49n14QH_!!2204183238991-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/660146804557.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTSSK5DUCWKUJFHFEWKHIEZEIS2OJJMEYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 9.9,
+      "product_id": "660146804557",
+      "store_name": "台州市珍品生活用品有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4.5
+        },
+        {
+          "title": "物流时效",
+          "score": 3.5
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 3
+        },
+        {
+          "title": "退换体验",
+          "score": 4
+        }
+      ],
+      "online_date": "2021-11-16 20:35:29",
+      "sales_of_30d": 104,
+      "repurchase_rate": 14.29,
+      "shipping_origin": "浙江台州市黄岩区",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "super_factory",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "super_factory",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "桌面收纳盒抽屉式透明亚克力文具工位改造化妆品笔刷抽拉置物架",
+      "photo": "https://cbu01.alicdn.com/O1CN01csYJKo1NiDqyBskwe_!!3083211603.jpg",
+      "url": "https://detail.1688.com/offer/1043584233225.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDVCWSUJNHUEVKHJFNFIR2NKJJUOVSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFGTSKKFDUCM2UJVGVGN2QJY3FCPJ5HVDQ1111",
+      "price": 2.4,
+      "product_id": "1043584233225",
+      "store_name": "广州咪嗦家居有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4
+        },
+        {
+          "title": "退换体验",
+          "score": 4.6
+        }
+      ],
+      "online_date": "2026-04-14 13:09:23",
+      "sales_of_30d": 174,
+      "repurchase_rate": 2.38,
+      "shipping_origin": "广东广州市番禺区",
+      "shipping_time": null,
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "食品储藏收纳盒方形容器带手柄家用厨房洗衣房水槽下收纳储物",
+      "photo": "https://cbu01.alicdn.com/O1CN01iDKYMk1O9FHxhgkjZ_!!2214415801662-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/875199488788.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CLBDVKWKUKNHUUVKIIE2EIT2PIJMUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 15,
+      "product_id": "875199488788",
+      "store_name": "东莞市弘来创塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.2
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 4.3
+        },
+        {
+          "title": "退换体验",
+          "score": 3.6
+        }
+      ],
+      "online_date": "2025-01-09 14:53:00",
+      "sales_of_30d": 200,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "厨房整理手提冰箱收纳盒可叠加果蔬饮料收纳盒抽屉式桌面收纳盒",
+      "photo": "https://cbu01.alicdn.com/O1CN016BR0Ad1WJKvJD8xfb_!!2213117472767-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/777490000912.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTS2LBDTIMSEKNGUEUKHIFMUIU2NJJJUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 6.5,
+      "product_id": "777490000912",
+      "store_name": "广州嘉忆贸易有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.8
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 4.6
+        }
+      ],
+      "online_date": "2024-03-26 15:32:21",
+      "sales_of_30d": 0,
+      "repurchase_rate": 67,
+      "shipping_origin": "广东广州市",
+      "shipping_time": null,
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 2,
+      "is_drop_shipping": false
+    },
+    {
+      "title": "跨境衣服收纳盒衣柜内收纳pet家居储物箱透明手提儿童玩具整理盒",
+      "photo": "https://cbu01.alicdn.com/O1CN01uJsK5N1O9FPEwbUvY_!!2214415801662-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1056871317381.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDVKM2EKFHFUUSHJVMVIT2NLJMUORSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFGTSKKFDUCM2UJVGVGN2QJY3FCPJ5HVDQ1111",
+      "price": 13.1,
+      "product_id": "1056871317381",
+      "store_name": "东莞市弘来创塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.2
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 4.3
+        },
+        {
+          "title": "退换体验",
+          "score": 3.6
+        }
+      ],
+      "online_date": "2026-06-04 15:20:18",
+      "sales_of_30d": 0,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": null,
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "冰箱收纳盒食品级PET可叠加手提保鲜筐跨境出口厨房储物收纳筐",
+      "photo": "https://cbu01.alicdn.com/O1CN01SR6JUy1t9ThLuMMQ7_!!2222348055859-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1063405064234.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDVSWSUJFGUEVSHIEZUISKNKJKEOUSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFGTSKKFDUCM2UJVGVGN2QJY3FCPJ5HVDQ1111",
+      "price": 10.2,
+      "product_id": "1063405064234",
+      "store_name": "东莞市林煜塑料制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.2
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 5
+        }
+      ],
+      "online_date": "2026-06-28 17:23:32",
+      "sales_of_30d": 20,
+      "repurchase_rate": 0,
+      "shipping_origin": null,
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "tp_member"
+      ],
+      "offer_identities": [
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "跨境热销垃圾袋收纳盒神器家用厨房大号垃圾袋塑料袋抽取式整理盒",
+      "photo": "https://cbu01.alicdn.com/O1CN01IN9KQC25rhJHY7ECx_!!2208210317580-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/1039867812270.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTKKKFDU2NCUKFHFEWCIIFMVIRKNKJMEOQSQK5BTIRCKJQ2FSVCPJ5FFMR2VGRKFGTSKKFDUCM2UJVGVGN2QJY3FCPJ5HVDQ1111",
+      "price": 12.68,
+      "product_id": "1039867812270",
+      "store_name": "东莞市弘来泰塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 2.6
+        }
+      ],
+      "online_date": "2026-03-31 18:29:22",
+      "sales_of_30d": 27,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "透明可堆叠收纳箱手提带盖大号厨房卧室食品储藏整理储物收纳爆款",
+      "photo": "https://cbu01.alicdn.com/O1CN01NPHtSK1O9FIwg7sHN_!!2214415801662-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/905375536938.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2KKFDVKWSUJ5HEUVSHJUZUIU2NLJMUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 10.5,
+      "product_id": "905375536938",
+      "store_name": "东莞市弘来创塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.2
+        },
+        {
+          "title": "纠纷解决",
+          "score": 5
+        },
+        {
+          "title": "品质体验",
+          "score": 4.3
+        },
+        {
+          "title": "退换体验",
+          "score": 3.6
+        }
+      ],
+      "online_date": "2025-04-01 10:41:03",
+      "sales_of_30d": 36,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "冰箱收纳盒保鲜盒抽屉式透明调料瓶罐水果蔬菜分格割储存整理篮筐",
+      "photo": "https://cbu01.alicdn.com/O1CN01zXk4a8nJO1C1chua_!!2206702527367-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/821893249274.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CKNDUKNCEKNGVUU2HKE2FIRKOLJKUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 2.3,
+      "product_id": "821893249274",
+      "store_name": "广州咪嗦家居有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4
+        },
+        {
+          "title": "退换体验",
+          "score": 4.6
+        }
+      ],
+      "online_date": "2024-08-04 15:55:24",
+      "sales_of_30d": 41,
+      "repurchase_rate": 0,
+      "shipping_origin": "广东广州市番禺区",
+      "shipping_time": null,
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "简约透明亚克力花瓶正方形办公桌花杯水培绿植郁金多肉花盆插花",
+      "photo": "https://cbu01.alicdn.com/O1CN01GuVNAx24I8qC4dt0B_!!2206702527367-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/872522478775.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CLBDUSMSUIVGVEVKHGQ2EIT2OLJLEYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 2.4,
+      "product_id": "872522478775",
+      "store_name": "广州咪嗦日用品有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4
+        },
+        {
+          "title": "退换体验",
+          "score": 4.6
+        }
+      ],
+      "online_date": "2025-01-05 13:54:38",
+      "sales_of_30d": 56,
+      "repurchase_rate": 22.22,
+      "shipping_origin": "广东广州市番禺区",
+      "shipping_time": null,
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "跨境爆款透明XL手提带盖储物盒厨房冰箱果蔬分类可堆叠收纳盒批发",
+      "photo": "https://cbu01.alicdn.com/O1CN01NfkPwC25rhKHI0NMF_!!2208210317580-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/749302224537.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTS2KVEEKWSUIFGVEU2HJEZEIS2NLJMEYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 5.2,
+      "product_id": "749302224537",
+      "store_name": "东莞市弘来泰塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 2.6
+        }
+      ],
+      "online_date": "2023-11-17 16:29:20",
+      "sales_of_30d": 89,
+      "repurchase_rate": 12.5,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "亚马逊冰箱收纳盒带手柄透明抽屉式果蔬饮料大中小号整理储物盒",
+      "photo": "https://cbu01.alicdn.com/O1CN01DTcjGj25rhFMyDgQa_!!2208210317580-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/676039111624.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTSSLBDVSWKEI5HUUUSHIVMVITKNKJKUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 5.9,
+      "product_id": "676039111624",
+      "store_name": "东莞市弘来泰塑胶制品有限公司",
+      "service_score": 4,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4
+        },
+        {
+          "title": "物流时效",
+          "score": 3.4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 5
+        },
+        {
+          "title": "退换体验",
+          "score": 2.6
+        }
+      ],
+      "online_date": "2022-05-27 17:39:32",
+      "sales_of_30d": 240,
+      "repurchase_rate": 60,
+      "shipping_origin": "广东东莞市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "冰柜架子内部置物架多层冷藏收纳神器冰箱里的隔层架分层隔分隔板",
+      "photo": "https://cbu01.alicdn.com/O1CN017Paz5M24I8uYafuh7_!!2206702527367-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/946984654968.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2KKVDVSNCUKFHEEV2HKUZEIU2OKJMUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 2.4,
+      "product_id": "946984654968",
+      "store_name": "广州咪嗦家居有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4
+        },
+        {
+          "title": "退换体验",
+          "score": 4.6
+        }
+      ],
+      "online_date": "2025-07-02 15:30:05",
+      "sales_of_30d": 294,
+      "repurchase_rate": 18.46,
+      "shipping_origin": "广东广州市番禺区",
+      "shipping_time": null,
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "加大长款40公分透明盒子窄长条方形收纳盒宽15cm装水不漏抽屉整理",
+      "photo": "https://cbu01.alicdn.com/O1CN01NjDxcN24I8thYswEo_!!2206702527367-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/963219649186.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2KK5DU2WSEINHUUV2HKE2FIQ2PIJLUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 2.3,
+      "product_id": "963219649186",
+      "store_name": "广州咪嗦日用品有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4
+        },
+        {
+          "title": "退换体验",
+          "score": 4.6
+        }
+      ],
+      "online_date": "2025-08-07 14:40:32",
+      "sales_of_30d": 297,
+      "repurchase_rate": 9.3,
+      "shipping_origin": "广东广州市番禺区",
+      "shipping_time": null,
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "桌面收纳盒窄长条瘦高夹缝透明亚克力零食厨房镜柜文件浴室化妆品",
+      "photo": "https://cbu01.alicdn.com/O1CN018kkElJ24I8pzN40ex_!!2206702527367-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/863790762206.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CK5DU2M2UKNGUEWCHLFNEIRKNIJLUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 2.4,
+      "product_id": "863790762206",
+      "store_name": "广州咪嗦日用品有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4
+        },
+        {
+          "title": "退换体验",
+          "score": 4.6
+        }
+      ],
+      "online_date": "2024-12-17 11:32:06",
+      "sales_of_30d": 440,
+      "repurchase_rate": 10.67,
+      "shipping_origin": "广东广州市番禺区",
+      "shipping_time": null,
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "透明零食抽屉式储物盒窄长型亚克力冰箱橱柜收纳筐厨房桌面收纳盒",
+      "photo": "https://cbu01.alicdn.com/O1CN01n4yghx4KdxI1chua_!!2214157892431-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/733189807796.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMTS2KRDU2WKUKFHUUWKHIEZVIT2PJJLUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 4.5,
+      "product_id": "733189807796",
+      "store_name": "台州黄岩炬佳塑料制品有限公司",
+      "service_score": 4.5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 4.5
+        },
+        {
+          "title": "物流时效",
+          "score": 4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 2.6
+        },
+        {
+          "title": "退换体验",
+          "score": 4
+        }
+      ],
+      "online_date": "2023-08-09 12:58:07",
+      "sales_of_30d": 524,
+      "repurchase_rate": 18.52,
+      "shipping_origin": "浙江台州市",
+      "shipping_time": "shipIn48Hours",
+      "seller_identities": [
+        "super_factory",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "super_factory",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    },
+    {
+      "title": "收纳箱PET透明亚克力长方形带盖化妆品工位零食厨房杂物储物盒",
+      "photo": "https://cbu01.alicdn.com/O1CN01YC3I8624I8xiHLNco_!!2206702527367-0-cib.jpg",
+      "url": "https://detail.1688.com/offer/864390840464.html?spm=kj.xyt.api.imageQuery&fromkv=refer:HVMTEVCHJZJFQSCBGRLDMT2CK5DVCWSUKNGUEWKHKFMUISKOKJKUYNKRLBATESZXI5CTGVCTJZFFMSCFGRKEWTKCKFDTIM2EIVMDGM2QKU6T2PJ5HVDQ1111",
+      "price": 2.4,
+      "product_id": "864390840464",
+      "store_name": "广州咪嗦家居有限公司",
+      "service_score": 5,
+      "service_score_detail": [
+        {
+          "title": "采购咨询",
+          "score": 5
+        },
+        {
+          "title": "物流时效",
+          "score": 4
+        },
+        {
+          "title": "纠纷解决",
+          "score": 4
+        },
+        {
+          "title": "品质体验",
+          "score": 4
+        },
+        {
+          "title": "退换体验",
+          "score": 4.6
+        }
+      ],
+      "online_date": "2024-12-17 11:33:37",
+      "sales_of_30d": 4462,
+      "repurchase_rate": 16.42,
+      "shipping_origin": "广东广州市番禺区",
+      "shipping_time": null,
+      "seller_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "offer_identities": [
+        "powerful_merchants",
+        "tp_member"
+      ],
+      "min_order_quantity": 1,
+      "is_drop_shipping": true
+    }
+  ]
+}

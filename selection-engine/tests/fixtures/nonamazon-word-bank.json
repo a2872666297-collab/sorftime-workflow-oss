@@ -1,0 +1,600 @@
+{
+ "asOf": "2026-12-08",
+ "note": "测试夹具：从真实词库截取（重算真词库：node selection-engine/audit/nonamazon-word-bank-build.mjs --write）",
+ "platforms": {
+  "walmart": {
+   "words": [
+    {
+     "word": "bike accessories",
+     "cats": 3,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "Boys Bikes",
+      "Women‘s Bikes",
+      "Mountain Bikes"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "craft storage",
+     "cats": 2,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "Baskets in Storage Baskets & Bins",
+      "Shop all Storage & Organization in Storage & Organization"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "fishing accessories",
+     "cats": 2,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "Fishing Pliers in Fishing Accessories",
+      "Freshwater Fishing in Family Fishing Specialty Shops"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "jewelry organizer",
+     "cats": 2,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "Hanging Jewelry Organizers in Jewelry Storage and Care",
+      "Jewelry Organization in Jewelry Storage and Care"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "pet grooming",
+     "cats": 2,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "all dog grooming",
+      "All Cat Grooming Supplies in Cat Grooming"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "pet toys",
+     "cats": 2,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "Vibrant Life Dog Toys in Vibrant Life Pet Supplies",
+      "All Cat Toys in Cat Toys"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "sewing supplies",
+     "cats": 2,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "Sewing Kits in Sewing",
+      "Hand-Sewing Needles & Thimbles in Notions & Sewing Accessories"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "storage organizer",
+     "cats": 1,
+     "rescued": 2,
+     "rounds": 2,
+     "names": [
+      "File Organizers in Desk & Workspace Organizers"
+     ],
+     "lastRound": "2026-12-08"
+    },
+    {
+     "word": "desk organizer",
+     "cats": 1,
+     "rescued": 1,
+     "rounds": 3,
+     "names": [
+      "File Organizers in Desk & Workspace Organizers"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "closet organizer",
+     "cats": 1,
+     "rescued": 1,
+     "rounds": 2,
+     "names": [
+      "Portable Closets"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "book storage",
+     "cats": 1,
+     "rescued": 1,
+     "rounds": 1,
+     "names": [
+      "Cube Storage Organizers & Bookshelves"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "coaster",
+     "cats": 1,
+     "rescued": 1,
+     "rounds": 1,
+     "names": [
+      "Coasters in Serveware"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "shadow box",
+     "cats": 1,
+     "rescued": 1,
+     "rounds": 1,
+     "names": [
+      "Shadow Boxes in Wall Decor"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "yoga accessories",
+     "cats": 1,
+     "rescued": 1,
+     "rounds": 1,
+     "names": [
+      "Yoga Blocks"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "packing cube",
+     "cats": 1,
+     "rescued": 0,
+     "rounds": 2,
+     "names": [
+      "Packing Cubes in Travel Accessories"
+     ],
+     "lastRound": "2026-12-01"
+    }
+   ]
+  },
+  "shopee": {
+   "words": [
+    {
+     "word": "pet bowls",
+     "cats": 3,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "Pet Grooming & Hygiene",
+      "Pet Accessories",
+      "Pet Healthcare"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "car organizer",
+     "cats": 2,
+     "rescued": 1,
+     "rounds": 1,
+     "names": [
+      "Car Electronics",
+      "Car Care"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "travel accessories",
+     "cats": 1,
+     "rescued": 2,
+     "rounds": 2,
+     "names": [
+      "Transport & Travel"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "desk organizer",
+     "cats": 1,
+     "rescued": 0,
+     "rounds": 2,
+     "names": [
+      "Accessories Organiser"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "shoe rack",
+     "cats": 1,
+     "rescued": 0,
+     "rounds": 2,
+     "names": [
+      "Shoe Organiser"
+     ],
+     "lastRound": "2026-12-01"
+    }
+   ]
+  },
+  "temu": {
+   "words": [
+    {
+     "word": "car cleaning tools",
+     "cats": 4,
+     "rescued": 1,
+     "rounds": 2,
+     "names": [
+      "Cleaning Supplies",
+      "Household & Cleaning Supplies",
+      "Car Exterior Care",
+      "Car Interior Care"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "pet grooming",
+     "cats": 2,
+     "rescued": 0,
+     "rounds": 1,
+     "names": [
+      "Pet Grooming",
+      "Pet Beds & Bedding"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "camping accessories",
+     "cats": 1,
+     "rescued": 4,
+     "rounds": 2,
+     "names": [
+      "Camping & Hiking"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "pet toys",
+     "cats": 1,
+     "rescued": 4,
+     "rounds": 2,
+     "names": [
+      "Pet Toys"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "fishing accessories",
+     "cats": 1,
+     "rescued": 3,
+     "rounds": 3,
+     "names": [
+      "Fishing"
+     ],
+     "lastRound": "2026-12-01"
+    }
+   ]
+  },
+  "tiktok": {
+   "words": [
+    {
+     "word": "sewing supplies",
+     "cats": 3,
+     "rescued": 1,
+     "rounds": 1,
+     "names": [
+      "Sewing Craft Kits",
+      "Sewing Tool Kits",
+      "Sewing Accessories & Haberdashery"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "garden tools",
+     "cats": 2,
+     "rescued": 2,
+     "rounds": 2,
+     "names": [
+      "Specialty Garden Tools",
+      "Pruning Tools"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "under bed storage",
+     "cats": 2,
+     "rescued": 1,
+     "rounds": 2,
+     "names": [
+      "Bed Frames & Headboards",
+      "Beds"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "curtain accessories",
+     "cats": 1,
+     "rescued": 2,
+     "rounds": 2,
+     "names": [
+      "Curtain & Blind Accessories"
+     ],
+     "lastRound": "2026-12-01"
+    },
+    {
+     "word": "fishing accessories",
+     "cats": 1,
+     "rescued": 1,
+     "rounds": 2,
+     "names": [
+      "Fishing"
+     ],
+     "lastRound": "2026-12-01"
+    }
+   ]
+  }
+ },
+ "denyWords": [
+  {
+   "word": "aa batteries",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "advent calendar 2026",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "air purifier",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "air purifier for room",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "airpods",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "children day gift wholesale",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "christmas movies free to me prime video",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "g",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "gta 6",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "ipad",
+   "rounds": 2,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 2 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "iphone",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "iphone 18 pro",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "iphone 18 pro case",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "iphone 18 pro max",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "iphone 18 pro max case",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "kindle",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "kn95 mask",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "luggage",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "mask",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "medicube",
+   "rounds": 2,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 2 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "n95 mask",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "owala water bottle",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "paper towels",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "power bank",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "squishy",
+   "rounds": 3,
+   "platforms": [
+    "walmart",
+    "shopee"
+   ],
+   "reason": "热词翻过 3 轮，没带回过可用类目（walmart、shopee）"
+  },
+  {
+   "word": "squishy toy",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "the chosen",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "the hunger games",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "tv",
+   "rounds": 1,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（walmart）"
+  },
+  {
+   "word": "water bottle",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "xiaomi air purifier",
+   "rounds": 1,
+   "platforms": [
+    "shopee"
+   ],
+   "reason": "热词翻过 1 轮，没带回过可用类目（shopee）"
+  },
+  {
+   "word": "xxx-videos",
+   "rounds": 2,
+   "platforms": [
+    "walmart"
+   ],
+   "reason": "热词翻过 2 轮，没带回过可用类目（walmart）"
+  }
+ ]
+}

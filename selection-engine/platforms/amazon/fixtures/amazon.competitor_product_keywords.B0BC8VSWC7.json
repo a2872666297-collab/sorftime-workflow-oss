@@ -1,0 +1,130 @@
+{
+  "doc": {
+    "keyword": "The keyword under which the product has organic exposure.",
+    "exposure_position": "Organic exposure position text (e.g. \"Page X, Pos Y/Z\").",
+    "monthly_search_volume": "Monthly search volume of this keyword.",
+    "keyword_category": "Keyword classification, used to identify the intent expressed in search terms; multiple classifications separated by English commas; returns an empty string when no classification is present. The values and concatenation order are the same as the input parameters in this section."
+  },
+  "data": [
+    {
+      "keyword_category": "场景词",
+      "keyword": "closet organizers and storage",
+      "exposure_position": "Page 2, Pos 32/67",
+      "monthly_search_volume": 748170
+    },
+    {
+      "keyword_category": "核心词",
+      "keyword": "storage bins",
+      "exposure_position": "Page 1, Pos 5/60",
+      "monthly_search_volume": 566594
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "kitchen",
+      "exposure_position": "Page 3, Pos 14/58",
+      "monthly_search_volume": 456176
+    },
+    {
+      "keyword_category": "核心词",
+      "keyword": "drawer organizer",
+      "exposure_position": "Page 2, Pos 34/58",
+      "monthly_search_volume": 369855
+    },
+    {
+      "keyword_category": "核心词",
+      "keyword": "closet organizer",
+      "exposure_position": "Page 2, Pos 48/52",
+      "monthly_search_volume": 338803
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "pantry organizers and storage",
+      "exposure_position": "Page 1, Pos 10/53",
+      "monthly_search_volume": 287435
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "bathroom storage",
+      "exposure_position": "Page 1, Pos 38/74",
+      "monthly_search_volume": 263895
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "bathroom storage cabinet",
+      "exposure_position": "Page 3, Pos 43/58",
+      "monthly_search_volume": 252973
+    },
+    {
+      "keyword_category": "核心词",
+      "keyword": "storage shelves",
+      "exposure_position": "Page 3, Pos 7/51",
+      "monthly_search_volume": 217361
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "bathroom organizer",
+      "exposure_position": "Page 2, Pos 16/54",
+      "monthly_search_volume": 210892
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "bathroom organizers and storage",
+      "exposure_position": "Page 1, Pos 46/56",
+      "monthly_search_volume": 210087
+    },
+    {
+      "keyword_category": "核心词",
+      "keyword": "organizer",
+      "exposure_position": "Page 1, Pos 19/53",
+      "monthly_search_volume": 204518
+    },
+    {
+      "keyword_category": "核心词",
+      "keyword": "food storage containers with lids",
+      "exposure_position": "Page 2, Pos 6/70",
+      "monthly_search_volume": 202624
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "kitchen essentials",
+      "exposure_position": "Page 3, Pos 47/57",
+      "monthly_search_volume": 199693
+    },
+    {
+      "keyword_category": "其他",
+      "keyword": "storage",
+      "exposure_position": "Page 1, Pos 19/54",
+      "monthly_search_volume": 197718
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "laundry room organization",
+      "exposure_position": "Page 2, Pos 41/57",
+      "monthly_search_volume": 194141
+    },
+    {
+      "keyword_category": "核心词",
+      "keyword": "cabinet organizer",
+      "exposure_position": "Page 1, Pos 43/57",
+      "monthly_search_volume": 193891
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "closet storage",
+      "exposure_position": "Page 2, Pos 34/56",
+      "monthly_search_volume": 187137
+    },
+    {
+      "keyword_category": "场景词",
+      "keyword": "kitchen organization",
+      "exposure_position": "Page 2, Pos 32/49",
+      "monthly_search_volume": 186866
+    },
+    {
+      "keyword_category": "核心词",
+      "keyword": "storage containers",
+      "exposure_position": "Page 1, Pos 23/50",
+      "monthly_search_volume": 184513
+    }
+  ]
+}

@@ -1,0 +1,849 @@
+{
+  "doc": {
+    "page": "Current page number.",
+    "page_count": "Total number of pages.",
+    "products": "Array of product items. Each item contains the following fields:",
+    "products[].asin": "Product ASIN.",
+    "products[].parent_asin": "Parent ASIN; null if no variants.",
+    "products[].title": "Product title.",
+    "products[].sub_title": "Product subtitle; null if no subtitle.",
+    "products[].brand": "Brand name.",
+    "products[].main_image": "Array of main image URLs.",
+    "products[].price": "Actual selling price. (USD).Value -1: no data for that period.",
+    "products[].list_price": "Original crossed-out price. (USD).Value -1: no data for that period.",
+    "products[].coupon": "Coupon discount. Positive value = amount off(local currency); negative value = percentage discount.Value -1: no data for that period.",
+    "products[].monthly_sales_volume": "Estimated monthly sales volume.Value -1: no data for that period.",
+    "products[].monthly_sales_amount": "Estimated monthly sales revenue. (USD).Value -1: no data for that period.",
+    "products[].yearly_sales_volume": "Estimated annual sales volume.Value -1: no data for that period.",
+    "products[].ratings": "Star rating, out of 5 points.",
+    "products[].rating_count": "Total review count.",
+    "products[].a_plus": "Whether A+ content page exists.",
+    "products[].has_video": "Whether main image video exists.",
+    "products[].has_brand_store": "Whether brand flagship store exists.",
+    "products[].badges": "Amazon badges displayed on the product, e.g. [\"Best Seller\", \"Amazon's Choice\", \"New Release\", \"Deal\", \"Lowest price\"]. Empty array if the product has no badge.",
+    "products[].variation_count": "Number of product variants.",
+    "products[].seller_count": "Number of sellers.",
+    "products[].buybox_seller": "Name of buy box owner.",
+    "products[].online_date": "Launch date, format yyyy-MM-dd.",
+    "products[].category": "Main category, structured {name, node_id}. (Array: [category name, node_id])",
+    "products[].sub_category": "Subcategory, structured {name, node_id, rank}.",
+    "products[].subcategory_rank": "Product sales rank within subcategory.",
+    "products[].peak_season": "Peak selling months, format \"January, February, March\"; null if no obvious peak season."
+  },
+  "page": 1,
+  "page_count": 158,
+  "data": [
+    {
+      "asin": "B0F2MP6SFW",
+      "parent_asin": "B0HN3RBXQG",
+      "title": "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder",
+      "sub_title": "Rose Gold Kitchen Countertop Organizers and Storage Essentials, Rustproof 304 Stainless Steel",
+      "brand": "Cisily",
+      "main_image": "https://m.media-amazon.com/images/I/81Oc2LM7CkL.jpg",
+      "price": 0,
+      "list_price": 19.99,
+      "coupon": 0,
+      "monthly_sales_volume": 46542,
+      "monthly_sales_amount": 930374.58,
+      "yearly_sales_volume": 0,
+      "ratings": 4.3,
+      "rating_count": 54,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 30,
+      "seller_count": 2,
+      "buybox_seller": "CISILY HOME LIFE",
+      "online_date": "2025-04-17",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage & Organization Accessories",
+          "3744031",
+          1,
+          "00010101"
+        ],
+        [
+          "Utensil Crocks",
+          "16188247011",
+          292,
+          "00010101"
+        ]
+      ],
+      "subcategory_rank": 30,
+      "peak_season": null
+    },
+    {
+      "asin": "B0G2LL5WS6",
+      "parent_asin": "B0G2LL5WS6",
+      "title": "Extra Large Sink Caddy Organizer with Drying Stone, Sage Green Sponge Holder for Kitchen, Dish Brush Holder for Countertop, Kitchen Decor Storage and Essentials",
+      "sub_title": "",
+      "brand": "Cisily",
+      "main_image": "https://m.media-amazon.com/images/I/51xhFXmBQAL.jpg",
+      "price": 0,
+      "list_price": 19.99,
+      "coupon": 0,
+      "monthly_sales_volume": 46542,
+      "monthly_sales_amount": 930374.58,
+      "yearly_sales_volume": 0,
+      "ratings": 4.8,
+      "rating_count": 11,
+      "a_plus": false,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 5,
+      "seller_count": 1,
+      "buybox_seller": "CISILY HOME LIFE",
+      "online_date": "1970-01-01",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          1,
+          "20261121"
+        ]
+      ],
+      "subcategory_rank": 30,
+      "peak_season": null
+    },
+    {
+      "asin": "B0G2LKW7TZ",
+      "parent_asin": "B0G2LKW7TZ",
+      "title": "Cisily Extra Large Sink Caddy Organizer with Drying Stone, Gray Sponge Holder for Kitchen, Dish Brush Holder for Countertop, Kitchen Decor Storage and Essentials",
+      "sub_title": "",
+      "brand": "Cisily",
+      "main_image": "https://m.media-amazon.com/images/I/81SFL1rwphL.jpg",
+      "price": 0,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 46542,
+      "monthly_sales_amount": 0,
+      "yearly_sales_volume": 0,
+      "ratings": 4.7,
+      "rating_count": 16,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 0,
+      "seller_count": 1,
+      "buybox_seller": "N/A",
+      "online_date": "2026-02-06",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          1,
+          "20261121"
+        ]
+      ],
+      "subcategory_rank": 30,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CXLWH7MW",
+      "parent_asin": "B0FDJRW4ST",
+      "title": "Vtopmart Stackable Storage Drawers Set of 6, Plastic Organizer Bins",
+      "sub_title": "Multi-Purpose Boxes for Bathroom Accessories Storage, Ideal for Cabinet,Shelf, Pantry, Laundry Room Organization",
+      "brand": "Vtopmart",
+      "main_image": "https://m.media-amazon.com/images/I/41ccaJV-R7L.jpg",
+      "price": 0,
+      "list_price": 56.99,
+      "coupon": 0,
+      "monthly_sales_volume": 23389,
+      "monthly_sales_amount": 1169216.11,
+      "yearly_sales_volume": 0,
+      "ratings": 4.6,
+      "rating_count": 383,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 16,
+      "seller_count": 2,
+      "buybox_seller": "Vtopmart Direct",
+      "online_date": "2024-03-23",
+      "category": [
+        "Home & Kitchen",
+        "home-garden"
+      ],
+      "sub_category": [
+        [
+          "Bathroom Sink Vanity Trays",
+          "13749831",
+          1,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 707,
+      "peak_season": null
+    },
+    {
+      "asin": "B0FBVX6TFR",
+      "parent_asin": "B0CLN3XSYQ",
+      "title": "TACGEA Chip Clips, Magnetic Chip Bag Clips for Food Storage, 12 Pack, Black",
+      "sub_title": "Heavy Duty Clips with Airtight Seal, Strong Spring, for Food, Snack, Fridge, Office",
+      "brand": "TACGEA",
+      "main_image": "https://m.media-amazon.com/images/I/71l55tw0xuL.jpg",
+      "price": 0,
+      "list_price": 7.99,
+      "coupon": 0,
+      "monthly_sales_volume": 23278,
+      "monthly_sales_amount": 185991.22,
+      "yearly_sales_volume": 0,
+      "ratings": 4.8,
+      "rating_count": 3515,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 7,
+      "seller_count": 1,
+      "buybox_seller": "TACGEA US",
+      "online_date": "1970-01-01",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          2,
+          "20261121"
+        ]
+      ],
+      "subcategory_rank": 122,
+      "peak_season": null
+    },
+    {
+      "asin": "B0H7TBYVK5",
+      "parent_asin": "B0FBGFJSYF",
+      "title": "Vtopmart 16 Pack Clear Stackable Storage Bins with Lids, Large Plastic Containers with Handle for Pantry Organization and Storage,Perfect for Kitchen, Fridge, Cabinet, Bathroom Organizer",
+      "sub_title": "",
+      "brand": "Vtopmart",
+      "main_image": "https://m.media-amazon.com/images/I/81L9UVYWhYL.jpg",
+      "price": 0,
+      "list_price": 0,
+      "coupon": 0,
+      "monthly_sales_volume": 19039,
+      "monthly_sales_amount": 0,
+      "yearly_sales_volume": 0,
+      "ratings": 4.6,
+      "rating_count": 6817,
+      "a_plus": false,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 15,
+      "seller_count": 1,
+      "buybox_seller": "N/A",
+      "online_date": "1970-01-01",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          3,
+          "20261119"
+        ]
+      ],
+      "subcategory_rank": 208,
+      "peak_season": null
+    },
+    {
+      "asin": "B0FPFHQ47X",
+      "parent_asin": "B0CP3P6RT4",
+      "title": "Cisily Lemon Yellow Sink Caddy Organzier with High Brush Holder, Sponge Holder for Sink, 304 Rustproof Stainless, Kitchen Countertop Soap Dispenser Organizer, Lemon Kitchen Decor and Accessories",
+      "sub_title": "",
+      "brand": "Cisily",
+      "main_image": "https://m.media-amazon.com/images/I/81a9fmXHCpL.jpg",
+      "price": 0,
+      "list_price": 19.99,
+      "coupon": 0,
+      "monthly_sales_volume": 17753,
+      "monthly_sales_amount": 354882.47,
+      "yearly_sales_volume": 0,
+      "ratings": 4.4,
+      "rating_count": 50,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 21,
+      "seller_count": 1,
+      "buybox_seller": "CISILY HOME LIFE",
+      "online_date": "1970-01-01",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          4,
+          "20261121"
+        ]
+      ],
+      "subcategory_rank": 371,
+      "peak_season": null
+    },
+    {
+      "asin": "B09C6HM41P",
+      "parent_asin": "B0D48H6FZQ",
+      "title": "ClearSpace Clear Plastic Storage Bins – Pantry Organizers & Storage Containers, Cabinet Organizer - Home Organization Must Haves for Kitchen, Laundry Room, Office, Closet, Garage & Freezer",
+      "sub_title": "",
+      "brand": "ClearSpace",
+      "main_image": "https://m.media-amazon.com/images/I/81O2O4O5lBL.jpg",
+      "price": 0,
+      "list_price": 69.99,
+      "coupon": 0,
+      "monthly_sales_volume": 12389,
+      "monthly_sales_amount": 867106.11,
+      "yearly_sales_volume": 0,
+      "ratings": 4.8,
+      "rating_count": 13785,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 6,
+      "seller_count": 1,
+      "buybox_seller": "Digital Deals LLC",
+      "online_date": "2021-08-10",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          5,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 442,
+      "peak_season": null
+    },
+    {
+      "asin": "B0CQYDJL96",
+      "parent_asin": "B0H3TTRQD9",
+      "title": "HuggieGems Metal Magnetic Spice Rack for Refrigerator Bronze, 4 Pack",
+      "sub_title": "Magnetic Shelves Heavy Duty for Fridge in Kitchen, Seasoning Storage Organizer, For Oven Washer and Dryer, For Heavier Items",
+      "brand": "HuggieGems",
+      "main_image": "https://m.media-amazon.com/images/I/41vAUfs8I7L.jpg",
+      "price": 0,
+      "list_price": 29.99,
+      "coupon": 0,
+      "monthly_sales_volume": 11982,
+      "monthly_sales_amount": 359340.18,
+      "yearly_sales_volume": 0,
+      "ratings": 4.8,
+      "rating_count": 16241,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": false,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 33,
+      "seller_count": 2,
+      "buybox_seller": "The Raintree Store",
+      "online_date": "2023-12-26",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Spice Racks",
+          "510156",
+          2,
+          "20261116"
+        ],
+        [
+          "Kitchen Storage & Organization",
+          "510136",
+          846,
+          "20261116"
+        ]
+      ],
+      "subcategory_rank": 684,
+      "peak_season": null
+    },
+    {
+      "asin": "B0H7TCY7NW",
+      "parent_asin": "B0B63C4P75",
+      "title": "YIHONG Clear Pantry Storage Organizer Bins, 20 Pack Plastic Food Storage Bins with Handle for Kitchen,Refrigerator, Freezer,Cabinet Organization and Storage",
+      "sub_title": "",
+      "brand": "YIHONG",
+      "main_image": "https://m.media-amazon.com/images/I/81S6KO3QLAL.jpg",
+      "price": 0,
+      "list_price": 77.98,
+      "coupon": 0,
+      "monthly_sales_volume": 10612,
+      "monthly_sales_amount": 827523.76,
+      "yearly_sales_volume": 0,
+      "ratings": 4.7,
+      "rating_count": 6937,
+      "a_plus": false,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 13,
+      "seller_count": 1,
+      "buybox_seller": "YiHong Life",
+      "online_date": "2026-08-10",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          11,
+          "20261121"
+        ]
+      ],
+      "subcategory_rank": 298,
+      "peak_season": null
+    },
+    {
+      "asin": "B0FZ8H338C",
+      "parent_asin": "B0BMV1NLK4",
+      "title": "HapiRm Sponge Holder for Kitchen Sink - Sink Caddy with Unique M-Shaped, 2 Installation Methods Kitchen Organizer, Rustproof Stainless Steel Sponge Caddy - Grey",
+      "sub_title": "",
+      "brand": "HapiRm",
+      "main_image": "https://m.media-amazon.com/images/I/81nQks3CGjL.jpg",
+      "price": 0,
+      "list_price": 11.99,
+      "coupon": 0,
+      "monthly_sales_volume": 10456,
+      "monthly_sales_amount": 125367.44,
+      "yearly_sales_volume": 0,
+      "ratings": 4.6,
+      "rating_count": 29,
+      "a_plus": true,
+      "has_video": false,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 16,
+      "seller_count": 1,
+      "buybox_seller": "danpu  store",
+      "online_date": "2025-12-09",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Dish Racks",
+          "695483011",
+          161,
+          "00010101"
+        ]
+      ],
+      "subcategory_rank": 1436,
+      "peak_season": null
+    },
+    {
+      "asin": "B0GWFFPHPH",
+      "parent_asin": "B0DNQ98HR5",
+      "title": "Yarall 32 PCS Plastic Chip Clips for Food Packages, Curved Design Sealing Bag Clips for Food, Kitchen and Home, 2 Sizes(4.3inch x 20, 3.1inch x 12) (Pack of 2)",
+      "sub_title": "",
+      "brand": "Yarall",
+      "main_image": "https://images-na.ssl-images-amazon.com/images/I/81Hp+m7nm7L._AC_UL300_SR300,200_.jpg",
+      "price": 0,
+      "list_price": 15.98,
+      "coupon": 0,
+      "monthly_sales_volume": 9427,
+      "monthly_sales_amount": 150643.46,
+      "yearly_sales_volume": 0,
+      "ratings": 4.7,
+      "rating_count": 4949,
+      "a_plus": false,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 2,
+      "seller_count": 1,
+      "buybox_seller": "iSmartHouse",
+      "online_date": "2026-08-04",
+      "category": [
+        "Industrial & Scientific",
+        "industrial"
+      ],
+      "sub_category": [
+        [
+          "Bag Sealers",
+          "5315112011",
+          81,
+          "00010101"
+        ]
+      ],
+      "subcategory_rank": 71353,
+      "peak_season": null
+    },
+    {
+      "asin": "B097M3XJ49",
+      "parent_asin": "B0FLJWTDKF",
+      "title": "Vtopmart 4 Pack Food Storage Organizer Bins, Clear Plastic, 4 Compartments",
+      "sub_title": "For Pantry, Kitchen, Fridge and Cabinet Organization, Organize Food Packets, Snacks, Pouches and Spice Packets",
+      "brand": "Vtopmart",
+      "main_image": "https://m.media-amazon.com/images/I/41O3+OkHSRL.jpg",
+      "price": 0,
+      "list_price": 19.99,
+      "coupon": 0,
+      "monthly_sales_volume": 9379,
+      "monthly_sales_amount": 187486.21,
+      "yearly_sales_volume": 0,
+      "ratings": 4.7,
+      "rating_count": 5254,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 5,
+      "seller_count": 1,
+      "buybox_seller": "Vtopmart Direct",
+      "online_date": "2021-09-01",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          7,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 349,
+      "peak_season": null
+    },
+    {
+      "asin": "B0B5CVRN2X",
+      "parent_asin": "B0BN353BND",
+      "title": "TACGEA Chip Clips, 8 Pack Bag Clips, Upgrade Wide-Open, for Food Storage ",
+      "sub_title": "",
+      "brand": "TACGEA",
+      "main_image": "https://images-na.ssl-images-amazon.com/images/I/61F4ICBJNDL._AC_UL300_SR300,200_.jpg",
+      "price": 0,
+      "list_price": 9.99,
+      "coupon": 0,
+      "monthly_sales_volume": 9269,
+      "monthly_sales_amount": 83235.62,
+      "yearly_sales_volume": 0,
+      "ratings": 4.8,
+      "rating_count": 3588,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 3,
+      "seller_count": 2,
+      "buybox_seller": "TACGEA US",
+      "online_date": "2022-06-29",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          15,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 593,
+      "peak_season": null
+    },
+    {
+      "asin": "B0F1MFX81X",
+      "parent_asin": "B0F1MF4Z4N",
+      "title": "2 Pack Clear Freezer Organizer Bins Stackable Storage Bins with Side Handles for Kitchen Pantry Cabinet Organzation and Storage",
+      "sub_title": "",
+      "brand": "Heyuzb",
+      "main_image": "https://m.media-amazon.com/images/I/81PzevmdLgL.jpg",
+      "price": 0,
+      "list_price": 26.99,
+      "coupon": 0,
+      "monthly_sales_volume": 9219,
+      "monthly_sales_amount": 248820.81,
+      "yearly_sales_volume": 0,
+      "ratings": 4.7,
+      "rating_count": 1116,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 3,
+      "seller_count": 1,
+      "buybox_seller": "Heyuzb",
+      "online_date": "2025-04-16",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          148,
+          "20261121"
+        ]
+      ],
+      "subcategory_rank": 9246,
+      "peak_season": null
+    },
+    {
+      "asin": "B09F9LHD91",
+      "parent_asin": "B0B4DSM1LG",
+      "title": "SpaceAid Bag Storage Organizer for Kitchen Drawer, Bamboo Organizer, Compatible with Gallon, Quart, Sandwich and Snack Variety Size Bag (1 Box 4 Slots)",
+      "sub_title": "",
+      "brand": "SpaceAid",
+      "main_image": "https://images-na.ssl-images-amazon.com/images/I/71iwMRhZAXL._AC_UL200_SR200,200_.jpg",
+      "price": 0,
+      "list_price": 29.98,
+      "coupon": 0,
+      "monthly_sales_volume": 9063,
+      "monthly_sales_amount": 217330.74,
+      "yearly_sales_volume": 0,
+      "ratings": 4.5,
+      "rating_count": 8759,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 7,
+      "seller_count": 1,
+      "buybox_seller": "SpaceAid",
+      "online_date": "2021-10-16",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          14,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 550,
+      "peak_season": null
+    },
+    {
+      "asin": "B0G51SQQ9N",
+      "parent_asin": "B0H4Q5TNPK",
+      "title": "3-Pack 2-Tier Under Sink Organizers with Sliding Drawers",
+      "sub_title": "Multi-use kitchen & bathroom storage, 14.8 inch 2-Tier Sliding cabinet organizer, space-saving sliding drawer design.",
+      "brand": "Sevenblue",
+      "main_image": "https://m.media-amazon.com/images/I/51SoX1UH5yL.jpg",
+      "price": 0,
+      "list_price": 27.99,
+      "coupon": 0,
+      "monthly_sales_volume": 8650,
+      "monthly_sales_amount": 242113.5,
+      "yearly_sales_volume": 0,
+      "ratings": 4.4,
+      "rating_count": 5148,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 12,
+      "seller_count": 1,
+      "buybox_seller": "Sevenblue",
+      "online_date": "2025-12-04",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Under-Sink Organizers",
+          "3744231",
+          12,
+          "20261123"
+        ]
+      ],
+      "subcategory_rank": 254,
+      "peak_season": null
+    },
+    {
+      "asin": "B0G43X13SS",
+      "parent_asin": "B0GYDL9L9F",
+      "title": "TAILI Sponge Holder for Kitchen Sink with Strong Suction Cup-Gold",
+      "sub_title": "Removable Sink Caddy for Kitchen Sink Oganizer, Rustproof Aluminum Sink Sponge Holder for Scraper Brushes, Stoppers",
+      "brand": "TAILI",
+      "main_image": "https://m.media-amazon.com/images/I/41+1tZOr-lL.jpg",
+      "price": 0,
+      "list_price": 16.99,
+      "coupon": 0,
+      "monthly_sales_volume": 8616,
+      "monthly_sales_amount": 139062.24,
+      "yearly_sales_volume": 0,
+      "ratings": 4.2,
+      "rating_count": 2938,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 15,
+      "seller_count": 1,
+      "buybox_seller": "TAILI STORE",
+      "online_date": "2025-11-26",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          90,
+          "20261120"
+        ]
+      ],
+      "subcategory_rank": 699,
+      "peak_season": null
+    },
+    {
+      "asin": "B0791B4B4P",
+      "parent_asin": "B0BHL18Z68",
+      "title": "Toplife Sponge Holder for Kitchen Sink, Stainless Steel Suction Cup Sponge Caddy - Silver",
+      "sub_title": "",
+      "brand": "Toplife",
+      "main_image": "https://images-na.ssl-images-amazon.com/images/I/71DJOypvbUL._AC_UL200_SR200,200_.jpg",
+      "price": 0,
+      "list_price": 11.99,
+      "coupon": 0,
+      "monthly_sales_volume": 8027,
+      "monthly_sales_amount": 72162.73,
+      "yearly_sales_volume": 0,
+      "ratings": 4.4,
+      "rating_count": 6067,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 4,
+      "seller_count": 1,
+      "buybox_seller": "Toplife Kitchen",
+      "online_date": "2018-03-28",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Kitchen Storage Accessories",
+          "3744031",
+          8,
+          "20261124"
+        ]
+      ],
+      "subcategory_rank": 651,
+      "peak_season": null
+    },
+    {
+      "asin": "B06Y6KL4D7",
+      "parent_asin": "B09PF762D6",
+      "title": "GripStic Bag Sealer - 12-Pack Large Reusable Bag Clips, Original Airtight & Waterproof Seal for Food Storage",
+      "sub_title": "",
+      "brand": "GripStic",
+      "main_image": "https://m.media-amazon.com/images/I/41S7RFcfVWL.jpg",
+      "price": 0,
+      "list_price": 24.95,
+      "coupon": 0,
+      "monthly_sales_volume": 8014,
+      "monthly_sales_amount": 199949.3,
+      "yearly_sales_volume": 0,
+      "ratings": 4.8,
+      "rating_count": 15021,
+      "a_plus": true,
+      "has_video": true,
+      "has_brand_store": true,
+      "badges": [
+        "Amazon Choice"
+      ],
+      "variation_count": 5,
+      "seller_count": 1,
+      "buybox_seller": "First 2 Market Products",
+      "online_date": "2017-05-15",
+      "category": [
+        "Kitchen & Dining",
+        "kitchen"
+      ],
+      "sub_category": [
+        [
+          "Food Container Sets",
+          "3744021",
+          454,
+          "20261117"
+        ]
+      ],
+      "subcategory_rank": 987,
+      "peak_season": null
+    }
+  ]
+}

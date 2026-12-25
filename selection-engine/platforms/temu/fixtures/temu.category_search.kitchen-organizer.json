@@ -1,0 +1,20 @@
+{
+  "doc": {
+    "node_id": "Temu category node ID, used for subsequent category-based product filtering or Best Seller retrieval.",
+    "category_name": "Temu category display name."
+  },
+  "data": [
+    {
+      "node_id": "1723",
+      "category_name": "Kitchen Storage & Organization"
+    },
+    {
+      "node_id": "7219",
+      "category_name": "Refrigerators, Freezers & Accessories"
+    },
+    {
+      "node_id": "1769",
+      "category_name": "Pest Control"
+    }
+  ]
+}

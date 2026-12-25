@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "utterance": "我是亚马逊新手卖家，还没开始卖货，帮我选十个测品",
+  "platform": "amazon",
+  "site": "US",
+  "intent": "select",
+  "stages": [1],
+  "preset": "selection-white-label",
+  "params": {"capital-cap": 500},
+  "wants": {"count": 10},
+  "targets": [],
+  "assumptions": ["新手白牌铺货，首批 ≤$500"],
+  "confidence": 0.9
+}

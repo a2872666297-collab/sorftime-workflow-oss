@@ -1,0 +1,904 @@
+{
+ "note": "2026-12-11 blueocean 轮（run_20261211074615_d3db8c）真实留痕摘录：5 个候选的专利关键词检索回包 + 实核过的 37 件专利详情。只保留判定需要的字段。",
+ "asOf": "2026-12-11",
+ "products": [
+  {
+   "asin": "B0FXL5RC91",
+   "title": "Lid Organizer for Rubbermaid Brilliance,Fits 4.7 & 3.2 Cup,1.3 Cup,0.5 Cup",
+   "keyword": "lid organizer rubbermaid brilliance cup"
+  },
+  {
+   "asin": "B0F28ZJFRL",
+   "title": "Over Luggage Organizer for Carry On Bag/Suitcase",
+   "keyword": "over luggage organizer carry bag"
+  },
+  {
+   "asin": "B0FNDPBS67",
+   "title": "50 PCS LED Coaster Multicolored Light Up Drink Stickers Decor",
+   "keyword": "led coaster multicolored light up"
+  },
+  {
+   "asin": "B0FJW9RFT4",
+   "title": "URIZZD Leather Car Purse Hook for Headrest, 4 Pack (Black-Black)",
+   "keyword": "leather car purse hook headrest"
+  },
+  {
+   "asin": "B0FPFQX6G8",
+   "title": "MUTUACTOR Updated Super Strong Magnetic Hooks,40lbs Anti-Scratch Large Garage Hooks for Hanging,2-Pack Magnetic Hooks Heavy Duty for Organizing Heavy Impact Drivers Trailer Cord Garden Tool Box",
+   "keyword": "super strong magnetic hook lbs"
+  }
+ ],
+ "searches": {
+  "lid organizer rubbermaid brilliance cup": {
+   "error": "no data"
+  },
+  "super strong magnetic hook lbs": [
+   {
+    "publication_no": "US10300880B2",
+    "title": "Vehicle airbag systems and methods with magnetic elements",
+    "publication_date": "2019-05-28",
+    "applicant": "GM GLOBAL TECHNOLOGY OPERATIONS LLC"
+   },
+   {
+    "publication_no": "US20180334130A1",
+    "title": "Vehicle airbag systems and methods with magnetic elements",
+    "publication_date": "2018-11-22",
+    "applicant": "GM GLOBAL TECHNOLOGY OPERATIONS LLC"
+   },
+   {
+    "publication_no": "US20130075047A1",
+    "title": "Mounting system for window affinity displays",
+    "publication_date": "2013-03-28",
+    "applicant": "FANZ, LLC"
+   },
+   {
+    "publication_no": "US20200041362A1",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2020-02-06",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US10670479B2",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2020-06-02",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US11135882B2",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2021-10-05",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US20210061030A1",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2021-03-04",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US11491832B2",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2022-11-08",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US20200198423A1",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2020-06-25",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US11221262B2",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2022-01-11",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US20190265112A1",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2019-08-29",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US20190263204A1",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2019-08-29",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US11510741B2",
+    "title": "Method for producing a surgical instrument comprising a smart electrical system",
+    "publication_date": "2022-11-29",
+    "applicant": "CILAG GMBH INTERNATIONAL"
+   },
+   {
+    "publication_no": "US20190125458A1",
+    "title": "Method for producing a surgical instrument comprising a smart electrical system",
+    "publication_date": "2019-05-02",
+    "applicant": "CILAG GMBH INTERNATIONAL"
+   },
+   {
+    "publication_no": "US20230165642A1",
+    "title": "Method for producing a surgical instrument comprising a smart electrical system",
+    "publication_date": "2023-06-01",
+    "applicant": "CILAG GMBH INTERNATIONAL"
+   },
+   {
+    "publication_no": "US20250352280A1",
+    "title": "Method for producing a surgical instrument comprising a smart electrical system",
+    "publication_date": "2025-11-20",
+    "applicant": "CILAG GMBH INTERNATIONAL"
+   },
+   {
+    "publication_no": "US11014417B2",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2021-05-25",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US20200198421A1",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2020-06-25",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US11084342B2",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2021-08-10",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US12035983B2",
+    "title": "Method for producing a surgical instrument comprising a smart electrical system",
+    "publication_date": "2024-07-16",
+    "applicant": "CILAG GMBH INTERNATIONAL"
+   },
+   {
+    "publication_no": "US20160252071A1",
+    "title": "Linear faraday induction generator for the generation of electrical power from ocean wave kinetic energy and arrangements thereof",
+    "publication_date": "2016-09-01",
+    "applicant": "SLP CONSULTANTS, INC."
+   },
+   {
+    "publication_no": "US20200240853A1",
+    "title": "Towing systems and methods using magnetic field sensing",
+    "publication_date": "2020-07-30",
+    "applicant": "METHODE ELECTRONICS, INC."
+   },
+   {
+    "publication_no": "US8350663B1",
+    "title": "Rotary switchable multi-core element permanent magnet-based apparatus",
+    "publication_date": "2013-01-08",
+    "applicant": "CREATIVE ENGINERRING SOLUTIONS, INC."
+   },
+   {
+    "publication_no": "US20060173278A1",
+    "title": "Anatomical fixture for magnetic resonance position imaging",
+    "publication_date": "2006-08-03",
+    "applicant": "FONAR CORPORATION"
+   },
+   {
+    "publication_no": "US8129991B2",
+    "title": "Anatomical fixture for magnetic resonance position imaging",
+    "publication_date": "2012-03-06",
+    "applicant": "FONAR CORPORATION"
+   },
+   {
+    "publication_no": "US9624900B2",
+    "title": "Linear faraday induction generator for the generation of electrical power from ocean wave kinetic energy and arrangements thereof",
+    "publication_date": "2017-04-18",
+    "applicant": "SLP CONSULTANTS, INC."
+   },
+   {
+    "publication_no": "US20230112401A1",
+    "title": "Robotic Post",
+    "publication_date": "2023-04-13",
+    "applicant": "LUCOMM TECHNOLOGIES, INC."
+   },
+   {
+    "publication_no": "US12287641B2",
+    "title": "Robotic post",
+    "publication_date": "2025-04-29",
+    "applicant": "LUCOMM TECHNOLOGIES, INC."
+   },
+   {
+    "publication_no": "US6769969B1",
+    "title": "Raised island abrasive, method of use and lapping apparatus",
+    "publication_date": "2004-08-03",
+    "applicant": "KELTECH ENGINEERING, INC."
+   },
+   {
+    "publication_no": "US8596331B2",
+    "title": "Mounting system for window affinity displays",
+    "publication_date": "2013-12-03",
+    "applicant": "FANZ, LLC"
+   }
+  ],
+  "over luggage organizer carry bag": [
+   {
+    "publication_no": "US10893733B2",
+    "title": "Accessory organizer for use with a luggage bag",
+    "publication_date": "2021-01-19",
+    "applicant": "OREGAMI, LLC"
+   },
+   {
+    "publication_no": "US20180279734A1",
+    "title": "Accessory organizer for use with a luggage bag",
+    "publication_date": "2018-10-04",
+    "applicant": "OREGAMI, LLC"
+   },
+   {
+    "publication_no": "US10123599B2",
+    "title": "Luggage bag with organizer",
+    "publication_date": "2018-11-13",
+    "applicant": "OREGAMI, LLC"
+   },
+   {
+    "publication_no": "US20160066666A1",
+    "title": "Luggage bag with organizer",
+    "publication_date": "2016-03-10",
+    "applicant": "OREGAMI, LLC"
+   },
+   {
+    "publication_no": "US9215918B2",
+    "title": "Luggage bag with removable organizer",
+    "publication_date": "2015-12-22",
+    "applicant": "OREGAMI, LLC"
+   },
+   {
+    "publication_no": "US20140360831A1",
+    "title": "Luggage bag with removable organizer",
+    "publication_date": "2014-12-11",
+    "applicant": "OREGAMI, LLC"
+   },
+   {
+    "publication_no": "US20070228097A1",
+    "title": "Organizer and tote bag for use in an airplane",
+    "publication_date": "2007-10-04",
+    "applicant": "RECANATI, MAURICE-ANDRE"
+   },
+   {
+    "publication_no": "US11375786B2",
+    "title": "Pack bag with easy-access portal and inner removable accessory organizer",
+    "publication_date": "2022-07-05",
+    "applicant": "OREGAMI, LLC"
+   },
+   {
+    "publication_no": "US20190328097A1",
+    "title": "Pack bag with easy-access portal and inner removable accessory organizer",
+    "publication_date": "2019-10-31",
+    "applicant": "OREGAMI, LLC"
+   },
+   {
+    "publication_no": "US20130248554A1",
+    "title": "Decorative Trash Bag Dispenser/Organizer",
+    "publication_date": "2013-09-26",
+    "applicant": "ROBIN, LINDA S."
+   },
+   {
+    "publication_no": "US6446688B1",
+    "title": "Carry bag with pouch insert and cover",
+    "publication_date": "2002-09-10",
+    "applicant": "SUTTON ALICE B."
+   },
+   {
+    "publication_no": "US20180168307A1",
+    "title": "Storage device with an organizing system and a luggage system with such a storage device",
+    "publication_date": "2018-06-21",
+    "applicant": "FOR THE ONE LUXURY GMBH"
+   },
+   {
+    "publication_no": "US8686853B2",
+    "title": "System and method for group search-based lost bag search and recovery",
+    "publication_date": "2014-04-01",
+    "applicant": "PFUHL, RICHARD EDWARD"
+   },
+   {
+    "publication_no": "US20080237068A1",
+    "title": "Transferable purse organizer",
+    "publication_date": "2008-10-02",
+    "applicant": "PURSEN, LLC"
+   },
+   {
+    "publication_no": "US20230276913A1",
+    "title": "Multipurpose Organizer Bag with Configurable Compartments",
+    "publication_date": "2023-09-07",
+    "applicant": "GRIGGS, SR., UNDRE"
+   },
+   {
+    "publication_no": "US20210100326A1",
+    "title": "Luggage articles and combinations thereof",
+    "publication_date": "2021-04-08",
+    "applicant": "RJH CREATIVE SOLUTIONS, LLC"
+   },
+   {
+    "publication_no": "US20190254398A1",
+    "title": "Luggage articles and combinations thereof",
+    "publication_date": "2019-08-22",
+    "applicant": "RJH CREATIVE SOLUTIONS, LLC"
+   },
+   {
+    "publication_no": "US10856632B2",
+    "title": "Luggage articles and combinations thereof",
+    "publication_date": "2020-12-08",
+    "applicant": "RJH CREATIVE SOLUTIONS, LLC"
+   },
+   {
+    "publication_no": "US11877637B2",
+    "title": "Luggage articles and combinations thereof",
+    "publication_date": "2024-01-23",
+    "applicant": "RJH CREATIVE SOLUTIONS, LLC"
+   },
+   {
+    "publication_no": "US20070122066A1",
+    "title": "Diaper Changing Accessory Organizer",
+    "publication_date": "2007-05-31",
+    "applicant": "GEM & I PRODUCTS, INC."
+   },
+   {
+    "publication_no": "US12396435B2",
+    "title": "Pet bed",
+    "publication_date": "2025-08-26",
+    "applicant": "TIMBERDOG, LLC"
+   },
+   {
+    "publication_no": "US6547436B2",
+    "title": "Carry bag with pouch insert and cover",
+    "publication_date": "2003-04-15",
+    "applicant": "SUTTON, ALICE B."
+   },
+   {
+    "publication_no": "US20030000612A1",
+    "title": "Carry bag with pouch insert and cover",
+    "publication_date": "2003-01-02",
+    "applicant": "SUTTON, ALICE B."
+   },
+   {
+    "publication_no": "US4887751A",
+    "title": "Traveler's organizer bag luggage",
+    "publication_date": "1989-12-19",
+    "applicant": "LEHMAN; MICHAEL"
+   },
+   {
+    "publication_no": "US6179025B2",
+    "title": "Carry bag with pouch insert and cover",
+    "publication_date": "2001-01-30",
+    "applicant": "SUTTON ALICE B."
+   },
+   {
+    "publication_no": "US6179025B1",
+    "title": "Carry bag with pouch insert and cover",
+    "publication_date": "2001-01-30",
+    "applicant": "SUTTON ALICE B."
+   },
+   {
+    "publication_no": "US20060081487A1",
+    "title": "Modularly packaged newly born infant and mother basic needs system",
+    "publication_date": "2006-04-20",
+    "applicant": "HOELZLE, JOYCE C."
+   },
+   {
+    "publication_no": "US20220192147A1",
+    "title": "Pet bed",
+    "publication_date": "2022-06-23",
+    "applicant": "TIMBERDOG, LLC"
+   },
+   {
+    "publication_no": "US6994194B2",
+    "title": "Flight bag apparatus and method",
+    "publication_date": "2006-02-07",
+    "applicant": "EASTERN SHORES, INC."
+   },
+   {
+    "publication_no": "US9055805B2",
+    "title": "Gym locker organizer bag",
+    "publication_date": "2015-06-16",
+    "applicant": "KOUTOURAS, JENNIFER|CUNNINGHAM, KENDRA CHRISTINE"
+   }
+  ],
+  "led coaster multicolored light up": [
+   {
+    "publication_no": "US7038398B1",
+    "title": "Kinetic illumination system and methods",
+    "publication_date": "2006-05-02",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US6528954B1",
+    "title": "Smart light bulb",
+    "publication_date": "2003-03-04",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US7352339B2",
+    "title": "Diffuse illumination systems and methods",
+    "publication_date": "2008-04-01",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20030076281A1",
+    "title": "Diffuse illumination systems and methods",
+    "publication_date": "2003-04-24",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20050063194A1",
+    "title": "Vehicle lighting methods and apparatus",
+    "publication_date": "2005-03-24",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US6211626B1",
+    "title": "Illumination components",
+    "publication_date": "2001-04-03",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US7525254B2",
+    "title": "Vehicle lighting methods and apparatus",
+    "publication_date": "2009-04-28",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US6459919B1",
+    "title": "Precision illumination methods and systems",
+    "publication_date": "2002-10-01",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US7308296B2",
+    "title": "Precision illumination methods and systems",
+    "publication_date": "2007-12-11",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20040160199A1",
+    "title": "Controlled lighting methods and apparatus",
+    "publication_date": "2004-08-19",
+    "applicant": "SIGNIFY NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US6292901B1",
+    "title": "Power/data protocol",
+    "publication_date": "2001-09-18",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20030100837A1",
+    "title": "Precision illumination methods and systems",
+    "publication_date": "2003-05-29",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US6340868B1",
+    "title": "Illumination components",
+    "publication_date": "2002-01-22",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US7221104B2",
+    "title": "Linear lighting apparatus and methods",
+    "publication_date": "2007-05-22",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20030011538A1",
+    "title": "Linear lighting apparatus and methods",
+    "publication_date": "2003-01-16",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20080183081A1",
+    "title": "Precision illumination methods and systems",
+    "publication_date": "2008-07-31",
+    "applicant": "PHILIPS SOLID-STATE LIGHTING SOLUTIONS, INC."
+   },
+   {
+    "publication_no": "US20030057884A1",
+    "title": "Systems and methods for digital entertainment",
+    "publication_date": "2003-03-27",
+    "applicant": "SIGNIFY NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US6577080B2",
+    "title": "Lighting entertainment system",
+    "publication_date": "2003-06-10",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20010028227A1",
+    "title": "Data delivery track",
+    "publication_date": "2001-10-11",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US6720745B2",
+    "title": "Data delivery track",
+    "publication_date": "2004-04-13",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US7550931B2",
+    "title": "Controlled lighting methods and apparatus",
+    "publication_date": "2009-06-23",
+    "applicant": "SIGNIFY NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20020047646A1",
+    "title": "Lighting entertainment system",
+    "publication_date": "2002-04-25",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20020113555A1",
+    "title": "Lighting entertainment system",
+    "publication_date": "2002-08-22",
+    "applicant": "COLOR KINETICS, INC."
+   },
+   {
+    "publication_no": "US20180025581A1",
+    "title": "Method and appratus for playing poker",
+    "publication_date": "2018-01-25",
+    "applicant": "MARMARCHI, AMIR HOSSEIN"
+   },
+   {
+    "publication_no": "US11138831B2",
+    "title": "Method and apparatus for playing poker",
+    "publication_date": "2021-10-05",
+    "applicant": "MARMARCHI, AMIR HOSSEIN"
+   },
+   {
+    "publication_no": "US20050041161A1",
+    "title": "Systems and methods for digital entertainment",
+    "publication_date": "2005-02-24",
+    "applicant": "COLOR KINETICS, INC."
+   },
+   {
+    "publication_no": "US12667308B2",
+    "title": "Systems, methods, and apparatus for enhanced headsets",
+    "publication_date": "2026-06-30",
+    "applicant": "SCIENCE HOUSE LLC"
+   },
+   {
+    "publication_no": "US7764026B2",
+    "title": "Systems and methods for digital entertainment",
+    "publication_date": "2010-07-27",
+    "applicant": "SIGNIFY NORTH AMERICA CORPORATION"
+   },
+   {
+    "publication_no": "US20240260898A1",
+    "title": "Systems, methods, and apparatus for enhanced headsets",
+    "publication_date": "2024-08-08",
+    "applicant": "SCIENCE HOUSE LLC"
+   },
+   {
+    "publication_no": "US6166496A",
+    "title": "Lighting entertainment system",
+    "publication_date": "2000-12-26",
+    "applicant": "PHILIPS LIGHTING NORTH AMERICA CORPORATION"
+   }
+  ],
+  "leather car purse hook headrest": [
+   {
+    "publication_no": "US10053018B1",
+    "title": "Headrest hook",
+    "publication_date": "2018-08-21",
+    "applicant": "HONDA MOTOR CO., LTD."
+   },
+   {
+    "publication_no": "US20220371522A1",
+    "title": "Container securing device",
+    "publication_date": "2022-11-24",
+    "applicant": "NO SACRIFICE BAGS, INC."
+   },
+   {
+    "publication_no": "US12030412B1",
+    "title": "Integrated cargo and headrest cover",
+    "publication_date": "2024-07-09",
+    "applicant": "NO SACRIFICE BAGS INC."
+   },
+   {
+    "publication_no": "US20160257258A1",
+    "title": "Item-holding device",
+    "publication_date": "2016-09-08",
+    "applicant": "LOULOU DESIGNS, INC."
+   },
+   {
+    "publication_no": "US9701253B2",
+    "title": "Item-holding device",
+    "publication_date": "2017-07-11",
+    "applicant": "LOULOU DESIGNS, INC."
+   },
+   {
+    "publication_no": "US20130292431A1",
+    "title": "Tissue holder",
+    "publication_date": "2013-11-07",
+    "applicant": "CHRISTIAN, REGINA LAYNE"
+   },
+   {
+    "publication_no": "US20180213920A1",
+    "title": "Velcro document carrying mechanism providing adjustable, removable shoulder strap/padding with safety clasp and designs with value to be water repellent and to secure plans hands free",
+    "publication_date": "2018-08-02",
+    "applicant": "UZOMBA, KENNEDY C."
+   },
+   {
+    "publication_no": "US10589685B1",
+    "title": "Portable expandable mirrors with lights for use in motor vehicles and elsewhere",
+    "publication_date": "2020-03-17",
+    "applicant": "ENTREPRENEURIAL TECH VENTURES LLC"
+   },
+   {
+    "publication_no": "US20200331392A1",
+    "title": "Mirrors with lights for use in motor vehicles and elsewhere",
+    "publication_date": "2020-10-22",
+    "applicant": "ENTREPRENEURIAL TECH VENTURES LLC"
+   },
+   {
+    "publication_no": "US20220330520A1",
+    "title": "Portable motion stable water delivery system for pets",
+    "publication_date": "2022-10-20",
+    "applicant": "ROCKUR DESIGNS, LLC"
+   },
+   {
+    "publication_no": "US11730138B2",
+    "title": "Portable motion stable water delivery system for pets",
+    "publication_date": "2023-08-22",
+    "applicant": "ROCKUR DESIGNS, LLC"
+   },
+   {
+    "publication_no": "US20230329190A1",
+    "title": "Portable motion stable water delivery system for pets",
+    "publication_date": "2023-10-19",
+    "applicant": "ROCKUR DESIGNS, LLC"
+   },
+   {
+    "publication_no": "US20140021215A1",
+    "title": "Storage and organizer-integrated sheet dispensers",
+    "publication_date": "2014-01-23",
+    "applicant": "TRAN, PAUL BUI VINH"
+   },
+   {
+    "publication_no": "US20090016559A1",
+    "title": "Telecommunication and electronic devices holding apparatus and methods",
+    "publication_date": "2009-01-15",
+    "applicant": "CLEARY, RENEE MICHELLE"
+   },
+   {
+    "publication_no": "US10759616B2",
+    "title": "Storage and organizer-integrated sheet dispensers",
+    "publication_date": "2020-09-01",
+    "applicant": "TRAN, PAUL BUI VINH"
+   },
+   {
+    "publication_no": "US20210147164A1",
+    "title": "Storage and organizer-integrated sheet dispensers",
+    "publication_date": "2021-05-20",
+    "applicant": "TRAN, PAUL BUIVINH"
+   }
+  ]
+ },
+ "details": {
+  "US20250352280A1": {
+   "title": "Method for producing a surgical instrument comprising a smart electrical system",
+   "legal_status": 1,
+   "publication_date": "2025-11-20",
+   "applicant": "CILAG GMBH INTERNATIONAL"
+  },
+  "US12287641B2": {
+   "title": "Robotic post",
+   "legal_status": 2,
+   "publication_date": "2025-04-29",
+   "applicant": "LUCOMM TECHNOLOGIES, INC."
+  },
+  "US12035983B2": {
+   "title": "Method for producing a surgical instrument comprising a smart electrical system",
+   "legal_status": 2,
+   "publication_date": "2024-07-16",
+   "applicant": "CILAG GMBH INTERNATIONAL"
+  },
+  "US12396435B2": {
+   "title": "Pet bed",
+   "legal_status": 2,
+   "publication_date": "2025-08-26",
+   "applicant": "TIMBERDOG, LLC"
+  },
+  "US11877637B2": {
+   "title": "Luggage articles and combinations thereof",
+   "legal_status": 2,
+   "publication_date": "2024-01-23",
+   "applicant": "RJH CREATIVE SOLUTIONS, LLC"
+  },
+  "US20230276913A1": {
+   "title": "Multipurpose Organizer Bag with Configurable Compartments",
+   "legal_status": 2,
+   "publication_date": "2023-09-07",
+   "applicant": "GRIGGS, SR., UNDRE"
+  },
+  "US12667308B2": {
+   "title": "Systems, methods, and apparatus for enhanced headsets",
+   "legal_status": 2,
+   "publication_date": "2026-06-30",
+   "applicant": "SCIENCE HOUSE LLC"
+  },
+  "US20240260898A1": {
+   "title": "Systems, methods, and apparatus for enhanced headsets",
+   "legal_status": 2,
+   "publication_date": "2024-08-08",
+   "applicant": "SCIENCE HOUSE LLC"
+  },
+  "US11138831B2": {
+   "title": "Method and apparatus for playing poker",
+   "legal_status": 1,
+   "publication_date": "2021-10-05",
+   "applicant": "MARMARCHI, AMIR HOSSEIN"
+  },
+  "US12030412B1": {
+   "title": "Integrated cargo and headrest cover",
+   "legal_status": 2,
+   "publication_date": "2024-07-09",
+   "applicant": "NO SACRIFICE BAGS INC."
+  },
+  "US20230329190A1": {
+   "title": "Portable motion stable water delivery system for pets",
+   "legal_status": 1,
+   "publication_date": "2023-10-19",
+   "applicant": "ROCKUR DESIGNS, LLC"
+  },
+  "US11730138B2": {
+   "title": "Portable motion stable water delivery system for pets",
+   "legal_status": 2,
+   "publication_date": "2023-08-22",
+   "applicant": "ROCKUR DESIGNS, LLC"
+  },
+  "USD694556S": {
+   "title": "Organizer for beauty products",
+   "legal_status": 2,
+   "publication_date": "2013-12-03",
+   "applicant": "EDIVA HOLDINGS LTD."
+  },
+  "USD1013380S": {
+   "title": "Flip lid bin",
+   "legal_status": 2,
+   "publication_date": "2024-02-06",
+   "applicant": "CREATIVE PLASTIC CONCEPTS, LLC"
+  },
+  "USD500924S": {
+   "title": "Returnable aluminum alloy container and lid for perishable foods",
+   "legal_status": 1,
+   "publication_date": "2005-01-18",
+   "applicant": "MARTIN, JOHN WILLIAM,MARTIN, MARY ANN"
+  },
+  "USD812427S": {
+   "title": "Supplement cup",
+   "legal_status": 2,
+   "publication_date": "2018-03-13",
+   "applicant": "BARBER, STEPHEN A"
+  },
+  "USD773188S": {
+   "title": "Crate",
+   "legal_status": 2,
+   "publication_date": "2016-12-06",
+   "applicant": "PEPSICO, INC."
+  },
+  "USD431906S": {
+   "title": "Wheeled carry-on luggage bag",
+   "legal_status": 1,
+   "publication_date": "2000-10-17",
+   "applicant": "KT TRAVEL GEAR"
+  },
+  "USD597309S": {
+   "title": "Carry-on bag with easy access opening to interior",
+   "legal_status": 1,
+   "publication_date": "2009-08-04",
+   "applicant": "JONGCHUL, HONG"
+  },
+  "USD640868S": {
+   "title": "Carry-on bag with easy access opening to interior",
+   "legal_status": 1,
+   "publication_date": "2011-07-05",
+   "applicant": "JONGCHUL, HONG"
+  },
+  "USD720534S": {
+   "title": "Luggage bag",
+   "legal_status": 2,
+   "publication_date": "2015-01-06",
+   "applicant": "CHEHEBAR, ALFRED"
+  },
+  "USD671316S": {
+   "title": "Carry-on luggage",
+   "legal_status": 1,
+   "publication_date": "2012-11-27",
+   "applicant": "E-FAMTRIPS INC."
+  },
+  "USD624364S": {
+   "title": "Decorative glass",
+   "legal_status": 1,
+   "publication_date": "2010-09-28",
+   "applicant": "STEMWARE DESIGNS, INC."
+  },
+  "USD851459S": {
+   "title": "Wine glass",
+   "legal_status": 2,
+   "publication_date": "2019-06-18",
+   "applicant": "MCGILL, HANK S."
+  },
+  "USD418015S": {
+   "title": "Double goblet with taste and fill demarkation lines",
+   "legal_status": 1,
+   "publication_date": "--",
+   "applicant": "SANTINI, LUIS, A."
+  },
+  "USD646928S": {
+   "title": "Decorative glassware",
+   "legal_status": 1,
+   "publication_date": "2011-10-18",
+   "applicant": "STEMWARE DESIGNS, INC."
+  },
+  "USD646929S": {
+   "title": "Decorative glass",
+   "legal_status": 1,
+   "publication_date": "2011-10-18",
+   "applicant": "STEMWARE DESIGNS, INC."
+  },
+  "USD779845S": {
+   "title": "Headrest hanger",
+   "legal_status": 2,
+   "publication_date": "2017-02-28",
+   "applicant": "IANNAZZO, ADAM"
+  },
+  "USD632242S": {
+   "title": "Front seat car bag",
+   "legal_status": 1,
+   "publication_date": "2011-02-08",
+   "applicant": "CURRIE, REBECCA"
+  },
+  "USD716215S": {
+   "title": "Car dashboard compact disc slot mounted cell phone holder",
+   "legal_status": 2,
+   "publication_date": "2014-10-28",
+   "applicant": "DUNN, CHANCE"
+  },
+  "USD1076768S": {
+   "title": "Car mobile phone holder",
+   "legal_status": 2,
+   "publication_date": "2025-05-27",
+   "applicant": "SHENZHEN YINGLAIFA TECHNOLOGY CO., LTD."
+  },
+  "USD516823S": {
+   "title": "Over-the-door double hook",
+   "legal_status": 1,
+   "publication_date": "2006-03-14",
+   "applicant": "SPECTRUM DIVERSIFIED DESIGNS, LLC"
+  },
+  "USD423269S": {
+   "title": "Flip-up tool holder",
+   "legal_status": 1,
+   "publication_date": "2000-04-25",
+   "applicant": "LEHIGH CONSUMER PRODUCTS CORPORATION"
+  },
+  "USD482557S": {
+   "title": "Hanging rack",
+   "legal_status": 1,
+   "publication_date": "2003-11-25",
+   "applicant": "SHIH, SUNG-FENG"
+  },
+  "USD498631S": {
+   "title": "Triple tool hanger",
+   "legal_status": 1,
+   "publication_date": "2004-11-23",
+   "applicant": "SUNCAST CORPORATION"
+  },
+  "USD1113420S": {
+   "title": "Hook",
+   "legal_status": 2,
+   "publication_date": "2026-02-17",
+   "applicant": "QUZHOU T-NINE TRADING CO., LTD."
+  },
+  "USD556485S": {
+   "title": "Sporting goods display device",
+   "legal_status": 1,
+   "publication_date": "2007-12-04",
+   "applicant": "ALLAIN, JOHN R."
+  }
+ }
+}

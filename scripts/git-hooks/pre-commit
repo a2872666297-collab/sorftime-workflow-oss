@@ -1,0 +1,7 @@
+#!/bin/sh
+# 提交前检查：密钥扫描 + ESLint + Prettier，任何一步不过就拦下提交。
+# 安装（在本仓库根目录执行一次）：git config core.hooksPath scripts/git-hooks
+set -eu
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+exec node scripts/hooks/pre-commit.mjs

@@ -1,0 +1,1359 @@
+{
+  "doc": {
+    "keyword": "Search keyword.",
+    "keyword_cn_name": "Chinese name of keyword.",
+    "images": "Top 10 product images from search result, only for quick keyword identification.",
+    "images_from_asin": "ASIN corresponding to the product image in images field, order is consistent with images.",
+    "update": "Latest ABA ranking update date of keyword, format yyyyMMdd. Weekly words return last week data; monthly words return empty.",
+    "rank": "Weekly search rank.",
+    "department": "Associated subcategory node id array, from related categories displayed on Amazon front search.",
+    "search_volume": "Search volume in recent 30 days.",
+    "click_of_90d": "Click volume in recent 90 days, US site only. Amazon only publishes data for about 900k keywords, returns -1 if unpublished.",
+    "sales_volume_of_90d": "Sales volume in recent 90 days.",
+    "word_count": "Word count of the keyword.",
+    "search_conversion_rate_d90": "90-day search conversion rate, e.g. 18.44 means 18.44%; US site only, returns -1 if unpublished.",
+    "click_conversion_rate_d90": "90-day click conversion rate, e.g. 18.44 means 18.44%; US site only, returns -1 if unpublished.",
+    "conversion_rate": "360-day search conversion rate, e.g. 18.44 means 18.44%.",
+    "product_count": "Competitor quantity, the competitor count prompted on Amazon keyword search page.",
+    "rank_change_of_weekly": "Week-on-week rank change of keyword, negative value means rank dropped.",
+    "cpc": "Precision CPC bid, unit: CNY.",
+    "cpc_range": "Precision CPC bid range, format <min>,<max>, unit: CNY.",
+    "search_volume_growth_rate_trend": "Compound growth rate of search volume for recent 3 months, 6 months, 12 months in sequence, unit %.",
+    "share_click_rate": "Click share of top 3 products after buyers search this keyword, e.g. 20.00 means 20.00%.",
+    "share_conversion_rate": "Conversion share of top 3 products after buyers search this keyword, e.g. 20.00 means 20.00%.",
+    "top3_asin": "Top 3 ASINs with most clicks, each item format: ASIN,click share,conversion share.",
+    "top3_brand": "Top 3 brands with highest clicks. Valid after 2024-04-28 for weekly words, valid after Apr 2024 for monthly words.",
+    "top3_category": "Top 3 categories with highest clicks. Valid after 2024-04-28 for weekly words, valid after Apr 2024 for monthly words.",
+    "season": "Peak sales months, separated by comma. Example: \"Jan, Feb, Mar, Apr\".",
+    "keyword_category": "Keyword classification, used to identify the intent expressed in search terms; multiple classifications separated by English commas; returns an empty string when no classification is present. The values and concatenation order are the same as the input parameters in this section.",
+    "theoretical_acos_90d": "Theoretical ACOS (percentage) over the last 90 days, derived from the recommended CPC bid, the 90-day click conversion rate and the average price of the top 3 pages of search results. This is a theoretical value and may vary across products. Only available on the US site; other sites return -1."
+  },
+  "data": [
+    {
+      "keyword": "portable filing cabinet",
+      "keyword_cn_name": "便携式文件柜",
+      "images": [
+        "https://m.media-amazon.com/images/I/51x6hBdspOL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81fhRh9BqwL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81uwWzdQMwL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81TQKDsNLjL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61ZZbLV0g8L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71iis-xVv-L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81mgEHVoH1L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81lZwsI658L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81gIpN2B-AL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81bbib0eJRL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B0D8CNX88V",
+        "B08D6JLTXJ",
+        "B0B5STNV6J",
+        "B0F294WGWP",
+        "B09FVJZD3L",
+        "B08T6P8LB6",
+        "B0BRTQ3C7G",
+        "B09P66C658",
+        "B0DZGLD3J1",
+        "B0CFTQ4418"
+      ],
+      "update": "20261117",
+      "rank": 1996704,
+      "department": [
+        "490632011",
+        "490881011",
+        "490883011"
+      ],
+      "search_volume": 100,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 3,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 33999,
+      "rank_change_of_weekly": -390750,
+      "cpc": 0,
+      "cpc_range": [
+        0,
+        0
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 34.21,
+      "share_conversion_rate": 27.27,
+      "top3_asin": [
+        "B0D8CNX88V,18.42%,9.09%",
+        "B09KWY77P5,10.53%,9.09%",
+        "B09P66C658,5.26%,9.09%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "7月, 8月",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "plastic clear storage bins",
+      "keyword_cn_name": "透明塑料收纳箱",
+      "images": [
+        "https://m.media-amazon.com/images/I/91pGS2aXj2L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71UFK58DPHL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/514g9WlzRfL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/51W+keqVp8L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71intD+ZG8L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/710alNPbUZL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81x5IBUFgTL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61jG88TsYFL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/515ngqr1KML._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71DThUXi5xL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B00CQGTGXS",
+        "B0BRDVLPKB",
+        "B0GL4S4BQM",
+        "B001RCUNJ8",
+        "B0GPS742LV",
+        "B0BMFKGVXD",
+        "B082PJN8BD",
+        "B0HB916F4Y",
+        "B0F6FT397Y",
+        "B0FDWLX8QP"
+      ],
+      "update": "20261117",
+      "rank": 1996083,
+      "department": [
+        "2422434011",
+        "3744031"
+      ],
+      "search_volume": 56,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 4,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 84653,
+      "rank_change_of_weekly": -425585,
+      "cpc": 0.43,
+      "cpc_range": [
+        0.32,
+        0.54
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 21.04,
+      "share_conversion_rate": 16.67,
+      "top3_asin": [
+        "B0BMFKGVXD,7.89%,16.67%",
+        "B0D6W4QPZP,7.89%,0.00%",
+        "B00CQGTGXS,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "均衡",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "pink manilla folders",
+      "keyword_cn_name": "粉色马尼拉文件夹",
+      "images": [
+        "https://m.media-amazon.com/images/I/716TWuCUx6L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61gb8GNs6-L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61zEV1dnz2L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71yQidFCRfL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61DUe0hIdqL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61ZvbOkeB0L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/41Mn6BwVnhL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71lOb4N3hrL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/51+cSCXDlBL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61hEGTjKhlL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B07TQWWN8F",
+        "B0CTHQMTGL",
+        "B0D1Y96X2D",
+        "B0D7VFFK1N",
+        "B0D4DRRRK2",
+        "B0F2MCZTTK",
+        "B0G3MH1Y74",
+        "B0FBGKPHBN",
+        "B0GVNJ8YQK",
+        "B0D1Y98XYZ"
+      ],
+      "update": "20261117",
+      "rank": 1995785,
+      "department": [
+        "705333011"
+      ],
+      "search_volume": 18,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 155,
+      "word_count": 3,
+      "search_conversion_rate_d90": 8.05,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": 8.42,
+      "product_count": 2214,
+      "rank_change_of_weekly": 4215,
+      "cpc": 2.04,
+      "cpc_range": [
+        1.35,
+        2.3
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 60.53,
+      "share_conversion_rate": 62.5,
+      "top3_asin": [
+        "B0D1Y96X2D,26.32%,25.00%",
+        "B07TQWWN8F,23.68%,18.75%",
+        "B0G3MH1Y74,10.53%,18.75%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "均衡",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "office organizers and storage",
+      "keyword_cn_name": "办公室组织者和存储",
+      "images": [
+        "https://m.media-amazon.com/images/I/81InLBb2JcL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81JieBe6bcL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/8123E+TGtJL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81t4t9k6iuL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1d5tlMsuNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71J0pjK3spL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81n2DRkgUrL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91e1bxRbTJL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71HHzmSHRSL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71YQ9QHQM1L._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B08PBFKGJG",
+        "B0CF5D4Z1V",
+        "B0BYDGF8DT",
+        "B0D1CFZ5L8",
+        "B09QKDY1YY",
+        "B0GN1TZZ9W",
+        "B0BWTT3WK1",
+        "B09KBZCBP3",
+        "B0DZVPHMJ4",
+        "B0F5WCZQ8G"
+      ],
+      "update": "20261117",
+      "rank": 1993446,
+      "department": [
+        "1069544",
+        "490867011",
+        "490594011",
+        "1069614",
+        "1069646",
+        "1069540"
+      ],
+      "search_volume": 23,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 25,
+      "word_count": 4,
+      "search_conversion_rate_d90": 0.63,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": 0.6,
+      "product_count": 224531,
+      "rank_change_of_weekly": -97958,
+      "cpc": 1.18,
+      "cpc_range": [
+        0.72,
+        1.43
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 18.41,
+      "share_conversion_rate": 12.5,
+      "top3_asin": [
+        "B0D1CFZ5L8,7.89%,0.00%",
+        "B0DFMD8RDM,5.26%,12.50%",
+        "B08PBFKGJG,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "1月, 2月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "letter tray paper organizer",
+      "keyword_cn_name": "信件托盘文件收纳盒",
+      "images": [
+        "https://m.media-amazon.com/images/I/91e1bxRbTJL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81InLBb2JcL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1d5tlMsuNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71HHzmSHRSL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71xXtmoStrL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91TklZUcR4L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71H-eN5dXSL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81sqAT7ahbL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71J0pjK3spL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/711hp5VPTiL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B09KBZCBP3",
+        "B08PBFKGJG",
+        "B09QKDY1YY",
+        "B0DZVPHMJ4",
+        "B0D1R92WSZ",
+        "B09ZPL84JK",
+        "B0FM2HBF3H",
+        "B0DBTMCLNL",
+        "B0GN1TZZ9W",
+        "B0D4JSV8T1"
+      ],
+      "update": "20261117",
+      "rank": 1987537,
+      "department": [
+        "1069544"
+      ],
+      "search_volume": 36,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 4,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 20225,
+      "rank_change_of_weekly": -352126,
+      "cpc": 0.85,
+      "cpc_range": [
+        0.64,
+        1.06
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 39.47,
+      "share_conversion_rate": 33.33,
+      "top3_asin": [
+        "B09KBZCBP3,26.32%,33.33%",
+        "B0GF7W67W5,7.89%,0.00%",
+        "B08PBFKGJG,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "7月, 8月, 9月",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "large clear storage drawers stackable",
+      "keyword_cn_name": "",
+      "images": [
+        "https://m.media-amazon.com/images/I/71KvDw3+ZAL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71lYpUjHnyL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81UxkcFh2pL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71hPWPmzdtL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/714wFnFnM8L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81UsPrx1EJL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81R2V3FTU8L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71+6+3IY9nL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71bVAMOEzuL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/815u43+NpAL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B0FGDCB7RY",
+        "B0FN3T3Q1G",
+        "B0FM49DF5C",
+        "B0DPKBLDBD",
+        "B0FBG5W85J",
+        "B0BZCTXKPZ",
+        "B0D1V6JRP3",
+        "B0CXLWH7MW",
+        "B0FGDJF9V4",
+        "B0FSR3PBST"
+      ],
+      "update": "20261117",
+      "rank": 1986761,
+      "department": null,
+      "search_volume": 9,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 5,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 8901,
+      "rank_change_of_weekly": 13239,
+      "cpc": 0,
+      "cpc_range": [
+        0,
+        0
+      ],
+      "search_volume_growth_rate_trend": [
+        -9999,
+        -9999,
+        -9999
+      ],
+      "share_click_rate": 28.94,
+      "share_conversion_rate": 0,
+      "top3_asin": [
+        "B0FBG5W85J,13.16%,0.00%",
+        "B0DCKXFM2T,7.89%,0.00%",
+        "B0F12D7J8Q,7.89%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "均衡",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "instruction manual organizer",
+      "keyword_cn_name": "",
+      "images": [
+        "https://m.media-amazon.com/images/I/71FsXOw7i6L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61Bc-g1k1zL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/7101zNUVf-L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81bbib0eJRL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/714p6in+1AL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91Yg5F6KH4L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81Swda1xeQL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/714fKeozKnL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/716TRmzY+HL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61UXs+cgLjL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B08YJPZY9P",
+        "B01B25NN64",
+        "B0DHVMQ2JM",
+        "B0CFTQ4418",
+        "B08GSHPQW6",
+        "B0BS9R6WN2",
+        "B09S9JD5G5",
+        "B0C5XQ9PWN",
+        "B0GSZ72Z97",
+        "B08T1MKKB1"
+      ],
+      "update": "20261117",
+      "rank": 1984278,
+      "department": [
+        "1069600",
+        "1069612",
+        "1069616",
+        "490538011",
+        "490544011",
+        "490632011"
+      ],
+      "search_volume": 9,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 32,
+      "word_count": 3,
+      "search_conversion_rate_d90": 2,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": 1.81,
+      "product_count": 4542,
+      "rank_change_of_weekly": 15722,
+      "cpc": 0.69,
+      "cpc_range": [
+        0.52,
+        0.86
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 31.57,
+      "share_conversion_rate": 14.29,
+      "top3_asin": [
+        "B01B25NN64,15.79%,0.00%",
+        "B08YJPZY9P,7.89%,14.29%",
+        "B0DHVMQ2JM,7.89%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "均衡",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "in box tray for desk",
+      "keyword_cn_name": "办公桌收纳盒",
+      "images": [
+        "https://m.media-amazon.com/images/I/716fwwjaKCL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71Fq5nlPeNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/519RT1gTmKL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1d5tlMsuNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/8123E+TGtJL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81Y249pUndL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71YaENKPtbL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71H-eN5dXSL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81+laqRRXLL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/814A9cwjPoL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B07RY2ZY4V",
+        "B0000DBMMO",
+        "B0CFX5L7Q9",
+        "B09QKDY1YY",
+        "B0BYDGF8DT",
+        "B0FM79P497",
+        "B0DZQ6YQF9",
+        "B0FM2HBF3H",
+        "B07NKBP6ZL",
+        "B07B3NDQ86"
+      ],
+      "update": "20261117",
+      "rank": 1984012,
+      "department": [
+        "1069544",
+        "1069540"
+      ],
+      "search_volume": 85,
+      "click_of_90d": 872,
+      "sales_volume_of_90d": 136,
+      "word_count": 5,
+      "search_conversion_rate_d90": 3.94,
+      "click_conversion_rate_d90": 15.48,
+      "conversion_rate": 4.09,
+      "product_count": 63761,
+      "rank_change_of_weekly": -47641,
+      "cpc": 0.95,
+      "cpc_range": [
+        0.75,
+        1.16
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 28.94,
+      "share_conversion_rate": 40,
+      "top3_asin": [
+        "B0FM2HBF3H,13.16%,20.00%",
+        "B07B3NDQ86,7.89%,20.00%",
+        "B07RZ1GWC3,7.89%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "3月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "file organizer for desk drawer",
+      "keyword_cn_name": "办公桌抽屉文件收纳盒",
+      "images": [
+        "https://m.media-amazon.com/images/I/81w+1UD9thL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71MiJk+P6LL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81Yc24w0wJL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91YH3aGlubL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61q4eqTBCRL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61w1PLiyQSL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71FsXOw7i6L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81FqMVZ9T7L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81xJHFMGZ5L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71dYHlnps9L._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B0052L7GCC",
+        "B00V5DGA14",
+        "B00V5DG6IQ",
+        "B07M71BGQ4",
+        "B0D25V1QXP",
+        "B0CGWNNBCV",
+        "B08YJPZY9P",
+        "B07X11YNJT",
+        "B079LZKMF6",
+        "B0FJ243FVX"
+      ],
+      "update": "20261117",
+      "rank": 1978253,
+      "department": [
+        "1069544",
+        "1069540",
+        "1069616",
+        "490594011"
+      ],
+      "search_volume": 43,
+      "click_of_90d": 783,
+      "sales_volume_of_90d": 60,
+      "word_count": 5,
+      "search_conversion_rate_d90": 2.7,
+      "click_conversion_rate_d90": 7.54,
+      "conversion_rate": 2.7,
+      "product_count": 76288,
+      "rank_change_of_weekly": -452862,
+      "cpc": 1.02,
+      "cpc_range": [
+        0.74,
+        1.24
+      ],
+      "search_volume_growth_rate_trend": [
+        -9999,
+        -9999,
+        -9999
+      ],
+      "share_click_rate": 18.41,
+      "share_conversion_rate": 20,
+      "top3_asin": [
+        "B07C4H9KXG,7.89%,10.00%",
+        "B00V5DG6IQ,5.26%,10.00%",
+        "B0052L7GCC,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "均衡",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": 41.53
+    },
+    {
+      "keyword": "file organizer desktop",
+      "keyword_cn_name": "文件管理器桌面",
+      "images": [
+        "https://m.media-amazon.com/images/I/716OK0CG53L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81InLBb2JcL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81+AHpPo1TL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81Giki4RGaL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91unHelWBQL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1q-LdmKuRL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81JieBe6bcL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71J0pjK3spL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/8123E+TGtJL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1d5tlMsuNL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B005XK3W34",
+        "B08PBFKGJG",
+        "B0B31NHQ91",
+        "B0D2D4JBJ4",
+        "B09XCFX6L5",
+        "B0C7FP3LPG",
+        "B0CF5D4Z1V",
+        "B0GN1TZZ9W",
+        "B0BYDGF8DT",
+        "B09QKDY1YY"
+      ],
+      "update": "20261117",
+      "rank": 1978252,
+      "department": [
+        "1069614",
+        "1069544",
+        "490594011",
+        "490867011",
+        "1069616",
+        "1069646",
+        "1085674"
+      ],
+      "search_volume": 49,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 3,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 141988,
+      "rank_change_of_weekly": -273160,
+      "cpc": 1.08,
+      "cpc_range": [
+        0.79,
+        1.35
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 26.31,
+      "share_conversion_rate": 0,
+      "top3_asin": [
+        "B09XCFX6L5,10.53%,0.00%",
+        "B0C8MW42DB,7.89%,0.00%",
+        "B0H2YFM18F,7.89%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "2月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "file organizer bin",
+      "keyword_cn_name": "文件收纳盒",
+      "images": [
+        "https://m.media-amazon.com/images/I/51x6hBdspOL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71BJUC4PywL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71OraL6XzeL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71mUz8ukUNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1d5tlMsuNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/51nCm4to2UL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81+NIMmbNRL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71mUz8ukUNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71kmIkvx76L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61loaknZSNL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B0D8CNX88V",
+        "B0F6FGSF7Z",
+        "B0BKTMLGCT",
+        "B07CQ919KP",
+        "B09QKDY1YY",
+        "B0D893W41T",
+        "B082B29YKM",
+        "B07CQ919KP",
+        "B0HHFGQLH5",
+        "B07PYYL9WS"
+      ],
+      "update": "20261117",
+      "rank": 1978251,
+      "department": [
+        "490632011",
+        "1069600",
+        "1069616"
+      ],
+      "search_volume": 24,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 3,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 109425,
+      "rank_change_of_weekly": -97154,
+      "cpc": 0.84,
+      "cpc_range": [
+        0.65,
+        1.21
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 28.95,
+      "share_conversion_rate": 33.33,
+      "top3_asin": [
+        "B082B29YKM,10.53%,0.00%",
+        "B0D8CNX88V,10.53%,0.00%",
+        "B0F6FGSF7Z,7.89%,33.33%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "11月, 1月, 8月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "file folder racks & file folder holders",
+      "keyword_cn_name": "文件夹架和文件夹收纳架",
+      "images": [
+        "https://m.media-amazon.com/images/I/81Giki4RGaL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/716OK0CG53L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81InLBb2JcL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91unHelWBQL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81QnAcAvFkL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81w+1UD9thL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1q-LdmKuRL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91GGEsMPZGL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/6186-saANGL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61FDJ-wT7YL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B0D2D4JBJ4",
+        "B005XK3W34",
+        "B08PBFKGJG",
+        "B09XCFX6L5",
+        "B0CNT2HNS1",
+        "B0052L7GCC",
+        "B0C7FP3LPG",
+        "B0B7DYCX2F",
+        "B0DKSSJR96",
+        "B00KWGHADM"
+      ],
+      "update": "20261117",
+      "rank": 1978248,
+      "department": [
+        "1069616",
+        "1069614",
+        "490867011",
+        "490594011",
+        "1069546",
+        "1069544"
+      ],
+      "search_volume": 94,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 7,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 105680,
+      "rank_change_of_weekly": -385020,
+      "cpc": 0.67,
+      "cpc_range": [
+        0.47,
+        0.84
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 18.41,
+      "share_conversion_rate": 28.58,
+      "top3_asin": [
+        "B0D2D4JBJ4,7.89%,14.29%",
+        "B019ZIDY1O,5.26%,14.29%",
+        "B0052L7GCC,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "8月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "file bins with lids",
+      "keyword_cn_name": "带盖文件收纳箱",
+      "images": [
+        "https://m.media-amazon.com/images/I/61loaknZSNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71mUz8ukUNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71OraL6XzeL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/41iOlfi33pL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/51nCm4to2UL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71BJUC4PywL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/51x6hBdspOL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71nQO0dQWEL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71rtvYhRvXL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61zsmGQAATL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B07PYYL9WS",
+        "B07CQ919KP",
+        "B0BKTMLGCT",
+        "B0GTW2W1VR",
+        "B0D893W41T",
+        "B0F6FGSF7Z",
+        "B0D8CNX88V",
+        "B0G1V3DSCZ",
+        "B00FXRN4GM",
+        "B09TG8TJ8Z"
+      ],
+      "update": "20261117",
+      "rank": 1978246,
+      "department": [
+        "490632011",
+        "2422434011"
+      ],
+      "search_volume": 51,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 4,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 34642,
+      "rank_change_of_weekly": -349431,
+      "cpc": 1.47,
+      "cpc_range": [
+        0.84,
+        1.84
+      ],
+      "search_volume_growth_rate_trend": [
+        -9999,
+        -9999,
+        -9999
+      ],
+      "share_click_rate": 31.58,
+      "share_conversion_rate": 28.57,
+      "top3_asin": [
+        "B0BKTMLGCT,13.16%,0.00%",
+        "B0CFTQ4418,10.53%,0.00%",
+        "B0D8CNX88V,7.89%,28.57%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "均衡",
+      "keyword_category": "属性词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "ernst organizer",
+      "keyword_cn_name": "",
+      "images": [
+        "https://m.media-amazon.com/images/I/61sEq367OAL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71NcJRxG9tL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/614f8ib4RNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61CPwvz46aL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71IseoSZxPL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71VX643U1gL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71dnba2yfTL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/41wqkXsX+tL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71p-xHyso2L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61GEae3IcCL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B005Z32L9K",
+        "B0C66GFXN5",
+        "B000YOP25U",
+        "B015QCU9ES",
+        "B0CTJ6YRZ4",
+        "B0C66GFRKY",
+        "B07RBGFHTC",
+        "B0986LMH1C",
+        "B0CPPD65TN",
+        "B0F2RNRNJZ"
+      ],
+      "update": "20261117",
+      "rank": 1977250,
+      "department": [
+        "401549011",
+        "15709201"
+      ],
+      "search_volume": 41,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 2,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 219,
+      "rank_change_of_weekly": -419416,
+      "cpc": 1.2,
+      "cpc_range": [
+        0.9,
+        1.5
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 15.78,
+      "share_conversion_rate": 0,
+      "top3_asin": [
+        "B005Z32L9K,5.26%,0.00%",
+        "B00QUEHVD4,5.26%,0.00%",
+        "B015QCU9ES,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "均衡",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "dewalt deep pro organizer",
+      "keyword_cn_name": "得伟深型专业工具收纳盒",
+      "images": [
+        "https://m.media-amazon.com/images/I/616+WXFeeQL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71P3gBd-GeL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81OMoLygrLL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71VDBckUJfL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81Y4N42ZqnL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81rjpF1-NdL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81iLquVYe+L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81IOcDXzYnL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/618u1tN901L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/51tN3h5oMwL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B01MZZ6JU5",
+        "B00AUVX394",
+        "B08G2N54WR",
+        "B00CBY2E6G",
+        "B0CKS1LLN7",
+        "B09KGF9GD9",
+        "B0D2Y7S5D2",
+        "B0D2Y8BK4W",
+        "B08D34HH6B",
+        "B00BF4VUKO"
+      ],
+      "update": "20261117",
+      "rank": 1974965,
+      "department": [
+        "13400721"
+      ],
+      "search_volume": 10,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 63,
+      "word_count": 4,
+      "search_conversion_rate_d90": 4.72,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": 4.35,
+      "product_count": 361,
+      "rank_change_of_weekly": 25035,
+      "cpc": 0.74,
+      "cpc_range": [
+        0.55,
+        0.93
+      ],
+      "search_volume_growth_rate_trend": [
+        -9999,
+        -9999,
+        -9999
+      ],
+      "share_click_rate": 78.95,
+      "share_conversion_rate": 50,
+      "top3_asin": [
+        "B00AUVX394,47.37%,50.00%",
+        "B01MZZ6JU5,21.05%,0.00%",
+        "B08G2N54WR,10.53%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "均衡",
+      "keyword_category": "品牌词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "desktop storage box",
+      "keyword_cn_name": "桌面存储盒",
+      "images": [
+        "https://m.media-amazon.com/images/I/81wEi5JSztL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/41fn7j0Y+nL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/41Sof7SirBL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81XxmvWU5cL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81HQFwqFdnL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71Wxh5qmm7L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71J0pjK3spL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61vYvAlg7fL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71uqRWTyuCL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81h1+0uldxL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B09PHHTF47",
+        "B0DBLMV678",
+        "B0DBLKZ141",
+        "B0D1G33YS8",
+        "B0BCJSV2C1",
+        "B09JFSXJ4K",
+        "B0GN1TZZ9W",
+        "B0BY8V2VMS",
+        "B0BVXY5771",
+        "B09H5WL5Z4"
+      ],
+      "update": "20261117",
+      "rank": 1974909,
+      "department": [
+        "1069540",
+        "1069646"
+      ],
+      "search_volume": 29,
+      "click_of_90d": 364,
+      "sales_volume_of_90d": 18,
+      "word_count": 3,
+      "search_conversion_rate_d90": 0.7,
+      "click_conversion_rate_d90": 4.67,
+      "conversion_rate": 0.45,
+      "product_count": 167103,
+      "rank_change_of_weekly": -188716,
+      "cpc": 0.35,
+      "cpc_range": [
+        0.32,
+        0.38
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 15.78,
+      "share_conversion_rate": 0,
+      "top3_asin": [
+        "B09NJMC6J8,5.26%,0.00%",
+        "B0C2ZBBPY9,5.26%,0.00%",
+        "B0D1G33YS8,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "1月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "desktop pencil holder",
+      "keyword_cn_name": "桌面铅笔架",
+      "images": [
+        "https://m.media-amazon.com/images/I/61yhHuVQp4L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91cWh3UZltL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71Yp3uUlCbL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61EaMasbGLL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71uClkW-rkL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81ViBxtYFoL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/51ab4EkkRsL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91uQK7BqWpS._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81bZ1f9xToL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81JfAl1wTDL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B0C9ZHWC9K",
+        "B07VVB7DSK",
+        "B0CQP9LYXC",
+        "B0FQTGLJBH",
+        "B0FRXZHZBH",
+        "B0CHJNZWCR",
+        "B09G16HFSJ",
+        "B08VP72ZNS",
+        "B0FHVTW14C",
+        "B0CLKM68WJ"
+      ],
+      "update": "20261117",
+      "rank": 1974908,
+      "department": [
+        "12901041",
+        "1069646",
+        "1069652"
+      ],
+      "search_volume": 61,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 3,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 146695,
+      "rank_change_of_weekly": -392171,
+      "cpc": 0.82,
+      "cpc_range": [
+        0.52,
+        1.02
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 39.47,
+      "share_conversion_rate": 16.67,
+      "top3_asin": [
+        "B0C9ZHWC9K,18.42%,0.00%",
+        "B0CQP9LYXC,15.79%,16.67%",
+        "B0FRXZHZBH,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "8月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "desk supplies holders & dispensers",
+      "keyword_cn_name": "办公桌收纳架和分配器",
+      "images": [
+        "https://m.media-amazon.com/images/I/91uQK7BqWpS._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61yhHuVQp4L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71dU5Gr3UtL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/8123E+TGtJL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1d5tlMsuNL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/717ZXtIbGfL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81O-XGjfaWL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91igrGeo1oL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91acTNhrcgL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61HLq41s12L._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B08VP72ZNS",
+        "B0C9ZHWC9K",
+        "B0C58MCR4C",
+        "B0BYDGF8DT",
+        "B09QKDY1YY",
+        "B09G29LJJR",
+        "B0091GANX8",
+        "B0DK6HVS6M",
+        "B00PA8Z3J0",
+        "B0FPG1FF1R"
+      ],
+      "update": "20261117",
+      "rank": 1974900,
+      "department": [
+        "12901041",
+        "490608011",
+        "1069646",
+        "1069652",
+        "490611011",
+        "1297017011"
+      ],
+      "search_volume": 69,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 5,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 42242,
+      "rank_change_of_weekly": 4065,
+      "cpc": 0.95,
+      "cpc_range": [
+        0.54,
+        1.31
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 18.41,
+      "share_conversion_rate": 0,
+      "top3_asin": [
+        "B0DN5K9Y9C,7.89%,0.00%",
+        "B0C9ZHWC9K,5.26%,0.00%",
+        "B0CFXW2SXD,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "9月, 8月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "desk organizer vertical file organizers",
+      "keyword_cn_name": "",
+      "images": [
+        "https://m.media-amazon.com/images/I/81Giki4RGaL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/A1q-LdmKuRL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81SUpNH3YhL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91HEwsI0pVL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81-uWKmc3SL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91unHelWBQL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71ZzWnftdGL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/814A9cwjPoL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81sp7jk4ftL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71YslSsaomL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B0D2D4JBJ4",
+        "B0C7FP3LPG",
+        "B07PYFD78Z",
+        "B0FG78T9GM",
+        "B0D5CZ9N2N",
+        "B09XCFX6L5",
+        "B0HHD9TTM8",
+        "B07B3NDQ86",
+        "B0B2W3YQ2J",
+        "B0006HXLT4"
+      ],
+      "update": "20261117",
+      "rank": 1974892,
+      "department": [
+        "1069614",
+        "490867011",
+        "490594011",
+        "1069544",
+        "1069546",
+        "1069646",
+        "1085674"
+      ],
+      "search_volume": 43,
+      "click_of_90d": -1,
+      "sales_volume_of_90d": 0,
+      "word_count": 5,
+      "search_conversion_rate_d90": -1,
+      "click_conversion_rate_d90": -1,
+      "conversion_rate": -9999,
+      "product_count": 4375,
+      "rank_change_of_weekly": -451666,
+      "cpc": 1.36,
+      "cpc_range": [
+        0.86,
+        1.53
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 15.78,
+      "share_conversion_rate": 0,
+      "top3_asin": [
+        "B07PYFD78Z,5.26%,0.00%",
+        "B0FGH4619J,5.26%,0.00%",
+        "B0FH24X6NZ,5.26%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "2月, 3月",
+      "keyword_category": "场景词",
+      "theoretical_acos_90d": -1
+    },
+    {
+      "keyword": "death binder",
+      "keyword_cn_name": "死亡绑定器",
+      "images": [
+        "https://m.media-amazon.com/images/I/81heXx3FZEL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81AZlJsro0L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71K1J2beq9L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81Y4su3J8mL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/91S4LjHL2uL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/71aAgD+U4eL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/714hZjzihYL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81An3QQg10L._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/61U2-eHypTL._AC_UL320_.jpg",
+        "https://m.media-amazon.com/images/I/81jAFjGvVrL._AC_UL320_.jpg"
+      ],
+      "images_from_asin": [
+        "B0DP6DNLC4",
+        "B0DPB7QSXB",
+        "B0CNKHZG41",
+        "B0FG2N593H",
+        "1441317996",
+        "B0GX9SSJCD",
+        "B0FR4TBXWB",
+        "B0CWLSR1ZZ",
+        "B07RY5MS76",
+        "B0DPBB75HP"
+      ],
+      "update": "20261117",
+      "rank": 1974581,
+      "department": [
+        "1069600",
+        "1069478",
+        "1069456"
+      ],
+      "search_volume": 86,
+      "click_of_90d": 1139,
+      "sales_volume_of_90d": 39,
+      "word_count": 2,
+      "search_conversion_rate_d90": 1.58,
+      "click_conversion_rate_d90": 3.34,
+      "conversion_rate": 1.27,
+      "product_count": 1437,
+      "rank_change_of_weekly": -672803,
+      "cpc": 0.49,
+      "cpc_range": [
+        0.37,
+        0.61
+      ],
+      "search_volume_growth_rate_trend": [
+        0,
+        0,
+        0
+      ],
+      "share_click_rate": 36.83,
+      "share_conversion_rate": 0,
+      "top3_asin": [
+        "B0DP6DNLC4,21.05%,0.00%",
+        "B0CWLSR1ZZ,7.89%,0.00%",
+        "B0DPB6N6BG,7.89%,0.00%"
+      ],
+      "top3_brand": null,
+      "top3_category": null,
+      "season": "1月, 2月",
+      "keyword_category": "核心词",
+      "theoretical_acos_90d": -1
+    }
+  ]
+}

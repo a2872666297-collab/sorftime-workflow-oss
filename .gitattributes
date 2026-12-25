@@ -1,0 +1,3 @@
+# 提交钩子是 sh 脚本：Windows 上 core.autocrlf=true 会把它检出成 CRLF，
+# CRLF 的 shebang 会让 Git 报 "bad interpreter"，所以钩子脚本固定用 LF。
+scripts/git-hooks/** text eol=lf

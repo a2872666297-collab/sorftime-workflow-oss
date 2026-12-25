@@ -1,0 +1,2828 @@
+{
+  "fixture": "blueocean-incident-2026-12-17-replay",
+  "sourceRun": "run_20261217055400_416109",
+  "sourceReport": "out/blueocean/2026-12-17-US-2026-12-17-r1/blueocean.json",
+  "sourceReplay": "out/audit/blueocean-incident-2026-12-17/candidate-gate-replay.json",
+  "note": "上一轮真实运行 blueocean.json 的通过类目和通过原始榜单行的真实字段子集；保留原始数值，不含凭证。用于 L2 字段级硬门回放，不是原始 JSON-RPC 回放，也不覆盖取数/调用链。",
+  "at": "2026-12-17T07:35:47.480Z",
+  "gates": {
+    "reviewMax": 300,
+    "salesMin": 100,
+    "salesMax": 3000,
+    "priceMin": 15,
+    "priceMax": 40,
+    "ageMaxMonths": 24,
+    "ratingMin": 4,
+    "top3Max": 50,
+    "headroomMin": 10,
+    "trendMin": 0,
+    "blockSeasonal": true,
+    "blockFestival": true
+  },
+  "expectedSummary": {
+    "accountedCandidates": 18,
+    "productGatePass": 2,
+    "productGateFail": 16,
+    "marketGateWarned": 9,
+    "oldHardGatePassBoth": 0,
+    "candidateCostTotal": 2047,
+    "candidateCostProductGateFail": 1807,
+    "candidateCostOldHardGateInvalid": 2047,
+    "discoveryAndPreSnapshots": 1025,
+    "roundActual": 3072,
+    "followUpActual": 630,
+    "totalRoundAndFollowUpActual": 3702
+  },
+  "markets": [
+    {
+      "name": "Cat Litter Mats",
+      "top3ProductShare": 31.09,
+      "headroomPct": 21,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 203382
+          },
+          {
+            "period": "202501",
+            "value": 224704
+          },
+          {
+            "period": "202502",
+            "value": 203660
+          },
+          {
+            "period": "202503",
+            "value": 207068
+          },
+          {
+            "period": "202504",
+            "value": 212614
+          },
+          {
+            "period": "202505",
+            "value": 230544
+          },
+          {
+            "period": "202506",
+            "value": 226351
+          },
+          {
+            "period": "202507",
+            "value": 247655
+          },
+          {
+            "period": "202508",
+            "value": 211966
+          },
+          {
+            "period": "202509",
+            "value": 185346
+          },
+          {
+            "period": "202510",
+            "value": 199348
+          },
+          {
+            "period": "202511",
+            "value": 186206
+          },
+          {
+            "period": "202512",
+            "value": 167285
+          },
+          {
+            "period": "202601",
+            "value": 165958
+          },
+          {
+            "period": "202602",
+            "value": 149017
+          },
+          {
+            "period": "202603",
+            "value": 165901
+          },
+          {
+            "period": "202604",
+            "value": 158277
+          },
+          {
+            "period": "202605",
+            "value": 163056
+          },
+          {
+            "period": "202606",
+            "value": 180537
+          },
+          {
+            "period": "202607",
+            "value": 173686
+          },
+          {
+            "period": "202608",
+            "value": 181508
+          },
+          {
+            "period": "202609",
+            "value": 173840
+          },
+          {
+            "period": "202610",
+            "value": 168203
+          },
+          {
+            "period": "202611",
+            "value": 216975
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 216975,
+        "last3Avg": 186339,
+        "prev3Avg": 178577,
+        "yoy": 16.5,
+        "qoq": 4.3,
+        "series": "202412=203382 202501=224704 202502=203660 202503=207068 202504=212614 202505=230544 202506=226351 202507=247655 202508=211966 202509=185346 202510=199348 202511=186206 202512=167285 202601=165958 202602=149017 202603=165901 202604=158277 202605=163056 202606=180537 202607=173686 202608=181508 202609=173840 202610=168203 202611=216975",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 247655,
+        "offSeasonMedian": 186206,
+        "ratio": 1.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Arts & Crafts Storage Boxes & Organizers",
+      "top3ProductShare": 26.89,
+      "headroomPct": 20.9,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 153744
+          },
+          {
+            "period": "202501",
+            "value": 150836
+          },
+          {
+            "period": "202502",
+            "value": 115758
+          },
+          {
+            "period": "202503",
+            "value": 127774
+          },
+          {
+            "period": "202504",
+            "value": 114356
+          },
+          {
+            "period": "202505",
+            "value": 117943
+          },
+          {
+            "period": "202506",
+            "value": 117053
+          },
+          {
+            "period": "202507",
+            "value": 141653
+          },
+          {
+            "period": "202508",
+            "value": 125494
+          },
+          {
+            "period": "202509",
+            "value": 114928
+          },
+          {
+            "period": "202510",
+            "value": 110543
+          },
+          {
+            "period": "202511",
+            "value": 124632
+          },
+          {
+            "period": "202512",
+            "value": 143760
+          },
+          {
+            "period": "202601",
+            "value": 151702
+          },
+          {
+            "period": "202602",
+            "value": 121800
+          },
+          {
+            "period": "202603",
+            "value": 135160
+          },
+          {
+            "period": "202604",
+            "value": 121019
+          },
+          {
+            "period": "202605",
+            "value": 117997
+          },
+          {
+            "period": "202606",
+            "value": 143822
+          },
+          {
+            "period": "202607",
+            "value": 130322
+          },
+          {
+            "period": "202608",
+            "value": 139780
+          },
+          {
+            "period": "202609",
+            "value": 120318
+          },
+          {
+            "period": "202610",
+            "value": 116521
+          },
+          {
+            "period": "202611",
+            "value": 170667
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 170667,
+        "last3Avg": 135835,
+        "prev3Avg": 137975,
+        "yoy": 36.9,
+        "qoq": -1.6,
+        "series": "202412=153744 202501=150836 202502=115758 202503=127774 202504=114356 202505=117943 202506=117053 202507=141653 202508=125494 202509=114928 202510=110543 202511=124632 202512=143760 202601=151702 202602=121800 202603=135160 202604=121019 202605=117997 202606=143822 202607=130322 202608=139780 202609=120318 202610=116521 202611=170667",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 170667,
+        "offSeasonMedian": 125494,
+        "ratio": 1.4,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Reels",
+      "top3ProductShare": 35.88,
+      "headroomPct": 26.2,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 44315
+          },
+          {
+            "period": "202501",
+            "value": 52536
+          },
+          {
+            "period": "202502",
+            "value": 48044
+          },
+          {
+            "period": "202503",
+            "value": 78259
+          },
+          {
+            "period": "202504",
+            "value": 126509
+          },
+          {
+            "period": "202505",
+            "value": 196094
+          },
+          {
+            "period": "202506",
+            "value": 203906
+          },
+          {
+            "period": "202507",
+            "value": 244785
+          },
+          {
+            "period": "202508",
+            "value": 143950
+          },
+          {
+            "period": "202509",
+            "value": 103162
+          },
+          {
+            "period": "202510",
+            "value": 91041
+          },
+          {
+            "period": "202511",
+            "value": 82716
+          },
+          {
+            "period": "202512",
+            "value": 69036
+          },
+          {
+            "period": "202601",
+            "value": 55469
+          },
+          {
+            "period": "202602",
+            "value": 62067
+          },
+          {
+            "period": "202603",
+            "value": 103860
+          },
+          {
+            "period": "202604",
+            "value": 146842
+          },
+          {
+            "period": "202605",
+            "value": 187735
+          },
+          {
+            "period": "202606",
+            "value": 207074
+          },
+          {
+            "period": "202607",
+            "value": 174101
+          },
+          {
+            "period": "202608",
+            "value": 165829
+          },
+          {
+            "period": "202609",
+            "value": 133758
+          },
+          {
+            "period": "202610",
+            "value": 108417
+          },
+          {
+            "period": "202611",
+            "value": 96143
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 96143,
+        "last3Avg": 112773,
+        "prev3Avg": 182335,
+        "yoy": 16.2,
+        "qoq": -38.2,
+        "series": "202412=44315 202501=52536 202502=48044 202503=78259 202504=126509 202505=196094 202506=203906 202507=244785 202508=143950 202509=103162 202510=91041 202511=82716 202512=69036 202601=55469 202602=62067 202603=103860 202604=146842 202605=187735 202606=207074 202607=174101 202608=165829 202609=133758 202610=108417 202611=96143",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 244785,
+        "offSeasonMedian": 108417,
+        "ratio": 2.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Bar Coasters",
+      "top3ProductShare": 27.01,
+      "headroomPct": 23.4,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 231658
+          },
+          {
+            "period": "202501",
+            "value": 123860
+          },
+          {
+            "period": "202502",
+            "value": 106648
+          },
+          {
+            "period": "202503",
+            "value": 114954
+          },
+          {
+            "period": "202504",
+            "value": 116418
+          },
+          {
+            "period": "202505",
+            "value": 124777
+          },
+          {
+            "period": "202506",
+            "value": 132669
+          },
+          {
+            "period": "202507",
+            "value": 155498
+          },
+          {
+            "period": "202508",
+            "value": 143327
+          },
+          {
+            "period": "202509",
+            "value": 151141
+          },
+          {
+            "period": "202510",
+            "value": 145150
+          },
+          {
+            "period": "202511",
+            "value": 152574
+          },
+          {
+            "period": "202512",
+            "value": 192855
+          },
+          {
+            "period": "202601",
+            "value": 151041
+          },
+          {
+            "period": "202602",
+            "value": 127071
+          },
+          {
+            "period": "202603",
+            "value": 154719
+          },
+          {
+            "period": "202604",
+            "value": 150046
+          },
+          {
+            "period": "202605",
+            "value": 160649
+          },
+          {
+            "period": "202606",
+            "value": 176549
+          },
+          {
+            "period": "202607",
+            "value": 212852
+          },
+          {
+            "period": "202608",
+            "value": 221410
+          },
+          {
+            "period": "202609",
+            "value": 220721
+          },
+          {
+            "period": "202610",
+            "value": 203538
+          },
+          {
+            "period": "202611",
+            "value": 210366
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 210366,
+        "last3Avg": 211542,
+        "prev3Avg": 203604,
+        "yoy": 37.9,
+        "qoq": 3.9,
+        "series": "202412=231658 202501=123860 202502=106648 202503=114954 202504=116418 202505=124777 202506=132669 202507=155498 202508=143327 202509=151141 202510=145150 202511=152574 202512=192855 202601=151041 202602=127071 202603=154719 202604=150046 202605=160649 202606=176549 202607=212852 202608=221410 202609=220721 202610=203538 202611=210366",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 231658,
+        "offSeasonMedian": 152574,
+        "ratio": 1.5,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Cat Scratching Pads",
+      "top3ProductShare": 29.72,
+      "headroomPct": 21.1,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 224290
+          },
+          {
+            "period": "202501",
+            "value": 214229
+          },
+          {
+            "period": "202502",
+            "value": 186533
+          },
+          {
+            "period": "202503",
+            "value": 196632
+          },
+          {
+            "period": "202504",
+            "value": 201224
+          },
+          {
+            "period": "202505",
+            "value": 205681
+          },
+          {
+            "period": "202506",
+            "value": 216891
+          },
+          {
+            "period": "202507",
+            "value": 263680
+          },
+          {
+            "period": "202508",
+            "value": 240054
+          },
+          {
+            "period": "202509",
+            "value": 232161
+          },
+          {
+            "period": "202510",
+            "value": 221444
+          },
+          {
+            "period": "202511",
+            "value": 237752
+          },
+          {
+            "period": "202512",
+            "value": 266145
+          },
+          {
+            "period": "202601",
+            "value": 212357
+          },
+          {
+            "period": "202602",
+            "value": 182649
+          },
+          {
+            "period": "202603",
+            "value": 198753
+          },
+          {
+            "period": "202604",
+            "value": 183361
+          },
+          {
+            "period": "202605",
+            "value": 193660
+          },
+          {
+            "period": "202606",
+            "value": 210286
+          },
+          {
+            "period": "202607",
+            "value": 200429
+          },
+          {
+            "period": "202608",
+            "value": 203616
+          },
+          {
+            "period": "202609",
+            "value": 194974
+          },
+          {
+            "period": "202610",
+            "value": 191940
+          },
+          {
+            "period": "202611",
+            "value": 258296
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 258296,
+        "last3Avg": 215070,
+        "prev3Avg": 204777,
+        "yoy": 8.6,
+        "qoq": 5,
+        "series": "202412=224290 202501=214229 202502=186533 202503=196632 202504=201224 202505=205681 202506=216891 202507=263680 202508=240054 202509=232161 202510=221444 202511=237752 202512=266145 202601=212357 202602=182649 202603=198753 202604=183361 202605=193660 202606=210286 202607=200429 202608=203616 202609=194974 202610=191940 202611=258296",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 266145,
+        "offSeasonMedian": 210286,
+        "ratio": 1.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Laundry Hampers",
+      "top3ProductShare": 42.48,
+      "headroomPct": 10.8,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 253763
+          },
+          {
+            "period": "202501",
+            "value": 300881
+          },
+          {
+            "period": "202502",
+            "value": 278934
+          },
+          {
+            "period": "202503",
+            "value": 310977
+          },
+          {
+            "period": "202504",
+            "value": 275415
+          },
+          {
+            "period": "202505",
+            "value": 260361
+          },
+          {
+            "period": "202506",
+            "value": 314682
+          },
+          {
+            "period": "202507",
+            "value": 411487
+          },
+          {
+            "period": "202508",
+            "value": 392572
+          },
+          {
+            "period": "202509",
+            "value": 315295
+          },
+          {
+            "period": "202510",
+            "value": 293027
+          },
+          {
+            "period": "202511",
+            "value": 294217
+          },
+          {
+            "period": "202512",
+            "value": 249718
+          },
+          {
+            "period": "202601",
+            "value": 333294
+          },
+          {
+            "period": "202602",
+            "value": 322217
+          },
+          {
+            "period": "202603",
+            "value": 391595
+          },
+          {
+            "period": "202604",
+            "value": 321016
+          },
+          {
+            "period": "202605",
+            "value": 293193
+          },
+          {
+            "period": "202606",
+            "value": 344979
+          },
+          {
+            "period": "202607",
+            "value": 324745
+          },
+          {
+            "period": "202608",
+            "value": 355623
+          },
+          {
+            "period": "202609",
+            "value": 295240
+          },
+          {
+            "period": "202610",
+            "value": 284772
+          },
+          {
+            "period": "202611",
+            "value": 295503
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 295503,
+        "last3Avg": 291838,
+        "prev3Avg": 341782,
+        "yoy": 0.4,
+        "qoq": -14.6,
+        "series": "202412=253763 202501=300881 202502=278934 202503=310977 202504=275415 202505=260361 202506=314682 202507=411487 202508=392572 202509=315295 202510=293027 202511=294217 202512=249718 202601=333294 202602=322217 202603=391595 202604=321016 202605=293193 202606=344979 202607=324745 202608=355623 202609=295240 202610=284772 202611=295503",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 411487,
+        "offSeasonMedian": 310977,
+        "ratio": 1.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Trick & Novelty Golf Balls",
+      "top3ProductShare": 34.96,
+      "headroomPct": 62.4,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 70020
+          },
+          {
+            "period": "202501",
+            "value": 18255
+          },
+          {
+            "period": "202502",
+            "value": 16038
+          },
+          {
+            "period": "202503",
+            "value": 18629
+          },
+          {
+            "period": "202504",
+            "value": 24802
+          },
+          {
+            "period": "202505",
+            "value": 29377
+          },
+          {
+            "period": "202506",
+            "value": 33042
+          },
+          {
+            "period": "202507",
+            "value": 32919
+          },
+          {
+            "period": "202508",
+            "value": 36409
+          },
+          {
+            "period": "202509",
+            "value": 32385
+          },
+          {
+            "period": "202510",
+            "value": 33430
+          },
+          {
+            "period": "202511",
+            "value": 38267
+          },
+          {
+            "period": "202512",
+            "value": 47287
+          },
+          {
+            "period": "202601",
+            "value": 21107
+          },
+          {
+            "period": "202602",
+            "value": 19951
+          },
+          {
+            "period": "202603",
+            "value": 21887
+          },
+          {
+            "period": "202604",
+            "value": 23796
+          },
+          {
+            "period": "202605",
+            "value": 22934
+          },
+          {
+            "period": "202606",
+            "value": 30366
+          },
+          {
+            "period": "202607",
+            "value": 24054
+          },
+          {
+            "period": "202608",
+            "value": 25362
+          },
+          {
+            "period": "202609",
+            "value": 24917
+          },
+          {
+            "period": "202610",
+            "value": 25435
+          },
+          {
+            "period": "202611",
+            "value": 25553
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 25553,
+        "last3Avg": 25302,
+        "prev3Avg": 26594,
+        "yoy": -33.2,
+        "qoq": -4.9,
+        "series": "202412=70020 202501=18255 202502=16038 202503=18629 202504=24802 202505=29377 202506=33042 202507=32919 202508=36409 202509=32385 202510=33430 202511=38267 202512=47287 202601=21107 202602=19951 202603=21887 202604=23796 202605=22934 202606=30366 202607=24054 202608=25362 202609=24917 202610=25435 202611=25553",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 70020,
+        "offSeasonMedian": 25435,
+        "ratio": 2.8,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Dedicated Deck Card Games",
+      "top3ProductShare": 25.92,
+      "headroomPct": 9.9,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 2751285
+          },
+          {
+            "period": "202501",
+            "value": 904851
+          },
+          {
+            "period": "202502",
+            "value": 592190
+          },
+          {
+            "period": "202503",
+            "value": 524154
+          },
+          {
+            "period": "202504",
+            "value": 479198
+          },
+          {
+            "period": "202505",
+            "value": 596461
+          },
+          {
+            "period": "202506",
+            "value": 566012
+          },
+          {
+            "period": "202507",
+            "value": 674564
+          },
+          {
+            "period": "202508",
+            "value": 585568
+          },
+          {
+            "period": "202509",
+            "value": 580300
+          },
+          {
+            "period": "202510",
+            "value": 548258
+          },
+          {
+            "period": "202511",
+            "value": 1054587
+          },
+          {
+            "period": "202512",
+            "value": 1391147
+          },
+          {
+            "period": "202601",
+            "value": 782867
+          },
+          {
+            "period": "202602",
+            "value": 567721
+          },
+          {
+            "period": "202603",
+            "value": 516100
+          },
+          {
+            "period": "202604",
+            "value": 564460
+          },
+          {
+            "period": "202605",
+            "value": 568320
+          },
+          {
+            "period": "202606",
+            "value": 628280
+          },
+          {
+            "period": "202607",
+            "value": 609669
+          },
+          {
+            "period": "202608",
+            "value": 570630
+          },
+          {
+            "period": "202609",
+            "value": 522583
+          },
+          {
+            "period": "202610",
+            "value": 503668
+          },
+          {
+            "period": "202611",
+            "value": 800396
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 800396,
+        "last3Avg": 608882,
+        "prev3Avg": 602860,
+        "yoy": -24.1,
+        "qoq": 1,
+        "series": "202412=2751285 202501=904851 202502=592190 202503=524154 202504=479198 202505=596461 202506=566012 202507=674564 202508=585568 202509=580300 202510=548258 202511=1054587 202512=1391147 202601=782867 202602=567721 202603=516100 202604=564460 202605=568320 202606=628280 202607=609669 202608=570630 202609=522583 202610=503668 202611=800396",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 2751285,
+        "offSeasonMedian": 585568,
+        "ratio": 4.7,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Garment Steamers",
+      "top3ProductShare": 62.21,
+      "headroomPct": 21.7,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 207719
+          },
+          {
+            "period": "202501",
+            "value": 107990
+          },
+          {
+            "period": "202502",
+            "value": 139326
+          },
+          {
+            "period": "202503",
+            "value": 150310
+          },
+          {
+            "period": "202504",
+            "value": 175828
+          },
+          {
+            "period": "202505",
+            "value": 218999
+          },
+          {
+            "period": "202506",
+            "value": 223926
+          },
+          {
+            "period": "202507",
+            "value": 267047
+          },
+          {
+            "period": "202508",
+            "value": 216481
+          },
+          {
+            "period": "202509",
+            "value": 229266
+          },
+          {
+            "period": "202510",
+            "value": 239668
+          },
+          {
+            "period": "202511",
+            "value": 207845
+          },
+          {
+            "period": "202512",
+            "value": 230062
+          },
+          {
+            "period": "202601",
+            "value": 172519
+          },
+          {
+            "period": "202602",
+            "value": 161604
+          },
+          {
+            "period": "202603",
+            "value": 247640
+          },
+          {
+            "period": "202604",
+            "value": 228704
+          },
+          {
+            "period": "202605",
+            "value": 237612
+          },
+          {
+            "period": "202606",
+            "value": 276782
+          },
+          {
+            "period": "202607",
+            "value": 226946
+          },
+          {
+            "period": "202608",
+            "value": 233574
+          },
+          {
+            "period": "202609",
+            "value": 210526
+          },
+          {
+            "period": "202610",
+            "value": 199238
+          },
+          {
+            "period": "202611",
+            "value": 172675
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 172675,
+        "last3Avg": 194146,
+        "prev3Avg": 245767,
+        "yoy": -16.9,
+        "qoq": -21,
+        "series": "202412=207719 202501=107990 202502=139326 202503=150310 202504=175828 202505=218999 202506=223926 202507=267047 202508=216481 202509=229266 202510=239668 202511=207845 202512=230062 202601=172519 202602=161604 202603=247640 202604=228704 202605=237612 202606=276782 202607=226946 202608=233574 202609=210526 202610=199238 202611=172675",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 276782,
+        "offSeasonMedian": 218999,
+        "ratio": 1.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Trivets",
+      "top3ProductShare": 18.69,
+      "headroomPct": 34.2,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 197519
+          },
+          {
+            "period": "202501",
+            "value": 119216
+          },
+          {
+            "period": "202502",
+            "value": 90377
+          },
+          {
+            "period": "202503",
+            "value": 95257
+          },
+          {
+            "period": "202504",
+            "value": 87162
+          },
+          {
+            "period": "202505",
+            "value": 81419
+          },
+          {
+            "period": "202506",
+            "value": 75453
+          },
+          {
+            "period": "202507",
+            "value": 79152
+          },
+          {
+            "period": "202508",
+            "value": 75092
+          },
+          {
+            "period": "202509",
+            "value": 82863
+          },
+          {
+            "period": "202510",
+            "value": 98228
+          },
+          {
+            "period": "202511",
+            "value": 124339
+          },
+          {
+            "period": "202512",
+            "value": 141777
+          },
+          {
+            "period": "202601",
+            "value": 100568
+          },
+          {
+            "period": "202602",
+            "value": 74665
+          },
+          {
+            "period": "202603",
+            "value": 81027
+          },
+          {
+            "period": "202604",
+            "value": 73706
+          },
+          {
+            "period": "202605",
+            "value": 71412
+          },
+          {
+            "period": "202606",
+            "value": 76580
+          },
+          {
+            "period": "202607",
+            "value": 89972
+          },
+          {
+            "period": "202608",
+            "value": 87153
+          },
+          {
+            "period": "202609",
+            "value": 92090
+          },
+          {
+            "period": "202610",
+            "value": 85889
+          },
+          {
+            "period": "202611",
+            "value": 116497
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 116497,
+        "last3Avg": 98159,
+        "prev3Avg": 84568,
+        "yoy": -6.3,
+        "qoq": 16.1,
+        "series": "202412=197519 202501=119216 202502=90377 202503=95257 202504=87162 202505=81419 202506=75453 202507=79152 202508=75092 202509=82863 202510=98228 202511=124339 202512=141777 202601=100568 202602=74665 202603=81027 202604=73706 202605=71412 202606=76580 202607=89972 202608=87153 202609=92090 202610=85889 202611=116497",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 197519,
+        "offSeasonMedian": 87162,
+        "ratio": 2.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Jewelry Boxes",
+      "top3ProductShare": 27.36,
+      "headroomPct": 17.8,
+      "siblingGrowth": 1,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 697301
+          },
+          {
+            "period": "202501",
+            "value": 374489
+          },
+          {
+            "period": "202502",
+            "value": 237586
+          },
+          {
+            "period": "202503",
+            "value": 176669
+          },
+          {
+            "period": "202504",
+            "value": 201511
+          },
+          {
+            "period": "202505",
+            "value": 204325
+          },
+          {
+            "period": "202506",
+            "value": 165392
+          },
+          {
+            "period": "202507",
+            "value": 209600
+          },
+          {
+            "period": "202508",
+            "value": 193790
+          },
+          {
+            "period": "202509",
+            "value": 173941
+          },
+          {
+            "period": "202510",
+            "value": 170077
+          },
+          {
+            "period": "202511",
+            "value": 359865
+          },
+          {
+            "period": "202512",
+            "value": 606972
+          },
+          {
+            "period": "202601",
+            "value": 219833
+          },
+          {
+            "period": "202602",
+            "value": 178742
+          },
+          {
+            "period": "202603",
+            "value": 172260
+          },
+          {
+            "period": "202604",
+            "value": 179202
+          },
+          {
+            "period": "202605",
+            "value": 199396
+          },
+          {
+            "period": "202606",
+            "value": 232706
+          },
+          {
+            "period": "202607",
+            "value": 213682
+          },
+          {
+            "period": "202608",
+            "value": 224749
+          },
+          {
+            "period": "202609",
+            "value": 224222
+          },
+          {
+            "period": "202610",
+            "value": 168099
+          },
+          {
+            "period": "202611",
+            "value": 331589
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 331589,
+        "last3Avg": 241303,
+        "prev3Avg": 223712,
+        "yoy": -7.9,
+        "qoq": 7.9,
+        "series": "202412=697301 202501=374489 202502=237586 202503=176669 202504=201511 202505=204325 202506=165392 202507=209600 202508=193790 202509=173941 202510=170077 202511=359865 202512=606972 202601=219833 202602=178742 202603=172260 202604=179202 202605=199396 202606=232706 202607=213682 202608=224749 202609=224222 202610=168099 202611=331589",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 697301,
+        "offSeasonMedian": 209600,
+        "ratio": 3.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Cat Scratching Posts",
+      "top3ProductShare": 28.65,
+      "headroomPct": 29.2,
+      "siblingGrowth": 1,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 125251
+          },
+          {
+            "period": "202501",
+            "value": 101040
+          },
+          {
+            "period": "202502",
+            "value": 86503
+          },
+          {
+            "period": "202503",
+            "value": 87695
+          },
+          {
+            "period": "202504",
+            "value": 89353
+          },
+          {
+            "period": "202505",
+            "value": 90815
+          },
+          {
+            "period": "202506",
+            "value": 95677
+          },
+          {
+            "period": "202507",
+            "value": 111309
+          },
+          {
+            "period": "202508",
+            "value": 108708
+          },
+          {
+            "period": "202509",
+            "value": 95195
+          },
+          {
+            "period": "202510",
+            "value": 93650
+          },
+          {
+            "period": "202511",
+            "value": 106452
+          },
+          {
+            "period": "202512",
+            "value": 116784
+          },
+          {
+            "period": "202601",
+            "value": 90660
+          },
+          {
+            "period": "202602",
+            "value": 77492
+          },
+          {
+            "period": "202603",
+            "value": 88386
+          },
+          {
+            "period": "202604",
+            "value": 83093
+          },
+          {
+            "period": "202605",
+            "value": 84976
+          },
+          {
+            "period": "202606",
+            "value": 93755
+          },
+          {
+            "period": "202607",
+            "value": 89474
+          },
+          {
+            "period": "202608",
+            "value": 87373
+          },
+          {
+            "period": "202609",
+            "value": 83952
+          },
+          {
+            "period": "202610",
+            "value": 81906
+          },
+          {
+            "period": "202611",
+            "value": 98068
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 98068,
+        "last3Avg": 87975,
+        "prev3Avg": 90201,
+        "yoy": -7.9,
+        "qoq": -2.5,
+        "series": "202412=125251 202501=101040 202502=86503 202503=87695 202504=89353 202505=90815 202506=95677 202507=111309 202508=108708 202509=95195 202510=93650 202511=106452 202512=116784 202601=90660 202602=77492 202603=88386 202604=83093 202605=84976 202606=93755 202607=89474 202608=87373 202609=83952 202610=81906 202611=98068",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 125251,
+        "offSeasonMedian": 90815,
+        "ratio": 1.4,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Standard Golf Balls",
+      "top3ProductShare": 71.93,
+      "headroomPct": 25.1,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 473944
+          },
+          {
+            "period": "202501",
+            "value": 114058
+          },
+          {
+            "period": "202502",
+            "value": 136436
+          },
+          {
+            "period": "202503",
+            "value": 199635
+          },
+          {
+            "period": "202504",
+            "value": 242107
+          },
+          {
+            "period": "202505",
+            "value": 302719
+          },
+          {
+            "period": "202506",
+            "value": 389537
+          },
+          {
+            "period": "202507",
+            "value": 384861
+          },
+          {
+            "period": "202508",
+            "value": 342191
+          },
+          {
+            "period": "202509",
+            "value": 286442
+          },
+          {
+            "period": "202510",
+            "value": 286186
+          },
+          {
+            "period": "202511",
+            "value": 267124
+          },
+          {
+            "period": "202512",
+            "value": 317187
+          },
+          {
+            "period": "202601",
+            "value": 171438
+          },
+          {
+            "period": "202602",
+            "value": 153122
+          },
+          {
+            "period": "202603",
+            "value": 196776
+          },
+          {
+            "period": "202604",
+            "value": 276257
+          },
+          {
+            "period": "202605",
+            "value": 300240
+          },
+          {
+            "period": "202606",
+            "value": 374792
+          },
+          {
+            "period": "202607",
+            "value": 258301
+          },
+          {
+            "period": "202608",
+            "value": 259606
+          },
+          {
+            "period": "202609",
+            "value": 230662
+          },
+          {
+            "period": "202610",
+            "value": 203258
+          },
+          {
+            "period": "202611",
+            "value": 222655
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 222655,
+        "last3Avg": 218858,
+        "prev3Avg": 297566,
+        "yoy": -16.6,
+        "qoq": -26.5,
+        "series": "202412=473944 202501=114058 202502=136436 202503=199635 202504=242107 202505=302719 202506=389537 202507=384861 202508=342191 202509=286442 202510=286186 202511=267124 202512=317187 202601=171438 202602=153122 202603=196776 202604=276257 202605=300240 202606=374792 202607=258301 202608=259606 202609=230662 202610=203258 202611=222655",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 473944,
+        "offSeasonMedian": 267124,
+        "ratio": 1.8,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Spice Racks",
+      "top3ProductShare": 27.99,
+      "headroomPct": 17.5,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 252643
+          },
+          {
+            "period": "202501",
+            "value": 240708
+          },
+          {
+            "period": "202502",
+            "value": 205113
+          },
+          {
+            "period": "202503",
+            "value": 223677
+          },
+          {
+            "period": "202504",
+            "value": 201996
+          },
+          {
+            "period": "202505",
+            "value": 229172
+          },
+          {
+            "period": "202506",
+            "value": 217057
+          },
+          {
+            "period": "202507",
+            "value": 273964
+          },
+          {
+            "period": "202508",
+            "value": 240103
+          },
+          {
+            "period": "202509",
+            "value": 221406
+          },
+          {
+            "period": "202510",
+            "value": 224067
+          },
+          {
+            "period": "202511",
+            "value": 216074
+          },
+          {
+            "period": "202512",
+            "value": 192516
+          },
+          {
+            "period": "202601",
+            "value": 255028
+          },
+          {
+            "period": "202602",
+            "value": 217716
+          },
+          {
+            "period": "202603",
+            "value": 240535
+          },
+          {
+            "period": "202604",
+            "value": 223876
+          },
+          {
+            "period": "202605",
+            "value": 207169
+          },
+          {
+            "period": "202606",
+            "value": 226761
+          },
+          {
+            "period": "202607",
+            "value": 256738
+          },
+          {
+            "period": "202608",
+            "value": 260781
+          },
+          {
+            "period": "202609",
+            "value": 248634
+          },
+          {
+            "period": "202610",
+            "value": 247972
+          },
+          {
+            "period": "202611",
+            "value": 248655
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 248655,
+        "last3Avg": 248420,
+        "prev3Avg": 248093,
+        "yoy": 15.1,
+        "qoq": 0.1,
+        "series": "202412=252643 202501=240708 202502=205113 202503=223677 202504=201996 202505=229172 202506=217057 202507=273964 202508=240103 202509=221406 202510=224067 202511=216074 202512=192516 202601=255028 202602=217716 202603=240535 202604=223876 202605=207169 202606=226761 202607=256738 202608=260781 202609=248634 202610=247972 202611=248655",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 273964,
+        "offSeasonMedian": 229172,
+        "ratio": 1.2,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Lazy Susans",
+      "top3ProductShare": 32.6,
+      "headroomPct": 10.8,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 121099
+          },
+          {
+            "period": "202501",
+            "value": 137746
+          },
+          {
+            "period": "202502",
+            "value": 108438
+          },
+          {
+            "period": "202503",
+            "value": 118651
+          },
+          {
+            "period": "202504",
+            "value": 104043
+          },
+          {
+            "period": "202505",
+            "value": 103996
+          },
+          {
+            "period": "202506",
+            "value": 104790
+          },
+          {
+            "period": "202507",
+            "value": 119566
+          },
+          {
+            "period": "202508",
+            "value": 117784
+          },
+          {
+            "period": "202509",
+            "value": 122048
+          },
+          {
+            "period": "202510",
+            "value": 112472
+          },
+          {
+            "period": "202511",
+            "value": 113386
+          },
+          {
+            "period": "202512",
+            "value": 88780
+          },
+          {
+            "period": "202601",
+            "value": 146317
+          },
+          {
+            "period": "202602",
+            "value": 119742
+          },
+          {
+            "period": "202603",
+            "value": 130763
+          },
+          {
+            "period": "202604",
+            "value": 119175
+          },
+          {
+            "period": "202605",
+            "value": 106583
+          },
+          {
+            "period": "202606",
+            "value": 117659
+          },
+          {
+            "period": "202607",
+            "value": 141771
+          },
+          {
+            "period": "202608",
+            "value": 150724
+          },
+          {
+            "period": "202609",
+            "value": 146178
+          },
+          {
+            "period": "202610",
+            "value": 140642
+          },
+          {
+            "period": "202611",
+            "value": 133961
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 133961,
+        "last3Avg": 140260,
+        "prev3Avg": 136718,
+        "yoy": 18.1,
+        "qoq": 2.6,
+        "series": "202412=121099 202501=137746 202502=108438 202503=118651 202504=104043 202505=103996 202506=104790 202507=119566 202508=117784 202509=122048 202510=112472 202511=113386 202512=88780 202601=146317 202602=119742 202603=130763 202604=119175 202605=106583 202606=117659 202607=141771 202608=150724 202609=146178 202610=140642 202611=133961",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 150724,
+        "offSeasonMedian": 119566,
+        "ratio": 1.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Drawer Organizers",
+      "top3ProductShare": 44.52,
+      "headroomPct": 13.9,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 188426
+          },
+          {
+            "period": "202501",
+            "value": 178266
+          },
+          {
+            "period": "202502",
+            "value": 148665
+          },
+          {
+            "period": "202503",
+            "value": 159077
+          },
+          {
+            "period": "202504",
+            "value": 137138
+          },
+          {
+            "period": "202505",
+            "value": 139905
+          },
+          {
+            "period": "202506",
+            "value": 152938
+          },
+          {
+            "period": "202507",
+            "value": 177381
+          },
+          {
+            "period": "202508",
+            "value": 186076
+          },
+          {
+            "period": "202509",
+            "value": 179054
+          },
+          {
+            "period": "202510",
+            "value": 196349
+          },
+          {
+            "period": "202511",
+            "value": 179159
+          },
+          {
+            "period": "202512",
+            "value": 178046
+          },
+          {
+            "period": "202601",
+            "value": 207791
+          },
+          {
+            "period": "202602",
+            "value": 175826
+          },
+          {
+            "period": "202603",
+            "value": 245097
+          },
+          {
+            "period": "202604",
+            "value": 227158
+          },
+          {
+            "period": "202605",
+            "value": 191402
+          },
+          {
+            "period": "202606",
+            "value": 238972
+          },
+          {
+            "period": "202607",
+            "value": 247370
+          },
+          {
+            "period": "202608",
+            "value": 218921
+          },
+          {
+            "period": "202609",
+            "value": 194891
+          },
+          {
+            "period": "202610",
+            "value": 183573
+          },
+          {
+            "period": "202611",
+            "value": 218938
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 218938,
+        "last3Avg": 199134,
+        "prev3Avg": 235088,
+        "yoy": 22.2,
+        "qoq": -15.3,
+        "series": "202412=188426 202501=178266 202502=148665 202503=159077 202504=137138 202505=139905 202506=152938 202507=177381 202508=186076 202509=179054 202510=196349 202511=179159 202512=178046 202601=207791 202602=175826 202603=245097 202604=227158 202605=191402 202606=238972 202607=247370 202608=218921 202609=194891 202610=183573 202611=218938",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 247370,
+        "offSeasonMedian": 186076,
+        "ratio": 1.3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    },
+    {
+      "name": "Christmas Trees",
+      "top3ProductShare": 35.89,
+      "headroomPct": 17.5,
+      "siblingGrowth": 1,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 451428
+          },
+          {
+            "period": "202501",
+            "value": 75714
+          },
+          {
+            "period": "202502",
+            "value": 22960
+          },
+          {
+            "period": "202503",
+            "value": 20647
+          },
+          {
+            "period": "202504",
+            "value": 14752
+          },
+          {
+            "period": "202505",
+            "value": 17067
+          },
+          {
+            "period": "202506",
+            "value": 23985
+          },
+          {
+            "period": "202507",
+            "value": 33726
+          },
+          {
+            "period": "202508",
+            "value": 32588
+          },
+          {
+            "period": "202509",
+            "value": 53599
+          },
+          {
+            "period": "202510",
+            "value": 136514
+          },
+          {
+            "period": "202511",
+            "value": 693384
+          },
+          {
+            "period": "202512",
+            "value": 494643
+          },
+          {
+            "period": "202601",
+            "value": 68332
+          },
+          {
+            "period": "202602",
+            "value": 23338
+          },
+          {
+            "period": "202603",
+            "value": 22694
+          },
+          {
+            "period": "202604",
+            "value": 14637
+          },
+          {
+            "period": "202605",
+            "value": 12401
+          },
+          {
+            "period": "202606",
+            "value": 17501
+          },
+          {
+            "period": "202607",
+            "value": 19793
+          },
+          {
+            "period": "202608",
+            "value": 28133
+          },
+          {
+            "period": "202609",
+            "value": 50856
+          },
+          {
+            "period": "202610",
+            "value": 122927
+          },
+          {
+            "period": "202611",
+            "value": 637737
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 637737,
+        "last3Avg": 270507,
+        "prev3Avg": 21809,
+        "yoy": -8,
+        "qoq": 1140.3,
+        "series": "202412=451428 202501=75714 202502=22960 202503=20647 202504=14752 202505=17067 202506=23985 202507=33726 202508=32588 202509=53599 202510=136514 202511=693384 202512=494643 202601=68332 202602=23338 202603=22694 202604=14637 202605=12401 202606=17501 202607=19793 202608=28133 202609=50856 202610=122927 202611=637737",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 693384,
+        "offSeasonMedian": 32588,
+        "ratio": 21.3,
+        "dormantMonths": 18,
+        "months": 24,
+        "strong": true
+      }
+    },
+    {
+      "name": "Chalkboards",
+      "top3ProductShare": 22.69,
+      "headroomPct": 52.3,
+      "siblingGrowth": 0,
+      "trend": {
+        "ok": true,
+        "points": 24,
+        "seriesPoints": [
+          {
+            "period": "202412",
+            "value": 67489
+          },
+          {
+            "period": "202501",
+            "value": 52685
+          },
+          {
+            "period": "202502",
+            "value": 53960
+          },
+          {
+            "period": "202503",
+            "value": 68920
+          },
+          {
+            "period": "202504",
+            "value": 69830
+          },
+          {
+            "period": "202505",
+            "value": 86752
+          },
+          {
+            "period": "202506",
+            "value": 86965
+          },
+          {
+            "period": "202507",
+            "value": 97212
+          },
+          {
+            "period": "202508",
+            "value": 265098
+          },
+          {
+            "period": "202509",
+            "value": 108035
+          },
+          {
+            "period": "202510",
+            "value": 97708
+          },
+          {
+            "period": "202511",
+            "value": 92726
+          },
+          {
+            "period": "202512",
+            "value": 79010
+          },
+          {
+            "period": "202601",
+            "value": 55163
+          },
+          {
+            "period": "202602",
+            "value": 59344
+          },
+          {
+            "period": "202603",
+            "value": 83496
+          },
+          {
+            "period": "202604",
+            "value": 87770
+          },
+          {
+            "period": "202605",
+            "value": 89640
+          },
+          {
+            "period": "202606",
+            "value": 108378
+          },
+          {
+            "period": "202607",
+            "value": 96874
+          },
+          {
+            "period": "202608",
+            "value": 157107
+          },
+          {
+            "period": "202609",
+            "value": 93599
+          },
+          {
+            "period": "202610",
+            "value": 69154
+          },
+          {
+            "period": "202611",
+            "value": 77361
+          }
+        ],
+        "lastPeriod": "202611",
+        "lastValue": 77361,
+        "last3Avg": 80038,
+        "prev3Avg": 120786,
+        "yoy": -16.6,
+        "qoq": -33.7,
+        "series": "202412=67489 202501=52685 202502=53960 202503=68920 202504=69830 202505=86752 202506=86965 202507=97212 202508=265098 202509=108035 202510=97708 202511=92726 202512=79010 202601=55163 202602=59344 202603=83496 202604=87770 202605=89640 202606=108378 202607=96874 202608=157107 202609=93599 202610=69154 202611=77361",
+        "droppedCurrent": true
+      },
+      "seasonal": {
+        "ok": true,
+        "peak": 265098,
+        "offSeasonMedian": 86965,
+        "ratio": 3,
+        "dormantMonths": 0,
+        "months": 24,
+        "strong": false
+      }
+    }
+  ],
+  "rows": [
+    {
+      "asin": "B0GVJLNC7Y",
+      "market": "Cat Litter Mats",
+      "title": "Automatic Cat Litter Box Silicone Pad Litter Box Replacement Liner",
+      "brand": "Generic",
+      "price": 29.99,
+      "reviews": 25,
+      "sales": 95,
+      "star": 4,
+      "onlineDate": "2026-06-08",
+      "buyboxSeller": "Wontopet Store",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 95 < 100"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B08Q33WHQ4",
+      "market": "Arts & Crafts Storage Boxes & Organizers",
+      "title": "UHOUSE 2 PCS Clear Plastic Organizer Box，18 Grids Bead Storage Bins",
+      "brand": "UHOUSE",
+      "price": 18.52,
+      "reviews": 122,
+      "sales": 57,
+      "star": 4.7,
+      "onlineDate": "2021-02-01",
+      "buyboxSeller": "UHOUSE",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 57 < 100",
+          "上架 70 个月 > 24"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0FCM17NDL",
+      "market": "Reels",
+      "title": "SBGGRL Heavy-duty rust-proof hose hooks for storing water pipes, hoses, cables, trimmers, ladders, buckets, tools ",
+      "brand": "SBGGRL",
+      "price": 0,
+      "reviews": 115,
+      "sales": 5,
+      "star": 4.7,
+      "onlineDate": "2025-07-25",
+      "buyboxSeller": "N/A",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 5 < 100",
+          "售价 0 不在 15–40"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0B8JNTWNQ",
+      "market": "Bar Coasters",
+      "title": "Wood Coaster for Drinks, 4.3 Inch, Set of 6, Absorbent and Insulation Felt Stackable Cup Holders, Coasters for Wooden Table, Designed by S1EGAN",
+      "brand": "S1EGAN",
+      "price": 25.99,
+      "reviews": 414,
+      "sales": 398,
+      "star": 4.8,
+      "onlineDate": "2022-10-10",
+      "buyboxSeller": "S1EGAN",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "评论 414 > 300",
+          "上架 50 个月 > 24"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0869LK9D2",
+      "market": "Cat Scratching Pads",
+      "title": "Cardboard Cat Scratcher Box, 17“ x7.5“ Flat Cat Scratch Pad",
+      "brand": "PrimePets",
+      "price": 21.99,
+      "reviews": 747,
+      "sales": 89,
+      "star": 4.5,
+      "onlineDate": "2020-06-15",
+      "buyboxSeller": "LotFancy Inc",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "评论 747 > 300",
+          "月销 89 < 100",
+          "上架 78 个月 > 24"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0DT9F74G7",
+      "market": "Laundry Hampers",
+      "title": "Over Door Large Mesh Laundry Hamper Bag, 2 Pcs Washable Laundry Basket for Bedroom/Dorm/Bathroom",
+      "brand": "Artilife",
+      "price": 14.99,
+      "reviews": 107,
+      "sales": 168,
+      "star": 4.2,
+      "onlineDate": "2025-03-05",
+      "buyboxSeller": "Artilife Direct",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "售价 14.99 不在 15–40"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0HF485JHF",
+      "market": "Trick & Novelty Golf Balls",
+      "title": "Funny Golf Gift for Men Dad Grandfather Golfers, 6 Pcs Funny Golf Balls with Tees for Men Women Husband Friends, Novelty Birthday Christmas Golfing Gift",
+      "brand": "Gffeeoollallbb",
+      "price": 21.98,
+      "reviews": 1,
+      "sales": 93,
+      "star": 5,
+      "onlineDate": "2026-10-12",
+      "buyboxSeller": "feilaishengkeji",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 93 < 100",
+          "节日品（标题含「christmas」，季节判不了时不能当蓝海）"
+        ],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -33.2% < -5%"
+        ],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0BGD7L7D2",
+      "market": "Dedicated Deck Card Games",
+      "title": "SPY ALLEY Card Game: Secret Intrigue + Mystery for 2-6 Players, Ages 8+",
+      "brand": "SPY ALLEY",
+      "price": 19.99,
+      "reviews": 104,
+      "sales": 231,
+      "star": 4.5,
+      "onlineDate": "1970-01-01",
+      "buyboxSeller": "Spy Alley Partners L.L.P.",
+      "expected": {
+        "productGatePass": true,
+        "productGateWhy": [],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -24.1% < -5%",
+          "进入余量 9.9% < 10%（新面孔分不到量）"
+        ],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0D7MBCF92",
+      "market": "Garment Steamers",
+      "title": "Abizarch Over The Door Clothes Steamer Pad,45 ×19 inch Heat-resistant Over The Door Press Steam Pad,Vertical Hanging Over Door Clothes Steamer Pad for Clothes Steaming",
+      "brand": "Abizarch",
+      "price": 20.99,
+      "reviews": 70,
+      "sales": 12,
+      "star": 4.3,
+      "onlineDate": "2024-07-31",
+      "buyboxSeller": "ZHAZHAMO",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 12 < 100",
+          "上架 29 个月 > 24"
+        ],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -16.9% < -5%",
+          "前三份额 62.21% > 50%"
+        ],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B09ZTDMPL1",
+      "market": "Trivets",
+      "title": "GASARE, Cast Iron Trivet for Hot Dishes, Pots, and Pans, Metal Trivet, 2 Turtle Design, Rubber Feet Caps, Ring Hanger, 8.75 Inches, Brown, 1 Unit",
+      "brand": "GASARÉ",
+      "price": 21.82,
+      "reviews": 124,
+      "sales": 28,
+      "star": 4.8,
+      "onlineDate": "2022-08-30",
+      "buyboxSeller": "LGTgroup",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 28 < 100",
+          "上架 52 个月 > 24"
+        ],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -6.3% < -5%"
+        ],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B08S3TD3R6",
+      "market": "Jewelry Boxes",
+      "title": "Ajuny Tree of Life Jewelry Box for Women, Wooden Boxes Christmas Gift",
+      "brand": "Ajuny",
+      "price": 24.64,
+      "reviews": 781,
+      "sales": 213,
+      "star": 4.7,
+      "onlineDate": "2021-07-09",
+      "buyboxSeller": "e-tops",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "评论 781 > 300",
+          "上架 65 个月 > 24",
+          "节日品（标题含「christmas」，季节判不了时不能当蓝海）"
+        ],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -7.9% < -5%"
+        ],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B09ZKCFTJ7",
+      "market": "Cat Scratching Posts",
+      "title": "BEBOBLY Wall Mounted Cat Scratching Post for Indoor Cats ",
+      "brand": "BEBOBLY",
+      "price": 20.9,
+      "reviews": 178,
+      "sales": 17,
+      "star": 4.4,
+      "onlineDate": "2022-06-10",
+      "buyboxSeller": "Yarnful",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 17 < 100",
+          "上架 54 个月 > 24"
+        ],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -7.9% < -5%"
+        ],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0H23KWBGB",
+      "market": "Standard Golf Balls",
+      "title": "Snell Golf PR3 Golf Balls, 3-Piece Urethane Cover, Soft Feel, Mid Spin, White, 12 Balls",
+      "brand": "Snell Golf",
+      "price": 39.99,
+      "reviews": 24,
+      "sales": 126,
+      "star": 4.6,
+      "onlineDate": "2026-07-11",
+      "buyboxSeller": "Snell Golf Inc.",
+      "expected": {
+        "productGatePass": true,
+        "productGateWhy": [],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -16.6% < -5%",
+          "前三份额 71.93% > 50%"
+        ],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B076MFNKL4",
+      "market": "Spice Racks",
+      "title": "Morvat Bamboo Wooden Spice Jar Rack, 2-Tiered Seasoning Holder Organizer Set with 2 Shelves, Spice Storage Shelf for Kitchen Pantry & Cabinet, Counter or Wall Mount Option with Included Hardware",
+      "brand": "Morvat",
+      "price": 19.99,
+      "reviews": 514,
+      "sales": 80,
+      "star": 4.4,
+      "onlineDate": "2017-11-13",
+      "buyboxSeller": "Morvat",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "评论 514 > 300",
+          "月销 80 < 100",
+          "上架 109 个月 > 24"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B08LZSHT18",
+      "market": "Lazy Susans",
+      "title": "10Pack 3Inch Lazy Susan Hardware Square Rotating Bearing Plate Turntable",
+      "brand": "Evadow",
+      "price": 16.99,
+      "reviews": 161,
+      "sales": 121,
+      "star": 4.5,
+      "onlineDate": "2020-11-29",
+      "buyboxSeller": "Evadow",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "上架 73 个月 > 24"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0BG6XFQM3",
+      "market": "Drawer Organizers",
+      "title": "EsOfficce Desk Drawer Organizer Tray with Adjustable Compartments, 6 Grid Metal Mesh Drawer, Multi-use Desk Organizer Storage Box Set for Office,Home,School Supplies, 12.6X9X1.9 inch",
+      "brand": "EsOfficce",
+      "price": 16.99,
+      "reviews": 107,
+      "sales": 78,
+      "star": 4.5,
+      "onlineDate": "2022-10-19",
+      "buyboxSeller": "EsOfficce",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 78 < 100",
+          "上架 50 个月 > 24"
+        ],
+        "marketGatePass": true,
+        "marketGateWarnings": [],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0DGQHNV63",
+      "market": "Christmas Trees",
+      "title": "2 Pcs 2ft Lighted Birch Tree with 12 Cardinal Christmas Cardinal Tree Decor",
+      "brand": "Cinnvoice",
+      "price": 29.99,
+      "reviews": 40,
+      "sales": 444,
+      "star": 4.7,
+      "onlineDate": "2024-09-27",
+      "buyboxSeller": "QinYee",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "上架 27 个月 > 24",
+          "节日品（标题含「christmas」，季节判不了时不能当蓝海）"
+        ],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -8% < -5%",
+          "强季节脉冲（峰值/淡季 21.3 倍，18 个月休眠）"
+        ],
+        "oldHardGatePass": false
+      }
+    },
+    {
+      "asin": "B0BZ77BHMF",
+      "market": "Chalkboards",
+      "title": "GUKBIAY Tabletop Chalkboard Sign with Base Stand 4 Pack 8.5 x 11 Inch Double Side Standing Menu Boards Food Signs for Party Buffet Wedding Bar Restaurant Food",
+      "brand": "GUKBIAY",
+      "price": 17.98,
+      "reviews": 49,
+      "sales": 24,
+      "star": 4.6,
+      "onlineDate": "2023-03-29",
+      "buyboxSeller": "jirongcl",
+      "expected": {
+        "productGatePass": false,
+        "productGateWhy": [
+          "月销 24 < 100",
+          "上架 45 个月 > 24"
+        ],
+        "marketGatePass": false,
+        "marketGateWarnings": [
+          "同比 -16.6% < -5%"
+        ],
+        "oldHardGatePass": false
+      }
+    }
+  ],
+  "sourceReportSha256": "0349059f8e1c470961aaf94197783ea9ab24a3ab01dd69b5a763cc77d6e7d37f",
+  "sourceReplaySha256": "ca20302e7310f19481a8f343d43ecef5cd22150ed247a92a2207aa44289c8384",
+  "originalGeneratedAt": "2026-12-17T06:17:39.137Z",
+  "atNote": "at 是事故回放审计时间；用原报告 generatedAt=2026-12-17T06:17:39.137Z 重算，18 行结果也一致。",
+  "categoryYoy": [
+    {
+      "name": "Camping Blankets",
+      "yoy": 9.7
+    },
+    {
+      "name": "Interactive Toys for Cats",
+      "yoy": 5.9
+    },
+    {
+      "name": "Arts & Crafts Storage Boxes & Organizers",
+      "yoy": 36.9
+    },
+    {
+      "name": "Reels",
+      "yoy": 16.2
+    },
+    {
+      "name": "Drawer Organizers",
+      "yoy": 22.2
+    },
+    {
+      "name": "Lazy Susans",
+      "yoy": 18.1
+    },
+    {
+      "name": "Cat Scratching Posts",
+      "yoy": -7.9
+    },
+    {
+      "name": "Christmas Trees",
+      "yoy": -8
+    },
+    {
+      "name": "Feather Toys",
+      "yoy": -11
+    },
+    {
+      "name": "Cat Trees",
+      "yoy": -13.4
+    },
+    {
+      "name": "Laundry Baskets",
+      "yoy": -13.6
+    },
+    {
+      "name": "Trick & Novelty Golf Balls",
+      "yoy": -33.2
+    },
+    {
+      "name": "Christmas Tree Skirts",
+      "yoy": 6.7
+    },
+    {
+      "name": "Bar Coasters",
+      "yoy": 37.9
+    },
+    {
+      "name": "Spice Racks",
+      "yoy": 15.1
+    },
+    {
+      "name": "Cat Scratching Pads",
+      "yoy": 8.6
+    },
+    {
+      "name": "Cat Litter Mats",
+      "yoy": 16.5
+    },
+    {
+      "name": "Laundry Hampers",
+      "yoy": 0.4
+    },
+    {
+      "name": "Trivets",
+      "yoy": -6.3
+    },
+    {
+      "name": "Jewelry Boxes",
+      "yoy": -7.9
+    },
+    {
+      "name": "Kitchen Storage & Organization",
+      "yoy": 10.9
+    },
+    {
+      "name": "Board Games (Toys & Games)",
+      "yoy": -15.8
+    },
+    {
+      "name": "Chalkboards",
+      "yoy": -16.6
+    },
+    {
+      "name": "Garment Steamers",
+      "yoy": -16.9
+    },
+    {
+      "name": "Catnip Toys",
+      "yoy": -19.1
+    },
+    {
+      "name": "Dedicated Deck Card Games",
+      "yoy": -24.1
+    },
+    {
+      "name": "Tablet Stands",
+      "yoy": -69
+    },
+    {
+      "name": "Dressers & Chests of Drawers",
+      "yoy": 9.8
+    },
+    {
+      "name": "Irons",
+      "yoy": 5.8
+    },
+    {
+      "name": "Standard Golf Balls",
+      "yoy": -16.6
+    }
+  ]
+}

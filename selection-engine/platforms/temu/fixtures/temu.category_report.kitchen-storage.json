@@ -1,0 +1,48 @@
+{
+ "doc": {
+  "node_id": "Category NodeId.",
+  "category_name": "Category name.",
+  "monthly_sales_volume": "Estimated total monthly sales volume of Top320 products in the category (units).",
+  "monthly_sales_amount": "Estimated total monthly sales amount of Top320 products, in USD.",
+  "average_ratings_count": "Average review count of Top320 products, 2 decimal places.",
+  "average_star": "Average star rating of Top320 products, 2 decimal places.",
+  "avg_listing_days": "Average listing days of Top320 products.",
+  "average_price": "Average selling price of Top320 products, in USD.",
+  "top_n_sales_volume_share": "Stat share group for Top3/Top5/Top10/Top20.",
+  "top_n_sales_volume_share.sample_count": "N value: 3,5,10,20.",
+  "top_n_sales_volume_share.product_sales_volume_share": "Monthly sales volume share of top N products (%).",
+  "top_n_sales_volume_share.seller_sales_volume_share": "Monthly sales volume share of top N sellers (%)."
+ },
+ "data": {
+  "node_id": "1723",
+  "category_name": "Kitchen Storage & Organization",
+  "monthly_sales_volume": 785820,
+  "monthly_sales_amount": 4760000,
+  "average_ratings_count": 2495.81,
+  "average_star": 4.73,
+  "avg_listing_days": 478,
+  "average_price": 6.85,
+  "top_n_sales_volume_share": [
+   {
+    "sample_count": 3,
+    "product_sales_volume_share": 10.92,
+    "seller_sales_volume_share": 11.69
+   },
+   {
+    "sample_count": 5,
+    "product_sales_volume_share": 15.36,
+    "seller_sales_volume_share": 16.24
+   },
+   {
+    "sample_count": 10,
+    "product_sales_volume_share": 23.52,
+    "seller_sales_volume_share": 24.97
+   },
+   {
+    "sample_count": 20,
+    "product_sales_volume_share": 35.26,
+    "seller_sales_volume_share": 39.05
+   }
+  ]
+ }
+}

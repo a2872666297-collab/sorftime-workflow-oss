@@ -1,0 +1,48 @@
+{
+ "doc": {
+  "product_id": "Walmart product ID.",
+  "photo": "Array of product image URLs (main image first).",
+  "attribute": "Product attribute flat array, every two elements form [attribute name, attribute value].",
+  "variants": "Variant array.",
+  "variants.variant_id": "Variant product ID.",
+  "variants.url": "Variant detail page URL.",
+  "variants.property": "Variant property key-value pairs such as color/size."
+ },
+ "data": {
+  "product_id": "5582671626",
+  "photo": [
+   "https://i5.walmartimages.com/seo/Livhil-Desktop-Organizer-4-Tier-Desk-Organizers-Sets-and-Storage-File-Organizers-for-Desk-Drawer-Organizer-Paper-Organizer-for-Desk-Black_c0b96909-dc01-4cdb-8aa2-2b5e369e4af0.43c488fdc5108f935d33640b8948fa5d.jpeg",
+   "https://i5.walmartimages.com/asr/0452d308-0e5e-4df4-9ee1-4a3d100fcebe.ec820d116eba4b80d795e73d77f0252d.jpeg",
+   "https://i5.walmartimages.com/asr/9d8b0ec7-5559-4744-9df9-0c1ade87229c.78074657ffc0e098ae5af886affdfc36.jpeg",
+   "https://i5.walmartimages.com/asr/7e5a00dc-e5ec-4392-9cc4-20cb4339f0c0.938731cbdb0e3983f80e25731e0011e5.jpeg",
+   "https://i5.walmartimages.com/asr/a876a078-f07e-4547-a4cd-330eee5b3bf5.414495aef3bc0e2fc5a4477b81873f58.jpeg",
+   "https://i5.walmartimages.com/asr/86338756-6828-43d9-806a-9242a790a928.86a2d8d75c9d40dcd7b6626ec881c1b9.jpeg",
+   "https://i5.walmartimages.com/asr/709930d3-c099-43a4-8ac2-fce9e5d70dfb.c447c88842bba8d3d03663b9ad148e5d.jpeg"
+  ],
+  "attribute": [
+   "Desktop organizer & pencil holder type",
+   "Desk Organizer",
+   "Compartments",
+   "4",
+   "Material",
+   "Metal Mesh",
+   "Color",
+   "Black",
+   "Size",
+   "17.98\"L*9\"W*9.21\"H",
+   "Items included",
+   "Desk Organizers Sets",
+   "Brand",
+   "livhil",
+   "Stackable",
+   "Y",
+   "Weight",
+   "3.65 lb",
+   "Model",
+   "Livhil Desk Organizer",
+   "Has written warranty",
+   "No"
+  ],
+  "variants": []
+ }
+}

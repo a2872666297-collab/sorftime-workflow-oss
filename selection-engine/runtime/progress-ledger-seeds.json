@@ -1,0 +1,18 @@
+{
+  "records": [
+    {
+      "schema": 2,
+      "state": "completed",
+      "keys": ["8b4bec30305bc368612ddb358627452383cd7354f247e8255f962b1911d0015e"],
+      "at": "2026-12-17T06:17:39.137Z",
+      "runId": "run_20261217055400_416109",
+      "site": "US",
+      "directions": 20,
+      "qualified": 0,
+      "progressed": false,
+      "newEvidence": null,
+      "note": "2026-12-17 美国站事故轮的 v2 方案 key：从报告字段和事故日志中的实际设置重算（seed 2026-12-17-r1、seeds 20、markets 30、want 3、candidate-pool 20、per-market-deep 8、patent-batch 5、默认开关与旧画像，含当时默认的 maxVariationCount=1）。2026-12-17 晚变体默认上限改为 3 后，复现这个旧方案要显式 --max-variations=1。legacySignature 是旧版整份报告指纹，仅留档，不再参与拦截。",
+      "legacySignature": "6cb767f7635184ab672ac8d6536d3e62b38083f23f1693165aa99d8f6811d40f"
+    }
+  ]
+}

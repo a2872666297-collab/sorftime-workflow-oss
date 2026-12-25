@@ -1,0 +1,360 @@
+{
+  "doc": {
+    "show_share": "Show share (the product's exposure share under this keyword relative to its total exposure, in %).",
+    "recently_position": "Exposure position in the last 30 days (format \"page,row/total_rows\").",
+    "organic_position": "Organic position (format \"page,row/total_rows\").",
+    "ad_position": "Ad position (format \"page,row/total_rows\", \"0,0/0\" means no ad exposure).",
+    "keyword": "Keyword object (contains detailed metrics of this exposure keyword; see sub-fields below).",
+    "keyword.keyword": "Keyword name.",
+    "keyword.keyword_cn_name": "Keyword Chinese translation (machine-translated, may be empty string).",
+    "keyword.update": "Keyword data update date (yyyyMMDD).",
+    "keyword.rank": "Keyword weekly search volume rank.",
+    "keyword.search_volume": "Keyword monthly search volume.",
+    "keyword.product_count": "Number of products under the keyword.",
+    "keyword.search_first_page_avg_price": "Average selling price on the keyword's first search result page (in USD).Value -1: no data for that period.",
+    "keyword.search_first_page_avg_reviews": "Average number of reviews on the keyword's first search result page.",
+    "keyword.search_first_page_avg_star": "Average star rating on the keyword's first search result page (out of 5)."
+  },
+  "data": [
+    {
+      "show_share": 25.77,
+      "recently_position": "1,17/19",
+      "organic_position": "1,9/11",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "desk organizer",
+        "keyword_cn_name": "桌面组织者",
+        "update": "20261117",
+        "rank": 1585,
+        "search_volume": 93065,
+        "product_count": 68440,
+        "search_first_page_avg_price": 15.34,
+        "search_first_page_avg_reviews": 469.09,
+        "search_first_page_avg_star": 4.2
+      }
+    },
+    {
+      "show_share": 9.62,
+      "recently_position": "2,25/50",
+      "organic_position": "2,17/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "office desk accessories",
+        "keyword_cn_name": "办公桌配件",
+        "update": "20261117",
+        "rank": 6163,
+        "search_volume": 49770,
+        "product_count": 11384,
+        "search_first_page_avg_price": 27.37,
+        "search_first_page_avg_reviews": 78,
+        "search_first_page_avg_star": 3.08
+      }
+    },
+    {
+      "show_share": 7.2,
+      "recently_position": "1,28/52",
+      "organic_position": "1,18/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "desk accessories for women",
+        "keyword_cn_name": "女士桌子配件",
+        "update": "20261117",
+        "rank": 16386,
+        "search_volume": 28678,
+        "product_count": 609,
+        "search_first_page_avg_price": 16.15,
+        "search_first_page_avg_reviews": 145.33,
+        "search_first_page_avg_star": 4.23
+      }
+    },
+    {
+      "show_share": 7.11,
+      "recently_position": "1,15/52",
+      "organic_position": "1,7/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "cubicle accessories",
+        "keyword_cn_name": "隔间配件",
+        "update": "20261117",
+        "rank": 17751,
+        "search_volume": 28307,
+        "product_count": 515,
+        "search_first_page_avg_price": 17.65,
+        "search_first_page_avg_reviews": 68.43,
+        "search_first_page_avg_star": 3.5
+      }
+    },
+    {
+      "show_share": 5.43,
+      "recently_position": "2,10/50",
+      "organic_position": "2,6/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "desk drawer organizer",
+        "keyword_cn_name": "桌子抽屉组织者",
+        "update": "20261117",
+        "rank": 17320,
+        "search_volume": 28101,
+        "product_count": 12460,
+        "search_first_page_avg_price": 17.39,
+        "search_first_page_avg_reviews": 84.67,
+        "search_first_page_avg_star": 1.73
+      }
+    },
+    {
+      "show_share": 5.02,
+      "recently_position": "1,7/52",
+      "organic_position": "1,26/40",
+      "ad_position": "1,7/52",
+      "keyword": {
+        "keyword": "home office essentials",
+        "keyword_cn_name": "",
+        "update": "20261117",
+        "rank": 33942,
+        "search_volume": 19997,
+        "product_count": 522,
+        "search_first_page_avg_price": 13.02,
+        "search_first_page_avg_reviews": 2072.5,
+        "search_first_page_avg_star": 4.54
+      }
+    },
+    {
+      "show_share": 3.25,
+      "recently_position": "1,13/20",
+      "organic_position": "1,5/12",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "desk accessories & workspace organizers",
+        "keyword_cn_name": "办公桌配件和工作区组织者",
+        "update": "20261117",
+        "rank": 34797,
+        "search_volume": 19391,
+        "product_count": 558,
+        "search_first_page_avg_price": 17.46,
+        "search_first_page_avg_reviews": 244.17,
+        "search_first_page_avg_star": 4.54
+      }
+    },
+    {
+      "show_share": 2.36,
+      "recently_position": "2,6/50",
+      "organic_position": "2,2/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "file organizer",
+        "keyword_cn_name": "文件组织器",
+        "update": "20261117",
+        "rank": 9624,
+        "search_volume": 36633,
+        "product_count": 4034,
+        "search_first_page_avg_price": 14.1,
+        "search_first_page_avg_reviews": 868.73,
+        "search_first_page_avg_star": 4.11
+      }
+    },
+    {
+      "show_share": 2.21,
+      "recently_position": "1,22/52",
+      "organic_position": "1,0/40",
+      "ad_position": "1,22/52",
+      "keyword": {
+        "keyword": "purple desk accessories",
+        "keyword_cn_name": "",
+        "update": "20261117",
+        "rank": 74220,
+        "search_volume": 8801,
+        "product_count": 501,
+        "search_first_page_avg_price": 20.95,
+        "search_first_page_avg_reviews": 39.98,
+        "search_first_page_avg_star": 2.37
+      }
+    },
+    {
+      "show_share": 2.12,
+      "recently_position": "1,27/52",
+      "organic_position": "1,17/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "desk accessories for men",
+        "keyword_cn_name": "",
+        "update": "20261117",
+        "rank": 41604,
+        "search_volume": 12689,
+        "product_count": 535,
+        "search_first_page_avg_price": 14.35,
+        "search_first_page_avg_reviews": 112.48,
+        "search_first_page_avg_star": 4.08
+      }
+    },
+    {
+      "show_share": 2.08,
+      "recently_position": "1,30/60",
+      "organic_position": "1,22/47",
+      "ad_position": "1,32/60",
+      "keyword": {
+        "keyword": "work from home essentials",
+        "keyword_cn_name": "在家工作必备品",
+        "update": "20261117",
+        "rank": 19928,
+        "search_volume": 24888,
+        "product_count": 60,
+        "search_first_page_avg_price": 18.77,
+        "search_first_page_avg_reviews": 1960.09,
+        "search_first_page_avg_star": 4.33
+      }
+    },
+    {
+      "show_share": 1.98,
+      "recently_position": "1,16/19",
+      "organic_position": "1,8/11",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "desk organizers",
+        "keyword_cn_name": "办公桌组织者",
+        "update": "20261117",
+        "rank": 44682,
+        "search_volume": 11803,
+        "product_count": 72932,
+        "search_first_page_avg_price": 16.14,
+        "search_first_page_avg_reviews": 241.36,
+        "search_first_page_avg_star": 4.66
+      }
+    },
+    {
+      "show_share": 1.77,
+      "recently_position": "1,18/20",
+      "organic_position": "1,10/12",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "paper organizer for desk",
+        "keyword_cn_name": "",
+        "update": "20261117",
+        "rank": 55143,
+        "search_volume": 10550,
+        "product_count": 5353,
+        "search_first_page_avg_price": 15.25,
+        "search_first_page_avg_reviews": 131.58,
+        "search_first_page_avg_star": 3.86
+      }
+    },
+    {
+      "show_share": 1.69,
+      "recently_position": "2,20/50",
+      "organic_position": "2,14/40",
+      "ad_position": "1,10/20",
+      "keyword": {
+        "keyword": "paper organizer",
+        "keyword_cn_name": "纸张组织者",
+        "update": "20261117",
+        "rank": 21292,
+        "search_volume": 26274,
+        "product_count": 68440,
+        "search_first_page_avg_price": 16.87,
+        "search_first_page_avg_reviews": 426.58,
+        "search_first_page_avg_star": 3.53
+      }
+    },
+    {
+      "show_share": 1.64,
+      "recently_position": "1,6/19",
+      "organic_position": "1,0/11",
+      "ad_position": "1,6/19",
+      "keyword": {
+        "keyword": "desk supplies",
+        "keyword_cn_name": "桌面用品",
+        "update": "20261117",
+        "rank": 55644,
+        "search_volume": 9783,
+        "product_count": 6711,
+        "search_first_page_avg_price": 14.48,
+        "search_first_page_avg_reviews": 80.09,
+        "search_first_page_avg_star": 3.65
+      }
+    },
+    {
+      "show_share": 1.28,
+      "recently_position": "2,14/50",
+      "organic_position": "2,8/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "cute desk accessories",
+        "keyword_cn_name": "可爱的桌子配件",
+        "update": "20261117",
+        "rank": 33447,
+        "search_volume": 19940,
+        "product_count": 7882,
+        "search_first_page_avg_price": 13.05,
+        "search_first_page_avg_reviews": 24,
+        "search_first_page_avg_star": 4.14
+      }
+    },
+    {
+      "show_share": 1.22,
+      "recently_position": "3,47/50",
+      "organic_position": "3,37/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "pen holder for desk",
+        "keyword_cn_name": "书桌笔架",
+        "update": "20261117",
+        "rank": 11504,
+        "search_volume": 31575,
+        "product_count": 47066,
+        "search_first_page_avg_price": 8.68,
+        "search_first_page_avg_reviews": 132.5,
+        "search_first_page_avg_star": 3.88
+      }
+    },
+    {
+      "show_share": 1.2,
+      "recently_position": "2,16/50",
+      "organic_position": "2,10/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "office supplies for desk",
+        "keyword_cn_name": "",
+        "update": "20261117",
+        "rank": 68170,
+        "search_volume": 9319,
+        "product_count": 5409,
+        "search_first_page_avg_price": 12.75,
+        "search_first_page_avg_reviews": 111.08,
+        "search_first_page_avg_star": 4.19
+      }
+    },
+    {
+      "show_share": 1.17,
+      "recently_position": "2,33/40",
+      "organic_position": "2,33/40",
+      "ad_position": "0,0/0",
+      "keyword": {
+        "keyword": "cubicle decorations for women desk",
+        "keyword_cn_name": "",
+        "update": "20261117",
+        "rank": 80872,
+        "search_volume": 7897,
+        "product_count": 416,
+        "search_first_page_avg_price": 14.57,
+        "search_first_page_avg_reviews": 17.63,
+        "search_first_page_avg_star": 2.09
+      }
+    },
+    {
+      "show_share": 1.12,
+      "recently_position": "1,6/20",
+      "organic_position": "2,35/40",
+      "ad_position": "1,6/20",
+      "keyword": {
+        "keyword": "file organizer for desk",
+        "keyword_cn_name": "用于桌面的文件组织者",
+        "update": "20261117",
+        "rank": 40651,
+        "search_volume": 17396,
+        "product_count": 9463,
+        "search_first_page_avg_price": 19.83,
+        "search_first_page_avg_reviews": 109.17,
+        "search_first_page_avg_star": 2.66
+      }
+    }
+  ]
+}

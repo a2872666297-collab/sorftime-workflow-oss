@@ -1,0 +1,6 @@
+{
+  "schema": "module-health-baseline-v1",
+  "metric": "branch-complexity",
+  "limit": 30,
+  "functions": {}
+}
