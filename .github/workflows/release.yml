@@ -78,7 +78,7 @@ jobs:
         run: node scripts/release/release.mjs --tag="$RELEASE_TAG" --strict-tag --build
 
       - name: 上传发布工件
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: release-${{ inputs.tag || github.ref_name }}
           path: out/release/${{ inputs.tag || github.ref_name }}/
