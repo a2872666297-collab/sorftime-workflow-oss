@@ -31,7 +31,7 @@ export function isBudgetStopLike(e, ctx = {}) {
 }
 
 /**
- * 跑前预算/调用余量预检：先免费刷新余额（刷新本身也占调用次数），再复核剩余调用与余额差已用预算。
+ * 跑前预算/调用余量预检：先免费刷新余额（2026-12-26 起不占 --max 调用名额），再复核剩余调用与余额差已用预算。
  * 真正的硬兜底由 enterStageCallSegment 设在 guardedCall 上的分段额度线保证（不靠各处人肉算剩余）。
  */
 export async function stage34BudgetGuard(ctx = {}, estCredits = 10, minCallsLeft = 8) {
@@ -44,7 +44,7 @@ export async function stage34BudgetGuard(ctx = {}, estCredits = 10, minCallsLeft
       /* 刷新失败时 actualCredits 退回内部估算保守兜底 */
     }
   }
-  // 刷新后复核（免费余额查询也会消耗调用次数）
+  // 刷新后复核（免费余额查询 2026-12-26 起不占调用名额）
   const st = typeof ctx.stats === 'function' ? ctx.stats() : null;
   const remaining = st && st.remaining !== null && st.remaining !== undefined ? Number(st.remaining) : null;
   if (remaining !== null && Number.isFinite(remaining) && remaining < minCallsLeft) {
@@ -179,12 +179,12 @@ export async function attachCompetitionStructure(ctx, candidates, opts = {}) {
   summary.nodesTargeted = chosen.length;
   summary.nodesSkippedByLimit = Math.max(0, allIds.length - chosen.length);
   const skippedReasonByNode = new Map();
-  const markSkippedFrom = (startIdx, fromReason) => {
+  const markSkippedFrom = (startIdx, fromReason, uniform = false) => {
     for (let k = startIdx; k < chosen.length; k++) {
       const rnid = chosen[k];
       if (summary.nodes.some((n) => n.nodeId === rnid)) continue;
       const cs = groups.get(rnid) ?? [];
-      const r = k === startIdx ? fromReason : `前置类目触发预算/调用额度守卫，本类目未拉取：${fromReason}`;
+      const r = uniform || k === startIdx ? fromReason : `前置类目触发预算/调用额度守卫，本类目未拉取：${fromReason}`;
       skippedReasonByNode.set(rnid, r);
       summary.nodes.push({
         nodeId: rnid,
@@ -201,9 +201,21 @@ export async function attachCompetitionStructure(ctx, candidates, opts = {}) {
   // finally 保证分段线一定还给后续步骤，后续硬门照原规则跑。
   const stBudget = budgetStats();
   const segReserve = opts.segmentReserveCalls !== undefined ? opts.segmentReserveCalls : (stBudget.maxCalls ?? 0);
-  const seg = enterStageCallSegment(segReserve, ctx.log);
+  // 2026-12-26：进入前先看本段的封顶线。入口筛查已把调用用超这条线时（默认 1200 上限 → 本段线 600，
+  // 而入口筛查已用 834 次，旧行为是"设了线再被拦"），直接写明参考项跳过、把额度留给后续硬门（0 积分）。
+  const segCeilingWould =
+    stBudget.maxCalls && stBudget.maxCalls > 0
+      ? Math.max(0, stBudget.maxCalls - Math.min(Math.ceil(Number(segReserve) || 0), Math.floor(stBudget.maxCalls / 2)))
+      : null;
+  const skipBecauseCallsUsed = segCeilingWould !== null && Number(stBudget.calls ?? 0) >= segCeilingWould;
+  if (skipBecauseCallsUsed) {
+    const reason = `参考项跳过：本轮调用已用 ${stBudget.calls} 次，达到本段可用上限 ${segCeilingWould}（整轮上限 ${stBudget.maxCalls}，给后续硬门留 ${stBudget.maxCalls - segCeilingWould} 次），不占用后续额度`;
+    summary.stoppedByBudget = reason;
+    markSkippedFrom(0, reason, true); // 整段跳过：所有类目同一个原因，不写成「前置类目触发」
+  }
+  const seg = skipBecauseCallsUsed ? {active: false} : enterStageCallSegment(segReserve, ctx.log);
   try {
-    for (let ci = 0; ci < chosen.length; ci++) {
+    for (let ci = 0; ci < (skipBecauseCallsUsed ? 0 : chosen.length); ci++) {
       const nid = chosen[ci];
       const cands = groups.get(nid) ?? [];
       const catName = cands.find((c) => c.market)?.market ?? null;

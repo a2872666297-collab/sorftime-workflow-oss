@@ -148,7 +148,7 @@ export async function loadConfigGates(core) {
   const PATENT_IMAGE_GATE =
     SITE === 'US' || hasArg('patent-image-gate') ? Math.max(0, RESOLVED.lines.patentImageGate) : 0;
   // 每个外观候选核几件法律状态（默认 2；0 = 只搜不核）
-  const PATENT_IMAGE_LOOKUPS = Math.max(0, numArg(arg('patent-image-lookups', 5), 5));
+  const PATENT_IMAGE_LOOKUPS = Math.max(0, numArg(arg('patent-image-lookups', 3), 3));
   // 外观 A/B/C 复核（2026-12-11 第十阶段后加）：分级只能来自看图，不从标题/相似度猜
   // （实测 USD948386S 标题"Shock absorber"、相似度 75，实际是喷嘴）。复核结果放 out/patent-review.json：
   // {"USD123456S":"A"}；没有这个文件时，图搜在权一律转 manual，不再直接 paused。

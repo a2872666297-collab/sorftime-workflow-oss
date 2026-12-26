@@ -75,14 +75,14 @@ test('复评①a：真实 reserveCallsForLater 分段线拦到线调用，finall
   }
 });
 
-test('复评①b：stage34BudgetGuard 先刷新余额再复核剩余调用（刷新吃掉 3 次后剩 7 < 8 必须拦下）', async () => {
+test('复评①b：stage34BudgetGuard 先刷新余额再复核剩余调用（桩模拟刷新改动 remaining：12→9 时须先刷新再复核；2026-12-26 起真实余额查询不占调用名额）', async () => {
   const {stage34BudgetGuard} = await import('../programs/blueocean/stage34-competition.mjs');
   let rem = 10;
   const ctx = {
     CREDIT_BUDGET: 0, // 单测调用余量，不让积分预算干扰
     stats: () => ({remaining: rem}),
     refreshBalanceIfSpent: async () => {
-      rem -= 3; // 模拟免费余额查询本身消耗的调用次数
+      rem -= 3; // 桩模拟刷新期间 remaining 变化（真查询 2026-12-26 起不占调用名额；这里只验证“先刷新再复核”的顺序）
     },
   };
   const g = await stage34BudgetGuard(ctx, 10, 8);
@@ -369,4 +369,40 @@ test('复评后顺手修的 2 个披露小项：QA 预算拦截不计入复用�
   }).join('\n');
   assert.ok(md.includes('卖点未采用') && md.includes('全部因'), '主报告必须写明卖点全被矛盾剔除的原因');
   assert.ok(!md.includes('undefined'));
+});
+
+test('2026-12-26：入口筛查已用超本段线时，阶段 3 直接写「参考项跳过」、0 调用，候选照常标注未拉原因', async () => {
+  const {startRun, stats: bStats, state: bState} = await import('../platforms/core/budget.mjs');
+  try {
+    startRun({label: 'stage3-skip-over-ceiling', maxCalls: 1200, platform: 'amazon', approveCredits: true});
+    bState.calls = 834; // 模拟入口筛查后已用 834 次（默认 max 1200 → 本段可用上限 600）
+    let fetched = 0;
+    const list = [0, 1, 2].map((i) => ({
+      asin: `SK${i}`,
+      marketNodeId: String(8800 + i),
+      market: `SkipCat${i}`,
+      sales: 150,
+    }));
+    const summary = await attachCompetitionStructure({SITE: 'US', CREDIT_BUDGET: 0, stats: bStats, log() {}}, list, {
+      cfg: {competitionEnabled: true, competitionMaxCats: 8},
+      fetchCategoryProductsFn: async () => {
+        fetched += 1;
+        return {products: []};
+      },
+    });
+    assert.equal(fetched, 0, '不发任何 category_products 请求');
+    assert.match(summary.stoppedByBudget ?? '', /参考项跳过/);
+    assert.match(summary.stoppedByBudget ?? '', /已用 834 次/);
+    assert.equal(summary.nodesChecked, 0);
+    assert.equal(bStats().stageCeiling, null, '不留下分段线');
+    assert.equal(bStats().calls, 834, '不占一次调用');
+    assert.equal(
+      list.every((c) => c.competition && c.competition.ok === false),
+      true,
+      '每个候选都写明未拉原因',
+    );
+    assert.match(list[0].competition.reason ?? '', /参考项跳过/);
+  } finally {
+    startRun({label: 'reset-after-stage3-skip', maxCalls: 100, platform: 'amazon', approveCredits: true});
+  }
 });

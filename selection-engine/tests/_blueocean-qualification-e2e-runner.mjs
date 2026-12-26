@@ -163,8 +163,11 @@ const reportResponse =
 
 const calls = fakeMcp((tool, args) => {
   switch (tool) {
-    case 'common_usage_query':
-      return {data: {credit_left: 100000}};
+    case 'common_usage_query': {
+      // 2026-12-26：默认 10 万；BLUEO_QUALIFICATION_BALANCE 可覆盖，用来测余额封顶与「换余额仍是同一方案」
+      const bal = Number(process.env.BLUEO_QUALIFICATION_BALANCE);
+      return {data: {credit_left: Number.isFinite(bal) ? bal : 100000}};
+    }
     case 'potential_product':
       return scenario === 'contrarian-reserve' ? {data: [mainRow, quotaRow]} : {data: [targetRow]};
     case 'category_report':

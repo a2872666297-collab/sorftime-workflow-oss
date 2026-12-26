@@ -107,8 +107,17 @@ export async function main() {
   const core = await loadConfigCore();
   const CANDIDATE_POOL = Math.max(1, numArg(arg('candidate-pool', core.QTY.pool ?? 20), 20));
   const PATENT_BATCH = Math.max(1, numArg(arg('patent-batch', 5), 5));
-  const CREDIT_BUDGET = Math.max(0, numArg(arg('credit-budget', 15000), 15000));
-  const config = {...core, CANDIDATE_POOL, PATENT_BATCH, CREDIT_BUDGET, creditBudgetExplicit: hasArg('credit-budget')};
+  const requestedCreditBudget = Math.max(0, numArg(arg('credit-budget', 15000), 15000));
+  // 2026-12-26：余额预检在 setupRun 里、无进展闸与 startRun 之后做（复评 M2：被闸拦下时不发任何接口调用）。
+  // requestedCreditBudget 是「意图口径」，用于方案指纹（不随余额封顶变化，复评 B1）。
+  const config = {
+    ...core,
+    CANDIDATE_POOL,
+    PATENT_BATCH,
+    CREDIT_BUDGET: requestedCreditBudget,
+    requestedCreditBudget,
+    creditBudgetExplicit: hasArg('credit-budget'),
+  };
   const gates = await loadConfigGates(config);
   const stage34Cfg = resolveStage34Config(process.argv);
   stage34Cfg.lines = stage34ScoreLines(gates);

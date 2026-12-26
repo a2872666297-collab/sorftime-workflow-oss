@@ -180,7 +180,7 @@ test('③ 贵调用多的轮次提前停在额度线上：停机走调用上限�
   assert.equal(stats().calls, n, '被拦下的那次不计调用');
   assert.equal(stats().creditUsed, n * per);
   await fire('common_usage_query');
-  assert.equal(stats().calls, n + 1, '免费查询单价 0，不占额度线');
+  assert.equal(stats().calls, n, '免费查询单价 0，不占额度线，也不占调用名额（2026-12-26 校准）');
   assert.equal(stats().creditUsed, n * per);
 });
 
