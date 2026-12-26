@@ -351,6 +351,18 @@ test('applyPoolClosurePolicy：继承合并与预算配足——默认预算给�
   applyPoolClosurePolicy(ctx2, {hasArg: () => false, log: () => {}});
   assert.equal(ctx2.ACTIVE_CREDIT_BUDGET, 8000);
   assert.equal(ctx2.CLOSURE_BUDGET.source, 'user_explicit');
+  // 2026-12-26：余额预检封顶的预算按 balance_cap 记，不再按 auto_pool_complete 抬回 15000
+  const ctxCap = mkCtx({
+    creditBudgetExplicit: true,
+    creditBudgetCappedByBalance: true,
+    CREDIT_BUDGET: 8531,
+    balancePreflight: {balance: 9031, reserve: 500},
+  });
+  applyPoolClosurePolicy(ctxCap, {hasArg: () => false, log: () => {}});
+  assert.equal(ctxCap.ACTIVE_CREDIT_BUDGET, 8531);
+  assert.equal(ctxCap.CLOSURE_BUDGET.source, 'balance_cap');
+  assert.equal(ctxCap.CLOSURE_BUDGET.balance, 9031);
+  assert.equal(ctxCap.CLOSURE_BUDGET.reserve, 500);
 
   // --no-inherit-picks 关闭继承；续跑（RESUMED_FROM 非空）不重复叠继承
   const ctx3 = mkCtx();

@@ -120,7 +120,7 @@ export function parseScanArgNumbers(MODE, MODE_QUANTITY) {
   const SCAN_CREDIT_SHARE = 0.4;
   const LEGACY_SINGLE_SHOT = process.argv.includes('--legacy-single-shot');
   // 2026-12-10：默认 200 次对'12 词×最多 3 页 + 验 20 个类目 + 品级检查'偏紧，容易刚好卡住；放到 300。
-  const MAX = numArg(arg('max', 1200), 1200);
+  const MAX = numArg(arg('max', 4000), 4000);
   const DIRS = String(arg('directions', ''))
     .split(',')
     .map((s) => s.trim())

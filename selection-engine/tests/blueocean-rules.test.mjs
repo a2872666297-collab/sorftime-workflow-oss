@@ -599,7 +599,8 @@ test('默认扫描口径（2026-12-23 用户定调）：不再隐藏收窄成 20
   assert.doesNotMatch(src, /if \(!hasArg\('markets'\)\) MARKETS = 30;/, '类目数不再收窄成 30');
   assert.match(src, /resolveScanCounts\(/, '方向词数按预算算');
   assert.match(src, /directionList\(/, '手写方向词不截断');
-  assert.ok(src.split('SEEDS: seedsCount').length - 1 >= 2, '指纹与返回值都要按实际词数记，不能按 config 默认');
+  assert.ok(src.split('SEEDS: seedsCount').length - 1 >= 1, '返回值按实际抽到的词数记，不能按 config 默认');
+  assert.match(src, /SEEDS: seedsIntent/, '方案指纹按意图口径词数记（2026-12-26 复评 B1：不随余额封顶变）');
   assert.match(src, /\.slice\(0, 20\)/, '--directions-from-profile 仍限 20 个，日志要写明');
   assert.match(
     src,

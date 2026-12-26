@@ -6,7 +6,7 @@
   <a href="https://github.com/a2872666297-collab/sorftime-workflow-oss/actions/workflows/ci.yml"><img src="https://github.com/a2872666297-collab/sorftime-workflow-oss/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F4D92?style=flat-square" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/node-25.8.1-2E8C99?style=flat-square&logo=node.js&logoColor=white" alt="Node.js 25.8.1">
-  <img src="https://img.shields.io/badge/tests-3%2C253%20passing-2E7D4F?style=flat-square" alt="Tests: 3,253 passing">
+  <img src="https://img.shields.io/badge/tests-3%2C272%20passing-2E7D4F?style=flat-square" alt="Tests: 3,276 passing">
   <img src="https://img.shields.io/badge/coverage-89.9%25%20lines-0F4D92?style=flat-square" alt="Coverage: 89.9% lines">
   <img src="https://img.shields.io/badge/gate%3Afast-13%2F13%20pass-2E7D4F?style=flat-square" alt="gate:fast: 13/13 pass">
 </p>
@@ -51,11 +51,11 @@
 </td>
 <td valign="top">
 <h4>🏗️ 认真的工程质量</h4>
-3,253 项离线测试、覆盖率门槛、变异测试、模糊测试、SAST、gitleaks 与 13 步发布闸门；CI 三个 job 全是必需检查。
+3,276 项离线测试、覆盖率门槛、变异测试、模糊测试、SAST、gitleaks 与 13 步发布闸门；CI 三个 job 全是必需检查。
 </td>
 <td valign="top">
 <h4>🔌 离线优先，按需取数</h4>
-<code>--menu</code> / <code>--dry</code> 零积分预览；真实取数按积分记账并在硬预算处停下；单元测试全程离线、不碰真实接口。
+<code>--menu</code> / <code>--dry</code> 零积分预览；真实取数按积分记账并在硬预算处停下；蓝海开跑前先免费查一次余额，预算封顶在「余额 − 500」；单元测试全程离线、不碰真实接口。
 </td>
 </tr>
 </table>
@@ -78,20 +78,21 @@
 
 | 检查 | 命令 | 结果 |
 | --- | --- | --- |
-| 全量离线测试 + 覆盖率门槛 | `npm test` | 3,253 项 · 0 失败 · 4 条按设计跳过；行 89.91% / 分支 78.59% / 函数 88.80%（阈值 88 / 75 / 85；2026-12-25 CI 实测） |
+| 全量离线测试 + 覆盖率门槛 | `npm test` | 3,276 项 · 0 失败 · 0 跳过；行 89.90% / 分支 78.58% / 函数 88.84%（阈值 88 / 75 / 85；2026-12-26 本地离线实测） |
 | 发布闸门快速档 | `npm run gate:fast` | 13 / 13 步通过 |
 | 静态检查 | `npm run lint` · `format:check` · `typecheck` · `arch:check` · `lint:security` | 全部通过（SAST 仅中低危 warn） |
 | 云端 CI | GitHub Actions `ci.yml` | 3 个 job；`master` 分支保护已设为必需检查 |
 
 ## 实测案例
 
-真实 Sorftime 数据上的三次美国站蓝海选品运行（2026-12）：
+真实 Sorftime 数据上的四次美国站蓝海选品运行（2026-12）：
 
 | 日期 | 自动漏斗 | 合格候选 | 调用 / 积分 | 结果 |
 | --- | --- | --- | --- | --- |
 | 2026-12-16 | 5 轮自动筛选 | 0 个 | — | 不硬凑结论；人工复核从待核线索里选出 2 个可打样候选（B0FJW9RFT4、B0F5P59ZDH），并指出标题/属性冲突 |
 | 2026-12-17 | 20 方向词 → 验 30 → 排序 8 | 1 个：B0GFYFTX88 | 206 次 / 1,096 积分 | 毛利 $13.37（38.2%）；账目逐项复算一致；外观在权命中 5 件待律师核 |
 | 2026-12-24 | 20 方向词 → 类目 123 → 验 100 → 排序 50 | 2 个：B0HKHLKV23、B0FYNSS8V7 | 944 次 / 5,920 积分 | 毛利 39.4% / 26.5%；15 份产出；gate 14/14 PASS |
+| 2026-12-26 | 30 方向词 → 类目候选 247 → 验 100 → 排序 52 | 3 个：B0H3V17BXF（C 级）、B0GVZ1MGDB（C 级）、B0H6K8ZY1K（D 级高风险不推荐） | 1,055 次 / 6,859 积分 | 预算 8,000 封顶（余额 8,683）；1688 全为 B 级参考价、广告账 watch/缺失，均待核；purchaseReady=false |
 
 完整漏斗、成本拆解、专利初筛、验收结果与待核边界：[`docs/案例-蓝海选品实测.md`](docs/案例-蓝海选品实测.md)。
 

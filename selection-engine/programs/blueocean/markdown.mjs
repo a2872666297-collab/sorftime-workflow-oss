@@ -21,6 +21,7 @@ import {resumedFromNote} from './resume-note.mjs';
 import {hasAccountEvidence} from './account-evidence.mjs';
 import {ftoTriageLines} from './fto-run.mjs';
 import {supplyLeadsMarkdownLines} from './supply-leads-report.mjs';
+import {quoteGradeSummaryLine} from './quote-summary.mjs';
 
 const SITE_LABELS = {US: '美国站', GB: '英国站', DE: '德国站'};
 const CURRENCY = {US: '$', GB: '£', DE: '€'};
@@ -117,6 +118,8 @@ function markdownHeaderLines({j, s, mode, dayText, SITE_LABEL, CUR}) {
     `方向词 ${s.directions} 个 → 验 ${s.verifiedMarkets} 个 → 进入排序 ${s.passedMarkets} 个 → 合格候选 ${s.qualified} 个（算过账 ${s.accounted} 个）`,
     '',
   );
+  const quoteLine = quoteGradeSummaryLine(j.picks ?? []);
+  if (quoteLine) L.push(quoteLine, '');
   L.push(...sections.indexFilterReportLines(j.indexFilters, CUR), ...sections.closureCardMdLines(j));
   if (j.resumedFrom) {
     const note = resumedFromNote(j.resumedFrom, j.credits, {rewrite: true});

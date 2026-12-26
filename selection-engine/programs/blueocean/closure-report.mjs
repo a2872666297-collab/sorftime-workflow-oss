@@ -36,9 +36,11 @@ function cardLines(c, dm, closureBudget, inheritance) {
       ? `- **本轮积分预算口径**：${closureBudget.budget === 0 ? '不设积分上限' : `${closureBudget.budget} 积分`}（${
           closureBudget.source === 'auto_pool_complete'
             ? `按核完新候选池配足：前段已用约 ${closureBudget.frontSpent} + 新候选 ${closureBudget.newPoolCount} 个 × 单候选全链预算 ${closureBudget.perCandidateVerifyCredits}`
-            : closureBudget.source === 'user_explicit'
-              ? '你显式指定的预算上限，守卫逐次硬停不超支'
-              : '你指定不设积分硬顶'
+            : closureBudget.source === 'balance_cap'
+              ? `按账户余额封顶（余额 ${closureBudget.balance ?? '?'} − 保留 ${closureBudget.reserve ?? '?'}）：用完自动停、不追加`
+              : closureBudget.source === 'user_explicit'
+                ? '你显式指定的预算上限，守卫逐次硬停不超支'
+                : '你指定不设积分硬顶'
         }）`
       : null,
     inheritance?.enabled && inheritance.inheritedCount

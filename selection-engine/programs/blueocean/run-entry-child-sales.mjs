@@ -21,7 +21,7 @@ export async function resolveEntryChildSales(ctx, es, p, m, st, detailParentAsin
   // 多子体候选月销（2026-12-17 用户定调）：榜单/详情上的月销可能是父体合计，不能直接判品级和算账。
   // 先 product_variations 列具体子体，再用子体 ASIN 查 variation_sales_trend（10 积分/次，单候选最多 8 个），
   // 取校验通过的子体里最高月销代表这个候选；父体 ASIN、对不上的 ASIN、空月点都不放行；全零是已知零需求（0）。
-  // 放在免费硬门（变体数/重量/履约占比）之后、花积分的主词/同款之前，不合格的候选不往下花钱。
+  // 2026-12-26 后移（积分审计 T3）：排在 流量词 → 广告占比/经济预检/同款焊死 之后（更便宜的硬门先淘汰），月销带在这里补判。
   let effectiveSales = num(p.monthly_sales_volume);
   let salesChild = null;
   const variationCountKnown = es.hasFiniteNumber(earlyMerged.variationCount)

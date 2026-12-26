@@ -207,6 +207,8 @@ export function applyPoolClosurePolicy(ctx, {hasArg = () => false, log = () => {
     if (!Number.isFinite(activeBudget) || activeBudget <= 0) {
       activeBudget = 0;
       source = 'user_unlimited';
+    } else if (ctx.creditBudgetCappedByBalance) {
+      source = 'balance_cap';
     }
   } else {
     activeBudget = Math.ceil(Math.max(DEFAULT_MIN_AUTO_CREDIT_BUDGET, frontSpent + newPoolCount * perCandidate));
@@ -226,13 +228,17 @@ export function applyPoolClosurePolicy(ctx, {hasArg = () => false, log = () => {
     poolTotal,
     autoResumeDepth,
     prevPoolUnchecked,
+    balance: ctx.balancePreflight?.balance ?? null,
+    reserve: ctx.balancePreflight?.reserve ?? null,
   };
   log(
     source === 'auto_pool_complete'
       ? `本轮积分预算按核完需求自动配足：${activeBudget} 积分（前段已用约 ${Math.round(frontSpent)} + 新候选 ${newPoolCount} 个 × ${perCandidate} 单候选全链预算；不设 0 硬砍后段，守卫逐次防超支）`
-      : activeBudget > 0
-        ? `按你指定的积分硬预算 ${activeBudget} 执行：守卫逐次硬停不超支，没核完的候选如实标未完成并给续跑命令`
-        : '你指定 --credit-budget=0 不设积分上限：本轮不启用积分硬顶（仍受调用次数与安全护栏管）',
+      : source === 'balance_cap'
+        ? `本轮积分预算按账户余额封顶 ${activeBudget} 积分（余额 ${ctx.balancePreflight?.balance ?? '?'} − 保留 ${ctx.balancePreflight?.reserve ?? '?'}）：用完自动停、不追加，没核完的候选如实标未完成并给续跑命令`
+        : activeBudget > 0
+          ? `按你指定的积分硬预算 ${activeBudget} 执行：守卫逐次硬停不超支，没核完的候选如实标未完成并给续跑命令`
+          : '你指定 --credit-budget=0 不设积分上限：本轮不启用积分硬顶（仍受调用次数与安全护栏管）',
   );
   return ctx;
 }

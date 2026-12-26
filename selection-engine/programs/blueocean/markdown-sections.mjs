@@ -140,7 +140,7 @@ export function hardGateLines({gates, policy, SITE, SITE_LABEL, CUR, imageGate})
   L.push(`- 专利受理局：${countries.join(' / ')}（跟站点走；--patent-country 可改）`);
   L.push(
     imageGate > 0
-      ? `- 外观专利：默认查前 ${imageGate} 个（每个约 450 积分 + 核 ${gates.patentImageLookups ?? 5} 件状态）；有在权命中先核状态、看图复核，A/B/C 风险是已核实结论、单列展示；只有视觉没核完才记证据缺口继续，不转人工；--patent-image-gate=0 关`
+      ? `- 外观专利：默认查前 ${imageGate} 个（每个约 450 积分 + 核 ${gates.patentImageLookups ?? 3} 件状态）；有在权命中先核状态、看图复核，A/B/C 风险是已核实结论、单列展示；只有视觉没核完才记证据缺口继续，不转人工；--patent-image-gate=0 关`
       : '- 外观专利：这一轮没查——**没查 ≠ 安全**',
   );
   return L;

@@ -9,6 +9,14 @@ import {blendProfileDirections, DEFAULT_DIRECTION_EXPLORE_COUNT} from './directi
 import {resolveIndexFilters} from './index-filters.mjs';
 import {normalizeAutoPatentDeepMode, AUTO_PATENT_DEEP_DEFAULT_MAX} from './auto-patent-deep.mjs';
 
+/** 每个方向词最多翻几页（--index-max-pages 或按打法默认）；setupRun 的指纹口径与 resolveDirectionSetup 共用，避免两处漂移。 */
+export function resolveScanPagesFromArgs({QTY, MODE}) {
+  return Math.max(
+    1,
+    numArg(arg('index-max-pages', QTY.indexMaxPages ?? (MODE ? 10 : 3)), QTY.indexMaxPages ?? (MODE ? 10 : 3)),
+  );
+}
+
 export function resolveDirectionSetup({config, deps, log}) {
   const {SITE, MODE, QTY, DIRS, SEED_TAG, CREDIT_BUDGET, PROFILE, tabooHits} = config;
   const {directionWords, sellerTabooReasons} = deps;
@@ -62,10 +70,7 @@ export function resolveDirectionSetup({config, deps, log}) {
     return directionWords({platform: 'amazon', site: SITE}).map((w) => ({word: String(w), weight: 1}));
   }
   // 2026-12-23 用户定调：方向词数按预算自动算（自定线，--seeds 可覆盖）；手写的 --directions 不再被 seeds 截断
-  const scanPages = Math.max(
-    1,
-    numArg(arg('index-max-pages', QTY.indexMaxPages ?? (MODE ? 10 : 3)), QTY.indexMaxPages ?? (MODE ? 10 : 3)),
-  );
+  const scanPages = resolveScanPagesFromArgs({QTY, MODE});
   const scan = resolveScanCounts({
     creditBudget: CREDIT_BUDGET,
     indexMaxPages: scanPages,

@@ -33,7 +33,7 @@ function runInWorkspace(
   scenario,
   seed,
   extraArgs = [],
-  {withoutDirections = false, fxRate = null, overrideArgs = null} = {},
+  {withoutDirections = false, fxRate = null, overrideArgs = null, balance = null} = {},
 ) {
   const {temp, runner} = ws;
   const callsPath = join(temp, 'fake-mcp-calls.json');
@@ -70,6 +70,7 @@ function runInWorkspace(
       BLUEO_QUALIFICATION_CALLS_OUT: callsPath,
       BLUEO_QUALIFICATION_SCENARIO: scenario,
       ...(fxRate === null ? {} : {BLUEO_QUALIFICATION_FX_RATE: String(fxRate)}),
+      ...(balance === null ? {} : {BLUEO_QUALIFICATION_BALANCE: String(balance)}),
     },
     encoding: 'utf8',
     timeout: 110000,
@@ -280,7 +281,7 @@ test('fake-MCP 端到端：死水类目（平均评论 3000 + 新品 0%）在类
 });
 
 test(
-  'fake-MCP 端到端：多子体候选延后月销带 → 列子体 → 查子体最高月销（付费在子体趋势之后）',
+  'fake-MCP 端到端：多子体候选延后月销带 → 列子体 → 查子体最高月销（2026-12-26 起子体趋势在流量词之后、单品走势之前）',
   {timeout: 120000},
   (t) => {
     const run = runScenario('multi-child-sales', 'qualification-e2e-multi-child');
@@ -295,9 +296,10 @@ test(
     assert.equal(run.calls.filter((x) => x.tool === 'product_variations').length, 1);
     const firstTrend = run.calls.findIndex((x) => x.tool === 'variation_sales_trend');
     const firstTraffic = run.calls.findIndex((x) => x.tool === 'product_traffic_terms');
+    const firstWordTrend = run.calls.findIndex((x) => x.tool === 'product_trend');
     assert.ok(
-      firstTrend > 0 && firstTraffic > firstTrend,
-      `子体月销解析要在流量词/同款/走势这些付费调用之前；实际顺序：${run.calls
+      firstTrend > firstTraffic && firstTraffic > 0 && firstWordTrend > firstTrend,
+      `2026-12-26 起子体月销排在流量词/经济预检/同款焊死之后、单品走势之前；实际顺序：${run.calls
         .map((x) => `${x.tool}${x.tool === 'variation_sales_trend' ? `(${x.args.asin})` : ''}`)
         .join(' → ')}\n淘汰：${JSON.stringify(run.drops)}`,
     );
@@ -361,19 +363,26 @@ test(
   },
 );
 
-test('fake-MCP 端到端：多子体拿不到子体月销 → 记 drop 且不再花流量词/走势的钱', {timeout: 120000}, () => {
-  const run = runScenario('multi-child-no-trend', 'qualification-e2e-multi-child-none');
-  assert.equal(run.status, 0, `子进程失败 status=${run.status} signal=${run.signal}\n${run.stdout}\n${run.stderr}`);
-  assert.ok(run.result, '没有找到这次离线运行的产物');
-  const drop = run.drops.find((d) => d.asin === 'B0QUALMULTI1');
-  assert.ok(drop && drop.gate === '子体月销', `没拿到子体月销要记 drop 子体月销：${JSON.stringify(run.drops)}`);
-  const tools = run.calls.map((x) => x.tool);
-  assert.ok(tools.includes('product_variations'));
-  assert.equal(tools.filter((x) => x === 'variation_sales_trend').length, 2, '两个子体都查过，空月点不放行');
-  assert.ok(!tools.includes('product_traffic_terms'), '子体月销没过就不该再花流量词的钱');
-  assert.ok(!tools.includes('product_trend'), '子体月销没过就不该再花单品走势的钱');
-  assert.equal(run.result.queue.poolSize, 0, '拿不到子体月销的候选不能进候选池');
-});
+test(
+  'fake-MCP 端到端：多子体拿不到子体月销 → 记 drop 且不再花单品走势的钱（流量词已在更早一步取过）',
+  {timeout: 120000},
+  () => {
+    const run = runScenario('multi-child-no-trend', 'qualification-e2e-multi-child-none');
+    assert.equal(run.status, 0, `子进程失败 status=${run.status} signal=${run.signal}\n${run.stdout}\n${run.stderr}`);
+    assert.ok(run.result, '没有找到这次离线运行的产物');
+    const drop = run.drops.find((d) => d.asin === 'B0QUALMULTI1');
+    assert.ok(drop && drop.gate === '子体月销', `没拿到子体月销要记 drop 子体月销：${JSON.stringify(run.drops)}`);
+    const tools = run.calls.map((x) => x.tool);
+    assert.ok(tools.includes('product_variations'));
+    assert.equal(tools.filter((x) => x === 'variation_sales_trend').length, 2, '两个子体都查过，空月点不放行');
+    assert.ok(
+      tools.includes('product_traffic_terms'),
+      '2026-12-26 起流量词（5 分）在子体月销之前取：经济预检/同款焊死更便宜，先过它们',
+    );
+    assert.ok(!tools.includes('product_trend'), '子体月销没过就不该再花单品走势的钱');
+    assert.equal(run.result.queue.poolSize, 0, '拿不到子体月销的候选不能进候选池');
+  },
+);
 
 test('fake-MCP 端到端：品级/类目硬门不通过时，生产调用链真的停，不只测纯函数', {timeout: 120000}, (t) => {
   const productGate = runScenario('product-gate-fail', 'qualification-e2e-product-gate-fail');
@@ -514,7 +523,7 @@ test('无进展重复闸：默认不传 --seed/--directions 的同一命令，�
     const second = runInWorkspace(ws, 'reject-price', 'unused', [], {withoutDirections: true});
     assert.equal(second.status, 1, '不带 seed 的同一条命令第二轮也要被拦');
     assert.match(second.stderr, /无进展重复试验被拦截/);
-    assert.equal(second.calls.length, 0, '被拦时一次接口工具都不能调');
+    assert.equal(second.calls.length, 0, '被拦截时一次接口工具都不能调');
     assert.equal(readFileSync(ledgerPath, 'utf8').trim().split('\n').length, 2, '被拦时不记新账');
   } finally {
     rmSync(ws.temp, {recursive: true, force: true, maxRetries: 5, retryDelay: 100});
@@ -567,6 +576,8 @@ function runIncidentArgs(ws, extraArgs = []) {
     '--patent-batch=5',
     '--credit-budget=10000',
     '--max=1200',
+    // 事故当时外观法律状态默认核 5 件；2026-12-26 默认改成 3 件后，只有显式给 5 才是同一个旧方案。
+    '--patent-image-lookups=5',
     // 事故当时默认只核 3 件；2026-12-21 默认改成 all 后，只有显式给 3 才是同一个旧方案。
     '--patent-legal-lookups=3',
     // 事故那一轮变体默认上限是 1（单规格）；2026-12-17 晚默认改成 3 后，
@@ -655,6 +666,47 @@ test(
         assert.ok(changed.calls.length > 0, `事故旧方案改 ${label} 后应接受新方案并执行`);
         assert.doesNotMatch(changed.stderr, /无进展重复试验被拦截/);
       }
+    } finally {
+      rmSync(ws.temp, {recursive: true, force: true, maxRetries: 5, retryDelay: 100});
+    }
+  },
+);
+
+test(
+  '无进展重复闸：同一条命令换余额（封顶后预算/词数不同）仍是同一方案——余额 9031 首轮 0 合格，余额降到 5000 第二轮仍被拦且 0 次接口调用',
+  {timeout: 120000},
+  () => {
+    const ws = makeWorkspace();
+    const seed = 'progress-guard-balance-cap';
+    try {
+      const first = runInWorkspace(ws, 'reject-price', seed, [], {balance: 9031});
+      assert.equal(first.status, 0, `余额 9031 首轮应正常跑完\n${first.stdout}\n${first.stderr}`);
+      assert.match(first.stdout, /余额预检：账户剩 9031 积分 → 本轮预算封顶 8531 积分/);
+      assert.ok(
+        first.calls.some((c) => c.tool === 'common_usage_query'),
+        '余额预检走本轮内的免费查询',
+      );
+      const second = runInWorkspace(ws, 'reject-price', seed, [], {balance: 5000});
+      assert.equal(second.status, 1, '同命令换余额也必须被无进展闸拦住（指纹按请求预算意图口径）');
+      assert.match(second.stderr, /无进展重复试验被拦截/);
+      assert.equal(second.calls.length, 0, '被拦时一次接口调用都不能有（余额预检在闸之后）');
+    } finally {
+      rmSync(ws.temp, {recursive: true, force: true, maxRetries: 5, retryDelay: 100});
+    }
+  },
+);
+
+test(
+  '余额封顶后前段即受预算守卫：余额 2000 → 预算 1500 起跑即打印生效上限，闭包按余额封顶口径不抬回 15000',
+  {timeout: 120000},
+  () => {
+    const ws = makeWorkspace();
+    try {
+      const r = runInWorkspace(ws, 'reject-price', 'balance-cap-front-guard', [], {balance: 2000});
+      assert.equal(r.status, 0, `余额 2000 应封顶到 1500 跑完\n${r.stdout}\n${r.stderr}`);
+      assert.match(r.stdout, /余额预检：账户剩 2000 积分 → 本轮预算封顶 1500 积分/);
+      assert.match(r.stdout, /本轮积分硬预算上限：约 1500 积分/);
+      assert.doesNotMatch(r.stdout, /本轮积分预算按核完需求自动配足/, '封顶后不得被闭包自动抬回 15000');
     } finally {
       rmSync(ws.temp, {recursive: true, force: true, maxRetries: 5, retryDelay: 100});
     }

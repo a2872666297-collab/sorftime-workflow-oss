@@ -209,15 +209,10 @@ export async function fetchEntryDetailAndWeight(ctx, es, m, p, st, {rowSig, vari
   return {costPct, detailSig, detailParentAsin, earlyMerged};
 }
 
-export async function fetchChildSalesAndTraffic(ctx, es, m, p, st, {detailParentAsin, earlyMerged, deferSalesBand}) {
+/** 主词 / 流量词（5 积分）：广告占比、经济预检、同款焊死都用同一个主词，只查一次。 */
+export async function fetchEntryTrafficTerms(ctx, es, m, p) {
   const {SITE, callCapability, amazonAdapter, pickMainTerm} = ctx;
   const {isBudgetStopError: isBudgetStop} = ctx;
-  const childResult = await resolveEntryChildSales(ctx, es, p, m, st, detailParentAsin, earlyMerged, deferSalesBand);
-  if (childResult.stop) return 'stop';
-  if (childResult.cont) return 'continue';
-  const {effectiveSales, salesChild} = childResult;
-  // 主词先拿：这个品自己的反查词（后面算广告费也用同一个，不再多查一次）。
-  // 拿不到就退回标题前几个实词——同款闸还能用，广告那块标"判不了"。
   let mainTerm = null;
   let adKeyword = null;
   let trafficTerms = [];
@@ -234,7 +229,25 @@ export async function fetchChildSalesAndTraffic(ctx, es, m, p, st, {detailParent
     }
     /* 取不到不拦：同款闸用标题词兜底，广告费标"判不了" */
   }
-  return {effectiveSales, salesChild, mainTerm, adKeyword, trafficTerms};
+  return {mainTerm, adKeyword, trafficTerms};
+}
+
+/** 子体月销（10 积分/子体，2026-12-26 后移到经济预检 / 同款焊死之后：更便宜的硬门先淘汰，再花这笔钱）。 */
+export async function fetchEntryChildSales(ctx, es, m, p, st, {detailParentAsin, earlyMerged, deferSalesBand}) {
+  const childResult = await resolveEntryChildSales(ctx, es, p, m, st, detailParentAsin, earlyMerged, deferSalesBand);
+  if (childResult.stop) return 'stop';
+  if (childResult.cont) return 'continue';
+  const {effectiveSales, salesChild} = childResult;
+  return {effectiveSales, salesChild};
+}
+
+/** 兼容旧调用方：一次取「子体月销 + 流量词」（与拆分前同一顺序、同一行为）。 */
+export async function fetchChildSalesAndTraffic(ctx, es, m, p, st, opts) {
+  const child = await fetchEntryChildSales(ctx, es, m, p, st, opts);
+  if (typeof child === 'string') return child;
+  const traffic = await fetchEntryTrafficTerms(ctx, es, m, p);
+  if (typeof traffic === 'string') return traffic;
+  return {...traffic, ...child};
 }
 
 export async function runAdAndSameGoodsChecks(

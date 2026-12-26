@@ -6,6 +6,7 @@ import {linesSentence} from '../../knowledge/thresholds.mjs';
 import {resumedFromNote} from './resume-note.mjs';
 import {hasAccountEvidence} from './account-evidence.mjs';
 import * as sections from './markdown-sections.mjs';
+import {quoteGradeSummaryLine} from './quote-summary.mjs';
 
 export function reportHeaderLines(ctx) {
   const {
@@ -29,6 +30,8 @@ export function reportHeaderLines(ctx) {
     `方向词 ${directions.length} 个 → 类目候选 ${byMarket.size} 个 → 验 ${candidates.length} 个 → 进入排序 ${passed.length} 个 → 合格候选 ${picks.length} 个（算过账 ${picks.filter(hasAccountEvidence).length} 个）`,
     '',
   );
+  const quoteLine = quoteGradeSummaryLine(picks);
+  if (quoteLine) L.push(quoteLine, '');
   if (resumedFrom) {
     const cur = typeof actualCredits === 'function' ? Number(actualCredits()) : null;
     const note = resumedFromNote(resumedFrom, cur);

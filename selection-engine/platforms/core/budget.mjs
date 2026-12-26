@@ -25,7 +25,7 @@ import {appendFileSync, mkdirSync} from 'node:fs';
 export function callLedgerFile() {
   return process.env.SORFTIME_CALL_LEDGER ?? join(repoRoot, 'out/audit/call-ledger.jsonl');
 }
-/** @type {{runId:string, traceId:string, maxCalls:number|null, maxDurationMs:number|null, maxConsecutiveFailures:number|null, maxLocalTokens:number|null, calls:number, planned:number, failed:number, consecutiveFailures:number, lastErrorSig:string|null, startedAt:string, startedAtMs:number, label:string, dryRun:boolean, stopReason:string|null, platform:string|null, creditUsed:number, creditUsedMeasured:number, creditEstimate:number, creditApproved:boolean, noCreditCap:boolean, stageCeiling:number|null, creditBudgetLimit:number|null}} */
+/** @type {{runId:string, traceId:string, maxCalls:number|null, maxDurationMs:number|null, maxConsecutiveFailures:number|null, maxLocalTokens:number|null, calls:number, planned:number, failed:number, consecutiveFailures:number, lastErrorSig:string|null, startedAt:string, startedAtMs:number, label:string, dryRun:boolean, stopReason:string|null, platform:string|null, creditUsed:number, creditUsedMeasured:number, creditEstimate:number, creditApproved:boolean, noCreditCap:boolean, stageCeiling:number|null, creditBudgetLimit:number|null, creditBudgetCalibration:number}} */
 export const state = {
   runId: newRunId('boot'),
   traceId: newTraceId(),
@@ -53,6 +53,8 @@ export const state = {
   stageCeiling: null,
   // 可选本轮自定积分硬预算（2026-12-24）：不设（null）时行为与原来完全一致；blueocean 显式 --credit-budget 或自动预算时设置
   creditBudgetLimit: null,
+  // 记账价与真实余额差的偏差校准（2026-12-26）：measured 累计比实际余额差保守高估时，预算线改用扣掉差额的口径；0 = 不校准
+  creditBudgetCalibration: 0,
 };
 /**
  * 单轮硬约束：任何预估超过这个数的活，必须先向用户请示、拿到明确同意才准跑（2026-12-01 立）。
@@ -271,6 +273,7 @@ export function startRun({
   state.stopReason = null;
   state.stageCeiling = null;
   state.creditBudgetLimit = null;
+  state.creditBudgetCalibration = 0;
   const shouldPersistTrace =
     persistTrace !== undefined ? Boolean(persistTrace) : !dryRun && process.env.SORFTIME_TRACE_PERSIST !== '0';
   startTrace({
@@ -295,6 +298,17 @@ export function setRunCreditBudget(limit = null) {
   const n = Number(limit);
   state.creditBudgetLimit = Number.isFinite(n) && n > 0 ? n : null;
   return state.creditBudgetLimit;
+}
+/**
+ * 记账价→真实扣费的偏差校准（2026-12-26）：creditUsedMeasured 按单价表累计，实测比真实余额差高估约 14%
+ * （2026-12-26 轮：7,997 记账 vs 6,859 实扣），会让真实余额还没到线就先停。余额差刷新成功后由
+ * credit-keeper 写入「measured − actual」的差额；判预算线时改用 creditUsedMeasured − 差额 与上限比。
+ * 只认大于 0 的有限值；没校准（0）时与旧行为完全一致。
+ */
+export function setCreditBudgetCalibration(delta = 0) {
+  const n = Number(delta);
+  state.creditBudgetCalibration = Number.isFinite(n) && n > 0 ? n : 0;
+  return state.creditBudgetCalibration;
 }
 export function recordStopReason(reason) {
   state.stopReason = reason ?? null;
@@ -356,7 +370,9 @@ export function isBudgetStopError(err) {
   return /积分硬线|调用上限/.test(String(err.message ?? ''));
 }
 export function checkGuards(tool = null) {
-  if (state.maxCalls !== null && state.calls >= state.maxCalls) {
+  // 免费余额查询（0 积分）不占调用名额、也不吃分段线：它只用来对账，不消耗任何额度（2026-12-26 校准）。
+  const freeQuery = tool === 'common_usage_query';
+  if (!freeQuery && state.maxCalls !== null && state.calls >= state.maxCalls) {
     state.stopReason = 'max_calls';
     setTraceStopReason(state.stopReason);
     throw new BudgetExceeded(
@@ -365,7 +381,7 @@ export function checkGuards(tool = null) {
   }
   // 分段额度线（2026-12-08）：前面的步骤用到这条线就停，留给后面步骤的额度不动。抛的还是 BudgetExceeded，
   // 外层照"到上限"的路径优雅收工；不记 stopReason——整轮并没有到上限，后面的步骤接着跑。
-  if (state.stageCeiling !== null && state.calls >= state.stageCeiling) {
+  if (!freeQuery && state.stageCeiling !== null && state.calls >= state.stageCeiling) {
     throw new BudgetExceeded(
       `本段额度到线（已用 ${state.calls}/${state.stageCeiling} 次）：剩下的留给后面的步骤，整轮上限 ${state.maxCalls} 没到`,
     );
@@ -396,10 +412,11 @@ export function checkGuards(tool = null) {
   // 本轮自定积分硬预算（可选）：按不加余量的实测/清单单价累计，不用 1.5 倍余量提前卡死；0 积分查询放行对账
   const lim = state.creditBudgetLimit,
     nextU = creditMeasuredForTool(tool, {platform: state.platform});
-  if (lim !== null && nextU > 0 && state.creditUsedMeasured + nextU > lim + 1e-9) {
+  const spentForBudget = Math.max(0, state.creditUsedMeasured - (Number(state.creditBudgetCalibration) || 0));
+  if (lim !== null && nextU > 0 && spentForBudget + nextU > lim + 1e-9) {
     state.stopReason = 'run_credit_budget';
     setTraceStopReason(state.stopReason);
-    const msg = `本轮积分预算 ${lim} 到线（已用 ${Math.round(state.creditUsedMeasured)}，下次约 ${nextU}）：硬停不加钱，未核完可 --resume-run`;
+    const msg = `本轮积分预算 ${lim} 到线（已用 ${Math.round(spentForBudget)}，下次约 ${nextU}）：硬停不加钱，未核完可 --resume-run`;
     throw new BudgetExceeded(msg);
   }
   return cost;
@@ -529,7 +546,8 @@ export async function guardedCall(tool, args = {}, opts = {}) {
     return {__dryRun: true, tool, args};
   }
   const cost = checkGuards(tool);
-  state.calls += 1;
+  // common_usage_query 是 0 积分的免费对账查询：不占 --max 调用名额（2026-12-26 校正；以前一轮能吃掉上百个名额）。
+  if (tool !== 'common_usage_query') state.calls += 1;
   state.creditUsed += cost;
   state.creditUsedMeasured += creditMeasuredForTool(tool, {platform: state.platform});
   recordEvent('tool_requested', {tool, args, seq: state.calls});
